@@ -1,0 +1,1056 @@
+{
+  "geoid": "250251303002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28338823927453,
+    "lng": -71.15120233551178
+  },
+  "income": 0,
+  "total_pois": 380,
+  "commercial_pois": 37,
+  "commercial_ratio": 0.097,
+  "poi_composition": {
+    "other": 17,
+    "civic": 10,
+    "services": 5,
+    "retail": 9,
+    "recreation": 315,
+    "food_drink": 12,
+    "office": 10,
+    "finance": 1,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.285844,
+      "centroid_lng": -71.154775,
+      "radius_m": 130.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 6,
+        "office": 1,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": "Park Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1549243,
+                42.2843208
+              ],
+              [
+                -71.1545846,
+                42.2841642
+              ],
+              [
+                -71.1545242,
+                42.2841364
+              ],
+              [
+                -71.1544832,
+                42.2841168
+              ],
+              [
+                -71.1543376,
+                42.2840471
+              ],
+              [
+                -71.1542993,
+                42.2840287
+              ],
+              [
+                -71.1542719,
+                42.2840159
+              ],
+              [
+                -71.1540797,
+                42.2839259
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Park Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "The Real Deal",
+        "Sugar Baking Co.",
+        "Recreo Coffee & Roasterie",
+        "Planet Fitness",
+        "Phu-Ket Thai Restaurant",
+        "Comella's Restaurants West Roxbury",
+        "Bread Thyme",
+        "Boston Ale House"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.287299,
+      "centroid_lng": -71.15112,
+      "radius_m": 149.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 4,
+        "food_drink": 2
+      },
+      "road_name": "Belgrade Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1499644,
+                42.2869532
+              ],
+              [
+                -71.1500061,
+                42.2871138
+              ],
+              [
+                -71.1500111,
+                42.2871329
+              ],
+              [
+                -71.1500479,
+                42.2872747
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1495622,
+                42.2862905
+              ],
+              [
+                -71.1496078,
+                42.2863316
+              ],
+              [
+                -71.1496512,
+                42.2863735
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1489907,
+                42.2859241
+              ],
+              [
+                -71.1492068,
+                42.2860475
+              ],
+              [
+                -71.1492139,
+                42.2860518
+              ],
+              [
+                -71.1492985,
+                42.2861039
+              ],
+              [
+                -71.1493994,
+                42.2861688
+              ],
+              [
+                -71.1495096,
+                42.2862477
+              ],
+              [
+                -71.1495622,
+                42.2862905
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1486938,
+                42.2859121
+              ],
+              [
+                -71.148762,
+                42.2859059
+              ],
+              [
+                -71.1488249,
+                42.2859044
+              ],
+              [
+                -71.148886,
+                42.2859074
+              ],
+              [
+                -71.1489433,
+                42.285914
+              ],
+              [
+                -71.1489907,
+                42.2859241
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1481993,
+                42.2859737
+              ],
+              [
+                -71.1483285,
+                42.2859606
+              ],
+              [
+                -71.1484743,
+                42.2859423
+              ],
+              [
+                -71.1486938,
+                42.2859121
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1477793,
+                42.2859922
+              ],
+              [
+                -71.1478751,
+                42.2859898
+              ],
+              [
+                -71.1479282,
+                42.2859885
+              ],
+              [
+                -71.1480772,
+                42.2859814
+              ],
+              [
+                -71.1481993,
+                42.2859737
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Speedway",
+        "Adis Bike World",
+        "Sharon Korean Kitchen",
+        "Roche Bros.",
+        "Speedway",
+        "Himalayan Bistro",
+        "Nails Maxx Company",
+        "Zoots Dry Cleaning"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.283645,
+      "centroid_lng": -71.156924,
+      "radius_m": 55.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1,
+        "food_drink": 2
+      },
+      "road_name": "March Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1553097,
+                42.2832008
+              ],
+              [
+                -71.1552575,
+                42.2831769
+              ],
+              [
+                -71.1549783,
+                42.2830698
+              ]
+            ]
+          },
+          "properties": {
+            "name": "March Terrace",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Kids R Kids",
+        "Delini Gelato",
+        "West Napoli Pizza"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.281391,
+      "centroid_lng": -71.15702,
+      "radius_m": 130.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": "March Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.155153,
+                42.283391
+              ],
+              [
+                -71.1550971,
+                42.2833674
+              ],
+              [
+                -71.1547021,
+                42.2831843
+              ]
+            ]
+          },
+          "properties": {
+            "name": "March Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Trader Joe's",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.281392,
+      "centroid_lng": -71.155626,
+      "radius_m": 120.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Rutledge Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.154993,
+                42.282156
+              ],
+              [
+                -71.1549362,
+                42.2821781
+              ],
+              [
+                -71.154477,
+                42.282357
+              ],
+              [
+                -71.1544496,
+                42.2823663
+              ],
+              [
+                -71.154106,
+                42.282483
+              ],
+              [
+                -71.1539003,
+                42.2825742
+              ],
+              [
+                -71.153876,
+                42.282585
+              ],
+              [
+                -71.1538649,
+                42.2825958
+              ],
+              [
+                -71.153741,
+                42.282717
+              ],
+              [
+                -71.153576,
+                42.282906
+              ],
+              [
+                -71.153237,
+                42.283288
+              ],
+              [
+                -71.1530986,
+                42.2834252
+              ],
+              [
+                -71.1530634,
+                42.283459
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rutledge Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.286417,
+      "centroid_lng": -71.144929,
+      "radius_m": 12.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Exodus Bagels",
+        "Exodus Bagels"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.282314,
+      "centroid_lng": -71.155804,
+      "radius_m": 8.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1553097,
+                42.2832008
+              ],
+              [
+                -71.1552575,
+                42.2831769
+              ],
+              [
+                -71.1549783,
+                42.2830698
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286274,
+      "centroid_lng": -71.148302,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "West Roxbury Parkway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1477721,
+                42.286485
+              ],
+              [
+                -71.1477825,
+                42.2861491
+              ],
+              [
+                -71.1477812,
+                42.2860863
+              ],
+              [
+                -71.1477793,
+                42.2859922
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1477635,
+                42.2865836
+              ],
+              [
+                -71.1477721,
+                42.286485
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1477793,
+                42.2859922
+              ],
+              [
+                -71.1477775,
+                42.2859051
+              ],
+              [
+                -71.1477772,
+                42.2858926
+              ],
+              [
+                -71.1477696,
+                42.2856907
+              ],
+              [
+                -71.1477581,
+                42.2855021
+              ],
+              [
+                -71.1477353,
+                42.2852538
+              ],
+              [
+                -71.147713,
+                42.285077
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1476291,
+                42.2846185
+              ],
+              [
+                -71.147674,
+                42.2848372
+              ],
+              [
+                -71.1476764,
+                42.2848522
+              ],
+              [
+                -71.147713,
+                42.285077
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251303002",
+            "debug_color": "#a9c663",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "B&G Dental"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.285844,
+    "centroid_lng": -71.154775,
+    "radius_m": 130.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 3,
+      "food_drink": 6,
+      "office": 1,
+      "finance": 1,
+      "services": 1
+    },
+    "road_name": "Park Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1549243,
+              42.2843208
+            ],
+            [
+              -71.1545846,
+              42.2841642
+            ],
+            [
+              -71.1545242,
+              42.2841364
+            ],
+            [
+              -71.1544832,
+              42.2841168
+            ],
+            [
+              -71.1543376,
+              42.2840471
+            ],
+            [
+              -71.1542993,
+              42.2840287
+            ],
+            [
+              -71.1542719,
+              42.2840159
+            ],
+            [
+              -71.1540797,
+              42.2839259
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Park Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 12,
+          "geoid": "250251303002",
+          "debug_color": "#a9c663",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "The Real Deal",
+      "Sugar Baking Co.",
+      "Recreo Coffee & Roasterie",
+      "Planet Fitness",
+      "Phu-Ket Thai Restaurant",
+      "Comella's Restaurants West Roxbury",
+      "Bread Thyme",
+      "Boston Ale House"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2842294,
+      "lng": -71.1547261,
+      "heading": 121.9,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2841596,
+      "lng": -71.1545745,
+      "heading": 121.9,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2841434,
+      "lng": -71.1545393,
+      "heading": 121.9,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2841299,
+      "lng": -71.1545105,
+      "heading": 122.9,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2841184,
+      "lng": -71.1544866,
+      "heading": 122.9,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.284082,
+      "lng": -71.1544104,
+      "heading": 122.9,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2840456,
+      "lng": -71.1543344,
+      "heading": 123.0,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2840348,
+      "lng": -71.1543121,
+      "heading": 123.0,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2840255,
+      "lng": -71.1542924,
+      "heading": 122.3,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.284018,
+      "lng": -71.1542765,
+      "heading": 122.3,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2839784,
+      "lng": -71.1541918,
+      "heading": 122.3,
+      "corridor_idx": 0,
+      "road_name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2871234,
+      "lng": -71.1500086,
+      "heading": 349.0,
+      "corridor_idx": 1,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863316,
+      "lng": -71.1496078,
+      "heading": 322.5,
+      "corridor_idx": 1,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861039,
+      "lng": -71.1492985,
+      "heading": 311.0,
+      "corridor_idx": 1,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2859059,
+      "lng": -71.1488554,
+      "heading": 273.8,
+      "corridor_idx": 1,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2859514,
+      "lng": -71.1484014,
+      "heading": 260.4,
+      "corridor_idx": 1,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2859885,
+      "lng": -71.1479282,
+      "heading": 266.3,
+      "corridor_idx": 1,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2831912,
+      "lng": -71.1552888,
+      "heading": 121.8,
+      "corridor_idx": 2,
+      "road_name": "March Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2831817,
+      "lng": -71.1552679,
+      "heading": 121.8,
+      "corridor_idx": 2,
+      "road_name": "March Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2831555,
+      "lng": -71.1552017,
+      "heading": 117.4,
+      "corridor_idx": 2,
+      "road_name": "March Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2831126,
+      "lng": -71.15509,
+      "heading": 117.4,
+      "corridor_idx": 2,
+      "road_name": "March Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2833816,
+      "lng": -71.1551306,
+      "heading": 119.7,
+      "corridor_idx": 3,
+      "road_name": "March Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2833721,
+      "lng": -71.1551083,
+      "heading": 119.7,
+      "corridor_idx": 3,
+      "road_name": "March Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2833308,
+      "lng": -71.1550181,
+      "heading": 122.1,
+      "corridor_idx": 3,
+      "road_name": "March Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2832575,
+      "lng": -71.1548601,
+      "heading": 122.1,
+      "corridor_idx": 3,
+      "road_name": "March Way",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Park Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Belgrade Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "March Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "March Way",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Rutledge Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "West Roxbury Parkway",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:40Z"
+}

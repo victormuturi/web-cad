@@ -1,0 +1,415 @@
+{
+  "geoid": "250250918003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.306034370382136,
+    "lng": -71.07243987833581
+  },
+  "income": 0,
+  "total_pois": 66,
+  "commercial_pois": 15,
+  "commercial_ratio": 0.227,
+  "poi_composition": {
+    "civic": 15,
+    "retail": 7,
+    "other": 9,
+    "recreation": 27,
+    "services": 1,
+    "office": 7
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.308241,
+      "centroid_lng": -71.08104,
+      "radius_m": 101.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Stop & Shop",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.310227,
+      "centroid_lng": -71.075717,
+      "radius_m": 82.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303772,
+      "centroid_lng": -71.070792,
+      "radius_m": 37.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": "Dever Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.069471,
+                42.304423
+              ],
+              [
+                -71.0695288,
+                42.3044994
+              ],
+              [
+                -71.069699,
+                42.304724
+              ],
+              [
+                -71.069893,
+                42.304993
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dever Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250918003",
+            "debug_color": "#aecabb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305263,
+      "centroid_lng": -71.080062,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sage Family Dental"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.310303,
+      "centroid_lng": -71.073501,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303177,
+      "centroid_lng": -71.079615,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.299681,
+      "centroid_lng": -71.076239,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304696,
+      "centroid_lng": -71.06838,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.069471,
+                42.304423
+              ],
+              [
+                -71.0695288,
+                42.3044994
+              ],
+              [
+                -71.069699,
+                42.304724
+              ],
+              [
+                -71.069893,
+                42.304993
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250918003",
+            "debug_color": "#aecabb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dorchester Food Co-op"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.308241,
+    "centroid_lng": -71.08104,
+    "radius_m": 101.2,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 4,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Stop & Shop",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3044394,
+      "lng": -71.0694834,
+      "heading": 330.8,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3044557,
+      "lng": -71.0694958,
+      "heading": 330.8,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3044721,
+      "lng": -71.0695082,
+      "heading": 330.8,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3044885,
+      "lng": -71.0695205,
+      "heading": 330.8,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3045154,
+      "lng": -71.069541,
+      "heading": 330.7,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3045636,
+      "lng": -71.0695774,
+      "heading": 330.7,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3046117,
+      "lng": -71.0696139,
+      "heading": 330.7,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3046598,
+      "lng": -71.0696504,
+      "heading": 330.7,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.304708,
+      "lng": -71.0696868,
+      "heading": 330.7,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3047624,
+      "lng": -71.0697267,
+      "heading": 331.9,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3048201,
+      "lng": -71.0697683,
+      "heading": 331.9,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3048777,
+      "lng": -71.0698099,
+      "heading": 331.9,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3049354,
+      "lng": -71.0698514,
+      "heading": 331.9,
+      "corridor_idx": 2,
+      "road_name": "Dever Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3044516,
+      "lng": -71.0694927,
+      "heading": 330.8,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3044803,
+      "lng": -71.0695143,
+      "heading": 330.8,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3045275,
+      "lng": -71.0695501,
+      "heading": 330.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3046117,
+      "lng": -71.0696139,
+      "heading": 330.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3046959,
+      "lng": -71.0696777,
+      "heading": 330.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3047913,
+      "lng": -71.0697475,
+      "heading": 331.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3048921,
+      "lng": -71.0698202,
+      "heading": 331.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dever Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:09Z"
+}

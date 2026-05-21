@@ -1,0 +1,778 @@
+{
+    "version": "1.1",
+    "meta": {
+        "generated_by": "Gemini Architectural Intelligence",
+        "last_updated": "2026-01-22",
+        "units": "metric",
+        "area_unit": "m2"
+    },
+    "programs": {
+        "residential_luxury": {
+            "id": "residential_luxury",
+            "name": "Luxury Residential Tower",
+            "category": "Residential",
+            "color": "#3b82f6",
+            "description": "High-end residential tower with premium amenities and spacious units.",
+            "spaces": [
+                {
+                    "id": "res_unit_1br",
+                    "name": "1-Bedroom Unit",
+                    "category": "Core",
+                    "area_m2": 75,
+                    "area_sqft": 807,
+                    "min_count": 10,
+                    "color": "#60a5fa",
+                    "description": "Spacious one-bedroom apartment with balcony."
+                },
+                {
+                    "id": "res_unit_2br",
+                    "name": "2-Bedroom Unit",
+                    "category": "Core",
+                    "area_m2": 110,
+                    "area_sqft": 1184,
+                    "min_count": 15,
+                    "color": "#3b82f6",
+                    "description": "Two-bedroom unit with master ensuite."
+                },
+                {
+                    "id": "res_unit_3br",
+                    "name": "3-Bedroom Unit",
+                    "category": "Core",
+                    "area_m2": 150,
+                    "area_sqft": 1615,
+                    "min_count": 5,
+                    "color": "#2563eb",
+                    "description": "Family-sized three-bedroom unit."
+                },
+                {
+                    "id": "res_penthouse",
+                    "name": "Penthouse Suite",
+                    "category": "Premium",
+                    "area_m2": 250,
+                    "area_sqft": 2691,
+                    "min_count": 2,
+                    "color": "#1d4ed8",
+                    "description": "Top-floor luxury suite with panoramic views and private terrace."
+                },
+                {
+                    "id": "res_lobby",
+                    "name": "Grand Lobby",
+                    "category": "Amenity",
+                    "area_m2": 200,
+                    "area_sqft": 2153,
+                    "count": 1,
+                    "color": "#f59e0b",
+                    "description": "Double-height reception and concierge area.",
+                    "requirements": [
+                        "adjacency_entrance",
+                        "high_ceiling"
+                    ]
+                },
+                {
+                    "id": "res_pool",
+                    "name": "Swimming Pool Area",
+                    "category": "Amenity",
+                    "area_m2": 300,
+                    "area_sqft": 3229,
+                    "count": 1,
+                    "color": "#06b6d4",
+                    "description": "Indoor/Outdoor infinity pool deck.",
+                    "dependencies": [
+                        {
+                            "id": "pool_filtration",
+                            "name": "Pool Filtration Room",
+                            "area_m2": 20,
+                            "description": "Technical room for pool pumps and filters."
+                        },
+                        {
+                            "id": "pool_storage",
+                            "name": "Pool Equipment Storage",
+                            "area_m2": 15,
+                            "description": "Storage for pool maintenance tools and chemicals."
+                        },
+                        {
+                            "id": "change_rooms",
+                            "name": "Changing Rooms",
+                            "area_m2": 40,
+                            "description": "Male/Female changing areas with showers."
+                        }
+                    ]
+                },
+                {
+                    "id": "res_gym",
+                    "name": "Fitness Center",
+                    "category": "Amenity",
+                    "area_m2": 150,
+                    "area_sqft": 1615,
+                    "count": 1,
+                    "color": "#10b981",
+                    "description": "Fully equipped gym and yoga studio."
+                },
+                {
+                    "id": "res_wine",
+                    "name": "Wine Cellar",
+                    "category": "Amenity",
+                    "area_m2": 40,
+                    "area_sqft": 430,
+                    "count": 1,
+                    "color": "#7c2d12",
+                    "description": "Climate-controlled resident wine storage and tasting room."
+                },
+                {
+                    "id": "res_theater",
+                    "name": "Screening Room",
+                    "category": "Amenity",
+                    "area_m2": 60,
+                    "area_sqft": 645,
+                    "count": 1,
+                    "color": "#8b5cf6",
+                    "description": "Private cinema for residents."
+                },
+                {
+                    "id": "res_lounge",
+                    "name": "Resident Lounge",
+                    "category": "Amenity",
+                    "area_m2": 100,
+                    "area_sqft": 1076,
+                    "count": 1,
+                    "color": "#f472b6",
+                    "description": "Co-working and social lounge space."
+                },
+                {
+                    "id": "res_mep",
+                    "name": "MEP / Utility",
+                    "category": "Service",
+                    "area_m2": 100,
+                    "area_sqft": 1076,
+                    "count": 1,
+                    "color": "#64748b",
+                    "description": "Main mechanical, electrical, and plumbing rooms."
+                },
+                {
+                    "id": "res_waste",
+                    "name": "Waste Management",
+                    "category": "Service",
+                    "area_m2": 30,
+                    "area_sqft": 323,
+                    "count": 1,
+                    "color": "#475569",
+                    "description": "Central trash and recycling collection."
+                },
+                {
+                    "id": "res_loading",
+                    "name": "Loading Bay",
+                    "category": "Service",
+                    "area_m2": 60,
+                    "area_sqft": 646,
+                    "count": 1,
+                    "color": "#334155",
+                    "description": "Service entrance and delivery area."
+                }
+            ]
+        },
+        "commercial_office_a": {
+            "id": "commercial_office_a",
+            "name": "Grade A Office HQ",
+            "category": "Commercial",
+            "color": "#10b981",
+            "description": "Modern corporate headquarters with flexible workspaces.",
+            "spaces": [
+                {
+                    "id": "off_open",
+                    "name": "Open Workspace",
+                    "category": "Work",
+                    "area_m2": 1000,
+                    "area_sqft": 10764,
+                    "count": 5,
+                    "color": "#34d399",
+                    "description": "Flexible desk area for general staff."
+                },
+                {
+                    "id": "off_exec",
+                    "name": "Executive Suites",
+                    "category": "Work",
+                    "area_m2": 300,
+                    "area_sqft": 3229,
+                    "count": 2,
+                    "color": "#059669",
+                    "description": "Private offices for management."
+                },
+                {
+                    "id": "off_conf_large",
+                    "name": "Large Conference Room",
+                    "category": "Meeting",
+                    "area_m2": 60,
+                    "area_sqft": 646,
+                    "count": 4,
+                    "color": "#fde047",
+                    "description": "Boardroom style meeting space."
+                },
+                {
+                    "id": "off_conf_med",
+                    "name": "Medium Meeting Room",
+                    "category": "Meeting",
+                    "area_m2": 30,
+                    "area_sqft": 323,
+                    "count": 8,
+                    "color": "#facc15",
+                    "description": "Team meeting space."
+                },
+                {
+                    "id": "off_lobby",
+                    "name": "Corporate Lobby",
+                    "category": "Public",
+                    "area_m2": 300,
+                    "area_sqft": 3229,
+                    "count": 1,
+                    "color": "#d97706",
+                    "description": "Grand entrance with security turnstiles."
+                },
+                {
+                    "id": "off_cafe",
+                    "name": "Cafeteria / Break Room",
+                    "category": "Amenity",
+                    "area_m2": 250,
+                    "area_sqft": 2691,
+                    "count": 1,
+                    "color": "#ec4899",
+                    "description": "Dining and social hub for employees.",
+                    "dependencies": [
+                        {
+                            "id": "kitchen_comm",
+                            "name": "Commercial Kitchen",
+                            "area_m2": 80,
+                            "description": "Full service kitchen."
+                        },
+                        {
+                            "id": "kitchen_storage",
+                            "name": "Cold Storage",
+                            "area_m2": 20,
+                            "description": "Walk-in fridges/freezers."
+                        }
+                    ]
+                },
+                {
+                    "id": "off_server",
+                    "name": "Server Room",
+                    "category": "Tech",
+                    "area_m2": 50,
+                    "area_sqft": 538,
+                    "count": 1,
+                    "color": "#6366f1",
+                    "description": "Main IT infrastructure hub."
+                }
+            ]
+        },
+        "mixed_use_retail": {
+            "id": "mixed_use_retail",
+            "name": "Mixed-Use Retail & Living",
+            "category": "Mixed-Use",
+            "color": "#f97316",
+            "description": "Vibrant mixed-use development with retail podium and residential tower.",
+            "spaces": [
+                {
+                    "id": "mix_retail_anchor",
+                    "name": "Anchor Tenant",
+                    "category": "Retail",
+                    "area_m2": 500,
+                    "area_sqft": 5382,
+                    "count": 1,
+                    "color": "#fb923c",
+                    "description": "Large retail space (e.g., Grocery, Department Store)."
+                },
+                {
+                    "id": "mix_retail_boutique",
+                    "name": "Boutique Retail",
+                    "category": "Retail",
+                    "area_m2": 80,
+                    "area_sqft": 861,
+                    "count": 10,
+                    "color": "#fdba74",
+                    "description": "Small shop fronts."
+                },
+                {
+                    "id": "mix_restaurant",
+                    "name": "Restaurant",
+                    "category": "F&B",
+                    "area_m2": 200,
+                    "area_sqft": 2153,
+                    "count": 2,
+                    "color": "#ef4444",
+                    "description": "Sit-down dining venue.",
+                    "dependencies": [
+                        {
+                            "id": "rest_kitchen",
+                            "name": "Kitchen",
+                            "area_m2": 60,
+                            "description": "Cooking area."
+                        },
+                        {
+                            "id": "rest_grease",
+                            "name": "Grease Trap Room",
+                            "area_m2": 10,
+                            "description": "Specialized waste management."
+                        }
+                    ]
+                },
+                {
+                    "id": "mix_plaza",
+                    "name": "Public Plaza",
+                    "category": "Public",
+                    "area_m2": 1000,
+                    "area_sqft": 10764,
+                    "count": 1,
+                    "color": "#a8a29e",
+                    "description": "Open air community gathering space."
+                },
+                {
+                    "id": "mix_res_unit",
+                    "name": "Apartments",
+                    "category": "Residential",
+                    "area_m2": 90,
+                    "area_sqft": 969,
+                    "count": 50,
+                    "color": "#3b82f6",
+                    "description": "Standard residential units above retail."
+                },
+                {
+                    "id": "mix_parking",
+                    "name": "Underground Parking",
+                    "category": "Service",
+                    "area_m2": 2000,
+                    "area_sqft": 21528,
+                    "count": 1,
+                    "color": "#4b5563",
+                    "description": "Parking for residents and shoppers."
+                }
+            ]
+        },
+        "healthcare_hospital": {
+            "id": "healthcare_hospital",
+            "name": "General Hospital",
+            "category": "Healthcare",
+            "color": "#ef4444",
+            "description": "Full-service medical facility with emergency, surgical, and inpatient care.",
+            "spaces": [
+                {
+                    "id": "hosp_er",
+                    "name": "Emergency Department",
+                    "category": "Clinical",
+                    "area_m2": 800,
+                    "area_sqft": 8611,
+                    "count": 1,
+                    "color": "#b91c1c",
+                    "description": "24/7 Triage and trauma center.",
+                    "requirements": [
+                        "ground_floor_access",
+                        "ambulance_bay"
+                    ]
+                },
+                {
+                    "id": "hosp_or",
+                    "name": "Operating Theater",
+                    "category": "Clinical",
+                    "area_m2": 60,
+                    "area_sqft": 645,
+                    "count": 6,
+                    "color": "#dc2626",
+                    "description": "Sterile surgical environment.",
+                    "dependencies": [
+                        {
+                            "id": "or_scrub",
+                            "name": "Scrub Room",
+                            "area_m2": 15,
+                            "description": "Sterilization area for staff."
+                        },
+                        {
+                            "id": "or_prep",
+                            "name": "Patient Prep / Recovery",
+                            "area_m2": 200,
+                            "description": "Pre-op and Post-anesthesia care unit."
+                        },
+                        {
+                            "id": "or_sterile",
+                            "name": "Sterile Supply Storage",
+                            "area_m2": 40,
+                            "description": "Storage for surgical instruments."
+                        }
+                    ]
+                },
+                {
+                    "id": "hosp_ward",
+                    "name": "Inpatient Ward (30 Beds)",
+                    "category": "Inpatient",
+                    "area_m2": 900,
+                    "area_sqft": 9687,
+                    "count": 4,
+                    "color": "#f87171",
+                    "description": "General care wing with nurse stations.",
+                    "dependencies": [
+                        {
+                            "id": "nurse_stn",
+                            "name": "Nurse Station",
+                            "area_m2": 30,
+                            "description": "Central monitoring hub."
+                        },
+                        {
+                            "id": "med_room",
+                            "name": "Medication Room",
+                            "area_m2": 15,
+                            "description": "Secure pharmaceutical storage."
+                        }
+                    ]
+                },
+                {
+                    "id": "hosp_icu",
+                    "name": "ICU Unit",
+                    "category": "Inpatient",
+                    "area_m2": 600,
+                    "area_sqft": 6458,
+                    "count": 1,
+                    "color": "#991b1b",
+                    "description": "Intensive Care Unit with isolation capability."
+                },
+                {
+                    "id": "hosp_diag",
+                    "name": "Radiology / Imaging",
+                    "category": "Clinical",
+                    "area_m2": 400,
+                    "area_sqft": 4305,
+                    "count": 1,
+                    "color": "#7f1d1d",
+                    "description": "X-Ray, MRI, CT Scan facilities.",
+                    "requirements": [
+                        "structural_reinforcement",
+                        "radiation_shielding"
+                    ]
+                },
+                {
+                    "id": "hosp_pharm",
+                    "name": "Pharmacy",
+                    "category": "Public",
+                    "area_m2": 150,
+                    "area_sqft": 1614,
+                    "count": 1,
+                    "color": "#fca5a5",
+                    "description": "Dispensing clinic."
+                },
+                {
+                    "id": "hosp_morgue",
+                    "name": "Morgue",
+                    "category": "Service",
+                    "area_m2": 100,
+                    "area_sqft": 1076,
+                    "count": 1,
+                    "color": "#4b5563",
+                    "requirements": [
+                        "basement_access",
+                        "service_elevator"
+                    ]
+                }
+            ]
+        },
+        "education_k12_school": {
+            "id": "education_k12_school",
+            "name": "K-12 School Campus",
+            "category": "Education",
+            "color": "#facc15",
+            "description": "Comprehensive educational facility for primary and secondary students.",
+            "spaces": [
+                {
+                    "id": "edu_class_std",
+                    "name": "Standard Classroom",
+                    "category": "Academic",
+                    "area_m2": 70,
+                    "area_sqft": 753,
+                    "count": 30,
+                    "color": "#fde047",
+                    "description": "General instruction room for 25-30 students."
+                },
+                {
+                    "id": "edu_lab_sci",
+                    "name": "Science Laboratory",
+                    "category": "Academic",
+                    "area_m2": 100,
+                    "area_sqft": 1076,
+                    "count": 4,
+                    "color": "#eab308",
+                    "description": "Lab with gas/water hookups.",
+                    "dependencies": [
+                        {
+                            "id": "lab_prep",
+                            "name": "Lab Prep Room",
+                            "area_m2": 20,
+                            "description": "Chemical storage and preparation."
+                        }
+                    ]
+                },
+                {
+                    "id": "edu_library",
+                    "name": "Media Center / Library",
+                    "category": "Academic",
+                    "area_m2": 400,
+                    "area_sqft": 4305,
+                    "count": 1,
+                    "color": "#ca8a04",
+                    "description": "Reading and digital research area."
+                },
+                {
+                    "id": "edu_gym",
+                    "name": "Gymnasium",
+                    "category": "Athletics",
+                    "area_m2": 1000,
+                    "area_sqft": 10763,
+                    "count": 1,
+                    "color": "#854d0e",
+                    "description": "Basketball court and assembly hall.",
+                    "dependencies": [
+                        {
+                            "id": "gym_locker",
+                            "name": "Locker Rooms",
+                            "area_m2": 150,
+                            "description": "Boys/Girls lockers and showers."
+                        },
+                        {
+                            "id": "gym_store",
+                            "name": "Sports Storage",
+                            "area_m2": 40,
+                            "description": "Equipment room."
+                        }
+                    ]
+                },
+                {
+                    "id": "edu_cafe",
+                    "name": "Cafeteria",
+                    "category": "Social",
+                    "area_m2": 500,
+                    "area_sqft": 5382,
+                    "count": 1,
+                    "color": "#fcd34d",
+                    "description": "Student dining hall.",
+                    "dependencies": [
+                        {
+                            "id": "edu_kitchen",
+                            "name": "Institutional Kitchen",
+                            "area_m2": 150,
+                            "description": "Food prep and serving line."
+                        }
+                    ]
+                },
+                {
+                    "id": "edu_admin",
+                    "name": "Administration",
+                    "category": "Admin",
+                    "area_m2": 200,
+                    "area_sqft": 2152,
+                    "count": 1,
+                    "color": "#713f12",
+                    "description": "Principal, Nurse, and Staff offices."
+                }
+            ]
+        },
+        "hospitality_luxury_hotel": {
+            "id": "hospitality_luxury_hotel",
+            "name": "5-Star Hotel",
+            "category": "Hospitality",
+            "color": "#8b5cf6",
+            "description": "Luxury hotel with full guest services and conference facilities.",
+            "spaces": [
+                {
+                    "id": "hotel_room_std",
+                    "name": "Standard King Room",
+                    "category": "Guestroom",
+                    "area_m2": 35,
+                    "area_sqft": 376,
+                    "count": 150,
+                    "color": "#a78bfa",
+                    "description": "Standard guest key."
+                },
+                {
+                    "id": "hotel_suite",
+                    "name": "Executive Suite",
+                    "category": "Guestroom",
+                    "area_m2": 65,
+                    "area_sqft": 700,
+                    "count": 30,
+                    "color": "#8b5cf6",
+                    "description": "One-bedroom suite with living area."
+                },
+                {
+                    "id": "hotel_ballroom",
+                    "name": "Grand Ballroom",
+                    "category": "Event",
+                    "area_m2": 800,
+                    "area_sqft": 8611,
+                    "count": 1,
+                    "color": "#7c3aed",
+                    "description": "Divisible event space for weddings/conferences.",
+                    "dependencies": [
+                        {
+                            "id": "banquet_store",
+                            "name": "Furniture Storage",
+                            "area_m2": 100,
+                            "description": "Table/Chair storage."
+                        },
+                        {
+                            "id": "pre_funct",
+                            "name": "Pre-Function Foyer",
+                            "area_m2": 300,
+                            "description": "Cocktail/Gathering space outside ballroom."
+                        }
+                    ]
+                },
+                {
+                    "id": "hotel_rest_api",
+                    "name": "All-Day Dining",
+                    "category": "F&B",
+                    "area_m2": 400,
+                    "area_sqft": 4305,
+                    "count": 1,
+                    "color": "#6d28d9",
+                    "description": "Breakfast and buffet restaurant."
+                },
+                {
+                    "id": "hotel_spa",
+                    "name": "Wellness Spa",
+                    "category": "Amenity",
+                    "area_m2": 500,
+                    "area_sqft": 5382,
+                    "count": 1,
+                    "color": "#c4b5fd",
+                    "description": "Treatment rooms, sauna, and relaxation."
+                },
+                {
+                    "id": "hotel_boh",
+                    "name": "Back of House",
+                    "category": "Service",
+                    "area_m2": 600,
+                    "area_sqft": 6458,
+                    "count": 1,
+                    "color": "#4c1d95",
+                    "description": "Laundry, Housekeeping, Uniforms, Staff Canteen."
+                }
+            ]
+        },
+        "cultural_museum": {
+            "id": "cultural_museum",
+            "name": "Contemporary Art Museum",
+            "category": "Cultural",
+            "color": "#ec4899",
+            "description": "Gallery spaces for exhibitions and public engagement.",
+            "spaces": [
+                {
+                    "id": "mus_gallery_perm",
+                    "name": "Permanent Gallery",
+                    "category": "Exhibition",
+                    "area_m2": 1000,
+                    "area_sqft": 10764,
+                    "count": 2,
+                    "color": "#f472b6",
+                    "description": "Climate controlled exhibition space."
+                },
+                {
+                    "id": "mus_gallery_temp",
+                    "name": "Temporary Gallery",
+                    "category": "Exhibition",
+                    "area_m2": 600,
+                    "area_sqft": 6458,
+                    "count": 1,
+                    "color": "#db2777",
+                    "description": "Flexible black box space."
+                },
+                {
+                    "id": "mus_storage",
+                    "name": "Art Storage",
+                    "category": "Collection",
+                    "area_m2": 400,
+                    "area_sqft": 4305,
+                    "count": 1,
+                    "color": "#be185d",
+                    "description": "High-security, climate controlled vault.",
+                    "requirements": [
+                        "high_security",
+                        "no_water_pipes"
+                    ]
+                },
+                {
+                    "id": "mus_workshop",
+                    "name": "Restoration Workshop",
+                    "category": "Back of House",
+                    "area_m2": 150,
+                    "area_sqft": 1614,
+                    "count": 1,
+                    "color": "#9d174d",
+                    "description": "Conservation lab."
+                },
+                {
+                    "id": "mus_lobby",
+                    "name": "Atrium / Ticket Hall",
+                    "category": "Public",
+                    "area_m2": 300,
+                    "area_sqft": 3229,
+                    "count": 1,
+                    "color": "#fbcfe8",
+                    "description": "Public entry and gathering."
+                },
+                {
+                    "id": "mus_shop",
+                    "name": "Gift Shop",
+                    "category": "Retail",
+                    "area_m2": 100,
+                    "area_sqft": 1076,
+                    "count": 1,
+                    "color": "#f9a8d4",
+                    "description": "Museum store."
+                }
+            ]
+        },
+        "industrial_warehouse": {
+            "id": "industrial_warehouse",
+            "name": "Logistics Warehouse",
+            "category": "Industrial",
+            "color": "#64748b",
+            "description": "High-bay storage and distribution center.",
+            "spaces": [
+                {
+                    "id": "ind_storage",
+                    "name": "High-Bay Storage",
+                    "category": "Storage",
+                    "area_m2": 5000,
+                    "area_sqft": 53819,
+                    "count": 1,
+                    "color": "#94a3b8",
+                    "description": "Racking area with 12m clear height."
+                },
+                {
+                    "id": "ind_dock",
+                    "name": "Loading Docks",
+                    "category": "Logistics",
+                    "area_m2": 600,
+                    "area_sqft": 6458,
+                    "count": 1,
+                    "color": "#475569",
+                    "description": "Cross-docking staging area."
+                },
+                {
+                    "id": "ind_admin",
+                    "name": "Warehouse Office",
+                    "category": "Admin",
+                    "area_m2": 200,
+                    "area_sqft": 2152,
+                    "count": 1,
+                    "color": "#cbd5e1",
+                    "description": "Dispatch and management offices."
+                },
+                {
+                    "id": "ind_mech",
+                    "name": "Charging / MHE",
+                    "category": "Service",
+                    "area_m2": 150,
+                    "area_sqft": 1614,
+                    "count": 1,
+                    "color": "#334155",
+                    "description": "Material Handling Equipment charging zone."
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,990 @@
+{
+  "geoid": "250250008053",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.353405383643796,
+    "lng": -71.12386225673895
+  },
+  "income": 0,
+  "total_pois": 476,
+  "commercial_pois": 251,
+  "commercial_ratio": 0.527,
+  "poi_composition": {
+    "civic": 20,
+    "other": 150,
+    "food_drink": 117,
+    "services": 16,
+    "retail": 92,
+    "finance": 6,
+    "office": 18,
+    "recreation": 55,
+    "entertainment": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 58,
+      "centroid_lat": 42.353045,
+      "centroid_lng": -71.132102,
+      "radius_m": 171.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 37,
+        "retail": 19,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Fish Market",
+        "Dunkin'",
+        "Mala Kung Fu",
+        "Bonchon Chicken",
+        "Da Long Yi Hot Pot",
+        "Carlo's Cucina Italiana",
+        "OneZo Tapioca",
+        "Myung Dong 1st Ave",
+        "Kaju Tofu House",
+        "kimchipapi kitchen"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 49,
+      "centroid_lat": 42.350553,
+      "centroid_lng": -71.13108,
+      "radius_m": 257.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 24,
+        "finance": 2,
+        "retail": 17,
+        "office": 2,
+        "services": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Taco Bell",
+        "TD Bank",
+        "TJ Maxx",
+        "McDonald's",
+        "The Avenue",
+        "Seoul Soulongtang",
+        "Pavement Coffeehouse",
+        "Five Guys",
+        "7-Eleven",
+        "Hanmaru"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 39,
+      "centroid_lat": 42.352099,
+      "centroid_lng": -71.122568,
+      "radius_m": 201.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 11,
+        "retail": 25,
+        "office": 1,
+        "services": 2
+      },
+      "road_name": "Gardner Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1229828,
+                42.3531232
+              ],
+              [
+                -71.1228956,
+                42.353113
+              ],
+              [
+                -71.1228029,
+                42.3531025
+              ],
+              [
+                -71.1227292,
+                42.353093
+              ],
+              [
+                -71.1225734,
+                42.3530745
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Gardner Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 39,
+            "geoid": "250250008053",
+            "debug_color": "#26c230",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1249396,
+                42.3533562
+              ],
+              [
+                -71.1248733,
+                42.3533481
+              ],
+              [
+                -71.1240787,
+                42.3532537
+              ],
+              [
+                -71.123892,
+                42.3532315
+              ],
+              [
+                -71.1238538,
+                42.3532269
+              ],
+              [
+                -71.1231327,
+                42.3531411
+              ],
+              [
+                -71.123113,
+                42.3531387
+              ],
+              [
+                -71.1231053,
+                42.3531378
+              ],
+              [
+                -71.1230585,
+                42.3531325
+              ],
+              [
+                -71.1229828,
+                42.3531232
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Gardner Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 39,
+            "geoid": "250250008053",
+            "debug_color": "#26c230",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Pho Viet",
+        "City Convenience",
+        "Unknown",
+        "Kayuga",
+        "T. Anthony's",
+        "Bluebikes",
+        "Ki Bistro",
+        "Landry's Bicycles",
+        "Brown Sugar Cafe",
+        "Balance Patch"
+      ]
+    },
+    {
+      "poi_count": 26,
+      "centroid_lat": 42.352374,
+      "centroid_lng": -71.125042,
+      "radius_m": 167.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 3,
+        "food_drink": 10,
+        "retail": 9,
+        "office": 3,
+        "finance": 1
+      },
+      "road_name": "Ashford Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1247391,
+                42.3542771
+              ],
+              [
+                -71.124707,
+                42.3542742
+              ],
+              [
+                -71.1246729,
+                42.3542743
+              ],
+              [
+                -71.1246385,
+                42.3542765
+              ],
+              [
+                -71.1246057,
+                42.3542754
+              ],
+              [
+                -71.123576,
+                42.3541523
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ashford Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 26,
+            "geoid": "250250008053",
+            "debug_color": "#26c230",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.123576,
+                42.3541523
+              ],
+              [
+                -71.1227805,
+                42.3540571
+              ],
+              [
+                -71.1226603,
+                42.3540427
+              ],
+              [
+                -71.1225963,
+                42.3540351
+              ],
+              [
+                -71.122527,
+                42.3540268
+              ],
+              [
+                -71.1217743,
+                42.3539367
+              ],
+              [
+                -71.1209257,
+                42.3538352
+              ],
+              [
+                -71.120832,
+                42.353824
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ashford Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 26,
+            "geoid": "250250008053",
+            "debug_color": "#26c230",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The UPS Store",
+        "Holly Crab",
+        "Rhythm 'N Wraps",
+        "Pure Pilates",
+        "U-Mart",
+        "Isshindo Ramen",
+        "Starbucks",
+        "Starzzone Communication",
+        "Ali's Uyghur Kitchen",
+        "Poke Boys"
+      ]
+    },
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.352704,
+      "centroid_lng": -71.12981,
+      "radius_m": 108.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 13,
+        "retail": 5,
+        "services": 1,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Punjab Palace",
+        "Banh Mi K",
+        "Yi Soon Bakery",
+        "Olitoki",
+        "Speedway",
+        "REALR Skin Care",
+        "Friendship BBQ",
+        "Unknown",
+        "F45 Training",
+        "Bubbakoo's Burritos"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.351736,
+      "centroid_lng": -71.118836,
+      "radius_m": 195.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6,
+        "office": 2,
+        "services": 1,
+        "finance": 1,
+        "entertainment": 1
+      },
+      "road_name": "Babcock Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1212587,
+                42.3518853
+              ],
+              [
+                -71.12124,
+                42.3519689
+              ],
+              [
+                -71.1212343,
+                42.3519944
+              ],
+              [
+                -71.1212269,
+                42.3520276
+              ],
+              [
+                -71.1211187,
+                42.3525172
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Babcock Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 17,
+            "geoid": "250250008053",
+            "debug_color": "#26c230",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Raising Cane's",
+        "West Campus Dining Hall",
+        "Bluebikes",
+        "Goodwill",
+        "Sunset Cantina",
+        "CVS Pharmacy",
+        "GymIt",
+        "Metro Credit Union",
+        "El Jefe's Taqueria",
+        "Boston Playwright's Theatre"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.35157,
+      "centroid_lng": -71.115666,
+      "radius_m": 108.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Buick Street Cafe",
+        "Loose Leafs",
+        "Otto's Pizza",
+        "Life Alive",
+        "Buick Street Market ",
+        "Boston University Student Health Services",
+        "Boston University Campus Store",
+        "Dunkin'",
+        "Dunkin'",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.355491,
+      "centroid_lng": -71.13255,
+      "radius_m": 154.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 3,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Buried Treasures",
+        "O'Brien's Pub",
+        "MG Hair Artistic",
+        "Garage Boston",
+        "Orchard",
+        "Unknown",
+        "The Draft",
+        "Hobson's Bar & Kitchen",
+        "Scissor Sound Hair Salon",
+        "Model Hardware"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.350203,
+      "centroid_lng": -71.127107,
+      "radius_m": 107.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Clear Flour Bakery",
+        "Little Tao",
+        "Zaaki",
+        "Clear Flour Coffee Bar",
+        "Herb Chambers Mini of Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.347282,
+      "centroid_lng": -71.128544,
+      "radius_m": 36.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Santander",
+        "Mirchi Nation-Indian Kitchen",
+        "Basil Rice"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.353971,
+      "centroid_lng": -71.120133,
+      "radius_m": 149.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Alcorn Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1229828,
+                42.3531232
+              ],
+              [
+                -71.1229657,
+                42.3532029
+              ],
+              [
+                -71.1228262,
+                42.3538561
+              ],
+              [
+                -71.1228178,
+                42.3538955
+              ],
+              [
+                -71.122793,
+                42.3540029
+              ],
+              [
+                -71.1227805,
+                42.3540571
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alcorn Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250008053",
+            "debug_color": "#26c230",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "New Balance Field"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.358392,
+      "centroid_lng": -71.126285,
+      "radius_m": 18.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shell",
+        "Dunkin'",
+        "Joe's Kwik Marts"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.35547,
+      "centroid_lng": -71.130374,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mentor Adult Day Health Joyful Living Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.357678,
+      "centroid_lng": -71.128558,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Lincoln St at Empire St Dock"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.349846,
+      "centroid_lng": -71.117234,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Egmont Street Veterans"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.346424,
+      "centroid_lng": -71.122239,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 58,
+    "centroid_lat": 42.353045,
+    "centroid_lng": -71.132102,
+    "radius_m": 171.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 37,
+      "retail": 19,
+      "services": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Fish Market",
+      "Dunkin'",
+      "Mala Kung Fu",
+      "Bonchon Chicken",
+      "Da Long Yi Hot Pot",
+      "Carlo's Cucina Italiana",
+      "OneZo Tapioca",
+      "Myung Dong 1st Ave",
+      "Kaju Tofu House",
+      "kimchipapi kitchen"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3531187,
+      "lng": -71.122944,
+      "heading": 99.0,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531141,
+      "lng": -71.1229053,
+      "heading": 99.0,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531095,
+      "lng": -71.1228647,
+      "heading": 98.7,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531048,
+      "lng": -71.1228235,
+      "heading": 98.7,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531004,
+      "lng": -71.1227865,
+      "heading": 99.9,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3530962,
+      "lng": -71.1227538,
+      "heading": 99.9,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3530909,
+      "lng": -71.1227119,
+      "heading": 99.1,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3530827,
+      "lng": -71.1226426,
+      "heading": 99.1,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3533481,
+      "lng": -71.1248733,
+      "heading": 99.1,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3532537,
+      "lng": -71.1240787,
+      "heading": 99.1,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3532315,
+      "lng": -71.123892,
+      "heading": 99.3,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3532269,
+      "lng": -71.1238538,
+      "heading": 99.1,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531411,
+      "lng": -71.1231327,
+      "heading": 99.4,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531387,
+      "lng": -71.123113,
+      "heading": 99.0,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531378,
+      "lng": -71.1231053,
+      "heading": 98.7,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531325,
+      "lng": -71.1230585,
+      "heading": 99.4,
+      "corridor_idx": 2,
+      "road_name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3542747,
+      "lng": -71.1247123,
+      "heading": 97.0,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3542743,
+      "lng": -71.1246843,
+      "heading": 89.8,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3542754,
+      "lng": -71.1246557,
+      "heading": 85.1,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3542761,
+      "lng": -71.1246276,
+      "heading": 92.6,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3542549,
+      "lng": -71.1244341,
+      "heading": 99.2,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3540547,
+      "lng": -71.1227605,
+      "heading": 99.2,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3540402,
+      "lng": -71.122639,
+      "heading": 99.1,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3540309,
+      "lng": -71.1225616,
+      "heading": 99.2,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539667,
+      "lng": -71.1220252,
+      "heading": 99.2,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3538521,
+      "lng": -71.1210671,
+      "heading": 99.2,
+      "corridor_idx": 3,
+      "road_name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519271,
+      "lng": -71.1212493,
+      "heading": 9.4,
+      "corridor_idx": 5,
+      "road_name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519689,
+      "lng": -71.12124,
+      "heading": 9.4,
+      "corridor_idx": 5,
+      "road_name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519816,
+      "lng": -71.1212371,
+      "heading": 9.4,
+      "corridor_idx": 5,
+      "road_name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519944,
+      "lng": -71.1212343,
+      "heading": 9.4,
+      "corridor_idx": 5,
+      "road_name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352011,
+      "lng": -71.1212306,
+      "heading": 9.4,
+      "corridor_idx": 5,
+      "road_name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3520276,
+      "lng": -71.1212269,
+      "heading": 9.3,
+      "corridor_idx": 5,
+      "road_name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3522724,
+      "lng": -71.1211728,
+      "heading": 9.3,
+      "corridor_idx": 5,
+      "road_name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536384,
+      "lng": -71.1228727,
+      "heading": 9.0,
+      "corridor_idx": 10,
+      "road_name": "Alcorn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3539313,
+      "lng": -71.1228095,
+      "heading": 9.7,
+      "corridor_idx": 10,
+      "road_name": "Alcorn Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Gardner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Ashford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Babcock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Alcorn Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:16Z"
+}

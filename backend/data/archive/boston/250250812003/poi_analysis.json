@@ -1,0 +1,658 @@
+{
+  "geoid": "250250812003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.324804928746076,
+    "lng": -71.1029674081645
+  },
+  "income": 0,
+  "total_pois": 186,
+  "commercial_pois": 65,
+  "commercial_ratio": 0.349,
+  "poi_composition": {
+    "civic": 17,
+    "other": 39,
+    "retail": 26,
+    "food_drink": 14,
+    "services": 8,
+    "recreation": 65,
+    "office": 17
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 26,
+      "centroid_lat": 42.321717,
+      "centroid_lng": -71.110066,
+      "radius_m": 191.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 4,
+        "retail": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Mike and Patty's",
+        "El Esquina Del Sabor",
+        "Jamaica Plain Laundry Centre",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.323451,
+      "centroid_lng": -71.103879,
+      "radius_m": 179.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": "Horan Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1043586,
+                42.3251411
+              ],
+              [
+                -71.1036536,
+                42.3252345
+              ],
+              [
+                -71.103499,
+                42.3252557
+              ],
+              [
+                -71.1034757,
+                42.325261
+              ],
+              [
+                -71.1034571,
+                42.325269
+              ],
+              [
+                -71.1034381,
+                42.325281
+              ],
+              [
+                -71.1034238,
+                42.3252948
+              ],
+              [
+                -71.1031343,
+                42.325607
+              ],
+              [
+                -71.1031114,
+                42.3256241
+              ],
+              [
+                -71.1030848,
+                42.3256378
+              ],
+              [
+                -71.103053,
+                42.3256483
+              ],
+              [
+                -71.1030149,
+                42.3256561
+              ],
+              [
+                -71.1029713,
+                42.3256584
+              ],
+              [
+                -71.1029323,
+                42.3256557
+              ],
+              [
+                -71.1028994,
+                42.3256503
+              ],
+              [
+                -71.1028621,
+                42.325641
+              ],
+              [
+                -71.1028263,
+                42.3256276
+              ],
+              [
+                -71.1024339,
+                42.3254204
+              ],
+              [
+                -71.102408,
+                42.3254116
+              ],
+              [
+                -71.1023848,
+                42.3254062
+              ],
+              [
+                -71.102358,
+                42.3254053
+              ],
+              [
+                -71.1023339,
+                42.3254064
+              ],
+              [
+                -71.1019314,
+                42.3254639
+              ],
+              [
+                -71.1014462,
+                42.3255333
+              ],
+              [
+                -71.1013693,
+                42.3255441
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Horan Way",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250812003",
+            "debug_color": "#e12fc9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria",
+        "Unknown",
+        "Stop & Shop"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.319648,
+      "centroid_lng": -71.097648,
+      "radius_m": 106.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Massachusetts Rehabilitation Commission (MRC) Roxbury",
+        "Horizons for Homless Children",
+        "Mary Eliza Mahoney House Family Shelter",
+        "Dimock Women's Residential Program",
+        "Dimock Community Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328272,
+      "centroid_lng": -71.101705,
+      "radius_m": 93.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322549,
+      "centroid_lng": -71.106691,
+      "radius_m": 12.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Havanna",
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329522,
+      "centroid_lng": -71.103187,
+      "radius_m": 99.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hillside Market",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.328103,
+      "centroid_lng": -71.111039,
+      "radius_m": 28.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Sherrill House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330793,
+      "centroid_lng": -71.099122,
+      "radius_m": 73.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317766,
+      "centroid_lng": -71.102732,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Community Servings"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325235,
+      "centroid_lng": -71.112209,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1043586,
+                42.3251411
+              ],
+              [
+                -71.1036536,
+                42.3252345
+              ],
+              [
+                -71.103499,
+                42.3252557
+              ],
+              [
+                -71.1034757,
+                42.325261
+              ],
+              [
+                -71.1034571,
+                42.325269
+              ],
+              [
+                -71.1034381,
+                42.325281
+              ],
+              [
+                -71.1034238,
+                42.3252948
+              ],
+              [
+                -71.1031343,
+                42.325607
+              ],
+              [
+                -71.1031114,
+                42.3256241
+              ],
+              [
+                -71.1030848,
+                42.3256378
+              ],
+              [
+                -71.103053,
+                42.3256483
+              ],
+              [
+                -71.1030149,
+                42.3256561
+              ],
+              [
+                -71.1029713,
+                42.3256584
+              ],
+              [
+                -71.1029323,
+                42.3256557
+              ],
+              [
+                -71.1028994,
+                42.3256503
+              ],
+              [
+                -71.1028621,
+                42.325641
+              ],
+              [
+                -71.1028263,
+                42.3256276
+              ],
+              [
+                -71.1024339,
+                42.3254204
+              ],
+              [
+                -71.102408,
+                42.3254116
+              ],
+              [
+                -71.1023848,
+                42.3254062
+              ],
+              [
+                -71.102358,
+                42.3254053
+              ],
+              [
+                -71.1023339,
+                42.3254064
+              ],
+              [
+                -71.1019314,
+                42.3254639
+              ],
+              [
+                -71.1014462,
+                42.3255333
+              ],
+              [
+                -71.1013693,
+                42.3255441
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250812003",
+            "debug_color": "#e12fc9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 26,
+    "centroid_lat": 42.321717,
+    "centroid_lng": -71.110066,
+    "radius_m": 191.9,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 11,
+      "services": 4,
+      "retail": 11
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Across The Border",
+      "Brendan Behan Pub",
+      "Top Mix Bar & Kitchen JP",
+      "Ethiopian Cafe",
+      "Blue Nilea",
+      "Mike and Patty's",
+      "El Esquina Del Sabor",
+      "Jamaica Plain Laundry Centre",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3252592,
+      "lng": -71.1034835,
+      "heading": 72.9,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3252856,
+      "lng": -71.1034333,
+      "heading": 37.5,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256241,
+      "lng": -71.1031114,
+      "heading": 55.1,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256535,
+      "lng": -71.1030276,
+      "heading": 74.5,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256539,
+      "lng": -71.1029213,
+      "heading": 102.5,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256276,
+      "lng": -71.1028263,
+      "heading": 125.5,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.325408,
+      "lng": -71.1023925,
+      "heading": 107.5,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3254256,
+      "lng": -71.1021997,
+      "heading": 79.1,
+      "corridor_idx": 2,
+      "road_name": "Horan Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256241,
+      "lng": -71.1031114,
+      "heading": 55.1,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3256276,
+      "lng": -71.1028263,
+      "heading": 125.5,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Horan Way",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:15Z"
+}

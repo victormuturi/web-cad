@@ -1,0 +1,541 @@
+{
+  "geoid": "250251104012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28473235913434,
+    "lng": -71.12282939310909
+  },
+  "income": 0,
+  "total_pois": 262,
+  "commercial_pois": 60,
+  "commercial_ratio": 0.229,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 12,
+    "other": 12,
+    "services": 6,
+    "retail": 35,
+    "finance": 3,
+    "food_drink": 11,
+    "recreation": 177,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 23,
+      "centroid_lat": 42.286301,
+      "centroid_lng": -71.12886,
+      "radius_m": 241.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 17,
+        "food_drink": 5
+      },
+      "road_name": "Lindall Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.126656,
+                42.285515
+              ],
+              [
+                -71.1265877,
+                42.2855768
+              ],
+              [
+                -71.1259328,
+                42.2861693
+              ],
+              [
+                -71.125889,
+                42.286209
+              ],
+              [
+                -71.1253464,
+                42.2866814
+              ],
+              [
+                -71.1253098,
+                42.2867152
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lindall Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 23,
+            "geoid": "250251104012",
+            "debug_color": "#87c3b7",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Roslindale Post Office",
+        "Rozzie Bound Co-op",
+        "Napper Tandy",
+        "Shanti",
+        "Chilacates",
+        "Mi Finca Mexican Food & Pizzeria",
+        "sweeties",
+        "Village Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.286592,
+      "centroid_lng": -71.130171,
+      "radius_m": 104.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 4,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Fornax",
+        "Unknown",
+        "Unknown",
+        "Blue Star",
+        "Sophia\u2019s Grotto",
+        "Midnight Morning",
+        "Tremont Credit Union",
+        "Sullivan\u2019s Pharmacy & Medical Supply",
+        "the Square Root",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.279589,
+      "centroid_lng": -71.118994,
+      "radius_m": 84.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Fowle Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.120588,
+                42.28154
+              ],
+              [
+                -71.1198406,
+                42.2815101
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fowle Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 5,
+            "geoid": "250251104012",
+            "debug_color": "#87c3b7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Asia Nails & Spa",
+        "R & S Jamaican Restaurant",
+        "Laundromax",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.288284,
+      "centroid_lng": -71.126149,
+      "radius_m": 134.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.126656,
+                42.285515
+              ],
+              [
+                -71.1265877,
+                42.2855768
+              ],
+              [
+                -71.1259328,
+                42.2861693
+              ],
+              [
+                -71.125889,
+                42.286209
+              ],
+              [
+                -71.1253464,
+                42.2866814
+              ],
+              [
+                -71.1253098,
+                42.2867152
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250251104012",
+            "debug_color": "#87c3b7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Target",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.288162,
+      "centroid_lng": -71.123366,
+      "radius_m": 51.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283466,
+      "centroid_lng": -71.131076,
+      "radius_m": 4.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.285291,
+      "centroid_lng": -71.117451,
+      "radius_m": 1.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.282885,
+      "centroid_lng": -71.113629,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288637,
+      "centroid_lng": -71.118878,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.283859,
+      "centroid_lng": -71.128576,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Same Day Flower Delivery Boston MA"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 23,
+    "centroid_lat": 42.286301,
+    "centroid_lng": -71.12886,
+    "radius_m": 241.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 17,
+      "food_drink": 5
+    },
+    "road_name": "Lindall Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.126656,
+              42.285515
+            ],
+            [
+              -71.1265877,
+              42.2855768
+            ],
+            [
+              -71.1259328,
+              42.2861693
+            ],
+            [
+              -71.125889,
+              42.286209
+            ],
+            [
+              -71.1253464,
+              42.2866814
+            ],
+            [
+              -71.1253098,
+              42.2867152
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Lindall Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 23,
+          "geoid": "250251104012",
+          "debug_color": "#87c3b7",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Roslindale Post Office",
+      "Rozzie Bound Co-op",
+      "Napper Tandy",
+      "Shanti",
+      "Chilacates",
+      "Mi Finca Mexican Food & Pizzeria",
+      "sweeties",
+      "Village Market",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2855388,
+      "lng": -71.1266297,
+      "heading": 39.3,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2855625,
+      "lng": -71.1266035,
+      "heading": 39.3,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.285668,
+      "lng": -71.1264869,
+      "heading": 39.3,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2858958,
+      "lng": -71.1262351,
+      "heading": 39.3,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861237,
+      "lng": -71.1259832,
+      "heading": 39.3,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861815,
+      "lng": -71.1259193,
+      "heading": 39.2,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861968,
+      "lng": -71.1259025,
+      "heading": 39.2,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2862453,
+      "lng": -71.1258473,
+      "heading": 40.4,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.286427,
+      "lng": -71.1256386,
+      "heading": 40.4,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2866087,
+      "lng": -71.1254299,
+      "heading": 40.4,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2866892,
+      "lng": -71.125338,
+      "heading": 38.7,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2867022,
+      "lng": -71.1253239,
+      "heading": 38.7,
+      "corridor_idx": 0,
+      "road_name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.28153,
+      "lng": -71.1203389,
+      "heading": 93.1,
+      "corridor_idx": 2,
+      "road_name": "Fowle Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2815201,
+      "lng": -71.1200897,
+      "heading": 93.1,
+      "corridor_idx": 2,
+      "road_name": "Fowle Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2859718,
+      "lng": -71.1261511,
+      "heading": 39.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863665,
+      "lng": -71.1257081,
+      "heading": 40.4,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Lindall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Fowle Street",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:48Z"
+}

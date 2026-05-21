@@ -1,0 +1,561 @@
+{
+  "geoid": "250259803001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30268679214637,
+    "lng": -71.09494847854837
+  },
+  "income": 0,
+  "total_pois": 150,
+  "commercial_pois": 19,
+  "commercial_ratio": 0.127,
+  "poi_composition": {
+    "other": 72,
+    "civic": 8,
+    "recreation": 51,
+    "retail": 9,
+    "food_drink": 3,
+    "office": 7
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.308897,
+      "centroid_lng": -71.094805,
+      "radius_m": 46.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.307972,
+      "centroid_lng": -71.091572,
+      "radius_m": 118.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.307377,
+      "centroid_lng": -71.094181,
+      "radius_m": 77.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.301073,
+      "centroid_lng": -71.100595,
+      "radius_m": 89.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Circuit Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1018297,
+                42.3013315
+              ],
+              [
+                -71.1017561,
+                42.3015751
+              ],
+              [
+                -71.1017413,
+                42.3016156
+              ],
+              [
+                -71.1017255,
+                42.3016539
+              ],
+              [
+                -71.1017087,
+                42.3016905
+              ],
+              [
+                -71.1016893,
+                42.3017286
+              ],
+              [
+                -71.1016656,
+                42.3017716
+              ],
+              [
+                -71.1016408,
+                42.3018165
+              ],
+              [
+                -71.1016117,
+                42.3018668
+              ],
+              [
+                -71.1015827,
+                42.301915
+              ],
+              [
+                -71.101552,
+                42.3019615
+              ],
+              [
+                -71.1015176,
+                42.3020091
+              ],
+              [
+                -71.1014808,
+                42.302055
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Circuit Drive",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250259803001",
+            "debug_color": "#f3991d",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.101951,
+                42.3010402
+              ],
+              [
+                -71.101926,
+                42.3010729
+              ],
+              [
+                -71.1019045,
+                42.301111
+              ],
+              [
+                -71.1018866,
+                42.3011498
+              ],
+              [
+                -71.1018715,
+                42.3011933
+              ],
+              [
+                -71.1018297,
+                42.3013315
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Circuit Drive",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250259803001",
+            "debug_color": "#f3991d",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1021444,
+                42.3008983
+              ],
+              [
+                -71.1020981,
+                42.3009183
+              ],
+              [
+                -71.1020513,
+                42.300945
+              ],
+              [
+                -71.1020163,
+                42.3009726
+              ],
+              [
+                -71.1019812,
+                42.3010065
+              ],
+              [
+                -71.101951,
+                42.3010402
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Circuit Drive",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250259803001",
+            "debug_color": "#f3991d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.304421,
+      "centroid_lng": -71.089399,
+      "radius_m": 83.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Things Wild",
+        "Farmhouse Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.297812,
+      "centroid_lng": -71.098628,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304803,
+      "centroid_lng": -71.095594,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0955721,
+                42.3047576
+              ],
+              [
+                -71.095439,
+                42.304842
+              ],
+              [
+                -71.0953498,
+                42.3048999
+              ],
+              [
+                -71.095304,
+                42.3049297
+              ],
+              [
+                -71.095128,
+                42.305014
+              ],
+              [
+                -71.0950748,
+                42.3050425
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250259803001",
+            "debug_color": "#f3991d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303435,
+      "centroid_lng": -71.085488,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.297054,
+      "centroid_lng": -71.091843,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "American Legion Highway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0915092,
+                42.2969759
+              ],
+              [
+                -71.091618,
+                42.296902
+              ],
+              [
+                -71.091704,
+                42.296815
+              ],
+              [
+                -71.09182,
+                42.296685
+              ],
+              [
+                -71.0920969,
+                42.2963036
+              ]
+            ]
+          },
+          "properties": {
+            "name": "American Legion Highway",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250259803001",
+            "debug_color": "#f3991d",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0920969,
+                42.2963036
+              ],
+              [
+                -71.092159,
+                42.296218
+              ],
+              [
+                -71.0922838,
+                42.2960593
+              ],
+              [
+                -71.0923014,
+                42.2960369
+              ],
+              [
+                -71.0923628,
+                42.2959589
+              ]
+            ]
+          },
+          "properties": {
+            "name": "American Legion Highway",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250259803001",
+            "debug_color": "#f3991d",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0896339,
+                42.2976299
+              ],
+              [
+                -71.089766,
+                42.2976
+              ],
+              [
+                -71.090406,
+                42.29741
+              ],
+              [
+                -71.091144,
+                42.297165
+              ],
+              [
+                -71.0911852,
+                42.2971456
+              ],
+              [
+                -71.091428,
+                42.297031
+              ],
+              [
+                -71.0915092,
+                42.2969759
+              ]
+            ]
+          },
+          "properties": {
+            "name": "American Legion Highway",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250259803001",
+            "debug_color": "#f3991d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.30521,
+      "centroid_lng": -71.087484,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.308897,
+    "centroid_lng": -71.094805,
+    "radius_m": 46.1,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 4
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3017716,
+      "lng": -71.1016656,
+      "heading": 22.2,
+      "corridor_idx": 3,
+      "road_name": "Circuit Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011304,
+      "lng": -71.1018955,
+      "heading": 18.8,
+      "corridor_idx": 3,
+      "road_name": "Circuit Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3009588,
+      "lng": -71.1020338,
+      "heading": 43.2,
+      "corridor_idx": 3,
+      "road_name": "Circuit Drive",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Circuit Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "American Legion Highway",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:14Z"
+}

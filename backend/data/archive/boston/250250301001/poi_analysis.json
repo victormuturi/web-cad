@@ -1,0 +1,1273 @@
+{
+  "geoid": "250250301001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.367287280685645,
+    "lng": -71.05547442853808
+  },
+  "income": 0,
+  "total_pois": 823,
+  "commercial_pois": 303,
+  "commercial_ratio": 0.368,
+  "poi_composition": {
+    "civic": 15,
+    "recreation": 163,
+    "food_drink": 131,
+    "other": 338,
+    "retail": 123,
+    "finance": 12,
+    "services": 11,
+    "transit": 4,
+    "entertainment": 3,
+    "office": 23
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 84,
+      "centroid_lat": 42.363799,
+      "centroid_lng": -71.054901,
+      "radius_m": 204.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 52,
+        "retail": 17,
+        "services": 7,
+        "finance": 6,
+        "office": 2
+      },
+      "road_name": "Snelling Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0550706,
+                42.3665507
+              ],
+              [
+                -71.0550538,
+                42.3665713
+              ],
+              [
+                -71.0549376,
+                42.3667774
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Snelling Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 84,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Quattro",
+        "Boston Common Coffee Co.",
+        "Terramia Ristorante",
+        "Gennaro's",
+        "Bella Vista",
+        "Bricco",
+        "Caff\u00e9 Pompei",
+        "Caff\u00e9 Vittoria",
+        "Carmelina's",
+        "Modern Pastry"
+      ]
+    },
+    {
+      "poi_count": 54,
+      "centroid_lat": 42.36524,
+      "centroid_lng": -71.061438,
+      "radius_m": 207.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 30,
+        "services": 2,
+        "retail": 13,
+        "entertainment": 2,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Santander",
+        "The Fours",
+        "Sullivan's Tap",
+        "Hurricane's at the Garden",
+        "Boston Sports Grille",
+        "CVS Pharmacy",
+        "Halftime Pizza",
+        "Qdoba",
+        "7-Eleven",
+        "The Harp"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.364272,
+      "centroid_lng": -71.051114,
+      "radius_m": 208.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 20,
+        "food_drink": 7
+      },
+      "road_name": "Salem Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0547172,
+                42.3664126
+              ],
+              [
+                -71.0546784,
+                42.3664727
+              ],
+              [
+                -71.0543203,
+                42.3670243
+              ],
+              [
+                -71.0542969,
+                42.3670578
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Salem Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Boston Sail Loft",
+        "Starbucks",
+        "The Daily Catch",
+        "Sunny Girl",
+        "The Red Fox",
+        "Salon Mirabella",
+        "Golden Goose Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.361143,
+      "centroid_lng": -71.056604,
+      "radius_m": 169.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 14,
+        "retail": 8,
+        "finance": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Bell in Hand",
+        "Union Oyster House",
+        "White Bull Tavern",
+        "Durty Nelly's",
+        "The Green Dragon Tavern",
+        "Michal Negrin",
+        "Boston Pewter Company",
+        "MIJA Cantina",
+        "TD Bank",
+        "Sons of Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 19,
+      "centroid_lat": 42.360611,
+      "centroid_lng": -71.05416,
+      "radius_m": 178.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 12
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ned Devines",
+        "Urban AdvenTours",
+        "Urban Cycles",
+        "Best of Boston",
+        "Wagamama",
+        "Dick\u2019s last resort",
+        "Boston Chowda",
+        "Sunglass Hut",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.367288,
+      "centroid_lng": -71.05372,
+      "radius_m": 201.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 12
+      },
+      "road_name": "Michelangelo Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.054914,
+                42.3669766
+              ],
+              [
+                -71.0547041,
+                42.3672051
+              ],
+              [
+                -71.054685,
+                42.367226
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Michelangelo Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lil Italy",
+        "Unknown",
+        "Lucia Ristorante",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.366663,
+      "centroid_lng": -71.051484,
+      "radius_m": 112.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 12
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Battery Wharf Grille",
+        "Caf\u00e9 Amalfi",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.367409,
+      "centroid_lng": -71.059002,
+      "radius_m": 165.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 3,
+        "retail": 7
+      },
+      "road_name": "North Hudson Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0570004,
+                42.3674176
+              ],
+              [
+                -71.0569546,
+                42.3674463
+              ],
+              [
+                -71.0564621,
+                42.3677721
+              ],
+              [
+                -71.0564274,
+                42.3677899
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Hudson Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 13,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Night Shift Brewing",
+        "Row House",
+        "Alcove",
+        "Caff\u00e9 Ducali",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Title Boxing Club (North Station)"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.368565,
+      "centroid_lng": -71.055059,
+      "radius_m": 157.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": "Copp's Hill Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0557353,
+                42.3680383
+              ],
+              [
+                -71.0557333,
+                42.3680486
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Copp's Hill Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0557902,
+                42.3677625
+              ],
+              [
+                -71.0557829,
+                42.3677989
+              ],
+              [
+                -71.0557394,
+                42.3680164
+              ],
+              [
+                -71.0557353,
+                42.3680383
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Copp's Hill Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Coast Guard Exchange",
+        "Unknown",
+        "Andrew P. Puopolo Junior Athletic Field",
+        "Langone Park Basketball Court",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.366282,
+      "centroid_lng": -71.056836,
+      "radius_m": 149.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 4
+      },
+      "road_name": "Hull Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0564979,
+                42.3670817
+              ],
+              [
+                -71.0564762,
+                42.3670772
+              ],
+              [
+                -71.0564576,
+                42.3670727
+              ],
+              [
+                -71.056438,
+                42.3670667
+              ],
+              [
+                -71.0562115,
+                42.3669827
+              ],
+              [
+                -71.0560983,
+                42.36694
+              ],
+              [
+                -71.0558068,
+                42.3668281
+              ],
+              [
+                -71.0550706,
+                42.3665507
+              ],
+              [
+                -71.0549505,
+                42.3664983
+              ],
+              [
+                -71.0547636,
+                42.3664297
+              ],
+              [
+                -71.0547172,
+                42.3664126
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hull Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Pizzeria Regina",
+        "Theo's Cozy Corner",
+        "Massimino's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.368387,
+      "centroid_lng": -71.056132,
+      "radius_m": 90.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": "Snow Hill Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0564979,
+                42.3670817
+              ],
+              [
+                -71.0564931,
+                42.3671327
+              ],
+              [
+                -71.0564274,
+                42.3677899
+              ],
+              [
+                -71.0563905,
+                42.3680489
+              ],
+              [
+                -71.056385,
+                42.368085
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Snow Hill Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250301001",
+            "debug_color": "#02d287",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Langone Little League Baseball Field",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.371587,
+      "centroid_lng": -71.061234,
+      "radius_m": 79.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Emmi Bakery and Cafe",
+        "Blackmoor",
+        "Legal Oysteria",
+        "Emack & Bolio's",
+        "Bluebikes - Warren St at Chelsea St",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.363767,
+      "centroid_lng": -71.059291,
+      "radius_m": 61.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Grand Canal",
+        "AlphaGraphics",
+        "The Ski Monster",
+        "City Winery",
+        "Cuppacoffee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.365944,
+      "centroid_lng": -71.063996,
+      "radius_m": 44.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Bluebikes",
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.362333,
+      "centroid_lng": -71.06205,
+      "radius_m": 139.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unites States Post Office John Fitzgerald Kennedy Station",
+        "Erich Lindemann Mental Health Center",
+        "Boston Sports Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.371522,
+      "centroid_lng": -71.058616,
+      "radius_m": 77.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.361801,
+      "centroid_lng": -71.050854,
+      "radius_m": 24.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Joe's American Grill",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.373415,
+      "centroid_lng": -71.050887,
+      "radius_m": 86.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Style Caf\u00e9",
+        "Pier 6 Restaurant"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.374159,
+      "centroid_lng": -71.055577,
+      "radius_m": 60.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Charlestown Navy Yard",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.363773,
+      "centroid_lng": -71.06363,
+      "radius_m": 7.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 84,
+    "centroid_lat": 42.363799,
+    "centroid_lng": -71.054901,
+    "radius_m": 204.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 52,
+      "retail": 17,
+      "services": 7,
+      "finance": 6,
+      "office": 2
+    },
+    "road_name": "Snelling Place",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0550706,
+              42.3665507
+            ],
+            [
+              -71.0550538,
+              42.3665713
+            ],
+            [
+              -71.0549376,
+              42.3667774
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Snelling Place",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 84,
+          "geoid": "250250301001",
+          "debug_color": "#02d287",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Quattro",
+      "Boston Common Coffee Co.",
+      "Terramia Ristorante",
+      "Gennaro's",
+      "Bella Vista",
+      "Bricco",
+      "Caff\u00e9 Pompei",
+      "Caff\u00e9 Vittoria",
+      "Carmelina's",
+      "Modern Pastry"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3665521,
+      "lng": -71.0550694,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665535,
+      "lng": -71.0550683,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.366555,
+      "lng": -71.0550671,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665564,
+      "lng": -71.055066,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665578,
+      "lng": -71.0550648,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665592,
+      "lng": -71.0550636,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665606,
+      "lng": -71.0550625,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665621,
+      "lng": -71.0550613,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665635,
+      "lng": -71.0550602,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665649,
+      "lng": -71.055059,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665663,
+      "lng": -71.0550579,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665677,
+      "lng": -71.0550567,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665692,
+      "lng": -71.0550555,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665706,
+      "lng": -71.0550544,
+      "heading": 31.1,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665784,
+      "lng": -71.0550498,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3665926,
+      "lng": -71.0550418,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3666068,
+      "lng": -71.0550338,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.366621,
+      "lng": -71.0550258,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3666353,
+      "lng": -71.0550177,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3666495,
+      "lng": -71.0550097,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3666637,
+      "lng": -71.0550017,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3666779,
+      "lng": -71.0549937,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3666921,
+      "lng": -71.0549857,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3667063,
+      "lng": -71.0549777,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3667205,
+      "lng": -71.0549697,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3667348,
+      "lng": -71.0549616,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.366749,
+      "lng": -71.0549536,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3667632,
+      "lng": -71.0549456,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3664306,
+      "lng": -71.0547056,
+      "heading": 25.5,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3664487,
+      "lng": -71.0546939,
+      "heading": 25.5,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3664667,
+      "lng": -71.0546823,
+      "heading": 25.5,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.366583,
+      "lng": -71.0546068,
+      "heading": 25.6,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3667485,
+      "lng": -71.0544994,
+      "heading": 25.6,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.366914,
+      "lng": -71.0543919,
+      "heading": 25.6,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3670276,
+      "lng": -71.054318,
+      "heading": 27.3,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3670377,
+      "lng": -71.0543109,
+      "heading": 27.3,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3670477,
+      "lng": -71.0543039,
+      "heading": 27.3,
+      "corridor_idx": 2,
+      "road_name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3670528,
+      "lng": -71.054844,
+      "heading": 34.2,
+      "corridor_idx": 5,
+      "road_name": "Michelangelo Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3671289,
+      "lng": -71.0547741,
+      "heading": 34.2,
+      "corridor_idx": 5,
+      "road_name": "Michelangelo Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672051,
+      "lng": -71.0547041,
+      "heading": 34.0,
+      "corridor_idx": 5,
+      "road_name": "Michelangelo Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672121,
+      "lng": -71.0546977,
+      "heading": 34.0,
+      "corridor_idx": 5,
+      "road_name": "Michelangelo Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367219,
+      "lng": -71.0546914,
+      "heading": 34.0,
+      "corridor_idx": 5,
+      "road_name": "Michelangelo Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674348,
+      "lng": -71.0569729,
+      "heading": 49.7,
+      "corridor_idx": 7,
+      "road_name": "North Hudson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675115,
+      "lng": -71.0568561,
+      "heading": 48.2,
+      "corridor_idx": 7,
+      "road_name": "North Hudson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3677069,
+      "lng": -71.0565606,
+      "heading": 48.2,
+      "corridor_idx": 7,
+      "road_name": "North Hudson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3677792,
+      "lng": -71.0564482,
+      "heading": 55.2,
+      "corridor_idx": 7,
+      "road_name": "North Hudson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3680435,
+      "lng": -71.0557343,
+      "heading": 8.2,
+      "corridor_idx": 8,
+      "road_name": "Copp's Hill Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3679076,
+      "lng": -71.0557611,
+      "heading": 8.4,
+      "corridor_idx": 8,
+      "road_name": "Copp's Hill Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3670387,
+      "lng": -71.0563625,
+      "heading": 116.7,
+      "corridor_idx": 9,
+      "road_name": "Hull Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3666432,
+      "lng": -71.055316,
+      "heading": 117.0,
+      "corridor_idx": 9,
+      "road_name": "Hull Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3673518,
+      "lng": -71.0564712,
+      "heading": 4.2,
+      "corridor_idx": 10,
+      "road_name": "Snow Hill Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3679626,
+      "lng": -71.0564028,
+      "heading": 6.0,
+      "corridor_idx": 10,
+      "road_name": "Snow Hill Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Snelling Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Salem Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Michelangelo Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "North Hudson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Copp's Hill Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Hull Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Snow Hill Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:19:54Z"
+}

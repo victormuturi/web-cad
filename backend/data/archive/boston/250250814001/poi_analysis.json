@@ -1,0 +1,681 @@
+{
+  "geoid": "250250814001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32945818416666,
+    "lng": -71.09274497336361
+  },
+  "income": 0,
+  "total_pois": 240,
+  "commercial_pois": 70,
+  "commercial_ratio": 0.292,
+  "poi_composition": {
+    "recreation": 94,
+    "civic": 30,
+    "food_drink": 12,
+    "other": 45,
+    "retail": 25,
+    "office": 28,
+    "finance": 3,
+    "services": 2,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.328897,
+      "centroid_lng": -71.084268,
+      "radius_m": 229.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.335261,
+      "centroid_lng": -71.089456,
+      "radius_m": 183.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cafe Crossing",
+        "Unknown",
+        "Unknown",
+        "International Village Dining Hall",
+        "Unknown",
+        "Bluebikes - Flat 9 at Whittier",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.33141,
+      "centroid_lng": -71.087072,
+      "radius_m": 240.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6,
+        "services": 1
+      },
+      "road_name": "Eliot Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0919232,
+                42.3296658
+              ],
+              [
+                -71.0919439,
+                42.3298828
+              ],
+              [
+                -71.0919535,
+                42.3299416
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eliot Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250250814001",
+            "debug_color": "#8ca583",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unitarian Universalist Urban Ministry",
+        "Roxbury Post Office",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.331001,
+      "centroid_lng": -71.095443,
+      "radius_m": 168.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 3,
+        "finance": 1
+      },
+      "road_name": "Linwood Square",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0937073,
+                42.3285938
+              ],
+              [
+                -71.0936739,
+                42.3286864
+              ],
+              [
+                -71.0936402,
+                42.3288004
+              ],
+              [
+                -71.0935827,
+                42.3290244
+              ],
+              [
+                -71.0935302,
+                42.3292775
+              ],
+              [
+                -71.0935126,
+                42.3293706
+              ],
+              [
+                -71.093486,
+                42.3294062
+              ],
+              [
+                -71.0934477,
+                42.3294498
+              ],
+              [
+                -71.0933985,
+                42.3294709
+              ],
+              [
+                -71.0933385,
+                42.3294883
+              ],
+              [
+                -71.0931487,
+                42.3295353
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Linwood Square",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250814001",
+            "debug_color": "#8ca583",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0938843,
+                42.3281482
+              ],
+              [
+                -71.0938152,
+                42.3283228
+              ],
+              [
+                -71.0937537,
+                42.3284976
+              ],
+              [
+                -71.0937073,
+                42.3285938
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Linwood Square",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250814001",
+            "debug_color": "#8ca583",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Roxbury Crossing Station",
+        "Roxbury Community College Bookstore",
+        "Domino's",
+        "Dunkin'",
+        "Ashur",
+        "Eastern Bank"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.332653,
+      "centroid_lng": -71.086309,
+      "radius_m": 112.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335545,
+      "centroid_lng": -71.094761,
+      "radius_m": 60.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.332238,
+      "centroid_lng": -71.099055,
+      "radius_m": 144.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Milkweed",
+        "Unknown",
+        "Needham Bank",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.333637,
+      "centroid_lng": -71.092275,
+      "radius_m": 102.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whittier Street Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327817,
+      "centroid_lng": -71.08751,
+      "radius_m": 22.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330444,
+      "centroid_lng": -71.083642,
+      "radius_m": 20.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.323428,
+      "centroid_lng": -71.096212,
+      "radius_m": 16.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330702,
+      "centroid_lng": -71.091942,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0919232,
+                42.3296658
+              ],
+              [
+                -71.0919439,
+                42.3298828
+              ],
+              [
+                -71.0919535,
+                42.3299416
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250814001",
+            "debug_color": "#8ca583",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.328106,
+      "centroid_lng": -71.101314,
+      "radius_m": 56.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330442,
+      "centroid_lng": -71.09837,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 16,
+    "centroid_lat": 42.328897,
+    "centroid_lng": -71.084268,
+    "radius_m": 229.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 8,
+      "food_drink": 5,
+      "finance": 1,
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Blue Bikes",
+      "Dudley Cafe",
+      "Dunkin'",
+      "Yummy Yummy Chinese Food",
+      "Arizona BBQ House of Pizza",
+      "Regal Fried Chicken",
+      "Pedal and Park",
+      "Ethiopian Market",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.329702,
+      "lng": -71.0919267,
+      "heading": 356.0,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3297381,
+      "lng": -71.0919301,
+      "heading": 356.0,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3297743,
+      "lng": -71.0919335,
+      "heading": 356.0,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3298105,
+      "lng": -71.091937,
+      "heading": 356.0,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3298466,
+      "lng": -71.0919405,
+      "heading": 356.0,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3298828,
+      "lng": -71.0919439,
+      "heading": 353.1,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3298926,
+      "lng": -71.0919455,
+      "heading": 353.1,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3299024,
+      "lng": -71.0919471,
+      "heading": 353.1,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3299122,
+      "lng": -71.0919487,
+      "heading": 353.1,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.329922,
+      "lng": -71.0919503,
+      "heading": 353.1,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3299318,
+      "lng": -71.0919519,
+      "heading": 353.1,
+      "corridor_idx": 2,
+      "road_name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3288004,
+      "lng": -71.0936402,
+      "heading": 10.7,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292775,
+      "lng": -71.0935302,
+      "heading": 8.0,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294062,
+      "lng": -71.093486,
+      "heading": 33.0,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294709,
+      "lng": -71.0933985,
+      "heading": 68.6,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.328253,
+      "lng": -71.0938428,
+      "heading": 16.3,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3283578,
+      "lng": -71.0938029,
+      "heading": 14.6,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3284626,
+      "lng": -71.093766,
+      "heading": 14.6,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3285361,
+      "lng": -71.0937351,
+      "heading": 19.6,
+      "corridor_idx": 3,
+      "road_name": "Linwood Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3297743,
+      "lng": -71.0919335,
+      "heading": 356.0,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3298828,
+      "lng": -71.0919439,
+      "heading": 353.1,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3299122,
+      "lng": -71.0919487,
+      "heading": 353.1,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Eliot Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Linwood Square",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:19Z"
+}

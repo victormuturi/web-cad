@@ -1,0 +1,859 @@
+{
+  "geoid": "250250403003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.37892607277064,
+    "lng": -71.06340735785987
+  },
+  "income": 0,
+  "total_pois": 212,
+  "commercial_pois": 70,
+  "commercial_ratio": 0.33,
+  "poi_composition": {
+    "civic": 12,
+    "other": 60,
+    "retail": 24,
+    "recreation": 69,
+    "food_drink": 12,
+    "services": 8,
+    "office": 22,
+    "finance": 3,
+    "entertainment": 1,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.375779,
+      "centroid_lng": -71.06509,
+      "radius_m": 240.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 6,
+        "food_drink": 4,
+        "office": 5,
+        "finance": 2
+      },
+      "road_name": "School Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.063196,
+                42.3792196
+              ],
+              [
+                -71.0632383,
+                42.379163
+              ],
+              [
+                -71.063426,
+                42.378912
+              ],
+              [
+                -71.063676,
+                42.378572
+              ],
+              [
+                -71.0638643,
+                42.3783012
+              ],
+              [
+                -71.0638966,
+                42.3782548
+              ],
+              [
+                -71.0639299,
+                42.3782151
+              ],
+              [
+                -71.0639882,
+                42.3781388
+              ],
+              [
+                -71.0644852,
+                42.3777037
+              ],
+              [
+                -71.0648999,
+                42.3773664
+              ],
+              [
+                -71.0649616,
+                42.377317
+              ]
+            ]
+          },
+          "properties": {
+            "name": "School Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250403003",
+            "debug_color": "#0279e8",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Charlestown - Main St at Austin St",
+        "Whole Foods Market",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Charlestown Ace",
+        "Zume's Coffee House",
+        "Citizens Bank",
+        "Warren Tavern",
+        "Tuttles Dry Cleaners",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.380164,
+      "centroid_lng": -71.07186,
+      "radius_m": 128.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Main St at Baldwin St",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes - 420 Rutherford Ave",
+        "Unknown",
+        "Santander"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.381289,
+      "centroid_lng": -71.059814,
+      "radius_m": 114.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Medford St at Charlestown BCYF",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.373505,
+      "centroid_lng": -71.062509,
+      "radius_m": 157.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Figs",
+        "Legal Oysteria",
+        "Tangierino",
+        "Sullivan's Pub",
+        "element"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.377185,
+      "centroid_lng": -71.056313,
+      "radius_m": 90.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Hayes Square - Vine St at Moulton St",
+        "John F. Kennedy Center",
+        "The Brewer's Fork",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.379398,
+      "centroid_lng": -71.068404,
+      "radius_m": 48.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Edwards Playground - Main St at Eden St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.377268,
+      "centroid_lng": -71.071671,
+      "radius_m": 89.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.379886,
+      "centroid_lng": -71.073043,
+      "radius_m": 1.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.373745,
+      "centroid_lng": -71.069673,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379205,
+      "centroid_lng": -71.062917,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.063196,
+                42.3792196
+              ],
+              [
+                -71.0632383,
+                42.379163
+              ],
+              [
+                -71.063426,
+                42.378912
+              ],
+              [
+                -71.063676,
+                42.378572
+              ],
+              [
+                -71.0638643,
+                42.3783012
+              ],
+              [
+                -71.0638966,
+                42.3782548
+              ],
+              [
+                -71.0639299,
+                42.3782151
+              ],
+              [
+                -71.0639882,
+                42.3781388
+              ],
+              [
+                -71.0644852,
+                42.3777037
+              ],
+              [
+                -71.0648999,
+                42.3773664
+              ],
+              [
+                -71.0649616,
+                42.377317
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250250403003",
+            "debug_color": "#0279e8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bunker Hill Cleaners"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.371862,
+      "centroid_lng": -71.063179,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382925,
+      "centroid_lng": -71.07118,
+      "radius_m": 50.0,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Charlestown Working Theater"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374893,
+      "centroid_lng": -71.067061,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ninety Nine Restaurant & Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382058,
+      "centroid_lng": -71.067884,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379581,
+      "centroid_lng": -71.057269,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374141,
+      "centroid_lng": -71.056314,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 24,
+    "centroid_lat": 42.375779,
+    "centroid_lng": -71.06509,
+    "radius_m": 240.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "services": 6,
+      "food_drink": 4,
+      "office": 5,
+      "finance": 2
+    },
+    "road_name": "School Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.063196,
+              42.3792196
+            ],
+            [
+              -71.0632383,
+              42.379163
+            ],
+            [
+              -71.063426,
+              42.378912
+            ],
+            [
+              -71.063676,
+              42.378572
+            ],
+            [
+              -71.0638643,
+              42.3783012
+            ],
+            [
+              -71.0638966,
+              42.3782548
+            ],
+            [
+              -71.0639299,
+              42.3782151
+            ],
+            [
+              -71.0639882,
+              42.3781388
+            ],
+            [
+              -71.0644852,
+              42.3777037
+            ],
+            [
+              -71.0648999,
+              42.3773664
+            ],
+            [
+              -71.0649616,
+              42.377317
+            ]
+          ]
+        },
+        "properties": {
+          "name": "School Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 24,
+          "geoid": "250250403003",
+          "debug_color": "#0279e8",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Charlestown - Main St at Austin St",
+      "Whole Foods Market",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Charlestown Ace",
+      "Zume's Coffee House",
+      "Citizens Bank",
+      "Warren Tavern",
+      "Tuttles Dry Cleaners",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3792034,
+      "lng": -71.0632081,
+      "heading": 208.9,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3791873,
+      "lng": -71.0632202,
+      "heading": 208.9,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3791711,
+      "lng": -71.0632323,
+      "heading": 208.9,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3791271,
+      "lng": -71.0632651,
+      "heading": 208.9,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3790554,
+      "lng": -71.0633187,
+      "heading": 208.9,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789837,
+      "lng": -71.0633724,
+      "heading": 208.9,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378912,
+      "lng": -71.063426,
+      "heading": 208.5,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788149,
+      "lng": -71.0634974,
+      "heading": 208.5,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3787177,
+      "lng": -71.0635689,
+      "heading": 208.5,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3786206,
+      "lng": -71.0636403,
+      "heading": 208.5,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3785333,
+      "lng": -71.0637029,
+      "heading": 207.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3784559,
+      "lng": -71.0637567,
+      "heading": 207.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3783786,
+      "lng": -71.0638105,
+      "heading": 207.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3783012,
+      "lng": -71.0638643,
+      "heading": 207.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3782879,
+      "lng": -71.0638735,
+      "heading": 207.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3782747,
+      "lng": -71.0638828,
+      "heading": 207.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3782614,
+      "lng": -71.063892,
+      "heading": 207.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3782491,
+      "lng": -71.0639014,
+      "heading": 211.8,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3782378,
+      "lng": -71.0639109,
+      "heading": 211.8,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3782264,
+      "lng": -71.0639204,
+      "heading": 211.8,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3782151,
+      "lng": -71.0639299,
+      "heading": 209.4,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3781933,
+      "lng": -71.0639466,
+      "heading": 209.4,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3781715,
+      "lng": -71.0639632,
+      "heading": 209.4,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3781497,
+      "lng": -71.0639799,
+      "heading": 209.4,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3780766,
+      "lng": -71.0640592,
+      "heading": 220.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3779523,
+      "lng": -71.0642012,
+      "heading": 220.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.377828,
+      "lng": -71.0643432,
+      "heading": 220.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3777037,
+      "lng": -71.0644852,
+      "heading": 222.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3776073,
+      "lng": -71.0646037,
+      "heading": 222.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.377511,
+      "lng": -71.0647222,
+      "heading": 222.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3774146,
+      "lng": -71.0648407,
+      "heading": 222.2,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3773593,
+      "lng": -71.0649087,
+      "heading": 222.7,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3773452,
+      "lng": -71.0649263,
+      "heading": 222.7,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3773311,
+      "lng": -71.064944,
+      "heading": 222.7,
+      "corridor_idx": 0,
+      "road_name": "School Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3784817,
+      "lng": -71.0637388,
+      "heading": 207.2,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3781642,
+      "lng": -71.0639688,
+      "heading": 209.4,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "School Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:15Z"
+}

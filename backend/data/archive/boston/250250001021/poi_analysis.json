@@ -1,0 +1,702 @@
+{
+  "geoid": "250250001021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35932136841855,
+    "lng": -71.1406663465801
+  },
+  "income": 0,
+  "total_pois": 411,
+  "commercial_pois": 133,
+  "commercial_ratio": 0.324,
+  "poi_composition": {
+    "civic": 14,
+    "food_drink": 43,
+    "retail": 56,
+    "office": 16,
+    "finance": 5,
+    "services": 13,
+    "other": 155,
+    "recreation": 108,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 37,
+      "centroid_lat": 42.353615,
+      "centroid_lng": -71.137563,
+      "radius_m": 179.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 16,
+        "retail": 15,
+        "office": 2,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Dunkin'",
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Lone Star Taco Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 19,
+      "centroid_lat": 42.355162,
+      "centroid_lng": -71.133898,
+      "radius_m": 134.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 9,
+        "services": 2,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "LuLu's Allston",
+        "Buried Treasures",
+        "Ten Seconds Yunnan Rice Noodle",
+        "O'Brien's Pub",
+        "Domino's",
+        "Irving",
+        "Unknown",
+        "MG Hair Artistic",
+        "Nelum Beauty Salon",
+        "Sunday Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.360476,
+      "centroid_lng": -71.137858,
+      "radius_m": 143.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4,
+        "services": 2,
+        "retail": 4,
+        "food_drink": 1
+      },
+      "road_name": "Cygnet Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1408399,
+                42.3599681
+              ],
+              [
+                -71.1407804,
+                42.3599501
+              ],
+              [
+                -71.1399404,
+                42.3596957
+              ],
+              [
+                -71.1398792,
+                42.3596772
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cygnet Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250001021",
+            "debug_color": "#f77904",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Boston Fencing Club",
+        "Osco Pharmacy",
+        "Bluebikes - Brighton Mills - 370 Western Ave",
+        "Unknown",
+        "Unknown",
+        "Boston Boxing and Fitness",
+        "Jump on In!",
+        "Blackbird Doughnuts Brighton",
+        "CrossFit",
+        "Star Market Pharmacy"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.36242,
+      "centroid_lng": -71.140123,
+      "radius_m": 179.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": "Benson Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1411101,
+                42.3594035
+              ],
+              [
+                -71.1410516,
+                42.3593856
+              ],
+              [
+                -71.140239,
+                42.359136
+              ],
+              [
+                -71.1401849,
+                42.3591194
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Benson Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250001021",
+            "debug_color": "#f77904",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Big Daddy's",
+        "Granite City Electric Supply",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Pavement Coffeehouse",
+        "Article 24",
+        "H.W. Foote Benjamin Moore"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.363034,
+      "centroid_lng": -71.135503,
+      "radius_m": 130.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 4,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eastern Bank",
+        "Bank of America",
+        "Unknown",
+        "Westen Ave at Everett St",
+        "Unknown",
+        "Unknown",
+        "Joseph M. Smith Community Health Center",
+        "McDonald's",
+        "Spring Shabu-Shabu Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356558,
+      "centroid_lng": -71.148466,
+      "radius_m": 168.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 4,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - New Balance - 20 Guest St.",
+        "Brato Brewhouse Kitchen",
+        "Unknown",
+        "Sets & Reps Fitness Training",
+        "Bank of America",
+        "Stockyard Restaurant",
+        "New Balance Factory Store",
+        "Tin Tin Buffet",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356827,
+      "centroid_lng": -71.142905,
+      "radius_m": 186.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 2
+      },
+      "road_name": "Lawrence Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1427244,
+                42.3591072
+              ],
+              [
+                -71.1424611,
+                42.35909
+              ],
+              [
+                -71.1424244,
+                42.3590865
+              ],
+              [
+                -71.142389,
+                42.3590821
+              ],
+              [
+                -71.1423596,
+                42.3590774
+              ],
+              [
+                -71.1423298,
+                42.359071
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lawrence Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001021",
+            "debug_color": "#f77904",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1427244,
+                42.3591072
+              ],
+              [
+                -71.1427204,
+                42.3593358
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lawrence Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001021",
+            "debug_color": "#f77904",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Kohi Coffee company",
+        "Mainely Burgers",
+        "German Performance",
+        "Kohi coffee",
+        "Rail Stop Restaurant and Bar",
+        "The Bagel Table",
+        "Unknown",
+        "American Flatbread",
+        "New Balance"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.359724,
+      "centroid_lng": -71.145784,
+      "radius_m": 109.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1,
+        "finance": 1,
+        "office": 3
+      },
+      "road_name": "Bronsdon Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1443707,
+                42.3591932
+              ],
+              [
+                -71.1438159,
+                42.3591701
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bronsdon Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250001021",
+            "debug_color": "#f77904",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Big Dog Barbershop",
+        "Mayani Dental Brighton",
+        "Sovereign Bank",
+        "Unknown",
+        "Murray Field",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.361849,
+      "centroid_lng": -71.144398,
+      "radius_m": 73.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Charles River Speedway/Notch Brewery"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.356975,
+      "centroid_lng": -71.132775,
+      "radius_m": 102.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Maytag Self-Serve Laundromat",
+        "Red City Fitness",
+        "Vivant Vintage",
+        "Hobson's Bar & Kitchen",
+        "Neighborhood Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.352432,
+      "centroid_lng": -71.140404,
+      "radius_m": 15.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.354792,
+      "centroid_lng": -71.140644,
+      "radius_m": 122.1,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Polestar Boston",
+        "Stop & Shop",
+        "Boston Volvo Cars"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.362881,
+      "centroid_lng": -71.137894,
+      "radius_m": 29.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Ariana Restaurant",
+        "Shield System Car Wash"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359779,
+      "centroid_lng": -71.132888,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Van Mini Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.363231,
+      "centroid_lng": -71.13265,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.356422,
+      "centroid_lng": -71.137956,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 37,
+    "centroid_lat": 42.353615,
+    "centroid_lng": -71.137563,
+    "radius_m": 179.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 16,
+      "retail": 15,
+      "office": 2,
+      "finance": 1,
+      "services": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Yoma",
+      "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+      "Taqueria El Carrizal",
+      "La Sirenita",
+      "Exclusive Barber Shop",
+      "Lazuri Chicken 'N' Pizza",
+      "Dunkin'",
+      "La Befana Pizzeria",
+      "Hong Kong Hair Place",
+      "Lone Star Taco Bar"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3599573,
+      "lng": -71.1408042,
+      "heading": 112.3,
+      "corridor_idx": 2,
+      "road_name": "Cygnet Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3598992,
+      "lng": -71.1406124,
+      "heading": 112.3,
+      "corridor_idx": 2,
+      "road_name": "Cygnet Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3597466,
+      "lng": -71.1401084,
+      "heading": 112.3,
+      "corridor_idx": 2,
+      "road_name": "Cygnet Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3596883,
+      "lng": -71.1399159,
+      "heading": 112.2,
+      "corridor_idx": 2,
+      "road_name": "Cygnet Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3593901,
+      "lng": -71.1410662,
+      "heading": 112.5,
+      "corridor_idx": 3,
+      "road_name": "Benson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3592608,
+      "lng": -71.1406453,
+      "heading": 112.6,
+      "corridor_idx": 3,
+      "road_name": "Benson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3591318,
+      "lng": -71.1402255,
+      "heading": 112.6,
+      "corridor_idx": 3,
+      "road_name": "Benson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3590843,
+      "lng": -71.1424067,
+      "heading": 99.5,
+      "corridor_idx": 6,
+      "road_name": "Lawrence Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3592215,
+      "lng": -71.1427224,
+      "heading": 0.7,
+      "corridor_idx": 6,
+      "road_name": "Lawrence Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3591855,
+      "lng": -71.1441858,
+      "heading": 93.2,
+      "corridor_idx": 7,
+      "road_name": "Bronsdon Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3591778,
+      "lng": -71.1440008,
+      "heading": 93.2,
+      "corridor_idx": 7,
+      "road_name": "Bronsdon Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Cygnet Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Benson Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Lawrence Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Bronsdon Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:32:01Z"
+}

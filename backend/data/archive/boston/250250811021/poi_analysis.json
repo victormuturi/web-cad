@@ -1,0 +1,787 @@
+{
+  "geoid": "250250811021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32823876612721,
+    "lng": -71.10414380027562
+  },
+  "income": 0,
+  "total_pois": 231,
+  "commercial_pois": 82,
+  "commercial_ratio": 0.355,
+  "poi_composition": {
+    "civic": 25,
+    "services": 9,
+    "food_drink": 25,
+    "recreation": 69,
+    "retail": 33,
+    "other": 54,
+    "finance": 4,
+    "transit": 1,
+    "office": 11
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.33383,
+      "centroid_lng": -71.104394,
+      "radius_m": 127.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 10,
+        "services": 3,
+        "finance": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Penguin Pizza",
+        "Blue Bikes - Brigham Cir / Huntington Ave",
+        "Great Hill Dental Partners",
+        "Walgreens",
+        "Stop & Shop",
+        "Blue Bikes - One Brigham Circle",
+        "TGI Fridays",
+        "7-Eleven",
+        "Bank of America",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.331334,
+      "centroid_lng": -71.111594,
+      "radius_m": 203.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "services": 1,
+        "food_drink": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Citgo",
+        "Dunkin'",
+        "Subway",
+        "Wok n Tak",
+        "Unknown",
+        "Unknown",
+        "Caf\u00e9 La Paz",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.33356,
+      "centroid_lng": -71.105938,
+      "radius_m": 136.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Massachusetts Eye and Ear, Longwood",
+        "Laughing Monk",
+        "Tbaar",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.3339,
+      "centroid_lng": -71.102297,
+      "radius_m": 144.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Squealing Pig",
+        "US Post Office",
+        "Bluebikes - St. Alphonsus St at Tremont St",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.322447,
+      "centroid_lng": -71.107724,
+      "radius_m": 113.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Old Havanna",
+        "Pimentel Market",
+        "Pikalo JP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.323451,
+      "centroid_lng": -71.103879,
+      "radius_m": 179.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": "Lawn Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.104171,
+                42.326769
+              ],
+              [
+                -71.104135,
+                42.326548
+              ],
+              [
+                -71.1040701,
+                42.3262015
+              ],
+              [
+                -71.1040589,
+                42.3261419
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lawn Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250811021",
+            "debug_color": "#a91b53",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria",
+        "Unknown",
+        "Stop & Shop"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.332238,
+      "centroid_lng": -71.099055,
+      "radius_m": 144.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Milkweed",
+        "Unknown",
+        "Needham Bank",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328272,
+      "centroid_lng": -71.101705,
+      "radius_m": 93.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Fisher Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1048971,
+                42.3279285
+              ],
+              [
+                -71.104529,
+                42.327905
+              ],
+              [
+                -71.1043334,
+                42.3278948
+              ],
+              [
+                -71.104035,
+                42.3278784
+              ],
+              [
+                -71.10401,
+                42.327878
+              ],
+              [
+                -71.103969,
+                42.3278764
+              ],
+              [
+                -71.1031594,
+                42.3278389
+              ],
+              [
+                -71.1030144,
+                42.3278288
+              ],
+              [
+                -71.1028819,
+                42.327817
+              ],
+              [
+                -71.1027342,
+                42.3277973
+              ],
+              [
+                -71.1025906,
+                42.3277745
+              ],
+              [
+                -71.1024515,
+                42.3277478
+              ],
+              [
+                -71.1022982,
+                42.3277105
+              ],
+              [
+                -71.1015281,
+                42.3274985
+              ],
+              [
+                -71.1013984,
+                42.3274656
+              ],
+              [
+                -71.1012501,
+                42.3274303
+              ],
+              [
+                -71.0997854,
+                42.3271186
+              ],
+              [
+                -71.0996559,
+                42.3270882
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fisher Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250811021",
+            "debug_color": "#a91b53",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330368,
+      "centroid_lng": -71.095331,
+      "radius_m": 97.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roxbury Community College Bookstore",
+        "Domino's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329522,
+      "centroid_lng": -71.103187,
+      "radius_m": 99.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Judge Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1027769,
+                42.3294105
+              ],
+              [
+                -71.1026781,
+                42.3296935
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Judge Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250811021",
+            "debug_color": "#a91b53",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Hillside Market",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.328103,
+      "centroid_lng": -71.111039,
+      "radius_m": 28.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Sherrill House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.104171,
+                42.326769
+              ],
+              [
+                -71.104135,
+                42.326548
+              ],
+              [
+                -71.1040701,
+                42.3262015
+              ],
+              [
+                -71.1040589,
+                42.3261419
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250811021",
+            "debug_color": "#a91b53",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "JP Convenience Store"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331941,
+      "centroid_lng": -71.096836,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.332932,
+      "centroid_lng": -71.110267,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325235,
+      "centroid_lng": -71.112209,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Bickford Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1025801,
+                42.3273078
+              ],
+              [
+                -71.1023026,
+                42.3264155
+              ],
+              [
+                -71.1022834,
+                42.326356
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bickford Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250811021",
+            "debug_color": "#a91b53",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330442,
+      "centroid_lng": -71.09837,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 20,
+    "centroid_lat": 42.33383,
+    "centroid_lng": -71.104394,
+    "radius_m": 127.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 10,
+      "services": 3,
+      "finance": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Penguin Pizza",
+      "Blue Bikes - Brigham Cir / Huntington Ave",
+      "Great Hill Dental Partners",
+      "Walgreens",
+      "Stop & Shop",
+      "Blue Bikes - One Brigham Circle",
+      "TGI Fridays",
+      "7-Eleven",
+      "Bank of America",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3266743,
+      "lng": -71.1041556,
+      "heading": 173.1,
+      "corridor_idx": 6,
+      "road_name": "Lawn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3265796,
+      "lng": -71.1041401,
+      "heading": 173.1,
+      "corridor_idx": 6,
+      "road_name": "Lawn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.326449,
+      "lng": -71.1041165,
+      "heading": 172.1,
+      "corridor_idx": 6,
+      "road_name": "Lawn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3263005,
+      "lng": -71.1040886,
+      "heading": 172.1,
+      "corridor_idx": 6,
+      "road_name": "Lawn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.326193,
+      "lng": -71.1040685,
+      "heading": 172.1,
+      "corridor_idx": 6,
+      "road_name": "Lawn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3261674,
+      "lng": -71.1040637,
+      "heading": 172.1,
+      "corridor_idx": 6,
+      "road_name": "Lawn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3278782,
+      "lng": -71.104025,
+      "heading": 91.2,
+      "corridor_idx": 8,
+      "road_name": "Fisher Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3278308,
+      "lng": -71.1030434,
+      "heading": 95.4,
+      "corridor_idx": 8,
+      "road_name": "Fisher Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3277692,
+      "lng": -71.1025628,
+      "heading": 104.6,
+      "corridor_idx": 8,
+      "road_name": "Fisher Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3274788,
+      "lng": -71.1014503,
+      "heading": 108.9,
+      "corridor_idx": 8,
+      "road_name": "Fisher Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3295048,
+      "lng": -71.102744,
+      "heading": 14.5,
+      "corridor_idx": 10,
+      "road_name": "Judge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295992,
+      "lng": -71.102711,
+      "heading": 14.5,
+      "corridor_idx": 10,
+      "road_name": "Judge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.326548,
+      "lng": -71.104135,
+      "heading": 172.1,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3262015,
+      "lng": -71.1040701,
+      "heading": 172.1,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3267129,
+      "lng": -71.1023951,
+      "heading": 167.1,
+      "corridor_idx": 17,
+      "road_name": "Bickford Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3263957,
+      "lng": -71.1022962,
+      "heading": 166.6,
+      "corridor_idx": 17,
+      "road_name": "Bickford Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Lawn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Fisher Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Judge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Bickford Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:12Z"
+}

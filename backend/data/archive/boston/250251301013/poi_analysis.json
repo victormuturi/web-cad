@@ -1,0 +1,158 @@
+{
+  "geoid": "250251301013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.290941845036414,
+    "lng": -71.16362678671724
+  },
+  "income": 0,
+  "total_pois": 10,
+  "commercial_pois": 4,
+  "commercial_ratio": 0.4,
+  "poi_composition": {
+    "food_drink": 1,
+    "services": 3,
+    "civic": 1,
+    "other": 1,
+    "recreation": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.296286,
+      "centroid_lng": -71.157773,
+      "radius_m": 70.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bertucci's",
+        "Chestnut Hill-West Roxbury - Harvard Vanguard",
+        "The UPS Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.293673,
+      "centroid_lng": -71.162542,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Corey Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1626301,
+                42.2934669
+              ],
+              [
+                -71.1624891,
+                42.2933086
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Corey Street",
+            "highway": "tertiary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251301013",
+            "debug_color": "#146915",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.296286,
+    "centroid_lng": -71.157773,
+    "radius_m": 70.2,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "food_drink": 1,
+      "services": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bertucci's",
+      "Chestnut Hill-West Roxbury - Harvard Vanguard",
+      "The UPS Store"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2934443,
+      "lng": -71.16261,
+      "heading": 146.6,
+      "corridor_idx": 1,
+      "road_name": "Corey Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2934217,
+      "lng": -71.1625898,
+      "heading": 146.6,
+      "corridor_idx": 1,
+      "road_name": "Corey Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933991,
+      "lng": -71.1625697,
+      "heading": 146.6,
+      "corridor_idx": 1,
+      "road_name": "Corey Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933764,
+      "lng": -71.1625495,
+      "heading": 146.6,
+      "corridor_idx": 1,
+      "road_name": "Corey Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933538,
+      "lng": -71.1625294,
+      "heading": 146.6,
+      "corridor_idx": 1,
+      "road_name": "Corey Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933312,
+      "lng": -71.1625092,
+      "heading": 146.6,
+      "corridor_idx": 1,
+      "road_name": "Corey Street",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Corey Street",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:29Z"
+}

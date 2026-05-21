@@ -1,0 +1,921 @@
+{
+  "geoid": "250250817005",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32641640642602,
+    "lng": -71.08542219092806
+  },
+  "income": 0,
+  "total_pois": 220,
+  "commercial_pois": 60,
+  "commercial_ratio": 0.273,
+  "poi_composition": {
+    "recreation": 103,
+    "civic": 29,
+    "retail": 21,
+    "office": 31,
+    "other": 26,
+    "food_drink": 6,
+    "finance": 1,
+    "services": 1,
+    "transit": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.328787,
+      "centroid_lng": -71.084226,
+      "radius_m": 217.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": "Dudley Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0843279,
+                42.3287315
+              ],
+              [
+                -71.0841147,
+                42.3286941
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dudley Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250817005",
+            "debug_color": "#af98d7",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0845072,
+                42.328766
+              ],
+              [
+                -71.0843279,
+                42.3287315
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dudley Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250817005",
+            "debug_color": "#af98d7",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0845968,
+                42.3287853
+              ],
+              [
+                -71.0845072,
+                42.328766
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dudley Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250817005",
+            "debug_color": "#af98d7",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0841147,
+                42.3286941
+              ],
+              [
+                -71.0839621,
+                42.3286712
+              ],
+              [
+                -71.0835966,
+                42.3286218
+              ],
+              [
+                -71.0834559,
+                42.3286338
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dudley Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250817005",
+            "debug_color": "#af98d7",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.320888,
+      "centroid_lng": -71.089434,
+      "radius_m": 92.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.33141,
+      "centroid_lng": -71.087072,
+      "radius_m": 240.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6,
+        "services": 1
+      },
+      "road_name": "Saint James Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0864891,
+                42.326932
+              ],
+              [
+                -71.0866436,
+                42.3264667
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Saint James Place",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250250817005",
+            "debug_color": "#af98d7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unitarian Universalist Urban Ministry",
+        "Roxbury Post Office",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.332653,
+      "centroid_lng": -71.086309,
+      "radius_m": 112.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.325147,
+      "centroid_lng": -71.076453,
+      "radius_m": 62.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "WAITT House",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.330679,
+      "centroid_lng": -71.083492,
+      "radius_m": 57.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Daily Table",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327817,
+      "centroid_lng": -71.08751,
+      "radius_m": 22.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322242,
+      "centroid_lng": -71.081995,
+      "radius_m": 2.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32206,
+      "centroid_lng": -71.090081,
+      "radius_m": 96.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330702,
+      "centroid_lng": -71.091942,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329255,
+      "centroid_lng": -71.076574,
+      "radius_m": 10.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331177,
+      "centroid_lng": -71.080126,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Goodwill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327008,
+      "centroid_lng": -71.079086,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 17,
+    "centroid_lat": 42.328787,
+    "centroid_lng": -71.084226,
+    "radius_m": 217.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 9,
+      "food_drink": 5,
+      "finance": 1,
+      "office": 2
+    },
+    "road_name": "Dudley Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0843279,
+              42.3287315
+            ],
+            [
+              -71.0841147,
+              42.3286941
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dudley Street",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250817005",
+          "debug_color": "#af98d7",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0845072,
+              42.328766
+            ],
+            [
+              -71.0843279,
+              42.3287315
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dudley Street",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250817005",
+          "debug_color": "#af98d7",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0845968,
+              42.3287853
+            ],
+            [
+              -71.0845072,
+              42.328766
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dudley Street",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250817005",
+          "debug_color": "#af98d7",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0841147,
+              42.3286941
+            ],
+            [
+              -71.0839621,
+              42.3286712
+            ],
+            [
+              -71.0835966,
+              42.3286218
+            ],
+            [
+              -71.0834559,
+              42.3286338
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dudley Street",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250817005",
+          "debug_color": "#af98d7",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes",
+      "Dudley Cafe",
+      "Dunkin'",
+      "Yummy Yummy Chinese Food",
+      "Arizona BBQ House of Pizza",
+      "Regal Fried Chicken",
+      "Pedal and Park",
+      "Ethiopian Market",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3287268,
+      "lng": -71.0843013,
+      "heading": 103.3,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287222,
+      "lng": -71.0842746,
+      "heading": 103.3,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287175,
+      "lng": -71.084248,
+      "heading": 103.3,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287128,
+      "lng": -71.0842213,
+      "heading": 103.3,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287081,
+      "lng": -71.0841947,
+      "heading": 103.3,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287034,
+      "lng": -71.084168,
+      "heading": 103.3,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3286988,
+      "lng": -71.0841413,
+      "heading": 103.3,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287617,
+      "lng": -71.0844848,
+      "heading": 104.6,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287574,
+      "lng": -71.0844624,
+      "heading": 104.6,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287531,
+      "lng": -71.08444,
+      "heading": 104.6,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287488,
+      "lng": -71.0844176,
+      "heading": 104.6,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287444,
+      "lng": -71.0843951,
+      "heading": 104.6,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287401,
+      "lng": -71.0843727,
+      "heading": 104.6,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287358,
+      "lng": -71.0843503,
+      "heading": 104.6,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287829,
+      "lng": -71.0845856,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287805,
+      "lng": -71.0845744,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287781,
+      "lng": -71.0845632,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287756,
+      "lng": -71.084552,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287732,
+      "lng": -71.0845408,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287708,
+      "lng": -71.0845296,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3287684,
+      "lng": -71.0845184,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3286855,
+      "lng": -71.0840575,
+      "heading": 101.5,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3286769,
+      "lng": -71.0840003,
+      "heading": 101.5,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.328665,
+      "lng": -71.0839164,
+      "heading": 100.4,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3286465,
+      "lng": -71.0837794,
+      "heading": 100.4,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.328628,
+      "lng": -71.0836423,
+      "heading": 100.4,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3286248,
+      "lng": -71.0835614,
+      "heading": 83.4,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3286293,
+      "lng": -71.0835087,
+      "heading": 83.4,
+      "corridor_idx": 0,
+      "road_name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3268988,
+      "lng": -71.0865001,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3268655,
+      "lng": -71.0865112,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3268323,
+      "lng": -71.0865222,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3267991,
+      "lng": -71.0865332,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3267658,
+      "lng": -71.0865443,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3267326,
+      "lng": -71.0865553,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3266993,
+      "lng": -71.0865663,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3266661,
+      "lng": -71.0865774,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3266329,
+      "lng": -71.0865884,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3265996,
+      "lng": -71.0865995,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3265664,
+      "lng": -71.0866105,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3265332,
+      "lng": -71.0866215,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3264999,
+      "lng": -71.0866326,
+      "heading": 193.8,
+      "corridor_idx": 2,
+      "road_name": "Saint James Place",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dudley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Saint James Place",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:24Z"
+}

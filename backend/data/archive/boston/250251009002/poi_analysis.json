@@ -1,0 +1,635 @@
+{
+  "geoid": "250251009002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.274113393784425,
+    "lng": -71.06977248610629
+  },
+  "income": 0,
+  "total_pois": 76,
+  "commercial_pois": 27,
+  "commercial_ratio": 0.355,
+  "poi_composition": {
+    "civic": 7,
+    "other": 33,
+    "retail": 10,
+    "recreation": 9,
+    "finance": 1,
+    "food_drink": 5,
+    "services": 5,
+    "office": 6
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.270186,
+      "centroid_lng": -71.06676,
+      "radius_m": 117.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.068019,
+                42.2723214
+              ],
+              [
+                -71.0680553,
+                42.2722605
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250251009002",
+            "debug_color": "#0d7564",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Adi's Bike World",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Milton Village Post Office",
+        "Madre Osteria Bar & Resturant"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.27009,
+      "centroid_lng": -71.072824,
+      "radius_m": 148.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": "Wichita Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.070686,
+                42.2720217
+              ],
+              [
+                -71.0707051,
+                42.2720784
+              ],
+              [
+                -71.0709309,
+                42.2727129
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wichita Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250251009002",
+            "debug_color": "#0d7564",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Steel & Rye",
+        "Sunoco"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.273202,
+      "centroid_lng": -71.067927,
+      "radius_m": 103.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 1,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0680553,
+                42.2722605
+              ],
+              [
+                -71.0681819,
+                42.2722691
+              ],
+              [
+                -71.0684036,
+                42.2722742
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250251009002",
+            "debug_color": "#0d7564",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0694315,
+                42.2725166
+              ],
+              [
+                -71.069464,
+                42.2725399
+              ],
+              [
+                -71.0695053,
+                42.2725749
+              ],
+              [
+                -71.0695202,
+                42.272591
+              ],
+              [
+                -71.0696057,
+                42.2726931
+              ],
+              [
+                -71.0696562,
+                42.2727612
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250251009002",
+            "debug_color": "#0d7564",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0696562,
+                42.2727612
+              ],
+              [
+                -71.0697545,
+                42.2729342
+              ],
+              [
+                -71.0699406,
+                42.2732789
+              ],
+              [
+                -71.0700389,
+                42.2735054
+              ],
+              [
+                -71.0700688,
+                42.2735742
+              ],
+              [
+                -71.0701074,
+                42.2737224
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250251009002",
+            "debug_color": "#0d7564",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Rockland Trust",
+        "The Ice Creamsmith",
+        "CVS Pharmacy",
+        "Pat's Pizza",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.276954,
+      "centroid_lng": -71.062853,
+      "radius_m": 145.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Peter Greene Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.272613,
+      "centroid_lng": -71.062468,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278726,
+      "centroid_lng": -71.069119,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sunoco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275607,
+      "centroid_lng": -71.074698,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Harbor Health"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271882,
+      "centroid_lng": -71.069701,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Tanglewood Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0709195,
+                42.2730364
+              ],
+              [
+                -71.0701,
+                42.2732381
+              ],
+              [
+                -71.0700153,
+                42.2732626
+              ],
+              [
+                -71.0699406,
+                42.2732789
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tanglewood Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251009002",
+            "debug_color": "#0d7564",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Star Market"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271927,
+      "centroid_lng": -71.066122,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Standish Village"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280594,
+      "centroid_lng": -71.066836,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Boston Home"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.270186,
+    "centroid_lng": -71.06676,
+    "radius_m": 117.1,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 4,
+      "services": 1,
+      "food_drink": 1
+    },
+    "road_name": "Dorchester Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.068019,
+              42.2723214
+            ],
+            [
+              -71.0680553,
+              42.2722605
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 6,
+          "geoid": "250251009002",
+          "debug_color": "#0d7564",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Adi's Bike World",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Milton Village Post Office",
+      "Madre Osteria Bar & Resturant"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2723138,
+      "lng": -71.0680235,
+      "heading": 203.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2723062,
+      "lng": -71.0680281,
+      "heading": 203.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722986,
+      "lng": -71.0680326,
+      "heading": 203.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722909,
+      "lng": -71.0680372,
+      "heading": 203.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722833,
+      "lng": -71.0680417,
+      "heading": 203.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722757,
+      "lng": -71.0680462,
+      "heading": 203.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722681,
+      "lng": -71.0680508,
+      "heading": 203.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2720359,
+      "lng": -71.0706908,
+      "heading": 346.0,
+      "corridor_idx": 1,
+      "road_name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2720501,
+      "lng": -71.0706955,
+      "heading": 346.0,
+      "corridor_idx": 1,
+      "road_name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2720642,
+      "lng": -71.0707003,
+      "heading": 346.0,
+      "corridor_idx": 1,
+      "road_name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2720784,
+      "lng": -71.0707051,
+      "heading": 345.2,
+      "corridor_idx": 1,
+      "road_name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.272237,
+      "lng": -71.0707616,
+      "heading": 345.2,
+      "corridor_idx": 1,
+      "road_name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2723956,
+      "lng": -71.070818,
+      "heading": 345.2,
+      "corridor_idx": 1,
+      "road_name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2725543,
+      "lng": -71.0708744,
+      "heading": 345.2,
+      "corridor_idx": 1,
+      "road_name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722662,
+      "lng": -71.0681397,
+      "heading": 275.2,
+      "corridor_idx": 2,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2722708,
+      "lng": -71.0682558,
+      "heading": 271.8,
+      "corridor_idx": 2,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2725632,
+      "lng": -71.0694915,
+      "heading": 318.9,
+      "corridor_idx": 2,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.272625,
+      "lng": -71.0695487,
+      "heading": 328.2,
+      "corridor_idx": 2,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.273164,
+      "lng": -71.0698786,
+      "heading": 338.2,
+      "corridor_idx": 2,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2735283,
+      "lng": -71.0700489,
+      "heading": 342.2,
+      "corridor_idx": 2,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Wichita Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Tanglewood Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:29Z"
+}

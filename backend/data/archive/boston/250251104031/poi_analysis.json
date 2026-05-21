@@ -1,0 +1,304 @@
+{
+  "geoid": "250251104031",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.2787676773132,
+    "lng": -71.12196578288597
+  },
+  "income": 0,
+  "total_pois": 29,
+  "commercial_pois": 11,
+  "commercial_ratio": 0.379,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 5,
+    "services": 4,
+    "retail": 3,
+    "food_drink": 1,
+    "finance": 2,
+    "other": 4,
+    "office": 1,
+    "recreation": 8
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.279589,
+      "centroid_lng": -71.118994,
+      "radius_m": 84.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Rowe Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1207689,
+                42.2796974
+              ],
+              [
+                -71.120705,
+                42.2796996
+              ],
+              [
+                -71.1204095,
+                42.27971
+              ],
+              [
+                -71.1203747,
+                42.2797309
+              ],
+              [
+                -71.120325,
+                42.2801397
+              ],
+              [
+                -71.1203586,
+                42.2801943
+              ],
+              [
+                -71.1206545,
+                42.2802446
+              ],
+              [
+                -71.1207145,
+                42.2802548
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rowe Court",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 5,
+            "geoid": "250251104031",
+            "debug_color": "#be9bde",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Asia Nails & Spa",
+        "R & S Jamaican Restaurant",
+        "Laundromax",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.276015,
+      "centroid_lng": -71.114544,
+      "radius_m": 84.9,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "services": 1,
+        "finance": 2,
+        "office": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Citizens Bank",
+        "Crunch Fitness",
+        "Stop & Shop",
+        "TD Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.283859,
+      "centroid_lng": -71.128576,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Same Day Flower Delivery Boston MA"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.279589,
+    "centroid_lng": -71.118994,
+    "radius_m": 84.5,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "services": 3,
+      "retail": 1,
+      "food_drink": 1
+    },
+    "road_name": "Rowe Court",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1207689,
+              42.2796974
+            ],
+            [
+              -71.120705,
+              42.2796996
+            ],
+            [
+              -71.1204095,
+              42.27971
+            ],
+            [
+              -71.1203747,
+              42.2797309
+            ],
+            [
+              -71.120325,
+              42.2801397
+            ],
+            [
+              -71.1203586,
+              42.2801943
+            ],
+            [
+              -71.1206545,
+              42.2802446
+            ],
+            [
+              -71.1207145,
+              42.2802548
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Rowe Court",
+          "highway": "residential",
+          "dominant_category": "services",
+          "poi_count": 5,
+          "geoid": "250251104031",
+          "debug_color": "#be9bde",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Asia Nails & Spa",
+      "R & S Jamaican Restaurant",
+      "Laundromax",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2796987,
+      "lng": -71.1207316,
+      "heading": 87.3,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2797013,
+      "lng": -71.1206557,
+      "heading": 87.3,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2797074,
+      "lng": -71.1204834,
+      "heading": 87.3,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.279717,
+      "lng": -71.1203979,
+      "heading": 50.9,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2797292,
+      "lng": -71.1203776,
+      "heading": 50.9,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2799353,
+      "lng": -71.1203498,
+      "heading": 5.1,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2801442,
+      "lng": -71.1203278,
+      "heading": 335.5,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2801761,
+      "lng": -71.1203474,
+      "heading": 335.5,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2802069,
+      "lng": -71.1204326,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2802362,
+      "lng": -71.1206052,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2802488,
+      "lng": -71.1206795,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Rowe Court",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Rowe Court",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:46Z"
+}

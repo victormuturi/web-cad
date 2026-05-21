@@ -1,0 +1,421 @@
+{
+  "geoid": "250250815002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.318282184824064,
+    "lng": -71.09345537882214
+  },
+  "income": 0,
+  "total_pois": 162,
+  "commercial_pois": 50,
+  "commercial_ratio": 0.309,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 24,
+    "retail": 25,
+    "food_drink": 4,
+    "services": 2,
+    "other": 15,
+    "recreation": 71,
+    "office": 19
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.315709,
+      "centroid_lng": -71.098228,
+      "radius_m": 157.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Egleston Square at Columbus Ave",
+        "Star Fish",
+        "McDonald's",
+        "Joseph's Style Barbershop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.320888,
+      "centroid_lng": -71.089434,
+      "radius_m": 92.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.319525,
+      "centroid_lng": -71.097503,
+      "radius_m": 124.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Massachusetts Rehabilitation Commission (MRC) Roxbury",
+        "Horizons for Homless Children",
+        "Mary Eliza Mahoney House Family Shelter",
+        "Dimock Women's Residential Program",
+        "Nathaniel Hakim Askia Academy",
+        "Dimock Community Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.315672,
+      "centroid_lng": -71.0926,
+      "radius_m": 71.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": "Haley Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.092798,
+                42.317436
+              ],
+              [
+                -71.092531,
+                42.317647
+              ],
+              [
+                -71.09207,
+                42.318022
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Haley Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250815002",
+            "debug_color": "#902412",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.313857,
+      "centroid_lng": -71.10012,
+      "radius_m": 27.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32206,
+      "centroid_lng": -71.090081,
+      "radius_m": 96.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317766,
+      "centroid_lng": -71.102732,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Community Servings"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.312764,
+      "centroid_lng": -71.089999,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Prieto Empanadas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314088,
+      "centroid_lng": -71.095923,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.316396,
+      "centroid_lng": -71.086054,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315169,
+      "centroid_lng": -71.089015,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.315709,
+    "centroid_lng": -71.098228,
+    "radius_m": 157.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "food_drink": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Blue Bikes - Egleston Square at Columbus Ave",
+      "Star Fish",
+      "McDonald's",
+      "Joseph's Style Barbershop",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3174744,
+      "lng": -71.0927495,
+      "heading": 43.1,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3175127,
+      "lng": -71.0927009,
+      "heading": 43.1,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3175511,
+      "lng": -71.0926524,
+      "heading": 43.1,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3175895,
+      "lng": -71.0926038,
+      "heading": 43.1,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3176278,
+      "lng": -71.0925553,
+      "heading": 43.1,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3176811,
+      "lng": -71.0924891,
+      "heading": 42.3,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3177493,
+      "lng": -71.0924053,
+      "heading": 42.3,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3178175,
+      "lng": -71.0923215,
+      "heading": 42.3,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3178856,
+      "lng": -71.0922376,
+      "heading": 42.3,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179538,
+      "lng": -71.0921538,
+      "heading": 42.3,
+      "corridor_idx": 4,
+      "road_name": "Haley Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Haley Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:21Z"
+}

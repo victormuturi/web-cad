@@ -1,0 +1,761 @@
+{
+  "geoid": "250250604005",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33377189177978,
+    "lng": -71.04574276645039
+  },
+  "income": 0,
+  "total_pois": 146,
+  "commercial_pois": 66,
+  "commercial_ratio": 0.452,
+  "poi_composition": {
+    "transit": 2,
+    "food_drink": 18,
+    "retail": 28,
+    "other": 5,
+    "office": 15,
+    "recreation": 62,
+    "civic": 11,
+    "finance": 3,
+    "services": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": "National Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.046633,
+                42.3334667
+              ],
+              [
+                -71.0466528,
+                42.3334822
+              ],
+              [
+                -71.0466689,
+                42.3335017
+              ],
+              [
+                -71.0466751,
+                42.3335163
+              ],
+              [
+                -71.0466796,
+                42.3335455
+              ],
+              [
+                -71.0466966,
+                42.3341616
+              ],
+              [
+                -71.0467135,
+                42.3347776
+              ],
+              [
+                -71.0467118,
+                42.3348061
+              ],
+              [
+                -71.0467026,
+                42.3348309
+              ],
+              [
+                -71.0466872,
+                42.3348527
+              ],
+              [
+                -71.0466607,
+                42.334874
+              ]
+            ]
+          },
+          "properties": {
+            "name": "National Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250604005",
+            "debug_color": "#2a4b74",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.328342,
+      "centroid_lng": -71.050515,
+      "radius_m": 143.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 9
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.339054,
+      "centroid_lng": -71.050997,
+      "radius_m": 74.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 4,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "W Broadway at D St",
+        "Unknown",
+        "Unknown",
+        "Broadway's Pastry & Coffee Shop",
+        "Pizzeria 260",
+        "Croke",
+        "TD Bank",
+        "Burger King"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33548,
+      "centroid_lng": -71.036805,
+      "radius_m": 17.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Roza Lyons"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33451,
+      "centroid_lng": -71.055296,
+      "radius_m": 11.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Speedway",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329504,
+      "centroid_lng": -71.049076,
+      "radius_m": 57.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338229,
+      "centroid_lng": -71.044885,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337095,
+      "centroid_lng": -71.051444,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": "National Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.046633,
+              42.3334667
+            ],
+            [
+              -71.0466528,
+              42.3334822
+            ],
+            [
+              -71.0466689,
+              42.3335017
+            ],
+            [
+              -71.0466751,
+              42.3335163
+            ],
+            [
+              -71.0466796,
+              42.3335455
+            ],
+            [
+              -71.0466966,
+              42.3341616
+            ],
+            [
+              -71.0467135,
+              42.3347776
+            ],
+            [
+              -71.0467118,
+              42.3348061
+            ],
+            [
+              -71.0467026,
+              42.3348309
+            ],
+            [
+              -71.0466872,
+              42.3348527
+            ],
+            [
+              -71.0466607,
+              42.334874
+            ]
+          ]
+        },
+        "properties": {
+          "name": "National Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 25,
+          "geoid": "250250604005",
+          "debug_color": "#2a4b74",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3334707,
+      "lng": -71.0466381,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3334746,
+      "lng": -71.0466432,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3334786,
+      "lng": -71.0466482,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3334827,
+      "lng": -71.0466532,
+      "heading": 328.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3334877,
+      "lng": -71.0466573,
+      "heading": 328.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3334927,
+      "lng": -71.0466615,
+      "heading": 328.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3334977,
+      "lng": -71.0466656,
+      "heading": 328.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335024,
+      "lng": -71.0466692,
+      "heading": 342.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335062,
+      "lng": -71.0466708,
+      "heading": 342.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335099,
+      "lng": -71.0466724,
+      "heading": 342.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335137,
+      "lng": -71.046674,
+      "heading": 342.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335185,
+      "lng": -71.0466754,
+      "heading": 353.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.333526,
+      "lng": -71.0466766,
+      "heading": 353.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335335,
+      "lng": -71.0466778,
+      "heading": 353.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.333541,
+      "lng": -71.0466789,
+      "heading": 353.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3336087,
+      "lng": -71.0466813,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3337667,
+      "lng": -71.0466857,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3339246,
+      "lng": -71.0466901,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3340826,
+      "lng": -71.0466944,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3342406,
+      "lng": -71.0466988,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3343985,
+      "lng": -71.0467031,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345565,
+      "lng": -71.0467074,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347144,
+      "lng": -71.0467118,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.334782,
+      "lng": -71.0467132,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347893,
+      "lng": -71.0467128,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347966,
+      "lng": -71.0467124,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348039,
+      "lng": -71.0467119,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348106,
+      "lng": -71.0467101,
+      "heading": 15.3,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348169,
+      "lng": -71.0467078,
+      "heading": 15.3,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348233,
+      "lng": -71.0467054,
+      "heading": 15.3,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348296,
+      "lng": -71.0467031,
+      "heading": 15.3,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348354,
+      "lng": -71.0466994,
+      "heading": 27.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.334841,
+      "lng": -71.0466955,
+      "heading": 27.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348466,
+      "lng": -71.0466915,
+      "heading": 27.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348521,
+      "lng": -71.0466876,
+      "heading": 27.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348576,
+      "lng": -71.0466811,
+      "heading": 42.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348631,
+      "lng": -71.0466743,
+      "heading": 42.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348685,
+      "lng": -71.0466675,
+      "heading": 42.6,
+      "corridor_idx": 0,
+      "road_name": "National Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "National Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:06Z"
+}

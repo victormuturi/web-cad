@@ -1,0 +1,447 @@
+{
+  "geoid": "250251009004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27122326195548,
+    "lng": -71.07775249026558
+  },
+  "income": 0,
+  "total_pois": 66,
+  "commercial_pois": 25,
+  "commercial_ratio": 0.379,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 2,
+    "retail": 7,
+    "office": 14,
+    "recreation": 6,
+    "other": 32,
+    "food_drink": 2,
+    "services": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.270255,
+      "centroid_lng": -71.085579,
+      "radius_m": 34.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.27009,
+      "centroid_lng": -71.072824,
+      "radius_m": 148.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": "Central Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0733131,
+                42.2704289
+              ],
+              [
+                -71.0733768,
+                42.2706741
+              ],
+              [
+                -71.0733908,
+                42.2707234
+              ],
+              [
+                -71.0734072,
+                42.2707795
+              ],
+              [
+                -71.0734381,
+                42.2708821
+              ],
+              [
+                -71.0734736,
+                42.2709903
+              ],
+              [
+                -71.0735368,
+                42.2711826
+              ],
+              [
+                -71.0735716,
+                42.2712885
+              ],
+              [
+                -71.0735969,
+                42.2713654
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Central Avenue",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250251009004",
+            "debug_color": "#a99660",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Steel & Rye",
+        "Sunoco"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.273276,
+      "centroid_lng": -71.081764,
+      "radius_m": 37.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Entre Familia",
+        "Foley Senior Residences",
+        "Entre Familia Greater Boston Food Bank Food Pantry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.271954,
+      "centroid_lng": -71.080059,
+      "radius_m": 16.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Desmond Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0793744,
+                42.270521
+              ],
+              [
+                -71.079389,
+                42.270726
+              ],
+              [
+                -71.079417,
+                42.270831
+              ],
+              [
+                -71.079517,
+                42.270936
+              ],
+              [
+                -71.079624,
+                42.271012
+              ],
+              [
+                -71.079652,
+                42.271058
+              ],
+              [
+                -71.079668,
+                42.271129
+              ],
+              [
+                -71.079684,
+                42.27131
+              ],
+              [
+                -71.0797009,
+                42.2714064
+              ],
+              [
+                -71.079711,
+                42.271464
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Desmond Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251009004",
+            "debug_color": "#a99660",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Wyman's Reentry Center",
+        "Boston Public Health Commission Transitions Program"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.272149,
+      "centroid_lng": -71.068936,
+      "radius_m": 69.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Ice Creamsmith",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271959,
+      "centroid_lng": -71.083272,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Ledgebrook Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.083259,
+                42.269707
+              ],
+              [
+                -71.0833455,
+                42.270001
+              ],
+              [
+                -71.083432,
+                42.270295
+              ],
+              [
+                -71.0835823,
+                42.2707724
+              ],
+              [
+                -71.0837141,
+                42.2711912
+              ],
+              [
+                -71.0837325,
+                42.2712497
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ledgebrook Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251009004",
+            "debug_color": "#a99660",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "SPARK Center"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275395,
+      "centroid_lng": -71.083307,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mattapan Heights Adult Day Health Program"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275607,
+      "centroid_lng": -71.074698,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Harbor Health"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.270255,
+    "centroid_lng": -71.085579,
+    "radius_m": 34.3,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 2,
+      "office": 7
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2706469,
+      "lng": -71.0733697,
+      "heading": 349.1,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2707124,
+      "lng": -71.0733877,
+      "heading": 348.1,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2707608,
+      "lng": -71.0734017,
+      "heading": 347.8,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2708365,
+      "lng": -71.0734244,
+      "heading": 347.4,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2709302,
+      "lng": -71.0734539,
+      "heading": 346.4,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2710544,
+      "lng": -71.0734947,
+      "heading": 346.3,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2712061,
+      "lng": -71.0735445,
+      "heading": 346.3,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.271297,
+      "lng": -71.0735744,
+      "heading": 346.3,
+      "corridor_idx": 1,
+      "road_name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.270936,
+      "lng": -71.079517,
+      "heading": 313.8,
+      "corridor_idx": 3,
+      "road_name": "Desmond Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.271129,
+      "lng": -71.079668,
+      "heading": 356.3,
+      "corridor_idx": 3,
+      "road_name": "Desmond Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Central Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Desmond Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Ledgebrook Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:29Z"
+}

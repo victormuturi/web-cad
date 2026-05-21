@@ -1,0 +1,913 @@
+{
+  "geoid": "250250814003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32702399386562,
+    "lng": -71.08999699363031
+  },
+  "income": 0,
+  "total_pois": 225,
+  "commercial_pois": 64,
+  "commercial_ratio": 0.284,
+  "poi_composition": {
+    "recreation": 99,
+    "civic": 27,
+    "retail": 22,
+    "other": 33,
+    "food_drink": 8,
+    "office": 30,
+    "finance": 2,
+    "services": 2,
+    "transit": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.328787,
+      "centroid_lng": -71.084226,
+      "radius_m": 217.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": "Bartlett Station Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0872861,
+                42.3271328
+              ],
+              [
+                -71.0874155,
+                42.3271533
+              ],
+              [
+                -71.0874678,
+                42.3271616
+              ],
+              [
+                -71.0879199,
+                42.3272543
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bartlett Station Drive",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250814003",
+            "debug_color": "#c4f964",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0879199,
+                42.3272543
+              ],
+              [
+                -71.088151,
+                42.3273019
+              ],
+              [
+                -71.0883504,
+                42.327339
+              ],
+              [
+                -71.0886237,
+                42.3273848
+              ],
+              [
+                -71.0888295,
+                42.327445
+              ],
+              [
+                -71.088868,
+                42.3274932
+              ],
+              [
+                -71.0888801,
+                42.3275083
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bartlett Station Drive",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250814003",
+            "debug_color": "#c4f964",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.320888,
+      "centroid_lng": -71.089434,
+      "radius_m": 92.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.33141,
+      "centroid_lng": -71.087072,
+      "radius_m": 240.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6,
+        "services": 1
+      },
+      "road_name": "Blanchard Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.09038,
+                42.328479
+              ],
+              [
+                -71.090068,
+                42.328761
+              ],
+              [
+                -71.089741,
+                42.329085
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blanchard Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250250814003",
+            "debug_color": "#c4f964",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unitarian Universalist Urban Ministry",
+        "Roxbury Post Office",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.331001,
+      "centroid_lng": -71.095443,
+      "radius_m": 168.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 3,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Roxbury Crossing Station",
+        "Roxbury Community College Bookstore",
+        "Domino's",
+        "Dunkin'",
+        "Ashur",
+        "Eastern Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.332653,
+      "centroid_lng": -71.086309,
+      "radius_m": 112.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.330679,
+      "centroid_lng": -71.083492,
+      "radius_m": 57.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Daily Table",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.333467,
+      "centroid_lng": -71.092328,
+      "radius_m": 85.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whittier Street Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327817,
+      "centroid_lng": -71.08751,
+      "radius_m": 22.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0872861,
+                42.3271328
+              ],
+              [
+                -71.0874155,
+                42.3271533
+              ],
+              [
+                -71.0874678,
+                42.3271616
+              ],
+              [
+                -71.0879199,
+                42.3272543
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250814003",
+            "debug_color": "#c4f964",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0879199,
+                42.3272543
+              ],
+              [
+                -71.088151,
+                42.3273019
+              ],
+              [
+                -71.0883504,
+                42.327339
+              ],
+              [
+                -71.0886237,
+                42.3273848
+              ],
+              [
+                -71.0888295,
+                42.327445
+              ],
+              [
+                -71.088868,
+                42.3274932
+              ],
+              [
+                -71.0888801,
+                42.3275083
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250814003",
+            "debug_color": "#c4f964",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32206,
+      "centroid_lng": -71.090081,
+      "radius_m": 96.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330702,
+      "centroid_lng": -71.091942,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330442,
+      "centroid_lng": -71.09837,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 17,
+    "centroid_lat": 42.328787,
+    "centroid_lng": -71.084226,
+    "radius_m": 217.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 9,
+      "food_drink": 5,
+      "finance": 1,
+      "office": 2
+    },
+    "road_name": "Bartlett Station Drive",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0872861,
+              42.3271328
+            ],
+            [
+              -71.0874155,
+              42.3271533
+            ],
+            [
+              -71.0874678,
+              42.3271616
+            ],
+            [
+              -71.0879199,
+              42.3272543
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Bartlett Station Drive",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250814003",
+          "debug_color": "#c4f964",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0879199,
+              42.3272543
+            ],
+            [
+              -71.088151,
+              42.3273019
+            ],
+            [
+              -71.0883504,
+              42.327339
+            ],
+            [
+              -71.0886237,
+              42.3273848
+            ],
+            [
+              -71.0888295,
+              42.327445
+            ],
+            [
+              -71.088868,
+              42.3274932
+            ],
+            [
+              -71.0888801,
+              42.3275083
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Bartlett Station Drive",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250814003",
+          "debug_color": "#c4f964",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes",
+      "Dudley Cafe",
+      "Dunkin'",
+      "Yummy Yummy Chinese Food",
+      "Arizona BBQ House of Pizza",
+      "Regal Fried Chicken",
+      "Pedal and Park",
+      "Ethiopian Market",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3271372,
+      "lng": -71.0873138,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271416,
+      "lng": -71.0873416,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.327146,
+      "lng": -71.0873693,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271504,
+      "lng": -71.087397,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271539,
+      "lng": -71.0874192,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271557,
+      "lng": -71.0874304,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271575,
+      "lng": -71.0874417,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271592,
+      "lng": -71.0874529,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.327161,
+      "lng": -71.0874641,
+      "heading": 282.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271748,
+      "lng": -71.0875324,
+      "heading": 285.5,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3271947,
+      "lng": -71.0876293,
+      "heading": 285.5,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3272146,
+      "lng": -71.0877261,
+      "heading": 285.5,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3272344,
+      "lng": -71.087823,
+      "heading": 285.5,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3272747,
+      "lng": -71.0880189,
+      "heading": 285.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3272951,
+      "lng": -71.088118,
+      "heading": 285.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3273125,
+      "lng": -71.088208,
+      "heading": 284.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3273284,
+      "lng": -71.0882934,
+      "heading": 284.1,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3273455,
+      "lng": -71.0883894,
+      "heading": 282.8,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3273652,
+      "lng": -71.0885066,
+      "heading": 282.8,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3273848,
+      "lng": -71.0886237,
+      "heading": 291.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3274106,
+      "lng": -71.0887119,
+      "heading": 291.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3274364,
+      "lng": -71.0888001,
+      "heading": 291.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3274588,
+      "lng": -71.0888405,
+      "heading": 329.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3274794,
+      "lng": -71.088857,
+      "heading": 329.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3274954,
+      "lng": -71.0888697,
+      "heading": 329.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3275018,
+      "lng": -71.0888749,
+      "heading": 329.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3285224,
+      "lng": -71.090332,
+      "heading": 39.3,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3285658,
+      "lng": -71.090284,
+      "heading": 39.3,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3286092,
+      "lng": -71.090236,
+      "heading": 39.3,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3286525,
+      "lng": -71.090188,
+      "heading": 39.3,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3286959,
+      "lng": -71.09014,
+      "heading": 39.3,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3287393,
+      "lng": -71.090092,
+      "heading": 39.3,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3287859,
+      "lng": -71.0900428,
+      "heading": 36.7,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3288358,
+      "lng": -71.0899925,
+      "heading": 36.7,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3288856,
+      "lng": -71.0899422,
+      "heading": 36.7,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3289355,
+      "lng": -71.0898919,
+      "heading": 36.7,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3289853,
+      "lng": -71.0898416,
+      "heading": 36.7,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3290352,
+      "lng": -71.0897913,
+      "heading": 36.7,
+      "corridor_idx": 2,
+      "road_name": "Blanchard Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3271575,
+      "lng": -71.0874417,
+      "heading": 282.1,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3273848,
+      "lng": -71.0886237,
+      "heading": 291.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Bartlett Station Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Blanchard Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:21Z"
+}

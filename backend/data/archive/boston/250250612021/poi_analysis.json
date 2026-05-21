@@ -1,0 +1,1110 @@
+{
+  "geoid": "250250612021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33794992975862,
+    "lng": -71.06230298047781
+  },
+  "income": 0,
+  "total_pois": 252,
+  "commercial_pois": 96,
+  "commercial_ratio": 0.381,
+  "poi_composition": {
+    "other": 79,
+    "civic": 11,
+    "recreation": 65,
+    "food_drink": 28,
+    "retail": 31,
+    "office": 19,
+    "services": 14,
+    "finance": 4,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.343668,
+      "centroid_lng": -71.065436,
+      "radius_m": 197.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 13,
+        "office": 6,
+        "finance": 1
+      },
+      "road_name": "I-93 Frontage Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.062053,
+                42.3423814
+              ],
+              [
+                -71.0618556,
+                42.3427334
+              ],
+              [
+                -71.0618035,
+                42.3428209
+              ]
+            ]
+          },
+          "properties": {
+            "name": "I-93 Frontage Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0630664,
+                42.3401881
+              ],
+              [
+                -71.0625531,
+                42.3414428
+              ],
+              [
+                -71.0624766,
+                42.3416259
+              ],
+              [
+                -71.0623889,
+                42.3417891
+              ],
+              [
+                -71.062053,
+                42.3423814
+              ]
+            ]
+          },
+          "properties": {
+            "name": "I-93 Frontage Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "J.J. Foley's Cafe",
+        "Unknown",
+        "Pine Street Inn",
+        "Mohr & McPherson",
+        "Bobby from Boston",
+        "Ming's Supermarket",
+        "Unknown",
+        "Tatte Bakery & Cafe",
+        "More Than Words",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.340664,
+      "centroid_lng": -71.057603,
+      "radius_m": 200.9,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "services": 10,
+        "retail": 1
+      },
+      "road_name": "West Fourth Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.060337,
+                42.3424328
+              ],
+              [
+                -71.0605959,
+                42.3425013
+              ],
+              [
+                -71.0607999,
+                42.3425543
+              ],
+              [
+                -71.0611583,
+                42.3426501
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Fourth Street",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 14,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0611583,
+                42.3426501
+              ],
+              [
+                -71.0612537,
+                42.3426754
+              ],
+              [
+                -71.061516,
+                42.3427448
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Fourth Street",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 14,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Doughboy Donuts & Deli",
+        "Mass Bay Credit Union",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.341771,
+      "centroid_lng": -71.068579,
+      "radius_m": 218.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 4,
+        "finance": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Washington St. at Waltham St.",
+        "Gaslight Brasserie",
+        "Alex Pizza & Grill",
+        "Laura Preshong Ethical Fine Jewelry",
+        "Unknown",
+        "Foodie's Urban Market",
+        "Unknown",
+        "The Elephant Walk South End",
+        "Beacon Bank",
+        "Paper Dragon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.342859,
+      "centroid_lng": -71.057127,
+      "radius_m": 131.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 4,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Starbucks",
+        "Sunny Florists",
+        "South Boston Animal Hospital",
+        "Unknown",
+        "Unknown",
+        "Fox & The Knife",
+        "Agavero Guac and Margs",
+        "Teriyaki House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.341424,
+      "centroid_lng": -71.054677,
+      "radius_m": 95.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Reunion Cafe",
+        "Rondo's Submarine Sandwiches",
+        "City of Boston Credit Union",
+        "J&J Mini-Mart",
+        "True Fitness",
+        "Amrheins"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.34426,
+      "centroid_lng": -71.06276,
+      "radius_m": 85.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1,
+        "retail": 2
+      },
+      "road_name": "Traveler Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0616053,
+                42.343938
+              ],
+              [
+                -71.061399,
+                42.343891
+              ],
+              [
+                -71.0612333,
+                42.3438532
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Traveler Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0612333,
+                42.3438532
+              ],
+              [
+                -71.0611309,
+                42.3438305
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Traveler Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Yellow Door Taqueria",
+        "CorePower Yoga",
+        "Cuppacoffee",
+        "Bluebikes",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334957,
+      "centroid_lng": -71.056207,
+      "radius_m": 94.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Speedway",
+        "Cannonball Cafe",
+        "Unknown",
+        "Speedway",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.338526,
+      "centroid_lng": -71.053502,
+      "radius_m": 26.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337285,
+      "centroid_lng": -71.056233,
+      "radius_m": 81.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "PKL Boston",
+        "Shy Bird",
+        "Castle Island",
+        "B/SPOKE"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.342361,
+      "centroid_lng": -71.06351,
+      "radius_m": 92.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 1
+      },
+      "road_name": "Frontage Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0618035,
+                42.3428209
+              ],
+              [
+                -71.0617175,
+                42.3429595
+              ],
+              [
+                -71.0616811,
+                42.3430218
+              ],
+              [
+                -71.0615709,
+                42.3432256
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Frontage Road",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0615709,
+                42.3432256
+              ],
+              [
+                -71.0614378,
+                42.3434264
+              ],
+              [
+                -71.0612993,
+                42.343631
+              ],
+              [
+                -71.0612475,
+                42.3436937
+              ],
+              [
+                -71.0612255,
+                42.3437194
+              ],
+              [
+                -71.0612052,
+                42.3437414
+              ],
+              [
+                -71.0611681,
+                42.3437841
+              ],
+              [
+                -71.0611495,
+                42.3438068
+              ],
+              [
+                -71.0611309,
+                42.3438305
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Frontage Road",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250612021",
+            "debug_color": "#23cc61",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Pine Street Inn",
+        "Unknown",
+        "Rotch Field"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.339371,
+      "centroid_lng": -71.067734,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Auto Leasing Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331021,
+      "centroid_lng": -71.06382,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boston Animal Hospital"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.340479,
+      "centroid_lng": -71.053206,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.339715,
+      "centroid_lng": -71.065021,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "South End Pita"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.340527,
+      "centroid_lng": -71.071306,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 27,
+    "centroid_lat": 42.343668,
+    "centroid_lng": -71.065436,
+    "radius_m": 197.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 7,
+      "retail": 13,
+      "office": 6,
+      "finance": 1
+    },
+    "road_name": "I-93 Frontage Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.062053,
+              42.3423814
+            ],
+            [
+              -71.0618556,
+              42.3427334
+            ],
+            [
+              -71.0618035,
+              42.3428209
+            ]
+          ]
+        },
+        "properties": {
+          "name": "I-93 Frontage Road",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 27,
+          "geoid": "250250612021",
+          "debug_color": "#23cc61",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0630664,
+              42.3401881
+            ],
+            [
+              -71.0625531,
+              42.3414428
+            ],
+            [
+              -71.0624766,
+              42.3416259
+            ],
+            [
+              -71.0623889,
+              42.3417891
+            ],
+            [
+              -71.062053,
+              42.3423814
+            ]
+          ]
+        },
+        "properties": {
+          "name": "I-93 Frontage Road",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 27,
+          "geoid": "250250612021",
+          "debug_color": "#23cc61",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "J.J. Foley's Cafe",
+      "Unknown",
+      "Pine Street Inn",
+      "Mohr & McPherson",
+      "Bobby from Boston",
+      "Ming's Supermarket",
+      "Unknown",
+      "Tatte Bakery & Cafe",
+      "More Than Words",
+      "Dunkin'"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3424283,
+      "lng": -71.0620267,
+      "heading": 22.5,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3424753,
+      "lng": -71.0620004,
+      "heading": 22.5,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3425222,
+      "lng": -71.061974,
+      "heading": 22.5,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3425691,
+      "lng": -71.0619477,
+      "heading": 22.5,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3426161,
+      "lng": -71.0619214,
+      "heading": 22.5,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.342663,
+      "lng": -71.0618951,
+      "heading": 22.5,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3427099,
+      "lng": -71.0618688,
+      "heading": 22.5,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3427392,
+      "lng": -71.0618521,
+      "heading": 23.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3427509,
+      "lng": -71.0618452,
+      "heading": 23.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3427626,
+      "lng": -71.0618382,
+      "heading": 23.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3427742,
+      "lng": -71.0618313,
+      "heading": 23.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3427859,
+      "lng": -71.0618243,
+      "heading": 23.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3427976,
+      "lng": -71.0618174,
+      "heading": 23.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3428092,
+      "lng": -71.0618104,
+      "heading": 23.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3405227,
+      "lng": -71.0629295,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3408573,
+      "lng": -71.0627926,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3411919,
+      "lng": -71.0626558,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.341455,
+      "lng": -71.062548,
+      "heading": 17.2,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3415038,
+      "lng": -71.0625276,
+      "heading": 17.2,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3415527,
+      "lng": -71.0625072,
+      "heading": 17.2,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3416015,
+      "lng": -71.0624868,
+      "heading": 17.2,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3416477,
+      "lng": -71.0624649,
+      "heading": 21.7,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3416912,
+      "lng": -71.0624415,
+      "heading": 21.7,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3417347,
+      "lng": -71.0624181,
+      "heading": 21.7,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3417782,
+      "lng": -71.0623947,
+      "heading": 21.7,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3419076,
+      "lng": -71.0623217,
+      "heading": 22.7,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3420655,
+      "lng": -71.0622321,
+      "heading": 22.7,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3422235,
+      "lng": -71.0621426,
+      "heading": 22.7,
+      "corridor_idx": 0,
+      "road_name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3424585,
+      "lng": -71.0604341,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3424842,
+      "lng": -71.0605312,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3425079,
+      "lng": -71.0606214,
+      "heading": 289.4,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3425278,
+      "lng": -71.0606979,
+      "heading": 289.4,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3425477,
+      "lng": -71.0607744,
+      "heading": 289.4,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3425783,
+      "lng": -71.0608895,
+      "heading": 289.9,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426142,
+      "lng": -71.0610239,
+      "heading": 289.9,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426564,
+      "lng": -71.0611822,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426628,
+      "lng": -71.061206,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426691,
+      "lng": -71.0612298,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426754,
+      "lng": -71.0612537,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426927,
+      "lng": -71.0613193,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3427101,
+      "lng": -71.0613848,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3427274,
+      "lng": -71.0614504,
+      "heading": 289.7,
+      "corridor_idx": 1,
+      "road_name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3439067,
+      "lng": -71.0614678,
+      "heading": 107.1,
+      "corridor_idx": 5,
+      "road_name": "Traveler Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3438784,
+      "lng": -71.0613438,
+      "heading": 107.2,
+      "corridor_idx": 5,
+      "road_name": "Traveler Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3438456,
+      "lng": -71.0611992,
+      "heading": 106.7,
+      "corridor_idx": 5,
+      "road_name": "Traveler Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3438381,
+      "lng": -71.061165,
+      "heading": 106.7,
+      "corridor_idx": 5,
+      "road_name": "Traveler Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3429907,
+      "lng": -71.0616993,
+      "heading": 23.4,
+      "corridor_idx": 9,
+      "road_name": "Frontage Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3437194,
+      "lng": -71.0612255,
+      "heading": 34.3,
+      "corridor_idx": 9,
+      "road_name": "Frontage Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "I-93 Frontage Road",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "West Fourth Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Traveler Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Frontage Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:22Z"
+}

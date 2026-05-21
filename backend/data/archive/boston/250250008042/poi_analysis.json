@@ -1,0 +1,1364 @@
+{
+  "geoid": "250250008042",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.36043650114511,
+    "lng": -71.1272731211064
+  },
+  "income": 0,
+  "total_pois": 268,
+  "commercial_pois": 120,
+  "commercial_ratio": 0.448,
+  "poi_composition": {
+    "finance": 4,
+    "services": 5,
+    "other": 64,
+    "retail": 72,
+    "food_drink": 15,
+    "recreation": 76,
+    "civic": 8,
+    "office": 21,
+    "entertainment": 3
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.363534,
+      "centroid_lng": -71.129578,
+      "radius_m": 221.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 22,
+        "food_drink": 5,
+        "services": 2,
+        "office": 2
+      },
+      "road_name": "Kingsley Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1285663,
+                42.3619378
+              ],
+              [
+                -71.1286071,
+                42.3619359
+              ],
+              [
+                -71.1286472,
+                42.3619352
+              ],
+              [
+                -71.1288991,
+                42.3619381
+              ],
+              [
+                -71.1302557,
+                42.3619625
+              ],
+              [
+                -71.1302996,
+                42.3619654
+              ],
+              [
+                -71.1303521,
+                42.3619721
+              ],
+              [
+                -71.1304093,
+                42.3619829
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kingsley Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 31,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - 175 North Harvard St",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Sofra",
+        "Trader Joe's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.355054,
+      "centroid_lng": -71.132659,
+      "radius_m": 95.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 7,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kaju Tofu House",
+        "StreetFood Revolution",
+        "Buried Treasures",
+        "Azama Grill",
+        "Asia Wok",
+        "O'Brien's Pub",
+        "Beautiful Cuts",
+        "MG Hair Artistic",
+        "Nelum Beauty Salon",
+        "Orchard"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.366123,
+      "centroid_lng": -71.123407,
+      "radius_m": 98.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.363067,
+      "centroid_lng": -71.135326,
+      "radius_m": 117.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 4,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eastern Bank",
+        "Bank of America",
+        "Unknown",
+        "Westen Ave at Everett St",
+        "Unknown",
+        "Unknown",
+        "Joseph M. Smith Community Health Center",
+        "Spring Shabu-Shabu Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.363795,
+      "centroid_lng": -71.124622,
+      "radius_m": 138.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "office": 1
+      },
+      "road_name": "Stadium Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1254623,
+                42.3634206
+              ],
+              [
+                -71.1254707,
+                42.363457
+              ],
+              [
+                -71.1254823,
+                42.363545
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Stadium Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1246908,
+                42.362442
+              ],
+              [
+                -71.1247573,
+                42.3625264
+              ],
+              [
+                -71.1254623,
+                42.3634206
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Stadium Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Innovation Lab - 125 Western Ave. at Batten Way",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.363998,
+      "centroid_lng": -71.131978,
+      "radius_m": 101.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 3,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Willie O'Ree Community Street Hockey Rink",
+        "Unknown",
+        "Unknown",
+        "Major General Casey Amphitheater"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.363423,
+      "centroid_lng": -71.121409,
+      "radius_m": 74.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.356975,
+      "centroid_lng": -71.132775,
+      "radius_m": 102.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Maytag Self-Serve Laundromat",
+        "Red City Fitness",
+        "Vivant Vintage",
+        "Hobson's Bar & Kitchen",
+        "Neighborhood Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.360919,
+      "centroid_lng": -71.127273,
+      "radius_m": 77.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": "Eatonia Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1269331,
+                42.3603506
+              ],
+              [
+                -71.1265616,
+                42.3605814
+              ],
+              [
+                -71.1265315,
+                42.3605988
+              ],
+              [
+                -71.1265225,
+                42.360604
+              ],
+              [
+                -71.126478,
+                42.3606288
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eatonia Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1279871,
+                42.3596838
+              ],
+              [
+                -71.1279605,
+                42.3597035
+              ],
+              [
+                -71.1279397,
+                42.3597181
+              ],
+              [
+                -71.1279147,
+                42.3597351
+              ],
+              [
+                -71.1275033,
+                42.3599844
+              ],
+              [
+                -71.1273163,
+                42.3600967
+              ],
+              [
+                -71.1272195,
+                42.3601534
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eatonia Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.358392,
+      "centroid_lng": -71.126285,
+      "radius_m": 18.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": "Empire Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1267712,
+                42.3584424
+              ],
+              [
+                -71.126681,
+                42.3584776
+              ],
+              [
+                -71.125768,
+                42.3587865
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Empire Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 3,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Shell",
+        "Dunkin'",
+        "Joe's Kwik Marts"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.359967,
+      "centroid_lng": -71.128924,
+      "radius_m": 98.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": "Haskell Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1292459,
+                42.3598801
+              ],
+              [
+                -71.1291952,
+                42.3598433
+              ],
+              [
+                -71.1289756,
+                42.3596839
+              ],
+              [
+                -71.1287408,
+                42.3594663
+              ],
+              [
+                -71.1285857,
+                42.3592918
+              ],
+              [
+                -71.1284443,
+                42.3590925
+              ],
+              [
+                -71.1283176,
+                42.3588564
+              ],
+              [
+                -71.1282908,
+                42.3587997
+              ],
+              [
+                -71.1282664,
+                42.3587376
+              ],
+              [
+                -71.1282038,
+                42.3585588
+              ],
+              [
+                -71.1281671,
+                42.358454
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Haskell Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Coolidge Market",
+        "Unknown",
+        "Bluebikes - Honan Library Dock"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35593,
+      "centroid_lng": -71.13282,
+      "radius_m": 176.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": "Holman Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1303865,
+                42.3592698
+              ],
+              [
+                -71.1303092,
+                42.3592246
+              ],
+              [
+                -71.1302381,
+                42.3591829
+              ],
+              [
+                -71.1300328,
+                42.3589952
+              ],
+              [
+                -71.1298731,
+                42.3587891
+              ],
+              [
+                -71.1297789,
+                42.358613
+              ],
+              [
+                -71.1297396,
+                42.3584753
+              ],
+              [
+                -71.129739,
+                42.358296
+              ],
+              [
+                -71.1297706,
+                42.3581406
+              ],
+              [
+                -71.1297765,
+                42.3581262
+              ],
+              [
+                -71.12981,
+                42.3580433
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Holman Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Designers Circus",
+        "Garage Boston",
+        "MAB Adult Disability Services"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.366592,
+      "centroid_lng": -71.129725,
+      "radius_m": 104.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "O'Donnell Baseball Field",
+        "Soldiers Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.361686,
+      "centroid_lng": -71.130717,
+      "radius_m": 7.4,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Rockland Trust"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.362507,
+      "centroid_lng": -71.127245,
+      "radius_m": 27.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.36025,
+      "centroid_lng": -71.118175,
+      "radius_m": 9.7,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Scullers Jazz Club",
+        "Over the Charles Rooftop Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.366048,
+      "centroid_lng": -71.126168,
+      "radius_m": 88.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ohiri Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359779,
+      "centroid_lng": -71.132888,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Van Mini Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353525,
+      "centroid_lng": -71.129426,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.35547,
+      "centroid_lng": -71.130374,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mentor Adult Day Health Joyful Living Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.357678,
+      "centroid_lng": -71.128558,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Lincoln Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1280659,
+                42.3573839
+              ],
+              [
+                -71.1281112,
+                42.3574521
+              ],
+              [
+                -71.1282693,
+                42.3576886
+              ],
+              [
+                -71.1282846,
+                42.3577066
+              ],
+              [
+                -71.1283047,
+                42.3577254
+              ],
+              [
+                -71.1283265,
+                42.3577436
+              ],
+              [
+                -71.1283347,
+                42.3577493
+              ],
+              [
+                -71.1283476,
+                42.3577582
+              ],
+              [
+                -71.1283687,
+                42.3577713
+              ],
+              [
+                -71.1283928,
+                42.3577826
+              ],
+              [
+                -71.1284178,
+                42.3577923
+              ],
+              [
+                -71.1284424,
+                42.3577984
+              ],
+              [
+                -71.1284663,
+                42.3578016
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lincoln Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1280367,
+                42.3572805
+              ],
+              [
+                -71.1280659,
+                42.3573839
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lincoln Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250008042",
+            "debug_color": "#aca49a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Lincoln St at Empire St Dock"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353772,
+      "centroid_lng": -71.124286,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "BU Softball Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.365681,
+      "centroid_lng": -71.131398,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 31,
+    "centroid_lat": 42.363534,
+    "centroid_lng": -71.129578,
+    "radius_m": 221.1,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 22,
+      "food_drink": 5,
+      "services": 2,
+      "office": 2
+    },
+    "road_name": "Kingsley Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1285663,
+              42.3619378
+            ],
+            [
+              -71.1286071,
+              42.3619359
+            ],
+            [
+              -71.1286472,
+              42.3619352
+            ],
+            [
+              -71.1288991,
+              42.3619381
+            ],
+            [
+              -71.1302557,
+              42.3619625
+            ],
+            [
+              -71.1302996,
+              42.3619654
+            ],
+            [
+              -71.1303521,
+              42.3619721
+            ],
+            [
+              -71.1304093,
+              42.3619829
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Kingsley Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 31,
+          "geoid": "250250008042",
+          "debug_color": "#aca49a",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - 175 North Harvard St",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Sofra",
+      "Trader Joe's",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3619373,
+      "lng": -71.1285769,
+      "heading": 266.4,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619368,
+      "lng": -71.1285875,
+      "heading": 266.4,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619363,
+      "lng": -71.128598,
+      "heading": 266.4,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619359,
+      "lng": -71.1286086,
+      "heading": 268.6,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619357,
+      "lng": -71.128619,
+      "heading": 268.6,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619355,
+      "lng": -71.1286294,
+      "heading": 268.6,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619353,
+      "lng": -71.1286398,
+      "heading": 268.6,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619354,
+      "lng": -71.1286659,
+      "heading": 270.9,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619362,
+      "lng": -71.1287312,
+      "heading": 270.9,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619369,
+      "lng": -71.1287965,
+      "heading": 270.9,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619377,
+      "lng": -71.1288618,
+      "heading": 270.9,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619408,
+      "lng": -71.1290498,
+      "heading": 271.4,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619471,
+      "lng": -71.1294015,
+      "heading": 271.4,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619535,
+      "lng": -71.1297533,
+      "heading": 271.4,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619598,
+      "lng": -71.130105,
+      "heading": 271.4,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619629,
+      "lng": -71.1302622,
+      "heading": 275.1,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619637,
+      "lng": -71.1302736,
+      "heading": 275.1,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619644,
+      "lng": -71.130285,
+      "heading": 275.1,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619652,
+      "lng": -71.1302963,
+      "heading": 275.1,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619666,
+      "lng": -71.1303093,
+      "heading": 279.8,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619684,
+      "lng": -71.1303229,
+      "heading": 279.8,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619701,
+      "lng": -71.1303365,
+      "heading": 279.8,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619719,
+      "lng": -71.1303502,
+      "heading": 279.8,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619745,
+      "lng": -71.1303648,
+      "heading": 284.3,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619773,
+      "lng": -71.1303796,
+      "heading": 284.3,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3619801,
+      "lng": -71.1303945,
+      "heading": 284.3,
+      "corridor_idx": 0,
+      "road_name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3634388,
+      "lng": -71.1254665,
+      "heading": 350.3,
+      "corridor_idx": 4,
+      "road_name": "Stadium Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.363457,
+      "lng": -71.1254707,
+      "heading": 354.4,
+      "corridor_idx": 4,
+      "road_name": "Stadium Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.363501,
+      "lng": -71.1254765,
+      "heading": 354.4,
+      "corridor_idx": 4,
+      "road_name": "Stadium Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3624842,
+      "lng": -71.124724,
+      "heading": 329.8,
+      "corridor_idx": 4,
+      "road_name": "Stadium Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3625264,
+      "lng": -71.1247573,
+      "heading": 329.8,
+      "corridor_idx": 4,
+      "road_name": "Stadium Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3629735,
+      "lng": -71.1251098,
+      "heading": 329.8,
+      "corridor_idx": 4,
+      "road_name": "Stadium Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3605988,
+      "lng": -71.1265315,
+      "heading": 52.0,
+      "corridor_idx": 8,
+      "road_name": "Eatonia Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3597351,
+      "lng": -71.1279147,
+      "heading": 50.6,
+      "corridor_idx": 8,
+      "road_name": "Eatonia Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3584659,
+      "lng": -71.1267111,
+      "heading": 62.2,
+      "corridor_idx": 9,
+      "road_name": "Empire Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3585806,
+      "lng": -71.1263767,
+      "heading": 65.4,
+      "corridor_idx": 9,
+      "road_name": "Empire Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3594081,
+      "lng": -71.1286891,
+      "heading": 146.7,
+      "corridor_idx": 10,
+      "road_name": "Haskell Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3588186,
+      "lng": -71.1282997,
+      "heading": 160.7,
+      "corridor_idx": 10,
+      "road_name": "Haskell Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3589265,
+      "lng": -71.1299796,
+      "heading": 150.2,
+      "corridor_idx": 11,
+      "road_name": "Holman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3583558,
+      "lng": -71.1297392,
+      "heading": 179.9,
+      "corridor_idx": 11,
+      "road_name": "Holman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3577493,
+      "lng": -71.1283347,
+      "heading": 313.0,
+      "corridor_idx": 20,
+      "road_name": "Lincoln Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3573322,
+      "lng": -71.1280513,
+      "heading": 348.2,
+      "corridor_idx": 20,
+      "road_name": "Lincoln Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Kingsley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Stadium Road",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Eatonia Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Empire Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Haskell Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Holman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Lincoln Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:09Z"
+}

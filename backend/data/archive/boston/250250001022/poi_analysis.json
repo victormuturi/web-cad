@@ -1,0 +1,2416 @@
+{
+  "geoid": "250250001022",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.359034975827036,
+    "lng": -71.14462275732947
+  },
+  "income": 0,
+  "total_pois": 248,
+  "commercial_pois": 80,
+  "commercial_ratio": 0.323,
+  "poi_composition": {
+    "civic": 11,
+    "food_drink": 22,
+    "retail": 30,
+    "office": 13,
+    "services": 12,
+    "other": 72,
+    "recreation": 85,
+    "finance": 3
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.360476,
+      "centroid_lng": -71.137858,
+      "radius_m": 143.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4,
+        "services": 2,
+        "retail": 4,
+        "food_drink": 1
+      },
+      "road_name": "Gould Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1399015,
+                42.3616505
+              ],
+              [
+                -71.1398448,
+                42.3616334
+              ],
+              [
+                -71.1395693,
+                42.3615499
+              ],
+              [
+                -71.1390087,
+                42.3613798
+              ],
+              [
+                -71.1389492,
+                42.3613618
+              ],
+              [
+                -71.1388897,
+                42.3613469
+              ],
+              [
+                -71.1382078,
+                42.3611765
+              ],
+              [
+                -71.1380812,
+                42.3611448
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Gould Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Boston Fencing Club",
+        "Osco Pharmacy",
+        "Bluebikes - Brighton Mills - 370 Western Ave",
+        "Unknown",
+        "Unknown",
+        "Boston Boxing and Fitness",
+        "Jump on In!",
+        "Blackbird Doughnuts Brighton",
+        "CrossFit",
+        "Star Market Pharmacy"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.353878,
+      "centroid_lng": -71.138429,
+      "radius_m": 174.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4,
+        "finance": 1,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": "Guest Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1396753,
+                42.3561535
+              ],
+              [
+                -71.1396171,
+                42.3561335
+              ],
+              [
+                -71.1395757,
+                42.3561191
+              ],
+              [
+                -71.1395144,
+                42.3560959
+              ],
+              [
+                -71.1394688,
+                42.356078
+              ],
+              [
+                -71.1394198,
+                42.356058
+              ],
+              [
+                -71.1393741,
+                42.3560389
+              ],
+              [
+                -71.1393232,
+                42.356017
+              ],
+              [
+                -71.1392916,
+                42.3560028
+              ],
+              [
+                -71.1392659,
+                42.3559906
+              ],
+              [
+                -71.1392454,
+                42.3559806
+              ],
+              [
+                -71.1392234,
+                42.3559694
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Guest Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1405294,
+                42.3563286
+              ],
+              [
+                -71.1403891,
+                42.3563082
+              ],
+              [
+                -71.1403355,
+                42.3562991
+              ],
+              [
+                -71.1402647,
+                42.3562871
+              ],
+              [
+                -71.1401748,
+                42.3562706
+              ],
+              [
+                -71.1401082,
+                42.3562573
+              ],
+              [
+                -71.1400398,
+                42.3562433
+              ],
+              [
+                -71.1399789,
+                42.3562303
+              ],
+              [
+                -71.1399258,
+                42.3562185
+              ],
+              [
+                -71.1398646,
+                42.3562044
+              ],
+              [
+                -71.1398383,
+                42.3561984
+              ],
+              [
+                -71.1398129,
+                42.356192
+              ],
+              [
+                -71.1397747,
+                42.3561817
+              ],
+              [
+                -71.1397346,
+                42.3561706
+              ],
+              [
+                -71.1396753,
+                42.3561535
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Guest Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1415299,
+                42.3564448
+              ],
+              [
+                -71.1414504,
+                42.3564348
+              ],
+              [
+                -71.1413727,
+                42.356425
+              ],
+              [
+                -71.1413282,
+                42.3564194
+              ],
+              [
+                -71.1406643,
+                42.3563454
+              ],
+              [
+                -71.1405294,
+                42.3563286
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Guest Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "La Befana Pizzeria",
+        "Gloria's Beauty Center",
+        "Yomie's Rice X Yogurt",
+        "Fashion Pienoc",
+        "Family Barber Shop",
+        "Citizens Bank",
+        "Saigon Boutique Nails & Spa Hair Essentials",
+        "Boston Foreign Motor",
+        "KFC",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.36242,
+      "centroid_lng": -71.140123,
+      "radius_m": 179.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": "Western Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1386252,
+                42.362773
+              ],
+              [
+                -71.138811,
+                42.3627519
+              ],
+              [
+                -71.1392185,
+                42.3626858
+              ],
+              [
+                -71.1396611,
+                42.3626139
+              ],
+              [
+                -71.1397497,
+                42.3625995
+              ],
+              [
+                -71.1401472,
+                42.3625349
+              ],
+              [
+                -71.1402442,
+                42.3625185
+              ],
+              [
+                -71.1403533,
+                42.3625002
+              ],
+              [
+                -71.1406631,
+                42.3624466
+              ],
+              [
+                -71.1408202,
+                42.3624172
+              ],
+              [
+                -71.1409901,
+                42.3623853
+              ],
+              [
+                -71.1412129,
+                42.3623436
+              ],
+              [
+                -71.1421745,
+                42.3621635
+              ],
+              [
+                -71.1422793,
+                42.3621439
+              ],
+              [
+                -71.1424499,
+                42.362112
+              ],
+              [
+                -71.1425207,
+                42.3620987
+              ],
+              [
+                -71.1428431,
+                42.3620383
+              ],
+              [
+                -71.1428683,
+                42.3620336
+              ],
+              [
+                -71.1431308,
+                42.3619844
+              ],
+              [
+                -71.1433513,
+                42.3619431
+              ],
+              [
+                -71.1434878,
+                42.3619176
+              ],
+              [
+                -71.1438947,
+                42.3618414
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Western Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1373758,
+                42.3629148
+              ],
+              [
+                -71.1374909,
+                42.3629024
+              ],
+              [
+                -71.1379689,
+                42.3628507
+              ],
+              [
+                -71.1382182,
+                42.3628147
+              ],
+              [
+                -71.1382977,
+                42.3628069
+              ],
+              [
+                -71.1384294,
+                42.3627939
+              ],
+              [
+                -71.1385213,
+                42.3627841
+              ],
+              [
+                -71.1385452,
+                42.3627815
+              ],
+              [
+                -71.1386252,
+                42.362773
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Western Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1438947,
+                42.3618414
+              ],
+              [
+                -71.1443761,
+                42.3617512
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Western Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Big Daddy's",
+        "Granite City Electric Supply",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Pavement Coffeehouse",
+        "Article 24",
+        "H.W. Foote Benjamin Moore"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356558,
+      "centroid_lng": -71.148466,
+      "radius_m": 168.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 4,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": "Market Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1490986,
+                42.3561652
+              ],
+              [
+                -71.1490264,
+                42.3562817
+              ],
+              [
+                -71.1490112,
+                42.3563061
+              ],
+              [
+                -71.1489297,
+                42.3564374
+              ],
+              [
+                -71.1488502,
+                42.3565656
+              ],
+              [
+                -71.1485759,
+                42.3570078
+              ],
+              [
+                -71.1484028,
+                42.3572868
+              ],
+              [
+                -71.1483866,
+                42.3573129
+              ],
+              [
+                -71.1483459,
+                42.3573785
+              ],
+              [
+                -71.1483112,
+                42.3574345
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1483112,
+                42.3574345
+              ],
+              [
+                -71.1481731,
+                42.3576662
+              ],
+              [
+                -71.1481204,
+                42.3577514
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1481204,
+                42.3577514
+              ],
+              [
+                -71.1479318,
+                42.3580491
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1479318,
+                42.3580491
+              ],
+              [
+                -71.1476565,
+                42.3584903
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1476565,
+                42.3584903
+              ],
+              [
+                -71.1475659,
+                42.3586475
+              ],
+              [
+                -71.1475635,
+                42.3586516
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1475635,
+                42.3586516
+              ],
+              [
+                -71.1475277,
+                42.3587103
+              ],
+              [
+                -71.1474458,
+                42.3588439
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - New Balance - 20 Guest St.",
+        "Brato Brewhouse Kitchen",
+        "Unknown",
+        "Sets & Reps Fitness Training",
+        "Bank of America",
+        "Stockyard Restaurant",
+        "New Balance Factory Store",
+        "Tin Tin Buffet",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356827,
+      "centroid_lng": -71.142905,
+      "radius_m": 186.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 2
+      },
+      "road_name": "Braintree Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1451823,
+                42.3578594
+              ],
+              [
+                -71.1450991,
+                42.3578474
+              ],
+              [
+                -71.1427735,
+                42.3575152
+              ],
+              [
+                -71.1414685,
+                42.3573288
+              ],
+              [
+                -71.1414519,
+                42.3573252
+              ],
+              [
+                -71.1414211,
+                42.3573184
+              ],
+              [
+                -71.141396,
+                42.3573104
+              ],
+              [
+                -71.1413621,
+                42.3572991
+              ],
+              [
+                -71.141315,
+                42.357283
+              ],
+              [
+                -71.1412778,
+                42.3572709
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Braintree Street",
+            "highway": "unclassified",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Kohi Coffee company",
+        "Mainely Burgers",
+        "German Performance",
+        "Kohi coffee",
+        "Rail Stop Restaurant and Bar",
+        "The Bagel Table",
+        "Unknown",
+        "American Flatbread",
+        "New Balance"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.359724,
+      "centroid_lng": -71.145784,
+      "radius_m": 109.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1,
+        "finance": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1466118,
+                42.3605168
+              ],
+              [
+                -71.1463898,
+                42.3605397
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1471315,
+                42.3593507
+              ],
+              [
+                -71.1470025,
+                42.3593433
+              ],
+              [
+                -71.1464807,
+                42.3593114
+              ],
+              [
+                -71.1464538,
+                42.3593097
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1463898,
+                42.3605397
+              ],
+              [
+                -71.1462718,
+                42.3607278
+              ],
+              [
+                -71.146184,
+                42.3608677
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Big Dog Barbershop",
+        "Mayani Dental Brighton",
+        "Sovereign Bank",
+        "Unknown",
+        "Murray Field",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.361849,
+      "centroid_lng": -71.144398,
+      "radius_m": 73.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 1
+      },
+      "road_name": "Mackin Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1445055,
+                42.3608028
+              ],
+              [
+                -71.1445017,
+                42.3608445
+              ],
+              [
+                -71.1444587,
+                42.361328
+              ],
+              [
+                -71.1444571,
+                42.3613855
+              ],
+              [
+                -71.144458,
+                42.3614188
+              ],
+              [
+                -71.1444623,
+                42.3614507
+              ],
+              [
+                -71.1445006,
+                42.3616553
+              ],
+              [
+                -71.1445145,
+                42.3617253
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Mackin Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Charles River Speedway/Notch Brewery"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.354237,
+      "centroid_lng": -71.140578,
+      "radius_m": 185.8,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 2
+      },
+      "road_name": "North Beacon Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1417059,
+                42.3542802
+              ],
+              [
+                -71.1421546,
+                42.3543946
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Beacon Street",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1421546,
+                42.3543946
+              ],
+              [
+                -71.1422713,
+                42.3544251
+              ],
+              [
+                -71.1423663,
+                42.35445
+              ],
+              [
+                -71.1425872,
+                42.3545091
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Beacon Street",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1425872,
+                42.3545091
+              ],
+              [
+                -71.1427251,
+                42.3545413
+              ],
+              [
+                -71.142761,
+                42.3545501
+              ],
+              [
+                -71.1431008,
+                42.3546357
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Beacon Street",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Polestar Boston",
+        "Stop & Shop",
+        "Unknown",
+        "Boston Volvo Cars"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.362855,
+      "centroid_lng": -71.137649,
+      "radius_m": 61.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Justinian Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1378372,
+                42.3616414
+              ],
+              [
+                -71.1379454,
+                42.3616739
+              ],
+              [
+                -71.1386036,
+                42.3618713
+              ],
+              [
+                -71.1386589,
+                42.3618879
+              ],
+              [
+                -71.138725,
+                42.3619076
+              ],
+              [
+                -71.1395291,
+                42.3621495
+              ],
+              [
+                -71.1396147,
+                42.3621752
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Justinian Way",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Ariana Restaurant",
+        "Shield System Car Wash",
+        "McDonald's"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.359002,
+      "centroid_lng": -71.153281,
+      "radius_m": 101.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1
+      },
+      "road_name": "Leo M. Birmingham Parkway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1544805,
+                42.3581443
+              ],
+              [
+                -71.15446,
+                42.3581444
+              ],
+              [
+                -71.1543298,
+                42.3581454
+              ],
+              [
+                -71.1542805,
+                42.3581463
+              ],
+              [
+                -71.1542096,
+                42.3581482
+              ],
+              [
+                -71.1540812,
+                42.358153
+              ],
+              [
+                -71.1537429,
+                42.358169
+              ],
+              [
+                -71.1533177,
+                42.35819
+              ],
+              [
+                -71.15114,
+                42.3583114
+              ],
+              [
+                -71.1506941,
+                42.3583358
+              ],
+              [
+                -71.1505367,
+                42.3583441
+              ],
+              [
+                -71.1502563,
+                42.3583596
+              ],
+              [
+                -71.1501053,
+                42.3583661
+              ],
+              [
+                -71.1499476,
+                42.3583746
+              ],
+              [
+                -71.1498109,
+                42.3583816
+              ],
+              [
+                -71.1494231,
+                42.3584031
+              ],
+              [
+                -71.1493882,
+                42.3584051
+              ],
+              [
+                -71.1493178,
+                42.3584096
+              ],
+              [
+                -71.1492464,
+                42.3584151
+              ],
+              [
+                -71.1491592,
+                42.3584233
+              ],
+              [
+                -71.1490837,
+                42.3584329
+              ],
+              [
+                -71.149002,
+                42.3584451
+              ],
+              [
+                -71.1489168,
+                42.3584609
+              ],
+              [
+                -71.1488392,
+                42.3584784
+              ],
+              [
+                -71.1487553,
+                42.3585007
+              ],
+              [
+                -71.1486947,
+                42.3585189
+              ],
+              [
+                -71.1486144,
+                42.3585445
+              ],
+              [
+                -71.1485486,
+                42.3585686
+              ],
+              [
+                -71.1481592,
+                42.3587216
+              ],
+              [
+                -71.1481102,
+                42.3587401
+              ],
+              [
+                -71.1480647,
+                42.3587571
+              ],
+              [
+                -71.1480225,
+                42.3587718
+              ],
+              [
+                -71.1479824,
+                42.3587841
+              ],
+              [
+                -71.147945,
+                42.3587935
+              ],
+              [
+                -71.1479147,
+                42.3588001
+              ],
+              [
+                -71.147894,
+                42.3588045
+              ],
+              [
+                -71.147881,
+                42.3588072
+              ],
+              [
+                -71.1478639,
+                42.3588106
+              ],
+              [
+                -71.1478467,
+                42.3588135
+              ],
+              [
+                -71.147778,
+                42.3588236
+              ],
+              [
+                -71.1477167,
+                42.3588289
+              ],
+              [
+                -71.1476437,
+                42.3588351
+              ],
+              [
+                -71.147538,
+                42.3588411
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Leo M. Birmingham Parkway",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Staples",
+        "California Closets",
+        "Alfa Romeo-Maserati"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.355481,
+      "centroid_lng": -71.150054,
+      "radius_m": 88.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 2
+      },
+      "road_name": "Vineland Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1529795,
+                42.3571628
+              ],
+              [
+                -71.1529411,
+                42.3572369
+              ],
+              [
+                -71.1529075,
+                42.3573019
+              ],
+              [
+                -71.1528927,
+                42.3573275
+              ],
+              [
+                -71.1528778,
+                42.3573513
+              ],
+              [
+                -71.1528604,
+                42.3573736
+              ],
+              [
+                -71.1528382,
+                42.3573987
+              ],
+              [
+                -71.1528135,
+                42.3574211
+              ],
+              [
+                -71.1527825,
+                42.357445
+              ],
+              [
+                -71.1527545,
+                42.3574621
+              ],
+              [
+                -71.1527231,
+                42.3574788
+              ],
+              [
+                -71.1526912,
+                42.357494
+              ],
+              [
+                -71.1526579,
+                42.3575067
+              ],
+              [
+                -71.1526232,
+                42.3575176
+              ],
+              [
+                -71.1525876,
+                42.3575248
+              ],
+              [
+                -71.1525483,
+                42.3575299
+              ],
+              [
+                -71.1525046,
+                42.3575333
+              ],
+              [
+                -71.152212,
+                42.3575478
+              ],
+              [
+                -71.1516715,
+                42.3575648
+              ],
+              [
+                -71.1511934,
+                42.3575798
+              ],
+              [
+                -71.1509113,
+                42.3575886
+              ],
+              [
+                -71.1508688,
+                42.357587
+              ],
+              [
+                -71.1508285,
+                42.3575835
+              ],
+              [
+                -71.1507885,
+                42.3575774
+              ],
+              [
+                -71.1507481,
+                42.3575686
+              ],
+              [
+                -71.1495264,
+                42.3572532
+              ],
+              [
+                -71.1494078,
+                42.3572226
+              ],
+              [
+                -71.1490051,
+                42.3571186
+              ],
+              [
+                -71.1487832,
+                42.3570613
+              ],
+              [
+                -71.1486758,
+                42.3570336
+              ],
+              [
+                -71.1485759,
+                42.3570078
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Vineland Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 3,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "7-Eleven",
+        "CVS Pharmacy",
+        "Gulf"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.352779,
+      "centroid_lng": -71.142695,
+      "radius_m": 87.4,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1
+      },
+      "road_name": "Herrick Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1433436,
+                42.3546976
+              ],
+              [
+                -71.1433078,
+                42.3547671
+              ],
+              [
+                -71.1430926,
+                42.3551845
+              ],
+              [
+                -71.1428774,
+                42.3556019
+              ],
+              [
+                -71.1428539,
+                42.3556474
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Herrick Street",
+            "highway": "unclassified",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Soft Touch Dentistry",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359455,
+      "centroid_lng": -71.150727,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Soldiers Field Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1501255,
+                42.3602485
+              ],
+              [
+                -71.1501163,
+                42.3602027
+              ],
+              [
+                -71.1501102,
+                42.360163
+              ],
+              [
+                -71.1501042,
+                42.3601176
+              ],
+              [
+                -71.1501003,
+                42.3600699
+              ],
+              [
+                -71.1500853,
+                42.3598341
+              ],
+              [
+                -71.1500796,
+                42.3597543
+              ],
+              [
+                -71.1500743,
+                42.3597179
+              ],
+              [
+                -71.1500642,
+                42.3596856
+              ],
+              [
+                -71.1500486,
+                42.3596556
+              ],
+              [
+                -71.1500258,
+                42.3596268
+              ],
+              [
+                -71.1499914,
+                42.3596032
+              ],
+              [
+                -71.1499532,
+                42.3595864
+              ],
+              [
+                -71.149909,
+                42.3595728
+              ],
+              [
+                -71.1498638,
+                42.3595617
+              ],
+              [
+                -71.1498217,
+                42.3595556
+              ],
+              [
+                -71.1497761,
+                42.3595534
+              ],
+              [
+                -71.1496122,
+                42.3595601
+              ],
+              [
+                -71.1494348,
+                42.3595673
+              ],
+              [
+                -71.1493178,
+                42.359572
+              ],
+              [
+                -71.1491071,
+                42.3595806
+              ],
+              [
+                -71.1489928,
+                42.3595852
+              ],
+              [
+                -71.1489661,
+                42.3595863
+              ],
+              [
+                -71.1487519,
+                42.359595
+              ],
+              [
+                -71.1487343,
+                42.3595957
+              ],
+              [
+                -71.1485722,
+                42.3596023
+              ],
+              [
+                -71.1484706,
+                42.3596064
+              ],
+              [
+                -71.1484297,
+                42.3596055
+              ],
+              [
+                -71.1483879,
+                42.3596025
+              ],
+              [
+                -71.148344,
+                42.3595964
+              ],
+              [
+                -71.1482992,
+                42.359588
+              ],
+              [
+                -71.1482634,
+                42.3595796
+              ],
+              [
+                -71.1482298,
+                42.3595683
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Soldiers Field Place",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Acura of Boston"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.362548,
+      "centroid_lng": -71.153079,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.356422,
+      "centroid_lng": -71.137956,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1396753,
+                42.3561535
+              ],
+              [
+                -71.1396171,
+                42.3561335
+              ],
+              [
+                -71.1395757,
+                42.3561191
+              ],
+              [
+                -71.1395144,
+                42.3560959
+              ],
+              [
+                -71.1394688,
+                42.356078
+              ],
+              [
+                -71.1394198,
+                42.356058
+              ],
+              [
+                -71.1393741,
+                42.3560389
+              ],
+              [
+                -71.1393232,
+                42.356017
+              ],
+              [
+                -71.1392916,
+                42.3560028
+              ],
+              [
+                -71.1392659,
+                42.3559906
+              ],
+              [
+                -71.1392454,
+                42.3559806
+              ],
+              [
+                -71.1392234,
+                42.3559694
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250001022",
+            "debug_color": "#868aa8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.355328,
+      "centroid_lng": -71.152709,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.360476,
+    "centroid_lng": -71.137858,
+    "radius_m": 143.3,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 4,
+      "services": 2,
+      "retail": 4,
+      "food_drink": 1
+    },
+    "road_name": "Gould Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1399015,
+              42.3616505
+            ],
+            [
+              -71.1398448,
+              42.3616334
+            ],
+            [
+              -71.1395693,
+              42.3615499
+            ],
+            [
+              -71.1390087,
+              42.3613798
+            ],
+            [
+              -71.1389492,
+              42.3613618
+            ],
+            [
+              -71.1388897,
+              42.3613469
+            ],
+            [
+              -71.1382078,
+              42.3611765
+            ],
+            [
+              -71.1380812,
+              42.3611448
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Gould Street",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 11,
+          "geoid": "250250001022",
+          "debug_color": "#868aa8",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Boston Fencing Club",
+      "Osco Pharmacy",
+      "Bluebikes - Brighton Mills - 370 Western Ave",
+      "Unknown",
+      "Unknown",
+      "Boston Boxing and Fitness",
+      "Jump on In!",
+      "Blackbird Doughnuts Brighton",
+      "CrossFit",
+      "Star Market Pharmacy"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3616355,
+      "lng": -71.1398519,
+      "heading": 112.2,
+      "corridor_idx": 0,
+      "road_name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3615708,
+      "lng": -71.1396382,
+      "heading": 112.3,
+      "corridor_idx": 0,
+      "road_name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3614436,
+      "lng": -71.1392189,
+      "heading": 112.3,
+      "corridor_idx": 0,
+      "road_name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3613708,
+      "lng": -71.1389789,
+      "heading": 112.3,
+      "corridor_idx": 0,
+      "road_name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3613562,
+      "lng": -71.1389269,
+      "heading": 108.7,
+      "corridor_idx": 0,
+      "road_name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3613043,
+      "lng": -71.1387192,
+      "heading": 108.7,
+      "corridor_idx": 0,
+      "road_name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3611725,
+      "lng": -71.138192,
+      "heading": 108.7,
+      "corridor_idx": 0,
+      "road_name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.356084,
+      "lng": -71.139484,
+      "heading": 118.0,
+      "corridor_idx": 1,
+      "road_name": "Guest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560123,
+      "lng": -71.1393127,
+      "heading": 121.3,
+      "corridor_idx": 1,
+      "road_name": "Guest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3562617,
+      "lng": -71.1401304,
+      "heading": 105.1,
+      "corridor_idx": 1,
+      "road_name": "Guest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3562024,
+      "lng": -71.1398558,
+      "heading": 107.2,
+      "corridor_idx": 1,
+      "road_name": "Guest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3564283,
+      "lng": -71.1413986,
+      "heading": 99.7,
+      "corridor_idx": 1,
+      "road_name": "Guest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3563947,
+      "lng": -71.1411069,
+      "heading": 98.6,
+      "corridor_idx": 1,
+      "road_name": "Guest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3625002,
+      "lng": -71.1403533,
+      "heading": 256.8,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.362112,
+      "lng": -71.1424499,
+      "heading": 255.7,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3628267,
+      "lng": -71.1381351,
+      "heading": 258.9,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3627906,
+      "lng": -71.13846,
+      "heading": 261.8,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3618113,
+      "lng": -71.1440552,
+      "heading": 255.8,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3617813,
+      "lng": -71.1442156,
+      "heading": 255.8,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3567867,
+      "lng": -71.148713,
+      "heading": 24.6,
+      "corridor_idx": 3,
+      "road_name": "Market Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3576662,
+      "lng": -71.1481731,
+      "heading": 24.6,
+      "corridor_idx": 3,
+      "road_name": "Market Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3579003,
+      "lng": -71.1480261,
+      "heading": 25.1,
+      "corridor_idx": 3,
+      "road_name": "Market Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3582697,
+      "lng": -71.1477941,
+      "heading": 24.8,
+      "corridor_idx": 3,
+      "road_name": "Market Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3586475,
+      "lng": -71.1475659,
+      "heading": 23.4,
+      "corridor_idx": 3,
+      "road_name": "Market Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3587103,
+      "lng": -71.1475277,
+      "heading": 24.4,
+      "corridor_idx": 3,
+      "road_name": "Market Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3577525,
+      "lng": -71.1444346,
+      "heading": 100.9,
+      "corridor_idx": 4,
+      "road_name": "Braintree Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3574087,
+      "lng": -71.1420278,
+      "heading": 100.9,
+      "corridor_idx": 4,
+      "road_name": "Braintree Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3573257,
+      "lng": -71.1414543,
+      "heading": 106.4,
+      "corridor_idx": 4,
+      "road_name": "Braintree Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3573173,
+      "lng": -71.1414175,
+      "heading": 113.3,
+      "corridor_idx": 4,
+      "road_name": "Braintree Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3573056,
+      "lng": -71.1413815,
+      "heading": 114.3,
+      "corridor_idx": 4,
+      "road_name": "Braintree Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3572876,
+      "lng": -71.1413285,
+      "heading": 114.8,
+      "corridor_idx": 4,
+      "road_name": "Braintree Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3605283,
+      "lng": -71.1465008,
+      "heading": 82.1,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3593274,
+      "lng": -71.1467416,
+      "heading": 94.7,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3607278,
+      "lng": -71.1462718,
+      "heading": 24.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3610379,
+      "lng": -71.1444845,
+      "heading": 3.8,
+      "corridor_idx": 6,
+      "road_name": "Mackin Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.361374,
+      "lng": -71.1444574,
+      "heading": 1.2,
+      "corridor_idx": 6,
+      "road_name": "Mackin Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3614252,
+      "lng": -71.1444589,
+      "heading": 354.3,
+      "corridor_idx": 6,
+      "road_name": "Mackin Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3615735,
+      "lng": -71.1444853,
+      "heading": 352.1,
+      "corridor_idx": 6,
+      "road_name": "Mackin Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3543374,
+      "lng": -71.1419303,
+      "heading": 289.0,
+      "corridor_idx": 7,
+      "road_name": "North Beacon Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3544376,
+      "lng": -71.1423188,
+      "heading": 289.5,
+      "corridor_idx": 7,
+      "road_name": "North Beacon Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3618713,
+      "lng": -71.1386036,
+      "heading": 292.1,
+      "corridor_idx": 8,
+      "road_name": "Justinian Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3619076,
+      "lng": -71.138725,
+      "heading": 292.2,
+      "corridor_idx": 8,
+      "road_name": "Justinian Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3583816,
+      "lng": -71.1498109,
+      "heading": 85.7,
+      "corridor_idx": 9,
+      "road_name": "Leo M. Birmingham Parkway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3587216,
+      "lng": -71.1481592,
+      "heading": 62.9,
+      "corridor_idx": 9,
+      "road_name": "Leo M. Birmingham Parkway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3574788,
+      "lng": -71.1527231,
+      "heading": 57.2,
+      "corridor_idx": 10,
+      "road_name": "Vineland Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3575886,
+      "lng": -71.1509113,
+      "heading": 92.9,
+      "corridor_idx": 10,
+      "road_name": "Vineland Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3549062,
+      "lng": -71.1432361,
+      "heading": 20.9,
+      "corridor_idx": 11,
+      "road_name": "Herrick Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3554628,
+      "lng": -71.1429491,
+      "heading": 20.9,
+      "corridor_idx": 11,
+      "road_name": "Herrick Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3596111,
+      "lng": -71.1500029,
+      "heading": 132.9,
+      "corridor_idx": 12,
+      "road_name": "Soldiers Field Place",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3595856,
+      "lng": -71.1489839,
+      "heading": 86.8,
+      "corridor_idx": 12,
+      "road_name": "Soldiers Field Place",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Gould Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Guest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Market Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Braintree Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Mackin Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "North Beacon Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Justinian Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Leo M. Birmingham Parkway",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Vineland Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Herrick Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Soldiers Field Place",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:32:01Z"
+}

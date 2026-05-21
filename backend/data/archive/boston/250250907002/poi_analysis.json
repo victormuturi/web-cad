@@ -1,0 +1,706 @@
+{
+  "geoid": "250250907002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.3232535621187,
+    "lng": -71.05848183990726
+  },
+  "income": 0,
+  "total_pois": 173,
+  "commercial_pois": 87,
+  "commercial_ratio": 0.503,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 9,
+    "retail": 36,
+    "food_drink": 27,
+    "other": 32,
+    "recreation": 43,
+    "services": 3,
+    "finance": 2,
+    "office": 18,
+    "entertainment": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.329279,
+      "centroid_lng": -71.05672,
+      "radius_m": 120.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Baltic European Delicatessen",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe Polonia",
+        "Small Victories",
+        "Andrew Square House Of Pizza",
+        "Unknown",
+        "Unknown",
+        "Armani Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.318991,
+      "centroid_lng": -71.056722,
+      "radius_m": 179.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": "Harvest Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0577397,
+                42.32281
+              ],
+              [
+                -71.0575287,
+                42.3231754
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Harvest Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250907002",
+            "debug_color": "#2b1211",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "T&T Hair Salon",
+        "Cappy's Convenience",
+        "Unknown",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "Blue Bikes",
+        "The Banshee"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.325263,
+      "centroid_lng": -71.062308,
+      "radius_m": 84.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 3,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Pearl",
+        "Totto Ramen",
+        "Wahlburgers",
+        "110 Grill",
+        "Gyu-Kaku",
+        "Chipotle",
+        "Carter's",
+        "J.P. Licks",
+        "Converse",
+        "Express"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.324788,
+      "centroid_lng": -71.050879,
+      "radius_m": 181.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.326019,
+      "centroid_lng": -71.064014,
+      "radius_m": 214.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 4,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Blue Bikes - Newmarket Square",
+        "Applebee's",
+        "Old Navy",
+        "Starbucks",
+        "Ulta Beauty",
+        "Kura Sushi",
+        "Bank of America",
+        "Olive Garden",
+        "Stop & Shop Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.321806,
+      "centroid_lng": -71.056727,
+      "radius_m": 164.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0568505,
+                42.324129
+              ],
+              [
+                -71.0568518,
+                42.3242523
+              ],
+              [
+                -71.0568578,
+                42.3248279
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907002",
+            "debug_color": "#2b1211",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Euromart",
+        "Speedway"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.327743,
+      "centroid_lng": -71.060928,
+      "radius_m": 172.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Best Buy",
+        "T-Mobile",
+        "Santander",
+        "Marshalls",
+        "TJ Maxx"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328962,
+      "centroid_lng": -71.063068,
+      "radius_m": 93.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Target",
+        "Unknown",
+        "The Home Depot"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.321788,
+      "centroid_lng": -71.061496,
+      "radius_m": 111.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Brewing Company",
+        "Dunkin'",
+        "224 Boston Street Neighborhood"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330228,
+      "centroid_lng": -71.056881,
+      "radius_m": 26.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tedeschi food shops",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.320223,
+      "centroid_lng": -71.052248,
+      "radius_m": 88.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - JFK / UMASS Station",
+        "Blue Bikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327627,
+      "centroid_lng": -71.051464,
+      "radius_m": 44.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318651,
+      "centroid_lng": -71.061098,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coleen's Flower Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320939,
+      "centroid_lng": -71.06516,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hastone"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324044,
+      "centroid_lng": -71.057023,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0568505,
+                42.324129
+              ],
+              [
+                -71.0568518,
+                42.3242523
+              ],
+              [
+                -71.0568578,
+                42.3248279
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250907002",
+            "debug_color": "#2b1211",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0577397,
+                42.32281
+              ],
+              [
+                -71.0575287,
+                42.3231754
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250907002",
+            "debug_color": "#2b1211",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Triangle Point Market"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317475,
+      "centroid_lng": -71.064052,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Comfort Kitchen"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323021,
+      "centroid_lng": -71.050285,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.329279,
+    "centroid_lng": -71.05672,
+    "radius_m": 120.5,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 6,
+      "retail": 6,
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Baltic European Delicatessen",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Cafe Polonia",
+      "Small Victories",
+      "Andrew Square House Of Pizza",
+      "Unknown",
+      "Unknown",
+      "Armani Barber Shop"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3228361,
+      "lng": -71.0577246,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3228622,
+      "lng": -71.0577096,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3228883,
+      "lng": -71.0576945,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3229144,
+      "lng": -71.0576794,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3229405,
+      "lng": -71.0576643,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3229666,
+      "lng": -71.0576493,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3229927,
+      "lng": -71.0576342,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3230188,
+      "lng": -71.0576191,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3230449,
+      "lng": -71.0576041,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.323071,
+      "lng": -71.057589,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3230971,
+      "lng": -71.0575739,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3231232,
+      "lng": -71.0575588,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3231493,
+      "lng": -71.0575438,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3241642,
+      "lng": -71.0568509,
+      "heading": 359.6,
+      "corridor_idx": 5,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3241995,
+      "lng": -71.0568512,
+      "heading": 359.6,
+      "corridor_idx": 5,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242347,
+      "lng": -71.0568516,
+      "heading": 359.6,
+      "corridor_idx": 5,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243345,
+      "lng": -71.0568527,
+      "heading": 359.6,
+      "corridor_idx": 5,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.324499,
+      "lng": -71.0568544,
+      "heading": 359.6,
+      "corridor_idx": 5,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3246634,
+      "lng": -71.0568561,
+      "heading": 359.6,
+      "corridor_idx": 5,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242523,
+      "lng": -71.0568518,
+      "heading": 359.6,
+      "corridor_idx": 15,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3229927,
+      "lng": -71.0576342,
+      "heading": 23.1,
+      "corridor_idx": 15,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Harvest Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:43Z"
+}

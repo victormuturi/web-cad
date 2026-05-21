@@ -1,0 +1,576 @@
+{
+  "geoid": "250250817004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.323250987865016,
+    "lng": -71.08697931548731
+  },
+  "income": 0,
+  "total_pois": 169,
+  "commercial_pois": 43,
+  "commercial_ratio": 0.254,
+  "poi_composition": {
+    "other": 16,
+    "civic": 25,
+    "retail": 19,
+    "food_drink": 6,
+    "office": 16,
+    "recreation": 83,
+    "finance": 1,
+    "services": 1,
+    "transit": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.328702,
+      "centroid_lng": -71.084229,
+      "radius_m": 207.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.320888,
+      "centroid_lng": -71.089434,
+      "radius_m": 92.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": "Obierne Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0892136,
+                42.3231517
+              ],
+              [
+                -71.0889731,
+                42.3233265
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Obierne Place",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250817004",
+            "debug_color": "#4245a1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327817,
+      "centroid_lng": -71.08751,
+      "radius_m": 22.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322242,
+      "centroid_lng": -71.081995,
+      "radius_m": 2.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32206,
+      "centroid_lng": -71.090081,
+      "radius_m": 96.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Hulbert Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0878475,
+                42.323026
+              ],
+              [
+                -71.088282,
+                42.3231979
+              ],
+              [
+                -71.0883164,
+                42.3232547
+              ],
+              [
+                -71.0881152,
+                42.3235393
+              ],
+              [
+                -71.0876127,
+                42.3233469
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hulbert Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250817004",
+            "debug_color": "#4245a1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317552,
+      "centroid_lng": -71.082525,
+      "radius_m": 38.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food Mart",
+        "Roxbury YMCA"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330094,
+      "centroid_lng": -71.089392,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unitarian Universalist Urban Ministry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.316396,
+      "centroid_lng": -71.086054,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330263,
+      "centroid_lng": -71.086127,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roxbury Post Office"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327008,
+      "centroid_lng": -71.079086,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 16,
+    "centroid_lat": 42.328702,
+    "centroid_lng": -71.084229,
+    "radius_m": 207.5,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 8,
+      "food_drink": 5,
+      "finance": 1,
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Blue Bikes",
+      "Dudley Cafe",
+      "Dunkin'",
+      "Yummy Yummy Chinese Food",
+      "Arizona BBQ House of Pizza",
+      "Regal Fried Chicken",
+      "Pedal and Park",
+      "Ethiopian Market",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3231596,
+      "lng": -71.0892027,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3231676,
+      "lng": -71.0891917,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3231755,
+      "lng": -71.0891808,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3231835,
+      "lng": -71.0891699,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3231914,
+      "lng": -71.0891589,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3231994,
+      "lng": -71.089148,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232073,
+      "lng": -71.0891371,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232153,
+      "lng": -71.0891261,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232232,
+      "lng": -71.0891152,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232312,
+      "lng": -71.0891043,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232391,
+      "lng": -71.0890933,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.323247,
+      "lng": -71.0890824,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.323255,
+      "lng": -71.0890715,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232629,
+      "lng": -71.0890606,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232709,
+      "lng": -71.0890496,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232788,
+      "lng": -71.0890387,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232868,
+      "lng": -71.0890278,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232947,
+      "lng": -71.0890168,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3233027,
+      "lng": -71.0890059,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3233106,
+      "lng": -71.088995,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3233186,
+      "lng": -71.088984,
+      "heading": 45.5,
+      "corridor_idx": 1,
+      "road_name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3231406,
+      "lng": -71.0881372,
+      "heading": 298.2,
+      "corridor_idx": 5,
+      "road_name": "Hulbert Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3232168,
+      "lng": -71.0882935,
+      "heading": 335.9,
+      "corridor_idx": 5,
+      "road_name": "Hulbert Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3232547,
+      "lng": -71.0883164,
+      "heading": 27.6,
+      "corridor_idx": 5,
+      "road_name": "Hulbert Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3234444,
+      "lng": -71.0881823,
+      "heading": 27.6,
+      "corridor_idx": 5,
+      "road_name": "Hulbert Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3234752,
+      "lng": -71.0879477,
+      "heading": 117.4,
+      "corridor_idx": 5,
+      "road_name": "Hulbert Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Obierne Place",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Hulbert Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:24Z"
+}

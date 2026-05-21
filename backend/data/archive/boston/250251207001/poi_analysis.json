@@ -1,0 +1,1032 @@
+{
+  "geoid": "250251207001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.325073254742634,
+    "lng": -71.10971795315021
+  },
+  "income": 0,
+  "total_pois": 211,
+  "commercial_pois": 84,
+  "commercial_ratio": 0.398,
+  "poi_composition": {
+    "recreation": 52,
+    "civic": 17,
+    "services": 9,
+    "food_drink": 21,
+    "other": 58,
+    "retail": 36,
+    "finance": 1,
+    "office": 17
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.321752,
+      "centroid_lng": -71.110035,
+      "radius_m": 188.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 3,
+        "retail": 11
+      },
+      "road_name": "Mark Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1097616,
+                42.3228345
+              ],
+              [
+                -71.1097041,
+                42.3228222
+              ],
+              [
+                -71.109011,
+                42.3226714
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Mark Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Mike and Patty's",
+        "El Esquina Del Sabor",
+        "Jamaica Plain Laundry Centre",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.319461,
+      "centroid_lng": -71.111692,
+      "radius_m": 170.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "food_drink": 4,
+        "retail": 9,
+        "finance": 1
+      },
+      "road_name": "South Huntington Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1120787,
+                42.3216119
+              ],
+              [
+                -71.1120834,
+                42.3216737
+              ],
+              [
+                -71.1120814,
+                42.3216759
+              ],
+              [
+                -71.1121183,
+                42.3221369
+              ],
+              [
+                -71.1121406,
+                42.3224329
+              ],
+              [
+                -71.1121928,
+                42.3231254
+              ]
+            ]
+          },
+          "properties": {
+            "name": "South Huntington Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Zesto's Pizza and Grille",
+        "Voices of Liberation",
+        "PS Nails & Spa",
+        "Ideal Cafe & Pizza",
+        "Junior\u2019s iCuts",
+        "Life Alive",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.331174,
+      "centroid_lng": -71.111681,
+      "radius_m": 186.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1,
+        "food_drink": 4,
+        "office": 1
+      },
+      "road_name": "Heath Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1107792,
+                42.3289704
+              ],
+              [
+                -71.1106627,
+                42.3288892
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1106627,
+                42.3288892
+              ],
+              [
+                -71.1106054,
+                42.3288492
+              ],
+              [
+                -71.1104736,
+                42.3287573
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1104736,
+                42.3287573
+              ],
+              [
+                -71.1104378,
+                42.3287337
+              ],
+              [
+                -71.1102619,
+                42.3286095
+              ],
+              [
+                -71.1102077,
+                42.3285749
+              ],
+              [
+                -71.1101149,
+                42.3285159
+              ],
+              [
+                -71.1101058,
+                42.328513
+              ],
+              [
+                -71.1100553,
+                42.328481
+              ],
+              [
+                -71.110005,
+                42.3284482
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.110005,
+                42.3284482
+              ],
+              [
+                -71.1099245,
+                42.3283943
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1099245,
+                42.3283943
+              ],
+              [
+                -71.1098081,
+                42.3283131
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1098081,
+                42.3283131
+              ],
+              [
+                -71.109642,
+                42.3281972
+              ],
+              [
+                -71.1093833,
+                42.3280167
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1093833,
+                42.3280167
+              ],
+              [
+                -71.1093082,
+                42.3279658
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1093082,
+                42.3279658
+              ],
+              [
+                -71.1092951,
+                42.3279559
+              ],
+              [
+                -71.1092373,
+                42.3279156
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Citgo",
+        "Dunkin'",
+        "Subway",
+        "Wok n Tak",
+        "Unknown",
+        "Caf\u00e9 La Paz",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.330132,
+      "centroid_lng": -71.115652,
+      "radius_m": 106.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brookhouse Dental",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.324359,
+      "centroid_lng": -71.118297,
+      "radius_m": 101.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.323451,
+      "centroid_lng": -71.103879,
+      "radius_m": 179.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria",
+        "Unknown",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328518,
+      "centroid_lng": -71.102622,
+      "radius_m": 67.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322549,
+      "centroid_lng": -71.106691,
+      "radius_m": 12.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Havanna",
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.325487,
+      "centroid_lng": -71.113239,
+      "radius_m": 89.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.326696,
+      "centroid_lng": -71.114436,
+      "radius_m": 20.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Daisy Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322972,
+      "centroid_lng": -71.100625,
+      "radius_m": 29.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Viva Mi Arepa",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.328103,
+      "centroid_lng": -71.111039,
+      "radius_m": 28.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1106627,
+                42.3288892
+              ],
+              [
+                -71.1106054,
+                42.3288492
+              ],
+              [
+                -71.1104736,
+                42.3287573
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1107792,
+                42.3289704
+              ],
+              [
+                -71.1106627,
+                42.3288892
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1104736,
+                42.3287573
+              ],
+              [
+                -71.1104378,
+                42.3287337
+              ],
+              [
+                -71.1102619,
+                42.3286095
+              ],
+              [
+                -71.1102077,
+                42.3285749
+              ],
+              [
+                -71.1101149,
+                42.3285159
+              ],
+              [
+                -71.1101058,
+                42.328513
+              ],
+              [
+                -71.1100553,
+                42.328481
+              ],
+              [
+                -71.110005,
+                42.3284482
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Sherrill House"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Nira Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.109241,
+                42.3256107
+              ],
+              [
+                -71.1078761,
+                42.3247917
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Nira Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251207001",
+            "debug_color": "#56ddeb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.321204,
+      "centroid_lng": -71.116371,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.321752,
+    "centroid_lng": -71.110035,
+    "radius_m": 188.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 11,
+      "services": 3,
+      "retail": 11
+    },
+    "road_name": "Mark Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1097616,
+              42.3228345
+            ],
+            [
+              -71.1097041,
+              42.3228222
+            ],
+            [
+              -71.109011,
+              42.3226714
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Mark Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250251207001",
+          "debug_color": "#56ddeb",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Across The Border",
+      "Brendan Behan Pub",
+      "Top Mix Bar & Kitchen JP",
+      "Ethiopian Cafe",
+      "Blue Nilea",
+      "Mike and Patty's",
+      "El Esquina Del Sabor",
+      "Jamaica Plain Laundry Centre",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3228324,
+      "lng": -71.109752,
+      "heading": 106.1,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3228304,
+      "lng": -71.1097424,
+      "heading": 106.1,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3228283,
+      "lng": -71.1097329,
+      "heading": 106.1,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3228263,
+      "lng": -71.1097233,
+      "heading": 106.1,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3228242,
+      "lng": -71.1097137,
+      "heading": 106.1,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3228222,
+      "lng": -71.1097041,
+      "heading": 106.4,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3227971,
+      "lng": -71.1095886,
+      "heading": 106.4,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3227719,
+      "lng": -71.1094731,
+      "heading": 106.4,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3227468,
+      "lng": -71.1093575,
+      "heading": 106.4,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3227217,
+      "lng": -71.109242,
+      "heading": 106.4,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226965,
+      "lng": -71.1091265,
+      "heading": 106.4,
+      "corridor_idx": 0,
+      "road_name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3216505,
+      "lng": -71.1120816,
+      "heading": 356.8,
+      "corridor_idx": 1,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3216743,
+      "lng": -71.1120829,
+      "heading": 33.9,
+      "corridor_idx": 1,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3216756,
+      "lng": -71.1120816,
+      "heading": 33.9,
+      "corridor_idx": 1,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3219064,
+      "lng": -71.1120998,
+      "heading": 356.6,
+      "corridor_idx": 1,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3221739,
+      "lng": -71.1121211,
+      "heading": 356.8,
+      "corridor_idx": 1,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3223589,
+      "lng": -71.112135,
+      "heading": 356.8,
+      "corridor_idx": 1,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226926,
+      "lng": -71.1121602,
+      "heading": 356.8,
+      "corridor_idx": 1,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3289298,
+      "lng": -71.110721,
+      "heading": 133.3,
+      "corridor_idx": 2,
+      "road_name": "Heath Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3288492,
+      "lng": -71.1106054,
+      "heading": 133.3,
+      "corridor_idx": 2,
+      "road_name": "Heath Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3285454,
+      "lng": -71.1101613,
+      "heading": 130.7,
+      "corridor_idx": 2,
+      "road_name": "Heath Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3284212,
+      "lng": -71.1099648,
+      "heading": 132.2,
+      "corridor_idx": 2,
+      "road_name": "Heath Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Mark Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Heath Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Nira Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:32Z"
+}

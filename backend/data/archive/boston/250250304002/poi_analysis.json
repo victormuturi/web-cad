@@ -1,0 +1,1349 @@
+{
+  "geoid": "250250304002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.365634279366866,
+    "lng": -71.05424877887225
+  },
+  "income": 0,
+  "total_pois": 1056,
+  "commercial_pois": 363,
+  "commercial_ratio": 0.344,
+  "poi_composition": {
+    "civic": 15,
+    "recreation": 167,
+    "food_drink": 152,
+    "other": 506,
+    "retail": 154,
+    "finance": 18,
+    "services": 12,
+    "transit": 5,
+    "entertainment": 5,
+    "office": 22
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 84,
+      "centroid_lat": 42.363799,
+      "centroid_lng": -71.054901,
+      "radius_m": 204.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 52,
+        "retail": 17,
+        "services": 7,
+        "finance": 6,
+        "office": 2
+      },
+      "road_name": "North Bennet Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.054097,
+                42.364766
+              ],
+              [
+                -71.0538477,
+                42.3649966
+              ],
+              [
+                -71.0538349,
+                42.3650085
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Bennet Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 84,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Quattro",
+        "Boston Common Coffee Co.",
+        "Terramia Ristorante",
+        "Gennaro's",
+        "Bella Vista",
+        "Bricco",
+        "Caff\u00e9 Pompei",
+        "Caff\u00e9 Vittoria",
+        "Carmelina's",
+        "Modern Pastry"
+      ]
+    },
+    {
+      "poi_count": 54,
+      "centroid_lat": 42.36524,
+      "centroid_lng": -71.061438,
+      "radius_m": 207.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 30,
+        "services": 2,
+        "retail": 13,
+        "entertainment": 2,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Santander",
+        "The Fours",
+        "Sullivan's Tap",
+        "Hurricane's at the Garden",
+        "Boston Sports Grille",
+        "CVS Pharmacy",
+        "Halftime Pizza",
+        "Qdoba",
+        "7-Eleven",
+        "The Harp"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 36,
+      "centroid_lat": 42.360121,
+      "centroid_lng": -71.054317,
+      "radius_m": 224.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 12,
+        "retail": 22,
+        "entertainment": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.054097,
+                42.364766
+              ],
+              [
+                -71.0538477,
+                42.3649966
+              ],
+              [
+                -71.0538349,
+                42.3650085
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 36,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ned Devines",
+        "The Ginger Man",
+        "Urban AdvenTours",
+        "Urban Cycles",
+        "Pepper Palace",
+        "Best of Boston",
+        "Wagamama",
+        "Dick\u2019s last resort",
+        "Boston Chowda",
+        "Sunglass Hut"
+      ]
+    },
+    {
+      "poi_count": 33,
+      "centroid_lat": 42.359816,
+      "centroid_lng": -71.057049,
+      "radius_m": 224.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 16,
+        "finance": 6,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Bluebikes",
+        "Zo Greek",
+        "White Bull Tavern",
+        "Clarke's",
+        "Abercrombie & Fitch",
+        "Anthem",
+        "Cheers Faneuil Hall",
+        "Bill Rodgers Running Center",
+        "Bertucci's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.364272,
+      "centroid_lng": -71.051114,
+      "radius_m": 208.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 20,
+        "food_drink": 7
+      },
+      "road_name": "North Bennet Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.053461,
+                42.364779
+              ],
+              [
+                -71.0535355,
+                42.3648247
+              ],
+              [
+                -71.0538349,
+                42.3650085
+              ],
+              [
+                -71.0542542,
+                42.3653054
+              ],
+              [
+                -71.0544115,
+                42.3654168
+              ],
+              [
+                -71.0545006,
+                42.3654799
+              ],
+              [
+                -71.05457,
+                42.365529
+              ],
+              [
+                -71.0550288,
+                42.3658481
+              ],
+              [
+                -71.0550599,
+                42.3658679
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Bennet Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Boston Sail Loft",
+        "Starbucks",
+        "The Daily Catch",
+        "Sunny Girl",
+        "The Red Fox",
+        "Salon Mirabella",
+        "Golden Goose Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 26,
+      "centroid_lat": 42.359603,
+      "centroid_lng": -71.051606,
+      "radius_m": 184.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 11,
+        "retail": 14,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Koko Coffee",
+        "Legal Sea Foods",
+        "Bluebikes",
+        "Bluebikes",
+        "The Black Rose",
+        "Bier Bar",
+        "Tia's",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.367288,
+      "centroid_lng": -71.05372,
+      "radius_m": 201.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 12
+      },
+      "road_name": "Unity Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0541894,
+                42.3664211
+              ],
+              [
+                -71.053965,
+                42.3662813
+              ],
+              [
+                -71.0539445,
+                42.3662685
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Unity Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lil Italy",
+        "Unknown",
+        "Lucia Ristorante",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.361417,
+      "centroid_lng": -71.056405,
+      "radius_m": 150.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 9,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Bell in Hand",
+        "Union Oyster House",
+        "Durty Nelly's",
+        "The Green Dragon Tavern",
+        "Michal Negrin",
+        "Boston Pewter Company",
+        "MIJA Cantina",
+        "The Point",
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.366663,
+      "centroid_lng": -71.051484,
+      "radius_m": 112.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 12
+      },
+      "road_name": "Unity Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.053563,
+                42.366574
+              ],
+              [
+                -71.0535903,
+                42.3665536
+              ],
+              [
+                -71.053785,
+                42.366404
+              ],
+              [
+                -71.0539445,
+                42.3662685
+              ],
+              [
+                -71.0541181,
+                42.3661093
+              ],
+              [
+                -71.0543664,
+                42.3658666
+              ],
+              [
+                -71.0543833,
+                42.36585
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Unity Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Battery Wharf Grille",
+        "Caf\u00e9 Amalfi",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.367409,
+      "centroid_lng": -71.059002,
+      "radius_m": 165.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 3,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Night Shift Brewing",
+        "Row House",
+        "Alcove",
+        "Caff\u00e9 Ducali",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Title Boxing Club (North Station)"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.368565,
+      "centroid_lng": -71.055059,
+      "radius_m": 157.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": "Wiggin Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.05457,
+                42.365529
+              ],
+              [
+                -71.0545459,
+                42.3655473
+              ],
+              [
+                -71.0542767,
+                42.3657519
+              ],
+              [
+                -71.0542579,
+                42.3657662
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wiggin Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Coast Guard Exchange",
+        "Unknown",
+        "Andrew P. Puopolo Junior Athletic Field",
+        "Langone Park Basketball Court",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.366282,
+      "centroid_lng": -71.056836,
+      "radius_m": 149.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.05457,
+                42.365529
+              ],
+              [
+                -71.0545459,
+                42.3655473
+              ],
+              [
+                -71.0542767,
+                42.3657519
+              ],
+              [
+                -71.0542579,
+                42.3657662
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.053461,
+                42.364779
+              ],
+              [
+                -71.0535355,
+                42.3648247
+              ],
+              [
+                -71.0538349,
+                42.3650085
+              ],
+              [
+                -71.0542542,
+                42.3653054
+              ],
+              [
+                -71.0544115,
+                42.3654168
+              ],
+              [
+                -71.0545006,
+                42.3654799
+              ],
+              [
+                -71.05457,
+                42.365529
+              ],
+              [
+                -71.0550288,
+                42.3658481
+              ],
+              [
+                -71.0550599,
+                42.3658679
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0541894,
+                42.3664211
+              ],
+              [
+                -71.053965,
+                42.3662813
+              ],
+              [
+                -71.0539445,
+                42.3662685
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250304002",
+            "debug_color": "#b3c6d9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Pizzeria Regina",
+        "Theo's Cozy Corner",
+        "Massimino's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.360775,
+      "centroid_lng": -71.060931,
+      "radius_m": 98.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Unknown",
+        "Boston Sports Club",
+        "FedEx Office",
+        "Unknown",
+        "Unknown",
+        "Agostino Salon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.368387,
+      "centroid_lng": -71.056132,
+      "radius_m": 90.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Langone Little League Baseball Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.363767,
+      "centroid_lng": -71.059291,
+      "radius_m": 61.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Grand Canal",
+        "AlphaGraphics",
+        "The Ski Monster",
+        "City Winery",
+        "Cuppacoffee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.361801,
+      "centroid_lng": -71.050854,
+      "radius_m": 24.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Joe's American Grill",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.362732,
+      "centroid_lng": -71.062532,
+      "radius_m": 80.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unites States Post Office John Fitzgerald Kennedy Station",
+        "Erich Lindemann Mental Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.366095,
+      "centroid_lng": -71.063663,
+      "radius_m": 13.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.371174,
+      "centroid_lng": -71.058615,
+      "radius_m": 4.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.363839,
+      "centroid_lng": -71.063594,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.360441,
+      "centroid_lng": -71.04914,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 84,
+    "centroid_lat": 42.363799,
+    "centroid_lng": -71.054901,
+    "radius_m": 204.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 52,
+      "retail": 17,
+      "services": 7,
+      "finance": 6,
+      "office": 2
+    },
+    "road_name": "North Bennet Place",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.054097,
+              42.364766
+            ],
+            [
+              -71.0538477,
+              42.3649966
+            ],
+            [
+              -71.0538349,
+              42.3650085
+            ]
+          ]
+        },
+        "properties": {
+          "name": "North Bennet Place",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 84,
+          "geoid": "250250304002",
+          "debug_color": "#b3c6d9",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Quattro",
+      "Boston Common Coffee Co.",
+      "Terramia Ristorante",
+      "Gennaro's",
+      "Bella Vista",
+      "Bricco",
+      "Caff\u00e9 Pompei",
+      "Caff\u00e9 Vittoria",
+      "Carmelina's",
+      "Modern Pastry"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3647852,
+      "lng": -71.0540762,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3648044,
+      "lng": -71.0540554,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3648237,
+      "lng": -71.0540347,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3648429,
+      "lng": -71.0540139,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3648621,
+      "lng": -71.0539931,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3648813,
+      "lng": -71.0539724,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649005,
+      "lng": -71.0539516,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649197,
+      "lng": -71.0539308,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649389,
+      "lng": -71.05391,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649582,
+      "lng": -71.0538892,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649774,
+      "lng": -71.0538685,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649966,
+      "lng": -71.0538477,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649976,
+      "lng": -71.0538466,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649986,
+      "lng": -71.0538456,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649996,
+      "lng": -71.0538445,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650006,
+      "lng": -71.0538434,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650016,
+      "lng": -71.0538424,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650025,
+      "lng": -71.0538413,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650035,
+      "lng": -71.0538402,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650045,
+      "lng": -71.0538392,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650055,
+      "lng": -71.0538381,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650065,
+      "lng": -71.053837,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3650075,
+      "lng": -71.053836,
+      "heading": 38.5,
+      "corridor_idx": 0,
+      "road_name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3648079,
+      "lng": -71.0540517,
+      "heading": 38.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3648499,
+      "lng": -71.0540063,
+      "heading": 38.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3648918,
+      "lng": -71.053961,
+      "heading": 38.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3649337,
+      "lng": -71.0539157,
+      "heading": 38.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3649756,
+      "lng": -71.0538704,
+      "heading": 38.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3649977,
+      "lng": -71.0538465,
+      "heading": 38.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3649998,
+      "lng": -71.0538442,
+      "heading": 38.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.365002,
+      "lng": -71.0538419,
+      "heading": 38.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3650042,
+      "lng": -71.0538396,
+      "heading": 38.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3650063,
+      "lng": -71.0538372,
+      "heading": 38.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3648247,
+      "lng": -71.0535355,
+      "heading": 309.7,
+      "corridor_idx": 4,
+      "road_name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3650085,
+      "lng": -71.0538349,
+      "heading": 313.8,
+      "corridor_idx": 4,
+      "road_name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3653054,
+      "lng": -71.0542542,
+      "heading": 313.8,
+      "corridor_idx": 4,
+      "road_name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3654168,
+      "lng": -71.0544115,
+      "heading": 313.8,
+      "corridor_idx": 4,
+      "road_name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3654799,
+      "lng": -71.0545006,
+      "heading": 313.8,
+      "corridor_idx": 4,
+      "road_name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.365529,
+      "lng": -71.05457,
+      "heading": 313.3,
+      "corridor_idx": 4,
+      "road_name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3658481,
+      "lng": -71.0550288,
+      "heading": 310.8,
+      "corridor_idx": 4,
+      "road_name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3663652,
+      "lng": -71.0540996,
+      "heading": 130.1,
+      "corridor_idx": 6,
+      "road_name": "Unity Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3663093,
+      "lng": -71.0540099,
+      "heading": 130.1,
+      "corridor_idx": 6,
+      "road_name": "Unity Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3662787,
+      "lng": -71.0539609,
+      "heading": 130.2,
+      "corridor_idx": 6,
+      "road_name": "Unity Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3662736,
+      "lng": -71.0539527,
+      "heading": 130.2,
+      "corridor_idx": 6,
+      "road_name": "Unity Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3665237,
+      "lng": -71.0536292,
+      "heading": 223.9,
+      "corridor_idx": 8,
+      "road_name": "Unity Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3663498,
+      "lng": -71.0538488,
+      "heading": 221.0,
+      "corridor_idx": 8,
+      "road_name": "Unity Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.366173,
+      "lng": -71.0540487,
+      "heading": 218.9,
+      "corridor_idx": 8,
+      "road_name": "Unity Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3659151,
+      "lng": -71.0543167,
+      "heading": 217.1,
+      "corridor_idx": 8,
+      "road_name": "Unity Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3655473,
+      "lng": -71.0545459,
+      "heading": 44.2,
+      "corridor_idx": 10,
+      "road_name": "Wiggin Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3657519,
+      "lng": -71.0542767,
+      "heading": 44.2,
+      "corridor_idx": 10,
+      "road_name": "Wiggin Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3656496,
+      "lng": -71.0544113,
+      "heading": 44.2,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3654168,
+      "lng": -71.0544115,
+      "heading": 313.8,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "North Bennet Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "North Bennet Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Unity Court",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Unity Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Wiggin Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:00Z"
+}

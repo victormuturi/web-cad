@@ -1,0 +1,751 @@
+{
+  "geoid": "250250922001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29753169258348,
+    "lng": -71.06341775943467
+  },
+  "income": 0,
+  "total_pois": 80,
+  "commercial_pois": 36,
+  "commercial_ratio": 0.45,
+  "poi_composition": {
+    "other": 6,
+    "civic": 15,
+    "recreation": 23,
+    "food_drink": 10,
+    "retail": 16,
+    "office": 9,
+    "services": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.299587,
+      "centroid_lng": -71.061084,
+      "radius_m": 186.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 6,
+        "office": 2
+      },
+      "road_name": "Faulkner Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0603112,
+                42.2997649
+              ],
+              [
+                -71.0603714,
+                42.2997566
+              ],
+              [
+                -71.0604136,
+                42.2997504
+              ],
+              [
+                -71.0604465,
+                42.2997442
+              ],
+              [
+                -71.0604796,
+                42.2997376
+              ],
+              [
+                -71.0605111,
+                42.2997303
+              ],
+              [
+                -71.0609812,
+                42.2996041
+              ],
+              [
+                -71.0610201,
+                42.2995937
+              ],
+              [
+                -71.0610745,
+                42.2995791
+              ],
+              [
+                -71.0615802,
+                42.2994433
+              ],
+              [
+                -71.062207,
+                42.299275
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Faulkner Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250922001",
+            "debug_color": "#f8b127",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blarney Stone",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "AKOKO - Coco Leaf Dorchester",
+        "Boston Gun & Rifle",
+        "McDonald's",
+        "Target",
+        "Just Book-ish",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.301794,
+      "centroid_lng": -71.059838,
+      "radius_m": 84.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Homestead bakery & cafe",
+        "Domino's",
+        "D'Bennys Subs & More",
+        "Foodland Supermarket",
+        "Thai Oishi",
+        "7-Eleven"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.295591,
+      "centroid_lng": -71.071993,
+      "radius_m": 64.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Healthworks Community Fitness",
+        "KFC",
+        "Lucy Stone Schoolyard Park",
+        "Daily Table"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.291324,
+      "centroid_lng": -71.062729,
+      "radius_m": 132.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Boston Hairnista"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.297386,
+      "centroid_lng": -71.061787,
+      "radius_m": 119.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0610527,
+                42.297205
+              ],
+              [
+                -71.0610374,
+                42.29726
+              ],
+              [
+                -71.06099,
+                42.2974308
+              ],
+              [
+                -71.0609545,
+                42.2975605
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250922001",
+            "debug_color": "#f8b127",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0609545,
+                42.2975605
+              ],
+              [
+                -71.0607965,
+                42.2981087
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250922001",
+            "debug_color": "#f8b127",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0607965,
+                42.2981087
+              ],
+              [
+                -71.0607766,
+                42.2981762
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250922001",
+            "debug_color": "#f8b127",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303936,
+      "centroid_lng": -71.059066,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ph\u1edf H\u00f2a"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.291047,
+      "centroid_lng": -71.066231,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.299587,
+    "centroid_lng": -71.061084,
+    "radius_m": 186.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 6,
+      "office": 2
+    },
+    "road_name": "Faulkner Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0603112,
+              42.2997649
+            ],
+            [
+              -71.0603714,
+              42.2997566
+            ],
+            [
+              -71.0604136,
+              42.2997504
+            ],
+            [
+              -71.0604465,
+              42.2997442
+            ],
+            [
+              -71.0604796,
+              42.2997376
+            ],
+            [
+              -71.0605111,
+              42.2997303
+            ],
+            [
+              -71.0609812,
+              42.2996041
+            ],
+            [
+              -71.0610201,
+              42.2995937
+            ],
+            [
+              -71.0610745,
+              42.2995791
+            ],
+            [
+              -71.0615802,
+              42.2994433
+            ],
+            [
+              -71.062207,
+              42.299275
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Faulkner Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250922001",
+          "debug_color": "#f8b127",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blarney Stone",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "AKOKO - Coco Leaf Dorchester",
+      "Boston Gun & Rifle",
+      "McDonald's",
+      "Target",
+      "Just Book-ish",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2997623,
+      "lng": -71.06033,
+      "heading": 259.4,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997597,
+      "lng": -71.0603488,
+      "heading": 259.4,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997571,
+      "lng": -71.0603676,
+      "heading": 259.4,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997551,
+      "lng": -71.0603819,
+      "heading": 258.8,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997531,
+      "lng": -71.0603951,
+      "heading": 258.8,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997512,
+      "lng": -71.0604083,
+      "heading": 258.8,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997492,
+      "lng": -71.0604198,
+      "heading": 255.7,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997473,
+      "lng": -71.0604301,
+      "heading": 255.7,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997454,
+      "lng": -71.0604403,
+      "heading": 255.7,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997434,
+      "lng": -71.0604506,
+      "heading": 254.9,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997413,
+      "lng": -71.060461,
+      "heading": 254.9,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997393,
+      "lng": -71.0604713,
+      "heading": 254.9,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997371,
+      "lng": -71.0604816,
+      "heading": 252.6,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997349,
+      "lng": -71.0604914,
+      "heading": 252.6,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997326,
+      "lng": -71.0605013,
+      "heading": 252.6,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997303,
+      "lng": -71.0605111,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2996909,
+      "lng": -71.060658,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2996514,
+      "lng": -71.0608049,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.299612,
+      "lng": -71.0609518,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2996015,
+      "lng": -71.0609909,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2995983,
+      "lng": -71.0610031,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.299595,
+      "lng": -71.0610152,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.299591,
+      "lng": -71.0610303,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2995864,
+      "lng": -71.0610473,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2995818,
+      "lng": -71.0610643,
+      "heading": 250.1,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2995621,
+      "lng": -71.0611377,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2995197,
+      "lng": -71.0612957,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2994773,
+      "lng": -71.0614538,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2994328,
+      "lng": -71.0616194,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2993802,
+      "lng": -71.0618152,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2993276,
+      "lng": -71.0620111,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2972463,
+      "lng": -71.0610412,
+      "heading": 11.6,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2973454,
+      "lng": -71.0610137,
+      "heading": 11.6,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2974632,
+      "lng": -71.0609811,
+      "heading": 11.4,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2976976,
+      "lng": -71.060915,
+      "heading": 12.0,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2978346,
+      "lng": -71.0608755,
+      "heading": 12.0,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2979717,
+      "lng": -71.060836,
+      "heading": 12.0,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2981256,
+      "lng": -71.0607915,
+      "heading": 12.3,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2981425,
+      "lng": -71.0607865,
+      "heading": 12.3,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2981593,
+      "lng": -71.0607816,
+      "heading": 12.3,
+      "corridor_idx": 4,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Faulkner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:20Z"
+}

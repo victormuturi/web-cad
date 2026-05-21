@@ -1,0 +1,494 @@
+{
+  "geoid": "250259809001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28559367504074,
+    "lng": -71.17995295937978
+  },
+  "income": 0,
+  "total_pois": 51,
+  "commercial_pois": 24,
+  "commercial_ratio": 0.471,
+  "poi_composition": {
+    "civic": 4,
+    "other": 4,
+    "retail": 1,
+    "food_drink": 1,
+    "office": 22,
+    "recreation": 19
+  },
+  "dominant_usage": "office",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.282207,
+      "centroid_lng": -71.17664,
+      "radius_m": 169.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 12
+      },
+      "road_name": "Gardner Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1772939,
+                42.281118
+              ],
+              [
+                -71.177314,
+                42.280879
+              ],
+              [
+                -71.177307,
+                42.2808
+              ],
+              [
+                -71.177289,
+                42.280737
+              ],
+              [
+                -71.177255,
+                42.280665
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Gardner Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 12,
+            "geoid": "250259809001",
+            "debug_color": "#4163c6",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.177255,
+                42.280665
+              ],
+              [
+                -71.177228,
+                42.28062
+              ],
+              [
+                -71.177182,
+                42.280563
+              ],
+              [
+                -71.177067,
+                42.28046
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Gardner Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 12,
+            "geoid": "250259809001",
+            "debug_color": "#4163c6",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.282393,
+      "centroid_lng": -71.18084,
+      "radius_m": 167.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "office": 8
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1772939,
+                42.281118
+              ],
+              [
+                -71.177314,
+                42.280879
+              ],
+              [
+                -71.177307,
+                42.2808
+              ],
+              [
+                -71.177289,
+                42.280737
+              ],
+              [
+                -71.177255,
+                42.280665
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 10,
+            "geoid": "250259809001",
+            "debug_color": "#4163c6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.279579,
+      "centroid_lng": -71.17464,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Home Depot"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281731,
+      "centroid_lng": -71.183636,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.282207,
+    "centroid_lng": -71.17664,
+    "radius_m": 169.0,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 12
+    },
+    "road_name": "Gardner Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1772939,
+              42.281118
+            ],
+            [
+              -71.177314,
+              42.280879
+            ],
+            [
+              -71.177307,
+              42.2808
+            ],
+            [
+              -71.177289,
+              42.280737
+            ],
+            [
+              -71.177255,
+              42.280665
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Gardner Street",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 12,
+          "geoid": "250259809001",
+          "debug_color": "#4163c6",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.177255,
+              42.280665
+            ],
+            [
+              -71.177228,
+              42.28062
+            ],
+            [
+              -71.177182,
+              42.280563
+            ],
+            [
+              -71.177067,
+              42.28046
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Gardner Street",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 12,
+          "geoid": "250259809001",
+          "debug_color": "#4163c6",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2809814,
+      "lng": -71.1773054,
+      "heading": 183.6,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2808677,
+      "lng": -71.177313,
+      "heading": 176.2,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2808226,
+      "lng": -71.177309,
+      "heading": 176.2,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.280782,
+      "lng": -71.1773019,
+      "heading": 168.1,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.280746,
+      "lng": -71.1772916,
+      "heading": 168.1,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2807061,
+      "lng": -71.1772744,
+      "heading": 160.7,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2806457,
+      "lng": -71.1772434,
+      "heading": 156.1,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2806264,
+      "lng": -71.1772319,
+      "heading": 156.1,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2806037,
+      "lng": -71.1772149,
+      "heading": 149.2,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2805793,
+      "lng": -71.1771951,
+      "heading": 149.2,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2805483,
+      "lng": -71.1771656,
+      "heading": 140.4,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2805041,
+      "lng": -71.1771163,
+      "heading": 140.4,
+      "corridor_idx": 0,
+      "road_name": "Gardner Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2810311,
+      "lng": -71.1773012,
+      "heading": 183.6,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2809442,
+      "lng": -71.1773085,
+      "heading": 183.6,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2808718,
+      "lng": -71.1773134,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2808431,
+      "lng": -71.1773108,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2808144,
+      "lng": -71.1773083,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2807885,
+      "lng": -71.1773037,
+      "heading": 168.1,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2807656,
+      "lng": -71.1772972,
+      "heading": 168.1,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2807427,
+      "lng": -71.1772906,
+      "heading": 168.1,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2807174,
+      "lng": -71.1772797,
+      "heading": 160.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2806912,
+      "lng": -71.1772674,
+      "heading": 160.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Gardner Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:17Z"
+}

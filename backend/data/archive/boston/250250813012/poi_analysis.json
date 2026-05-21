@@ -1,0 +1,1243 @@
+{
+  "geoid": "250250813012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31996306765066,
+    "lng": -71.09987829076339
+  },
+  "income": 0,
+  "total_pois": 195,
+  "commercial_pois": 59,
+  "commercial_ratio": 0.303,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 18,
+    "food_drink": 11,
+    "retail": 32,
+    "other": 40,
+    "services": 3,
+    "office": 13,
+    "recreation": 76
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.315709,
+      "centroid_lng": -71.098228,
+      "radius_m": 157.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 2
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0984291,
+                42.3156728
+              ],
+              [
+                -71.0983179,
+                42.3157919
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Egleston Square at Columbus Ave",
+        "Star Fish",
+        "McDonald's",
+        "Joseph's Style Barbershop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.314576,
+      "centroid_lng": -71.103982,
+      "radius_m": 163.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Haven",
+        "Ula Cafe",
+        "Sam Adams Boston Brewery",
+        "Bikes Not Bombs - Hub and Bike Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": "Centre Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0997749,
+                42.3227559
+              ],
+              [
+                -71.0995305,
+                42.3227353
+              ],
+              [
+                -71.0992207,
+                42.3226963
+              ],
+              [
+                -71.0991198,
+                42.3226844
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0991198,
+                42.3226844
+              ],
+              [
+                -71.0986903,
+                42.3226472
+              ],
+              [
+                -71.0986543,
+                42.3226409
+              ],
+              [
+                -71.0985752,
+                42.3226132
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.319525,
+      "centroid_lng": -71.097503,
+      "radius_m": 124.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5,
+        "services": 1
+      },
+      "road_name": "Columbus Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.098452,
+                42.3195883
+              ],
+              [
+                -71.0984484,
+                42.3194853
+              ],
+              [
+                -71.0984285,
+                42.3186657
+              ],
+              [
+                -71.0984279,
+                42.3186414
+              ],
+              [
+                -71.0984231,
+                42.3184428
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbus Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0984231,
+                42.3184428
+              ],
+              [
+                -71.0983865,
+                42.3182405
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbus Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0985752,
+                42.3226132
+              ],
+              [
+                -71.0985765,
+                42.3225317
+              ],
+              [
+                -71.0985771,
+                42.3224967
+              ],
+              [
+                -71.0985711,
+                42.322414
+              ],
+              [
+                -71.0985622,
+                42.3223328
+              ],
+              [
+                -71.0985528,
+                42.3222517
+              ],
+              [
+                -71.0985408,
+                42.322161
+              ],
+              [
+                -71.0985311,
+                42.3220877
+              ],
+              [
+                -71.0985194,
+                42.3220062
+              ],
+              [
+                -71.0985097,
+                42.3219255
+              ],
+              [
+                -71.0985024,
+                42.3218426
+              ],
+              [
+                -71.0984954,
+                42.3217418
+              ],
+              [
+                -71.0984727,
+                42.3214363
+              ],
+              [
+                -71.0984398,
+                42.3202547
+              ],
+              [
+                -71.0984606,
+                42.3199417
+              ],
+              [
+                -71.0984554,
+                42.3196869
+              ],
+              [
+                -71.0984546,
+                42.3196635
+              ],
+              [
+                -71.098452,
+                42.3195883
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbus Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Massachusetts Rehabilitation Commission (MRC) Roxbury",
+        "Horizons for Homless Children",
+        "Mary Eliza Mahoney House Family Shelter",
+        "Dimock Women's Residential Program",
+        "Nathaniel Hakim Askia Academy",
+        "Dimock Community Health Center"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.323451,
+      "centroid_lng": -71.103879,
+      "radius_m": 179.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": "Amory Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1009124,
+                42.3209513
+              ],
+              [
+                -71.100751,
+                42.3208912
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Amory Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria",
+        "Unknown",
+        "Stop & Shop"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.316894,
+      "centroid_lng": -71.104923,
+      "radius_m": 117.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "City Feed and Supply",
+        "Unknown",
+        "Bluebikes - Stony Brook T Stop",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322478,
+      "centroid_lng": -71.107383,
+      "radius_m": 75.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Top Mix Bar & Kitchen JP",
+        "Old Havanna",
+        "Pimentel Market",
+        "Pikalo JP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0985626,
+                42.3227592
+              ],
+              [
+                -71.0985752,
+                42.3226132
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0985911,
+                42.3231907
+              ],
+              [
+                -71.0985791,
+                42.3230705
+              ],
+              [
+                -71.098568,
+                42.3228923
+              ],
+              [
+                -71.098562,
+                42.3227852
+              ],
+              [
+                -71.0985626,
+                42.3227592
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.098654,
+                42.3239821
+              ],
+              [
+                -71.0986535,
+                42.3239614
+              ],
+              [
+                -71.098652,
+                42.323933
+              ],
+              [
+                -71.0986416,
+                42.3237429
+              ],
+              [
+                -71.0986298,
+                42.3235575
+              ],
+              [
+                -71.0986099,
+                42.3233541
+              ],
+              [
+                -71.0985911,
+                42.3231907
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.315881,
+      "centroid_lng": -71.092834,
+      "radius_m": 50.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317085,
+      "centroid_lng": -71.102951,
+      "radius_m": 77.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": "Alliance Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1020989,
+                42.3194359
+              ],
+              [
+                -71.102257,
+                42.3192248
+              ],
+              [
+                -71.1024151,
+                42.3190136
+              ],
+              [
+                -71.1024416,
+                42.3189856
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alliance Way",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250813012",
+            "debug_color": "#9b285f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Chilacates",
+        "Community Servings"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.313857,
+      "centroid_lng": -71.10012,
+      "radius_m": 27.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314088,
+      "centroid_lng": -71.095923,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32155,
+      "centroid_lng": -71.091024,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.315709,
+    "centroid_lng": -71.098228,
+    "radius_m": 157.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "food_drink": 2
+    },
+    "road_name": "Washington Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0984291,
+              42.3156728
+            ],
+            [
+              -71.0983179,
+              42.3157919
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Washington Street",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 9,
+          "geoid": "250250813012",
+          "debug_color": "#9b285f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Egleston Square at Columbus Ave",
+      "Star Fish",
+      "McDonald's",
+      "Joseph's Style Barbershop",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3156802,
+      "lng": -71.0984222,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3156877,
+      "lng": -71.0984152,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3156951,
+      "lng": -71.0984083,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157026,
+      "lng": -71.0984013,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.31571,
+      "lng": -71.0983944,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157175,
+      "lng": -71.0983874,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157249,
+      "lng": -71.0983805,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157324,
+      "lng": -71.0983735,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157398,
+      "lng": -71.0983665,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157472,
+      "lng": -71.0983596,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157547,
+      "lng": -71.0983526,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157621,
+      "lng": -71.0983457,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157696,
+      "lng": -71.0983387,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.315777,
+      "lng": -71.0983318,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157845,
+      "lng": -71.0983248,
+      "heading": 34.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3227482,
+      "lng": -71.0996832,
+      "heading": 96.5,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3227404,
+      "lng": -71.0995916,
+      "heading": 96.5,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3227304,
+      "lng": -71.0994918,
+      "heading": 99.7,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3227158,
+      "lng": -71.0993756,
+      "heading": 99.7,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3227012,
+      "lng": -71.0992594,
+      "heading": 99.7,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226933,
+      "lng": -71.0991955,
+      "heading": 99.1,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226889,
+      "lng": -71.0991576,
+      "heading": 99.1,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226704,
+      "lng": -71.0989587,
+      "heading": 96.7,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226565,
+      "lng": -71.0987977,
+      "heading": 96.7,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226464,
+      "lng": -71.0986858,
+      "heading": 103.3,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226441,
+      "lng": -71.0986723,
+      "heading": 103.3,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226417,
+      "lng": -71.0986588,
+      "heading": 103.3,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.322634,
+      "lng": -71.0986345,
+      "heading": 115.3,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226236,
+      "lng": -71.0986049,
+      "heading": 115.3,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3194853,
+      "lng": -71.0984484,
+      "heading": 179.0,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3186657,
+      "lng": -71.0984285,
+      "heading": 179.0,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3186414,
+      "lng": -71.0984279,
+      "heading": 179.0,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3183922,
+      "lng": -71.098414,
+      "heading": 172.4,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3183417,
+      "lng": -71.0984048,
+      "heading": 172.4,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3182911,
+      "lng": -71.0983957,
+      "heading": 172.4,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3223125,
+      "lng": -71.0985599,
+      "heading": 175.1,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3219658,
+      "lng": -71.0985146,
+      "heading": 174.9,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205501,
+      "lng": -71.098448,
+      "heading": 178.8,
+      "corridor_idx": 3,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3209446,
+      "lng": -71.1008945,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3209379,
+      "lng": -71.1008765,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3209313,
+      "lng": -71.1008586,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3209246,
+      "lng": -71.1008407,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3209179,
+      "lng": -71.1008227,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3209112,
+      "lng": -71.1008048,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3209046,
+      "lng": -71.1007869,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3208979,
+      "lng": -71.1007689,
+      "heading": 116.7,
+      "corridor_idx": 4,
+      "road_name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3227105,
+      "lng": -71.0985668,
+      "heading": 183.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3226619,
+      "lng": -71.098571,
+      "heading": 183.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3230111,
+      "lng": -71.0985754,
+      "heading": 177.4,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3228209,
+      "lng": -71.098564,
+      "heading": 177.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.323933,
+      "lng": -71.098652,
+      "heading": 177.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3235575,
+      "lng": -71.0986298,
+      "heading": 175.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3192776,
+      "lng": -71.1022175,
+      "heading": 209.0,
+      "corridor_idx": 9,
+      "road_name": "Alliance Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3191192,
+      "lng": -71.102336,
+      "heading": 209.0,
+      "corridor_idx": 9,
+      "road_name": "Alliance Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3190066,
+      "lng": -71.1024217,
+      "heading": 215.0,
+      "corridor_idx": 9,
+      "road_name": "Alliance Way",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Washington Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Centre Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Columbus Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Amory Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Alliance Way",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:19Z"
+}

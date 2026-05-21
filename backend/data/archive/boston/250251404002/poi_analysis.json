@@ -1,0 +1,303 @@
+{
+  "geoid": "250251404002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.26622121731354,
+    "lng": -71.10461730588388
+  },
+  "income": 0,
+  "total_pois": 23,
+  "commercial_pois": 7,
+  "commercial_ratio": 0.304,
+  "poi_composition": {
+    "civic": 6,
+    "office": 3,
+    "other": 1,
+    "services": 1,
+    "food_drink": 2,
+    "recreation": 9,
+    "retail": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.261721,
+      "centroid_lng": -71.108597,
+      "radius_m": 182.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Linden Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1060372,
+                42.2641412
+              ],
+              [
+                -71.1055923,
+                42.2642487
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Linden Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250251404002",
+            "debug_color": "#f25e36",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Goodwill",
+        "Price Rite",
+        "Planet Fitness",
+        "Unknown",
+        "Burger King"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.27145,
+      "centroid_lng": -71.106098,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sunoco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.268219,
+      "centroid_lng": -71.095775,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Burger King"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.261721,
+    "centroid_lng": -71.108597,
+    "radius_m": 182.1,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3,
+      "retail": 1,
+      "food_drink": 1
+    },
+    "road_name": "Linden Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1060372,
+              42.2641412
+            ],
+            [
+              -71.1055923,
+              42.2642487
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Linden Avenue",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 5,
+          "geoid": "250251404002",
+          "debug_color": "#f25e36",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Goodwill",
+      "Price Rite",
+      "Planet Fitness",
+      "Unknown",
+      "Burger King"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2641469,
+      "lng": -71.1060138,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641525,
+      "lng": -71.1059904,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641582,
+      "lng": -71.105967,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641638,
+      "lng": -71.1059435,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641695,
+      "lng": -71.1059201,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641751,
+      "lng": -71.1058967,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641808,
+      "lng": -71.1058733,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641865,
+      "lng": -71.1058499,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641921,
+      "lng": -71.1058265,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2641978,
+      "lng": -71.105803,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2642034,
+      "lng": -71.1057796,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2642091,
+      "lng": -71.1057562,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2642148,
+      "lng": -71.1057328,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2642204,
+      "lng": -71.1057094,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2642261,
+      "lng": -71.105686,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2642317,
+      "lng": -71.1056625,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2642374,
+      "lng": -71.1056391,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.264243,
+      "lng": -71.1056157,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Linden Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Linden Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:06Z"
+}

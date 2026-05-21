@@ -1,0 +1,565 @@
+{
+  "geoid": "250250924002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29484366105426,
+    "lng": -71.08317940231444
+  },
+  "income": 0,
+  "total_pois": 97,
+  "commercial_pois": 18,
+  "commercial_ratio": 0.186,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 8,
+    "recreation": 24,
+    "services": 1,
+    "office": 11,
+    "retail": 6,
+    "other": 46
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.293596,
+      "centroid_lng": -71.087655,
+      "radius_m": 92.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Harvard Street Neighborhood Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.292179,
+      "centroid_lng": -71.082032,
+      "radius_m": 84.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Browning Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.083247,
+                42.293857
+              ],
+              [
+                -71.0802615,
+                42.2944559
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Browning Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250924002",
+            "debug_color": "#4fa1b0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.292215,
+      "centroid_lng": -71.084961,
+      "radius_m": 98.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Nightingale Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.084033,
+                42.295124
+              ],
+              [
+                -71.084307,
+                42.295026
+              ],
+              [
+                -71.0850343,
+                42.2947506
+              ],
+              [
+                -71.0851221,
+                42.2947173
+              ],
+              [
+                -71.085453,
+                42.294592
+              ],
+              [
+                -71.085722,
+                42.294478
+              ],
+              [
+                -71.085742,
+                42.2944686
+              ],
+              [
+                -71.085801,
+                42.294441
+              ],
+              [
+                -71.0858745,
+                42.2943917
+              ],
+              [
+                -71.0859657,
+                42.2943306
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Nightingale Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250924002",
+            "debug_color": "#4fa1b0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.29935,
+      "centroid_lng": -71.076069,
+      "radius_m": 39.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.295993,
+      "centroid_lng": -71.087297,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Niecy's New & Used Furniture"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.297054,
+      "centroid_lng": -71.091843,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.293596,
+    "centroid_lng": -71.087655,
+    "radius_m": 92.2,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 4,
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Harvard Street Neighborhood Health Center",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.293883,
+      "lng": -71.0831172,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2939091,
+      "lng": -71.0829874,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2939351,
+      "lng": -71.0828576,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2939612,
+      "lng": -71.0827278,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2939872,
+      "lng": -71.082598,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2940132,
+      "lng": -71.0824682,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2940393,
+      "lng": -71.0823384,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2940653,
+      "lng": -71.0822086,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2940914,
+      "lng": -71.0820788,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2941174,
+      "lng": -71.081949,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2941434,
+      "lng": -71.0818192,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2941695,
+      "lng": -71.0816893,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2941955,
+      "lng": -71.0815595,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2942215,
+      "lng": -71.0814297,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2942476,
+      "lng": -71.0812999,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2942736,
+      "lng": -71.0811701,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2942997,
+      "lng": -71.0810403,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2943257,
+      "lng": -71.0809105,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2943517,
+      "lng": -71.0807807,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2943778,
+      "lng": -71.0806509,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2944038,
+      "lng": -71.0805211,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2944299,
+      "lng": -71.0803913,
+      "heading": 74.8,
+      "corridor_idx": 1,
+      "road_name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.295075,
+      "lng": -71.08417,
+      "heading": 244.2,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.295026,
+      "lng": -71.084307,
+      "heading": 242.9,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2948883,
+      "lng": -71.0846706,
+      "heading": 242.9,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2947506,
+      "lng": -71.0850343,
+      "heading": 242.9,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.294734,
+      "lng": -71.0850782,
+      "heading": 242.9,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2947173,
+      "lng": -71.0851221,
+      "heading": 242.9,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2946546,
+      "lng": -71.0852876,
+      "heading": 242.9,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.294592,
+      "lng": -71.085453,
+      "heading": 240.2,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.294535,
+      "lng": -71.0855875,
+      "heading": 240.2,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.294478,
+      "lng": -71.085722,
+      "heading": 237.6,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2944733,
+      "lng": -71.085732,
+      "heading": 237.6,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2944686,
+      "lng": -71.085742,
+      "heading": 237.7,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2944548,
+      "lng": -71.0857715,
+      "heading": 237.7,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.294441,
+      "lng": -71.085801,
+      "heading": 227.8,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2944163,
+      "lng": -71.0858377,
+      "heading": 227.8,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2943917,
+      "lng": -71.0858745,
+      "heading": 227.8,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2943612,
+      "lng": -71.0859201,
+      "heading": 227.8,
+      "corridor_idx": 2,
+      "road_name": "Nightingale Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Browning Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Nightingale Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:26Z"
+}

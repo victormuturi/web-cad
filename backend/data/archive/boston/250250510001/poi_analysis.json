@@ -1,0 +1,1220 @@
+{
+  "geoid": "250250510001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.382332764090236,
+    "lng": -71.01601430532581
+  },
+  "income": 0,
+  "total_pois": 148,
+  "commercial_pois": 36,
+  "commercial_ratio": 0.243,
+  "poi_composition": {
+    "other": 59,
+    "office": 15,
+    "food_drink": 8,
+    "retail": 8,
+    "finance": 4,
+    "services": 1,
+    "recreation": 49,
+    "civic": 4
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.385892,
+      "centroid_lng": -71.009178,
+      "radius_m": 106.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 5,
+        "finance": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Burger King",
+        "Dunkin'",
+        "Rockland Trust",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Subway",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.383163,
+      "centroid_lng": -71.01265,
+      "radius_m": 184.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 8,
+        "retail": 1
+      },
+      "road_name": "Westbrook Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0122225,
+                42.3842347
+              ],
+              [
+                -71.0122967,
+                42.3843341
+              ],
+              [
+                -71.0125091,
+                42.3846298
+              ],
+              [
+                -71.0125536,
+                42.3846918
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Westbrook Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0125536,
+                42.3846918
+              ],
+              [
+                -71.0125948,
+                42.3847524
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Westbrook Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.380328,
+      "centroid_lng": -71.023141,
+      "radius_m": 164.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "finance": 1
+      },
+      "road_name": "Swift Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0220666,
+                42.3810294
+              ],
+              [
+                -71.0221215,
+                42.3810986
+              ],
+              [
+                -71.0221814,
+                42.3811746
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Swift Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.021767,
+                42.380514
+              ],
+              [
+                -71.0217619,
+                42.3805653
+              ],
+              [
+                -71.0217809,
+                42.3806194
+              ],
+              [
+                -71.0220666,
+                42.3810294
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Swift Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "First Priorities Credit Union"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.384898,
+      "centroid_lng": -71.010838,
+      "radius_m": 109.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0122225,
+                42.3842347
+              ],
+              [
+                -71.0122967,
+                42.3843341
+              ],
+              [
+                -71.0125091,
+                42.3846298
+              ],
+              [
+                -71.0125536,
+                42.3846918
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0125536,
+                42.3846918
+              ],
+              [
+                -71.0125948,
+                42.3847524
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Selma's Kitchen",
+        "Bluebikes",
+        "Royal's Roast Beef"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.385028,
+      "centroid_lng": -71.015616,
+      "radius_m": 135.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 1
+      },
+      "road_name": "Wordsworth Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0151191,
+                42.3838861
+              ],
+              [
+                -71.0151677,
+                42.3839581
+              ],
+              [
+                -71.015436,
+                42.3843558
+              ],
+              [
+                -71.01547,
+                42.3844063
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wordsworth Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0150781,
+                42.3838253
+              ],
+              [
+                -71.0151191,
+                42.3838861
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wordsworth Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0141728,
+                42.3824933
+              ],
+              [
+                -71.0142343,
+                42.3825837
+              ],
+              [
+                -71.0142817,
+                42.3826533
+              ],
+              [
+                -71.0144302,
+                42.3828714
+              ],
+              [
+                -71.0146257,
+                42.3831585
+              ],
+              [
+                -71.0146431,
+                42.3831841
+              ],
+              [
+                -71.014903,
+                42.3835658
+              ],
+              [
+                -71.0150308,
+                42.3837552
+              ],
+              [
+                -71.0150781,
+                42.3838253
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wordsworth Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Planet Fitness",
+        "Richdale's",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.387513,
+      "centroid_lng": -71.010081,
+      "radius_m": 56.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.382605,
+      "centroid_lng": -71.018773,
+      "radius_m": 49.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": "Moore Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0187751,
+                42.3831747
+              ],
+              [
+                -71.0187409,
+                42.3831231
+              ],
+              [
+                -71.0185342,
+                42.3828113
+              ],
+              [
+                -71.0184712,
+                42.3827163
+              ],
+              [
+                -71.018466,
+                42.3827085
+              ],
+              [
+                -71.0184302,
+                42.3826545
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Moore Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0184302,
+                42.3826545
+              ],
+              [
+                -71.0183875,
+                42.3825919
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Moore Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0183875,
+                42.3825919
+              ],
+              [
+                -71.0183494,
+                42.3825367
+              ],
+              [
+                -71.0183436,
+                42.3825283
+              ],
+              [
+                -71.0179848,
+                42.382009
+              ],
+              [
+                -71.0179406,
+                42.3819451
+              ],
+              [
+                -71.0179107,
+                42.3818987
+              ],
+              [
+                -71.017549,
+                42.381337
+              ],
+              [
+                -71.017122,
+                42.380706
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Moore Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Carlo's Market",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.383568,
+      "centroid_lng": -71.016131,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Byron Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.016232,
+                42.3833898
+              ],
+              [
+                -71.0162747,
+                42.3834524
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Byron Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0159819,
+                42.3829997
+              ],
+              [
+                -71.0161754,
+                42.3833015
+              ],
+              [
+                -71.016232,
+                42.3833898
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Byron Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.015098,
+                42.3816865
+              ],
+              [
+                -71.0151402,
+                42.3817495
+              ],
+              [
+                -71.015404,
+                42.38213
+              ],
+              [
+                -71.015808,
+                42.382731
+              ],
+              [
+                -71.015843,
+                42.3827835
+              ],
+              [
+                -71.01585,
+                42.382794
+              ],
+              [
+                -71.0159717,
+                42.3829837
+              ],
+              [
+                -71.0159819,
+                42.3829997
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Byron Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250510001",
+            "debug_color": "#b6e7af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.38739,
+      "centroid_lng": -71.015691,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.385892,
+    "centroid_lng": -71.009178,
+    "radius_m": 106.9,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 5,
+      "finance": 3,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Burger King",
+      "Dunkin'",
+      "Rockland Trust",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Subway",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3842576,
+      "lng": -71.0122396,
+      "heading": 331.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3842806,
+      "lng": -71.0122567,
+      "heading": 331.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3843035,
+      "lng": -71.0122739,
+      "heading": 331.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3843265,
+      "lng": -71.012291,
+      "heading": 331.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3843796,
+      "lng": -71.0123294,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3844478,
+      "lng": -71.0123784,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3845161,
+      "lng": -71.0124274,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3845843,
+      "lng": -71.0124764,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3846346,
+      "lng": -71.0125125,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3846489,
+      "lng": -71.0125228,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3846632,
+      "lng": -71.0125331,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3846775,
+      "lng": -71.0125433,
+      "heading": 332.1,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3846965,
+      "lng": -71.0125568,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847011,
+      "lng": -71.0125599,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847058,
+      "lng": -71.0125631,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847104,
+      "lng": -71.0125663,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847151,
+      "lng": -71.0125694,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847198,
+      "lng": -71.0125726,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847244,
+      "lng": -71.0125758,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847291,
+      "lng": -71.012579,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847338,
+      "lng": -71.0125821,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847384,
+      "lng": -71.0125853,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847431,
+      "lng": -71.0125885,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847477,
+      "lng": -71.0125916,
+      "heading": 333.3,
+      "corridor_idx": 1,
+      "road_name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3810525,
+      "lng": -71.0220849,
+      "heading": 329.6,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3810755,
+      "lng": -71.0221032,
+      "heading": 329.6,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3810986,
+      "lng": -71.0221215,
+      "heading": 329.8,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3811239,
+      "lng": -71.0221415,
+      "heading": 329.8,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3811493,
+      "lng": -71.0221614,
+      "heading": 329.8,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3805397,
+      "lng": -71.0217645,
+      "heading": 4.2,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3805653,
+      "lng": -71.0217619,
+      "heading": 345.5,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3805924,
+      "lng": -71.0217714,
+      "heading": 345.5,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3806194,
+      "lng": -71.0217809,
+      "heading": 332.8,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3808244,
+      "lng": -71.0219237,
+      "heading": 332.8,
+      "corridor_idx": 2,
+      "road_name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3842943,
+      "lng": -71.012267,
+      "heading": 331.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3843932,
+      "lng": -71.0123392,
+      "heading": 332.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3845707,
+      "lng": -71.0124666,
+      "heading": 332.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3846546,
+      "lng": -71.0125269,
+      "heading": 332.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3847039,
+      "lng": -71.0125618,
+      "heading": 333.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.384716,
+      "lng": -71.0125701,
+      "heading": 333.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3847282,
+      "lng": -71.0125783,
+      "heading": 333.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3847403,
+      "lng": -71.0125866,
+      "heading": 333.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3839581,
+      "lng": -71.0151677,
+      "heading": 333.5,
+      "corridor_idx": 4,
+      "road_name": "Wordsworth Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3843558,
+      "lng": -71.015436,
+      "heading": 333.6,
+      "corridor_idx": 4,
+      "road_name": "Wordsworth Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3838456,
+      "lng": -71.0150918,
+      "heading": 333.5,
+      "corridor_idx": 4,
+      "road_name": "Wordsworth Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3838658,
+      "lng": -71.0151054,
+      "heading": 333.5,
+      "corridor_idx": 4,
+      "road_name": "Wordsworth Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3827987,
+      "lng": -71.0143807,
+      "heading": 333.3,
+      "corridor_idx": 4,
+      "road_name": "Wordsworth Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3833113,
+      "lng": -71.0147297,
+      "heading": 333.3,
+      "corridor_idx": 4,
+      "road_name": "Wordsworth Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3829152,
+      "lng": -71.0186031,
+      "heading": 153.9,
+      "corridor_idx": 6,
+      "road_name": "Moore Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3827137,
+      "lng": -71.0184695,
+      "heading": 153.8,
+      "corridor_idx": 6,
+      "road_name": "Moore Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3826336,
+      "lng": -71.018416,
+      "heading": 153.3,
+      "corridor_idx": 6,
+      "road_name": "Moore Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3826128,
+      "lng": -71.0184017,
+      "heading": 153.3,
+      "corridor_idx": 6,
+      "road_name": "Moore Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3823552,
+      "lng": -71.018224,
+      "heading": 153.0,
+      "corridor_idx": 6,
+      "road_name": "Moore Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3819142,
+      "lng": -71.0179207,
+      "heading": 154.5,
+      "corridor_idx": 6,
+      "road_name": "Moore Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3834211,
+      "lng": -71.0162533,
+      "heading": 333.3,
+      "corridor_idx": 7,
+      "road_name": "Byron Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3833015,
+      "lng": -71.0161754,
+      "heading": 334.7,
+      "corridor_idx": 7,
+      "road_name": "Byron Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3827572,
+      "lng": -71.0158255,
+      "heading": 333.8,
+      "corridor_idx": 7,
+      "road_name": "Byron Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Westbrook Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Swift Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Wordsworth Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Moore Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Byron Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:46Z"
+}

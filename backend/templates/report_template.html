@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainability Analysis Report</title>
+    <style>
+        :root {
+            --primary: #10b981;
+            --secondary: #3b82f6;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .logo-area h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: -0.025em;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .logo-area p {
+            margin: 5px 0 0 0;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .metadata {
+            text-align: right;
+            font-family: monospace;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            margin: 0 0 16px 0;
+            font-size: 1.25rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card .value {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .card .label {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        .instrument-section {
+            margin-bottom: 60px;
+        }
+
+        .instrument-section h2 {
+            font-size: 1.75rem;
+            margin-bottom: 24px;
+            border-left: 4px solid var(--secondary);
+            padding-left: 16px;
+        }
+
+        .instrument-content {
+            display: flex;
+            gap: 32px;
+            align-items: flex-start;
+        }
+
+        .instrument-text {
+            flex: 1;
+        }
+
+        .instrument-visual {
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px dashed var(--border);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            text-align: center;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+
+        .footer {
+            margin-top: 80px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: black;
+                padding: 0;
+            }
+
+            .card {
+                border: 1px solid #ddd;
+                box-shadow: none;
+                background: #fefefe;
+            }
+
+            .instrument-visual {
+                border: 1px solid #ddd;
+            }
+
+            header {
+                border-bottom-color: #333;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-area">
+                <h1>Sustainability Analysis</h1>
+                <p>Architectural Environmental Diagnostics</p>
+            </div>
+            <div class="metadata">
+                Report ID: #SUST-{{ report_id }}<br>
+                Generated: {{ date }}<br>
+                Location: {{ city }}, {{ country }}
+            </div>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <h2>🌍 Site Context</h2>
+                <div class="value">{{ elevation }}m</div>
+                <div class="label">Elevation above sea level</div>
+                <div style="margin-top: 12px; font-size: 0.9rem; color: var(--text-muted);">
+                    Coordinates: {{ lat }}°, {{ lon }}°<br>
+                    Timezone: UTC {{ timezone_display }}
+                </div>
+            </div>
+            <div class="card">
+                <h2>🌡️ Thermal Profile</h2>
+                <div class="value">{{ avg_temp }}°C</div>
+                <div class="label">Annual Mean Temperature</div>
+                <div style="margin-top: 12px; font-size: 0.9rem; color: var(--text-muted);">
+                    Range: {{ min_temp }}°C to {{ max_temp }}°C
+                </div>
+            </div>
+        </div>
+
+        <section class="instrument-section">
+            <h2>Analysis Summary & Observations</h2>
+            <div
+                style="background: rgba(16, 185, 129, 0.05); padding: 20px; border-radius: 12px; border: 1px solid rgba(16, 185, 129, 0.2); margin-bottom: 30px;">
+                <ul style="margin: 0; padding-left: 20px; color: var(--text);">
+                    {% for obs in observations %}
+                    <li style="margin-bottom: 8px;">{{ obs }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <div class="instrument-content">
+                <div class="instrument-text">
+                    <h3>1. Wind Rose Analysis</h3>
+                    <p>The Wind Rose is a visual representation of wind frequency, speed, and direction. By analyzing an
+                        entire year of hourly data, we can identify prevailing winds to optimize cross-ventilation and
+                        pedestrian comfort.</p>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: center;">
+                    <div class="instrument-visual">
+                        {% if images.windRose %}
+                        <img src="{{ images.windRose }}" style="width: 100%; height: auto;" />
+                        {% else %}
+                        [ Wind Rose Visualization ]
+                        {% endif %}
+                    </div>
+                    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 8px; font-weight: 500;">Figure
+                        1.1: Wind Rose Analysis</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px; border-top: 1px solid var(--border); padding-top: 30px;">
+                <h3>2. Wind Dynamics & Vertical Profile</h3>
+                <div class="instrument-content" style="margin-top: 24px;">
+                    <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                        <div class="instrument-visual" style="height: auto; min-height: 150px; width: 100%;">
+                            {% if images.windSpeed %}
+                            <img src="{{ images.windSpeed }}" style="width: 100%; height: auto;" />
+                            {% else %}
+                            [ No Chart ]
+                            {% endif %}
+                        </div>
+                        <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 8px; font-weight: 500;">
+                            Figure 1.2: Wind Speed Distribution</p>
+                    </div>
+
+                    <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+                        <div class="instrument-visual" style="height: auto; min-height: 150px; width: 100%;">
+                            {% if images.windProfile %}
+                            <img src="{{ images.windProfile }}" style="width: 100%; height: auto;" />
+                            {% else %}
+                            [ No Profile ]
+                            {% endif %}
+                        </div>
+                        <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 8px; font-weight: 500;">
+                            Figure 1.3: Urban Wind Velocity Profile</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="instrument-content"
+                style="margin-top: 60px; border-top: 1px solid var(--border); padding-top: 30px;">
+                <div class="instrument-text">
+                    <h3>3. Solar Path Mapping</h3>
+                    <p>Understanding the sun's trajectory throughout the year is critical for facade design.
+                        Calculations
+                        determine the solar azimuth and altitude for every hour, allowing for precise shading and solar
+                        gain optimization.</p>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: center;">
+                    <div class="instrument-visual">
+                        {% if images.sunPath %}
+                        <img src="{{ images.sunPath }}" style="width: 100%; height: auto;" />
+                        {% else %}
+                        [ Solar Path Diagram ]
+                        {% endif %}
+                    </div>
+                    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 8px; font-weight: 500;">Figure
+                        2.1: Annual Solar Path Mapping</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="instrument-section">
+            <h2>Monthly Statistics</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Avg Temp (°C)</th>
+                        <th>Max Wind (m/s)</th>
+                        <th>Relative Humidity (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in monthly_stats %}
+                    <tr>
+                        <td>{{ item.month }}</td>
+                        <td>{{ item.temp }}</td>
+                        <td>{{ item.wind }}</td>
+                        <td>{{ item.rh }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </section>
+
+        <div class="footer">
+            Generated by Semantic Reasoning Engine v0.3.0 | Powered by Ladybug Tools
+        </div>
+    </div>
+</body>
+
+</html>

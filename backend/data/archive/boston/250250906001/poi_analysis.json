@@ -1,0 +1,293 @@
+{
+  "geoid": "250250906001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.321999105675815,
+    "lng": -71.07505924852684
+  },
+  "income": 0,
+  "total_pois": 126,
+  "commercial_pois": 21,
+  "commercial_ratio": 0.167,
+  "poi_composition": {
+    "other": 31,
+    "civic": 15,
+    "recreation": 59,
+    "office": 15,
+    "food_drink": 2,
+    "retail": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.32648,
+      "centroid_lng": -71.069254,
+      "radius_m": 129.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.324936,
+      "centroid_lng": -71.07621,
+      "radius_m": 92.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "WAITT House",
+        "Madhouse Cafe",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.319412,
+      "centroid_lng": -71.071084,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Salvation Army Field",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322242,
+      "centroid_lng": -71.081995,
+      "radius_m": 2.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317502,
+      "centroid_lng": -71.075828,
+      "radius_m": 9.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317359,
+      "centroid_lng": -71.082138,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food Mart"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327008,
+      "centroid_lng": -71.079086,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323712,
+      "centroid_lng": -71.073344,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Miller Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0739869,
+                42.3231429
+              ],
+              [
+                -71.073631,
+                42.3233325
+              ],
+              [
+                -71.0735722,
+                42.3233642
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Miller Park",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250906001",
+            "debug_color": "#1af8bd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.32648,
+    "centroid_lng": -71.069254,
+    "radius_m": 129.1,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 5
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3232061,
+      "lng": -71.0738683,
+      "heading": 54.2,
+      "corridor_idx": 9,
+      "road_name": "Miller Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3232693,
+      "lng": -71.0737496,
+      "heading": 54.2,
+      "corridor_idx": 9,
+      "road_name": "Miller Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3233325,
+      "lng": -71.073631,
+      "heading": 53.9,
+      "corridor_idx": 9,
+      "road_name": "Miller Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3233431,
+      "lng": -71.0736114,
+      "heading": 53.9,
+      "corridor_idx": 9,
+      "road_name": "Miller Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3233536,
+      "lng": -71.0735918,
+      "heading": 53.9,
+      "corridor_idx": 9,
+      "road_name": "Miller Park",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Miller Park",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:40Z"
+}

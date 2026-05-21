@@ -1,0 +1,497 @@
+{
+  "geoid": "250250819001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31776558541185,
+    "lng": -71.08661602764502
+  },
+  "income": 0,
+  "total_pois": 109,
+  "commercial_pois": 26,
+  "commercial_ratio": 0.239,
+  "poi_composition": {
+    "other": 7,
+    "civic": 26,
+    "recreation": 50,
+    "retail": 13,
+    "office": 12,
+    "food_drink": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.320888,
+      "centroid_lng": -71.089434,
+      "radius_m": 92.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.315672,
+      "centroid_lng": -71.0926,
+      "radius_m": 71.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322242,
+      "centroid_lng": -71.081995,
+      "radius_m": 2.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32206,
+      "centroid_lng": -71.090081,
+      "radius_m": 96.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317552,
+      "centroid_lng": -71.082525,
+      "radius_m": 38.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Martin Luther King Jr Boulevard",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0828231,
+                42.3181185
+              ],
+              [
+                -71.0823023,
+                42.3179738
+              ],
+              [
+                -71.0821553,
+                42.3179318
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Martin Luther King Jr Boulevard",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250819001",
+            "debug_color": "#c5f084",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0821553,
+                42.3179318
+              ],
+              [
+                -71.0820214,
+                42.3178956
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Martin Luther King Jr Boulevard",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250819001",
+            "debug_color": "#c5f084",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.081966,
+                42.3180044
+              ],
+              [
+                -71.082097,
+                42.3180438
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Martin Luther King Jr Boulevard",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250819001",
+            "debug_color": "#c5f084",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.084352,
+                42.3185528
+              ],
+              [
+                -71.083264,
+                42.318241
+              ],
+              [
+                -71.0831264,
+                42.3182028
+              ],
+              [
+                -71.0828231,
+                42.3181185
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Martin Luther King Jr Boulevard",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250819001",
+            "debug_color": "#c5f084",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Food Mart",
+        "Roxbury YMCA"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.312764,
+      "centroid_lng": -71.089999,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Prieto Empanadas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.316396,
+      "centroid_lng": -71.086054,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Elbert Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.086361,
+                42.317538
+              ],
+              [
+                -71.0862583,
+                42.3175077
+              ],
+              [
+                -71.085728,
+                42.317351
+              ],
+              [
+                -71.0850263,
+                42.3171313
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Elbert Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250819001",
+            "debug_color": "#c5f084",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315169,
+      "centroid_lng": -71.089015,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31464,
+      "centroid_lng": -71.079822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.320888,
+    "centroid_lng": -71.089434,
+    "radius_m": 92.8,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 2,
+      "office": 7
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.318022,
+      "lng": -71.0824759,
+      "heading": 110.6,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179598,
+      "lng": -71.0822533,
+      "heading": 111.1,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179197,
+      "lng": -71.0821107,
+      "heading": 110.1,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179077,
+      "lng": -71.082066,
+      "heading": 110.1,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3180175,
+      "lng": -71.0820097,
+      "heading": 292.1,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3180307,
+      "lng": -71.0820533,
+      "heading": 292.1,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.318241,
+      "lng": -71.083264,
+      "heading": 110.6,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3182028,
+      "lng": -71.0831264,
+      "heading": 110.6,
+      "corridor_idx": 4,
+      "road_name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3175198,
+      "lng": -71.0862994,
+      "heading": 111.8,
+      "corridor_idx": 7,
+      "road_name": "Elbert Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3174764,
+      "lng": -71.0861522,
+      "heading": 111.8,
+      "corridor_idx": 7,
+      "road_name": "Elbert Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3173823,
+      "lng": -71.0858341,
+      "heading": 111.8,
+      "corridor_idx": 7,
+      "road_name": "Elbert Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3172631,
+      "lng": -71.0854473,
+      "heading": 112.9,
+      "corridor_idx": 7,
+      "road_name": "Elbert Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Martin Luther King Jr Boulevard",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Elbert Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:27Z"
+}

@@ -1,0 +1,892 @@
+{
+  "geoid": "250250004013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34584879480581,
+    "lng": -71.14949126597315
+  },
+  "income": 0,
+  "total_pois": 308,
+  "commercial_pois": 82,
+  "commercial_ratio": 0.266,
+  "poi_composition": {
+    "services": 16,
+    "other": 66,
+    "transit": 1,
+    "civic": 20,
+    "finance": 6,
+    "food_drink": 34,
+    "retail": 18,
+    "office": 8,
+    "recreation": 139
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.349051,
+      "centroid_lng": -71.153593,
+      "radius_m": 206.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 14,
+        "retail": 6,
+        "services": 1
+      },
+      "road_name": "Shepard Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1507219,
+                42.3466585
+              ],
+              [
+                -71.1506719,
+                42.3466349
+              ],
+              [
+                -71.1505165,
+                42.3465769
+              ],
+              [
+                -71.150332,
+                42.3465268
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Shepard Way",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250004013",
+            "debug_color": "#c867a3",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Daniel's Bakery",
+        "Little Pizza King",
+        "Dunkin'",
+        "Jim's Deli & Restaurant",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Europe Today Furniture",
+        "Gentle Dental",
+        "Tina's Hair Salon"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.343681,
+      "centroid_lng": -71.142746,
+      "radius_m": 192.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 6,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bamboo",
+        "Tasca",
+        "Arandia & Meola Dental Group",
+        "Babushka Deli",
+        "Brighton Dry Cleaners",
+        "La Fonda St",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.341536,
+      "centroid_lng": -71.153147,
+      "radius_m": 186.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 3,
+        "food_drink": 7,
+        "services": 1
+      },
+      "road_name": "Priscilla Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.153067,
+                42.345108
+              ],
+              [
+                -71.1529544,
+                42.3450803
+              ],
+              [
+                -71.152255,
+                42.344908
+              ],
+              [
+                -71.15133,
+                42.3446566
+              ],
+              [
+                -71.15128,
+                42.344643
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Priscilla Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 13,
+            "geoid": "250250004013",
+            "debug_color": "#c867a3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "2 Life Communities",
+        "Cumberland Farms",
+        "Fuel America",
+        "Huntington Market",
+        "Blue Bikes",
+        "Cumberland Farms",
+        "In House Cafe",
+        "Moogys",
+        "Gyro City",
+        "Achilito's Taqueria"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.348781,
+      "centroid_lng": -71.156614,
+      "radius_m": 260.8,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Chase",
+        "Subway",
+        "Allston-Brighton Food Pantry",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341222,
+      "centroid_lng": -71.146431,
+      "radius_m": 113.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "office": 1,
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Health First Pharmacy",
+        "Beacon Hill Athletic Club",
+        "Divers Laundry",
+        "Andalus Cafe and Pizza",
+        "Vaisakhi Indian Kitchen",
+        "Chansky's Super Market",
+        "Dolce Vita Caf\u00e8",
+        "Primos Barber Shop",
+        "Brighton Pharmacy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348923,
+      "centroid_lng": -71.150556,
+      "radius_m": 89.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1507219,
+                42.3466585
+              ],
+              [
+                -71.1506719,
+                42.3466349
+              ],
+              [
+                -71.1505165,
+                42.3465769
+              ],
+              [
+                -71.150332,
+                42.3465268
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250004013",
+            "debug_color": "#c867a3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.153067,
+                42.345108
+              ],
+              [
+                -71.1529544,
+                42.3450803
+              ],
+              [
+                -71.152255,
+                42.344908
+              ],
+              [
+                -71.15133,
+                42.3446566
+              ],
+              [
+                -71.15128,
+                42.344643
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250004013",
+            "debug_color": "#c867a3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.346845,
+      "centroid_lng": -71.141439,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.349051,
+    "centroid_lng": -71.153593,
+    "radius_m": 206.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "finance": 4,
+      "food_drink": 14,
+      "retail": 6,
+      "services": 1
+    },
+    "road_name": "Shepard Way",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1507219,
+              42.3466585
+            ],
+            [
+              -71.1506719,
+              42.3466349
+            ],
+            [
+              -71.1505165,
+              42.3465769
+            ],
+            [
+              -71.150332,
+              42.3465268
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Shepard Way",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250004013",
+          "debug_color": "#c867a3",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bank of America",
+      "Daniel's Bakery",
+      "Little Pizza King",
+      "Dunkin'",
+      "Jim's Deli & Restaurant",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Europe Today Furniture",
+      "Gentle Dental",
+      "Tina's Hair Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3466562,
+      "lng": -71.1507171,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466539,
+      "lng": -71.1507122,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466516,
+      "lng": -71.1507074,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466494,
+      "lng": -71.1507025,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466471,
+      "lng": -71.1506977,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466448,
+      "lng": -71.1506929,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466425,
+      "lng": -71.150688,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466402,
+      "lng": -71.1506832,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466379,
+      "lng": -71.1506784,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466357,
+      "lng": -71.1506735,
+      "heading": 122.6,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466312,
+      "lng": -71.1506619,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466255,
+      "lng": -71.1506468,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466199,
+      "lng": -71.1506318,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466143,
+      "lng": -71.1506168,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466087,
+      "lng": -71.1506017,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466031,
+      "lng": -71.1505867,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465975,
+      "lng": -71.1505716,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465919,
+      "lng": -71.1505566,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465863,
+      "lng": -71.1505416,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465806,
+      "lng": -71.1505265,
+      "heading": 116.8,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465753,
+      "lng": -71.1505105,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465704,
+      "lng": -71.1504927,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465656,
+      "lng": -71.1504748,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465607,
+      "lng": -71.150457,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465559,
+      "lng": -71.1504391,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.346551,
+      "lng": -71.1504213,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465462,
+      "lng": -71.1504034,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465413,
+      "lng": -71.1503856,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465365,
+      "lng": -71.1503677,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465316,
+      "lng": -71.1503499,
+      "heading": 110.2,
+      "corridor_idx": 0,
+      "road_name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3451015,
+      "lng": -71.1530405,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.345095,
+      "lng": -71.153014,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3450884,
+      "lng": -71.1529875,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3450819,
+      "lng": -71.152961,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3450499,
+      "lng": -71.152831,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3450094,
+      "lng": -71.1526664,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3449688,
+      "lng": -71.1525018,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3449283,
+      "lng": -71.1523373,
+      "heading": 108.4,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3448784,
+      "lng": -71.1521462,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3448193,
+      "lng": -71.1519285,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3447601,
+      "lng": -71.1517109,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.344701,
+      "lng": -71.1514932,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446558,
+      "lng": -71.1513271,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446526,
+      "lng": -71.1513153,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446494,
+      "lng": -71.1513035,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446462,
+      "lng": -71.1512918,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466496,
+      "lng": -71.1507031,
+      "heading": 122.6,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466408,
+      "lng": -71.1506844,
+      "heading": 122.6,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466277,
+      "lng": -71.1506525,
+      "heading": 116.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3466059,
+      "lng": -71.1505942,
+      "heading": 116.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465841,
+      "lng": -71.1505359,
+      "heading": 116.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465644,
+      "lng": -71.1504704,
+      "heading": 110.2,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3465456,
+      "lng": -71.1504012,
+      "heading": 110.2,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3450229,
+      "lng": -71.1527213,
+      "heading": 108.4,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3447404,
+      "lng": -71.1516383,
+      "heading": 110.2,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Shepard Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Priscilla Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:33Z"
+}

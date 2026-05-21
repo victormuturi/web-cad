@@ -1,0 +1,62 @@
+/Users/omi/Desktop/CAD/venv/lib/python3.13/site-packages/pyogrio/raw.py:200: RuntimeWarning: driver GeoJSON does not support open option DRIVER
+  return ogr_read(
+--- GOVERNANCE & ACCURACY AUDIT (2 TRACTS / 4 IMGS EACH) ---
+Starting job governance_audit with STRICT limits: 2 Tracts Max
+[CityOrchestrator] Starting job governance_audit for Boston, MA
+[STARTING] Images: 0 | Buffer: 0
+[CityOrchestrator] Fetching income data for 665 tracts to filter...
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['95536', '25', '017', '300100'], ['95625', '25', '017', '301101']]
+[CityOrchestrator] Created income map with 352 keys.
+[CityOrchestrator] Found 31 valid tracts in group.
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['94785', '25', '021', '400100'], ['97642', '25', '021', '400201']]
+[CityOrchestrator] Created income map with 153 keys.
+[CityOrchestrator] Found 71 valid tracts in group.
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['123438', '25', '023', '500101'], ['123393', '25', '023', '500103']]
+[CityOrchestrator] Created income map with 110 keys.
+[CityOrchestrator] Found 72 valid tracts in group.
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['123333', '25', '025', '000101'], ['105444', '25', '025', '000102']]
+[CityOrchestrator] Created income map with 216 keys.
+[CityOrchestrator] Found 641 valid tracts in group.
+[STARTING] Images: 0 | Buffer: 0
+[CityOrchestrator] Applied strict limit: processing only top 2 tracts.
+[CityOrchestrator] Found 2 tracts with data. Estimated total images: 8
+[RUNNING] Images: 0 | Buffer: 0
+[CityOrchestrator] Error in tract 250173521021: Found no graph nodes within the requested polygon.
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[RUNNING] Images: 0 | Buffer: 0
+[CityOrchestrator] Error in tract 250173521011: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+[CityOrchestrator] Job governance_audit completed. Total images archived: 0
+[COMPLETED] Images: 0 | Buffer: 0
+
+--- JOB COMPLETED ---
+Total Tract Folders in archive: 43
+
+--- FINAL AUDIT: PASS ---

@@ -1,0 +1,664 @@
+{
+  "geoid": "250251103012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.288754000842886,
+    "lng": -71.11418057803138
+  },
+  "income": 0,
+  "total_pois": 81,
+  "commercial_pois": 25,
+  "commercial_ratio": 0.309,
+  "poi_composition": {
+    "civic": 8,
+    "other": 22,
+    "food_drink": 9,
+    "recreation": 26,
+    "retail": 8,
+    "services": 2,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.285189,
+      "centroid_lng": -71.11043,
+      "radius_m": 115.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 1
+      },
+      "road_name": "Bourne Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1105494,
+                42.2869664
+              ],
+              [
+                -71.1105751,
+                42.2870219
+              ],
+              [
+                -71.1105787,
+                42.287072
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bourne Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Snipes",
+        "Price Rite",
+        "Brother\u2019s Supermarket",
+        "Exotic Flowers",
+        "KFC"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.292385,
+      "centroid_lng": -71.117549,
+      "radius_m": 25.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "262 Barbershop",
+        "J & G Market",
+        "Mang\u00fa Dominican Bistro",
+        "Green Laundromat"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.287197,
+      "centroid_lng": -71.107336,
+      "radius_m": 98.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Wendy's",
+        "ScrubaDub Car Wash",
+        "Frosty Freeze"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.288162,
+      "centroid_lng": -71.123366,
+      "radius_m": 51.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.28324,
+      "centroid_lng": -71.113065,
+      "radius_m": 60.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.295059,
+      "centroid_lng": -71.115857,
+      "radius_m": 63.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.285291,
+      "centroid_lng": -71.117451,
+      "radius_m": 1.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.295526,
+      "centroid_lng": -71.113294,
+      "radius_m": 10.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.291565,
+      "centroid_lng": -71.112959,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Woodbourne Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1137981,
+                42.291102
+              ],
+              [
+                -71.1137425,
+                42.291109
+              ],
+              [
+                -71.1136997,
+                42.2911185
+              ],
+              [
+                -71.1136593,
+                42.291132
+              ],
+              [
+                -71.1136296,
+                42.2911452
+              ],
+              [
+                -71.113593,
+                42.2911649
+              ],
+              [
+                -71.1130319,
+                42.2915652
+              ],
+              [
+                -71.1130142,
+                42.2915836
+              ],
+              [
+                -71.113001,
+                42.29161
+              ],
+              [
+                -71.113,
+                42.291647
+              ],
+              [
+                -71.113051,
+                42.291706
+              ],
+              [
+                -71.113186,
+                42.291857
+              ],
+              [
+                -71.1133918,
+                42.2920985
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Woodbourne Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Little Free Library"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288637,
+      "centroid_lng": -71.118878,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Hyde Park Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1184015,
+                42.2880621
+              ],
+              [
+                -71.1182814,
+                42.2888461
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.118237,
+                42.2898765
+              ],
+              [
+                -71.1183463,
+                42.2890847
+              ],
+              [
+                -71.1183819,
+                42.2888517
+              ],
+              [
+                -71.1184991,
+                42.2880696
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1184991,
+                42.2880696
+              ],
+              [
+                -71.1185317,
+                42.2878716
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1184315,
+                42.287856
+              ],
+              [
+                -71.1184015,
+                42.2880621
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1185317,
+                42.2878716
+              ],
+              [
+                -71.1185773,
+                42.2876164
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1182814,
+                42.2888461
+              ],
+              [
+                -71.1181731,
+                42.289623
+              ],
+              [
+                -71.1181502,
+                42.2897806
+              ],
+              [
+                -71.1181371,
+                42.2898706
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1185416,
+                42.2870913
+              ],
+              [
+                -71.1185118,
+                42.2873103
+              ],
+              [
+                -71.1184924,
+                42.287456
+              ],
+              [
+                -71.1184315,
+                42.287856
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1185773,
+                42.2876164
+              ],
+              [
+                -71.1186061,
+                42.2874556
+              ],
+              [
+                -71.1186241,
+                42.2873457
+              ],
+              [
+                -71.1186633,
+                42.2871009
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251103012",
+            "debug_color": "#b0d1e2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.285189,
+    "centroid_lng": -71.11043,
+    "radius_m": 115.5,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 1
+    },
+    "road_name": "Bourne Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1105494,
+              42.2869664
+            ],
+            [
+              -71.1105751,
+              42.2870219
+            ],
+            [
+              -71.1105787,
+              42.287072
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Bourne Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 5,
+          "geoid": "250251103012",
+          "debug_color": "#b0d1e2",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Snipes",
+      "Price Rite",
+      "Brother\u2019s Supermarket",
+      "Exotic Flowers",
+      "KFC"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2869787,
+      "lng": -71.1105551,
+      "heading": 341.1,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2869911,
+      "lng": -71.1105608,
+      "heading": 341.1,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2870034,
+      "lng": -71.1105665,
+      "heading": 341.1,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2870157,
+      "lng": -71.1105722,
+      "heading": 341.1,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2870275,
+      "lng": -71.1105755,
+      "heading": 357.0,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2870386,
+      "lng": -71.1105763,
+      "heading": 357.0,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2870497,
+      "lng": -71.1105771,
+      "heading": 357.0,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2870609,
+      "lng": -71.1105779,
+      "heading": 357.0,
+      "corridor_idx": 0,
+      "road_name": "Bourne Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Bourne Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Woodbourne Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Hyde Park Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:48Z"
+}

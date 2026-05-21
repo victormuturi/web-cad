@@ -1,0 +1,930 @@
+{
+  "geoid": "250251203011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31644179962757,
+    "lng": -71.10143147802371
+  },
+  "income": 0,
+  "total_pois": 221,
+  "commercial_pois": 62,
+  "commercial_ratio": 0.281,
+  "poi_composition": {
+    "other": 57,
+    "transit": 2,
+    "civic": 21,
+    "food_drink": 11,
+    "retail": 35,
+    "office": 13,
+    "services": 3,
+    "recreation": 79
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.3145,
+      "centroid_lng": -71.104163,
+      "radius_m": 147.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4,
+        "office": 2
+      },
+      "road_name": "Dalrymple Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1024964,
+                42.3155284
+              ],
+              [
+                -71.1024462,
+                42.3155534
+              ],
+              [
+                -71.1018193,
+                42.3158657
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dalrymple Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1018193,
+                42.3158657
+              ],
+              [
+                -71.101787,
+                42.3158267
+              ],
+              [
+                -71.1007165,
+                42.3145348
+              ],
+              [
+                -71.1006805,
+                42.3144914
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dalrymple Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "The Haven",
+        "Ula Cafe",
+        "Sam Adams Boston Brewery",
+        "Bikes Not Bombs - Hub and Bike Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Jamaica Plain Skatepark"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.315709,
+      "centroid_lng": -71.098228,
+      "radius_m": 157.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 2
+      },
+      "road_name": "Beethoven Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100142,
+                42.316368
+              ],
+              [
+                -71.1001079,
+                42.3163287
+              ],
+              [
+                -71.099882,
+                42.316074
+              ],
+              [
+                -71.099693,
+                42.31584
+              ],
+              [
+                -71.099503,
+                42.315648
+              ],
+              [
+                -71.099157,
+                42.315276
+              ],
+              [
+                -71.0990348,
+                42.3151781
+              ],
+              [
+                -71.098966,
+                42.315123
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Beethoven Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Egleston Square at Columbus Ave",
+        "Star Fish",
+        "McDonald's",
+        "Joseph's Style Barbershop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.311184,
+      "centroid_lng": -71.107394,
+      "radius_m": 116.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Evergreen Eatery",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.319525,
+      "centroid_lng": -71.097503,
+      "radius_m": 124.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Massachusetts Rehabilitation Commission (MRC) Roxbury",
+        "Horizons for Homless Children",
+        "Mary Eliza Mahoney House Family Shelter",
+        "Dimock Women's Residential Program",
+        "Nathaniel Hakim Askia Academy",
+        "Dimock Community Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.315672,
+      "centroid_lng": -71.0926,
+      "radius_m": 71.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.316894,
+      "centroid_lng": -71.104923,
+      "radius_m": 117.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": "Marbury Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1029447,
+                42.3184047
+              ],
+              [
+                -71.1028272,
+                42.3183415
+              ],
+              [
+                -71.1026402,
+                42.3182408
+              ],
+              [
+                -71.1023795,
+                42.3181005
+              ],
+              [
+                -71.1018566,
+                42.317819
+              ],
+              [
+                -71.1017633,
+                42.3177688
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Marbury Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "City Feed and Supply",
+        "Unknown",
+        "Bluebikes - Stony Brook T Stop",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.312884,
+      "centroid_lng": -71.101148,
+      "radius_m": 109.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": "Egleston Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100065,
+                42.315072
+              ],
+              [
+                -71.1000893,
+                42.3150484
+              ],
+              [
+                -71.100486,
+                42.314663
+              ],
+              [
+                -71.1006522,
+                42.3145164
+              ],
+              [
+                -71.1006805,
+                42.3144914
+              ],
+              [
+                -71.1006893,
+                42.3144823
+              ],
+              [
+                -71.100926,
+                42.314235
+              ],
+              [
+                -71.1011133,
+                42.3140331
+              ],
+              [
+                -71.101157,
+                42.313986
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Egleston Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Happy Lemon",
+        "Drawdown Brewing",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.322941,
+      "centroid_lng": -71.104764,
+      "radius_m": 79.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317085,
+      "centroid_lng": -71.102951,
+      "radius_m": 77.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": "Mendell Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.101497,
+                42.31602
+              ],
+              [
+                -71.101101,
+                42.316221
+              ],
+              [
+                -71.101011,
+                42.3162565
+              ],
+              [
+                -71.100954,
+                42.316279
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Mendell Way",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Chilacates",
+        "Community Servings"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.312132,
+      "centroid_lng": -71.107832,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.310079,
+      "centroid_lng": -71.104203,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ruggiero's Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.322443,
+      "centroid_lng": -71.106649,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314088,
+      "centroid_lng": -71.095923,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31405,
+      "centroid_lng": -71.09991,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100065,
+                42.315072
+              ],
+              [
+                -71.1000893,
+                42.3150484
+              ],
+              [
+                -71.100486,
+                42.314663
+              ],
+              [
+                -71.1006522,
+                42.3145164
+              ],
+              [
+                -71.1006805,
+                42.3144914
+              ],
+              [
+                -71.1006893,
+                42.3144823
+              ],
+              [
+                -71.100926,
+                42.314235
+              ],
+              [
+                -71.1011133,
+                42.3140331
+              ],
+              [
+                -71.101157,
+                42.313986
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100142,
+                42.316368
+              ],
+              [
+                -71.1001079,
+                42.3163287
+              ],
+              [
+                -71.099882,
+                42.316074
+              ],
+              [
+                -71.099693,
+                42.31584
+              ],
+              [
+                -71.099503,
+                42.315648
+              ],
+              [
+                -71.099157,
+                42.315276
+              ],
+              [
+                -71.0990348,
+                42.3151781
+              ],
+              [
+                -71.098966,
+                42.315123
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1018193,
+                42.3158657
+              ],
+              [
+                -71.101787,
+                42.3158267
+              ],
+              [
+                -71.1007165,
+                42.3145348
+              ],
+              [
+                -71.1006805,
+                42.3144914
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251203011",
+            "debug_color": "#f9c73c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.321981,
+      "centroid_lng": -71.096302,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.3145,
+    "centroid_lng": -71.104163,
+    "radius_m": 147.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 4,
+      "office": 2
+    },
+    "road_name": "Dalrymple Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1024964,
+              42.3155284
+            ],
+            [
+              -71.1024462,
+              42.3155534
+            ],
+            [
+              -71.1018193,
+              42.3158657
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dalrymple Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 9,
+          "geoid": "250251203011",
+          "debug_color": "#f9c73c",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1018193,
+              42.3158657
+            ],
+            [
+              -71.101787,
+              42.3158267
+            ],
+            [
+              -71.1007165,
+              42.3145348
+            ],
+            [
+              -71.1006805,
+              42.3144914
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dalrymple Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 9,
+          "geoid": "250251203011",
+          "debug_color": "#f9c73c",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "The Haven",
+      "Ula Cafe",
+      "Sam Adams Boston Brewery",
+      "Bikes Not Bombs - Hub and Bike Shop",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Jamaica Plain Skatepark"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3155409,
+      "lng": -71.1024713,
+      "heading": 56.0,
+      "corridor_idx": 0,
+      "road_name": "Dalrymple Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3155534,
+      "lng": -71.1024462,
+      "heading": 56.0,
+      "corridor_idx": 0,
+      "road_name": "Dalrymple Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3157096,
+      "lng": -71.1021328,
+      "heading": 56.0,
+      "corridor_idx": 0,
+      "road_name": "Dalrymple Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3158365,
+      "lng": -71.1017951,
+      "heading": 148.5,
+      "corridor_idx": 0,
+      "road_name": "Dalrymple Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3151807,
+      "lng": -71.1012518,
+      "heading": 148.5,
+      "corridor_idx": 0,
+      "road_name": "Dalrymple Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3145239,
+      "lng": -71.1007075,
+      "heading": 148.5,
+      "corridor_idx": 0,
+      "road_name": "Dalrymple Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3163336,
+      "lng": -71.1001122,
+      "heading": 147.3,
+      "corridor_idx": 1,
+      "road_name": "Beethoven Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3161377,
+      "lng": -71.0999385,
+      "heading": 146.7,
+      "corridor_idx": 1,
+      "road_name": "Beethoven Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3159278,
+      "lng": -71.0997639,
+      "heading": 149.2,
+      "corridor_idx": 1,
+      "road_name": "Beethoven Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.315744,
+      "lng": -71.099598,
+      "heading": 143.8,
+      "corridor_idx": 1,
+      "road_name": "Beethoven Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3155085,
+      "lng": -71.0993732,
+      "heading": 145.5,
+      "corridor_idx": 1,
+      "road_name": "Beethoven Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3152515,
+      "lng": -71.0991264,
+      "heading": 137.3,
+      "corridor_idx": 1,
+      "road_name": "Beethoven Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3151712,
+      "lng": -71.0990262,
+      "heading": 137.3,
+      "corridor_idx": 1,
+      "road_name": "Beethoven Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dalrymple Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Beethoven Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Marbury Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Egleston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Mendell Way",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:15Z"
+}

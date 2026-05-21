@@ -1,0 +1,440 @@
+{
+  "geoid": "250250603012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33083297235989,
+    "lng": -71.03625144610213
+  },
+  "income": 0,
+  "total_pois": 68,
+  "commercial_pois": 15,
+  "commercial_ratio": 0.221,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 11,
+    "food_drink": 8,
+    "retail": 7,
+    "other": 17,
+    "recreation": 24
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.335502,
+      "centroid_lng": -71.035884,
+      "radius_m": 109.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Village Pizza & Grill",
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.3294,
+      "centroid_lng": -71.035358,
+      "radius_m": 182.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": "Ticknor Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0360236,
+                42.3306363
+              ],
+              [
+                -71.0360215,
+                42.3305912
+              ],
+              [
+                -71.0359983,
+                42.3301044
+              ],
+              [
+                -71.0359751,
+                42.3296175
+              ],
+              [
+                -71.0359751,
+                42.3295935
+              ],
+              [
+                -71.0359751,
+                42.3295798
+              ],
+              [
+                -71.0359755,
+                42.3295486
+              ],
+              [
+                -71.0359739,
+                42.3295205
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ticknor Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250603012",
+            "debug_color": "#0fe2d9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333108,
+      "centroid_lng": -71.027318,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Local 149"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.335502,
+    "centroid_lng": -71.035884,
+    "radius_m": 109.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 5,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Village Pizza & Grill",
+      "Stop & Shop",
+      "Annie's Bakery and Cafe",
+      "Starbucks",
+      "Roza Lyons",
+      "Petula\u2019s"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.330625,
+      "lng": -71.0360231,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3306137,
+      "lng": -71.0360225,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3306025,
+      "lng": -71.036022,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3305912,
+      "lng": -71.0360215,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3304695,
+      "lng": -71.0360157,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3303478,
+      "lng": -71.0360099,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3302261,
+      "lng": -71.0360041,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3301044,
+      "lng": -71.0359983,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3299827,
+      "lng": -71.0359925,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3298609,
+      "lng": -71.0359867,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3297392,
+      "lng": -71.0359809,
+      "heading": 178.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3296175,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3296115,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3296055,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295995,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295935,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295901,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295866,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295832,
+      "lng": -71.0359751,
+      "heading": 180.0,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295798,
+      "lng": -71.0359751,
+      "heading": 180.5,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.329572,
+      "lng": -71.0359752,
+      "heading": 180.5,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295642,
+      "lng": -71.0359753,
+      "heading": 180.5,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295564,
+      "lng": -71.0359754,
+      "heading": 180.5,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295486,
+      "lng": -71.0359755,
+      "heading": 177.6,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295416,
+      "lng": -71.0359751,
+      "heading": 177.6,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295346,
+      "lng": -71.0359747,
+      "heading": 177.6,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3295275,
+      "lng": -71.0359743,
+      "heading": 177.6,
+      "corridor_idx": 1,
+      "road_name": "Ticknor Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Ticknor Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:58Z"
+}

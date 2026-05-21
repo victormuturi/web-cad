@@ -1,0 +1,789 @@
+{
+  "geoid": "250250604001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33382977018205,
+    "lng": -71.04285625657225
+  },
+  "income": 0,
+  "total_pois": 126,
+  "commercial_pois": 56,
+  "commercial_ratio": 0.444,
+  "poi_composition": {
+    "transit": 1,
+    "food_drink": 20,
+    "other": 12,
+    "retail": 26,
+    "office": 7,
+    "civic": 9,
+    "finance": 2,
+    "services": 1,
+    "recreation": 48
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": "Fourth Street Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0434804,
+                42.3346371
+              ],
+              [
+                -71.0434784,
+                42.3345796
+              ],
+              [
+                -71.0434793,
+                42.3344382
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fourth Street Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250604001",
+            "debug_color": "#d6dded",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.329546,
+      "centroid_lng": -71.049555,
+      "radius_m": 96.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329306,
+      "centroid_lng": -71.036582,
+      "radius_m": 8.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Colebrook Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.042195,
+                42.332594
+              ],
+              [
+                -71.0415339,
+                42.3326039
+              ],
+              [
+                -71.041462,
+                42.332605
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Colebrook Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250604001",
+            "debug_color": "#d6dded",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Shamrock Pub"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338229,
+      "centroid_lng": -71.044885,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337095,
+      "centroid_lng": -71.051444,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": "Fourth Street Place",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0434804,
+              42.3346371
+            ],
+            [
+              -71.0434784,
+              42.3345796
+            ],
+            [
+              -71.0434793,
+              42.3344382
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Fourth Street Place",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 25,
+          "geoid": "250250604001",
+          "debug_color": "#d6dded",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3346346,
+      "lng": -71.0434803,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346321,
+      "lng": -71.0434802,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346296,
+      "lng": -71.0434801,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346271,
+      "lng": -71.0434801,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346246,
+      "lng": -71.04348,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346221,
+      "lng": -71.0434799,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346196,
+      "lng": -71.0434798,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346171,
+      "lng": -71.0434797,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346146,
+      "lng": -71.0434796,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346121,
+      "lng": -71.0434795,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346096,
+      "lng": -71.0434794,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346071,
+      "lng": -71.0434794,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346046,
+      "lng": -71.0434793,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346021,
+      "lng": -71.0434792,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345996,
+      "lng": -71.0434791,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345971,
+      "lng": -71.043479,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345946,
+      "lng": -71.0434789,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345921,
+      "lng": -71.0434788,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345896,
+      "lng": -71.0434787,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345871,
+      "lng": -71.0434787,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345846,
+      "lng": -71.0434786,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345821,
+      "lng": -71.0434785,
+      "heading": 178.5,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345796,
+      "lng": -71.0434784,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345735,
+      "lng": -71.0434784,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345673,
+      "lng": -71.0434785,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345612,
+      "lng": -71.0434785,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.334555,
+      "lng": -71.0434786,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345489,
+      "lng": -71.0434786,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345427,
+      "lng": -71.0434786,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345366,
+      "lng": -71.0434787,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345304,
+      "lng": -71.0434787,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345243,
+      "lng": -71.0434788,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345181,
+      "lng": -71.0434788,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.334512,
+      "lng": -71.0434788,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345058,
+      "lng": -71.0434789,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344997,
+      "lng": -71.0434789,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344935,
+      "lng": -71.0434789,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344874,
+      "lng": -71.043479,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344812,
+      "lng": -71.043479,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344751,
+      "lng": -71.0434791,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344689,
+      "lng": -71.0434791,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344628,
+      "lng": -71.0434791,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344566,
+      "lng": -71.0434792,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344505,
+      "lng": -71.0434792,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3344443,
+      "lng": -71.0434793,
+      "heading": 180.3,
+      "corridor_idx": 0,
+      "road_name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3326006,
+      "lng": -71.0417543,
+      "heading": 88.8,
+      "corridor_idx": 8,
+      "road_name": "Colebrook Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3326043,
+      "lng": -71.0415099,
+      "heading": 88.8,
+      "corridor_idx": 8,
+      "road_name": "Colebrook Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Fourth Street Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Colebrook Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:02Z"
+}

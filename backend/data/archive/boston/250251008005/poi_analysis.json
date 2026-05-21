@@ -1,0 +1,477 @@
+{
+  "geoid": "250251008005",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27683407807439,
+    "lng": -71.0639768942749
+  },
+  "income": 0,
+  "total_pois": 68,
+  "commercial_pois": 24,
+  "commercial_ratio": 0.353,
+  "poi_composition": {
+    "civic": 6,
+    "food_drink": 5,
+    "other": 27,
+    "retail": 10,
+    "recreation": 11,
+    "finance": 1,
+    "services": 2,
+    "office": 6
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.283417,
+      "centroid_lng": -71.064948,
+      "radius_m": 52.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tavolo",
+        "Unknown",
+        "Ashmont Cycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.273202,
+      "centroid_lng": -71.067927,
+      "radius_m": 103.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 1,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": "Adams Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.067648,
+                42.2722769
+              ],
+              [
+                -71.0677266,
+                42.2722787
+              ],
+              [
+                -71.0678104,
+                42.2722737
+              ],
+              [
+                -71.0678496,
+                42.2722716
+              ],
+              [
+                -71.0679446,
+                42.2722633
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adams Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250251008005",
+            "debug_color": "#3d00ce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Rockland Trust",
+        "The Ice Creamsmith",
+        "CVS Pharmacy",
+        "Pat's Pizza",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.270874,
+      "centroid_lng": -71.066161,
+      "radius_m": 117.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.067648,
+                42.2722769
+              ],
+              [
+                -71.0677266,
+                42.2722787
+              ],
+              [
+                -71.0678104,
+                42.2722737
+              ],
+              [
+                -71.0678496,
+                42.2722716
+              ],
+              [
+                -71.0679446,
+                42.2722633
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251008005",
+            "debug_color": "#3d00ce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Standish Village",
+        "Madre Osteria Bar & Resturant"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.276954,
+      "centroid_lng": -71.062853,
+      "radius_m": 145.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Richview Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.060096,
+                42.278072
+              ],
+              [
+                -71.0601191,
+                42.2780569
+              ],
+              [
+                -71.0601443,
+                42.2780442
+              ],
+              [
+                -71.0602017,
+                42.278027
+              ],
+              [
+                -71.0617191,
+                42.2775786
+              ],
+              [
+                -71.06221,
+                42.278038
+              ],
+              [
+                -71.062223,
+                42.278096
+              ],
+              [
+                -71.062202,
+                42.278138
+              ],
+              [
+                -71.062166,
+                42.278159
+              ],
+              [
+                -71.062017,
+                42.278201
+              ],
+              [
+                -71.060989,
+                42.278513
+              ],
+              [
+                -71.060443,
+                42.278654
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Richview Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251008005",
+            "debug_color": "#3d00ce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Peter Greene Field",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.272613,
+      "centroid_lng": -71.062468,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278726,
+      "centroid_lng": -71.069119,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sunoco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271882,
+      "centroid_lng": -71.069701,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280594,
+      "centroid_lng": -71.066836,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Boston Home"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.283417,
+    "centroid_lng": -71.064948,
+    "radius_m": 52.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 1,
+      "retail": 6
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Tavolo",
+      "Unknown",
+      "Ashmont Cycles",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2722779,
+      "lng": -71.0676929,
+      "heading": 271.8,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.272278,
+      "lng": -71.0677386,
+      "heading": 265.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2722751,
+      "lng": -71.0677865,
+      "heading": 265.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2722731,
+      "lng": -71.0678216,
+      "heading": 265.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2722719,
+      "lng": -71.067844,
+      "heading": 265.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.272268,
+      "lng": -71.0678903,
+      "heading": 263.3,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2722781,
+      "lng": -71.0677004,
+      "heading": 271.8,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.272277,
+      "lng": -71.0677545,
+      "heading": 265.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722737,
+      "lng": -71.0678104,
+      "heading": 265.9,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722723,
+      "lng": -71.0678365,
+      "heading": 265.9,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2722688,
+      "lng": -71.0678813,
+      "heading": 263.3,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2780463,
+      "lng": -71.0601401,
+      "heading": 235.7,
+      "corridor_idx": 3,
+      "road_name": "Richview Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2777281,
+      "lng": -71.0612133,
+      "heading": 248.2,
+      "corridor_idx": 3,
+      "road_name": "Richview Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.278067,
+      "lng": -71.0622165,
+      "heading": 350.6,
+      "corridor_idx": 3,
+      "road_name": "Richview Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.278145,
+      "lng": -71.06219,
+      "heading": 51.7,
+      "corridor_idx": 3,
+      "road_name": "Richview Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.278253,
+      "lng": -71.0618457,
+      "heading": 67.7,
+      "corridor_idx": 3,
+      "road_name": "Richview Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Richview Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:26Z"
+}

@@ -1,0 +1,282 @@
+{
+  "geoid": "250251009003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27600318227579,
+    "lng": -71.07524744490638
+  },
+  "income": 0,
+  "total_pois": 50,
+  "commercial_pois": 22,
+  "commercial_ratio": 0.44,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 8,
+    "other": 13,
+    "retail": 6,
+    "office": 7,
+    "recreation": 6,
+    "finance": 1,
+    "food_drink": 4,
+    "services": 4
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.27009,
+      "centroid_lng": -71.072824,
+      "radius_m": 148.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Steel & Rye",
+        "Sunoco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.273202,
+      "centroid_lng": -71.067927,
+      "radius_m": 103.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 1,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Rockland Trust",
+        "The Ice Creamsmith",
+        "CVS Pharmacy",
+        "Pat's Pizza",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.273276,
+      "centroid_lng": -71.081764,
+      "radius_m": 37.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Entre Familia",
+        "Foley Senior Residences",
+        "Entre Familia Greater Boston Food Bank Food Pantry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.271954,
+      "centroid_lng": -71.080059,
+      "radius_m": 16.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Wyman's Reentry Center",
+        "Boston Public Health Commission Transitions Program"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271959,
+      "centroid_lng": -71.083272,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "SPARK Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275395,
+      "centroid_lng": -71.083307,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mattapan Heights Adult Day Health Program"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278726,
+      "centroid_lng": -71.069119,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sunoco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278637,
+      "centroid_lng": -71.080407,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Norfolk Hardware and Home Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275607,
+      "centroid_lng": -71.074698,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Clearwater Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.075256,
+                42.27499
+              ],
+              [
+                -71.075361,
+                42.275204
+              ],
+              [
+                -71.075405,
+                42.275364
+              ],
+              [
+                -71.075405,
+                42.27549
+              ],
+              [
+                -71.075347,
+                42.275636
+              ],
+              [
+                -71.075142,
+                42.275992
+              ],
+              [
+                -71.0750004,
+                42.2761885
+              ],
+              [
+                -71.074946,
+                42.276264
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Clearwater Drive",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251009003",
+            "debug_color": "#a56479",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Harbor Health"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271882,
+      "centroid_lng": -71.069701,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.27009,
+    "centroid_lng": -71.072824,
+    "radius_m": 148.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 1,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Steel & Rye",
+      "Sunoco"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "Clearwater Drive",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:29Z"
+}

@@ -1,0 +1,312 @@
+{
+  "geoid": "250251401062",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27674088604156,
+    "lng": -71.13669952498657
+  },
+  "income": 0,
+  "total_pois": 17,
+  "commercial_pois": 5,
+  "commercial_ratio": 0.294,
+  "poi_composition": {
+    "recreation": 8,
+    "food_drink": 2,
+    "other": 2,
+    "retail": 1,
+    "office": 2,
+    "civic": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277945,
+      "centroid_lng": -71.137023,
+      "radius_m": 129.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1
+      },
+      "road_name": "Mercedes View",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1372804,
+                42.277319
+              ],
+              [
+                -71.1369463,
+                42.277596
+              ],
+              [
+                -71.1368544,
+                42.2776068
+              ],
+              [
+                -71.1367895,
+                42.2776001
+              ],
+              [
+                -71.1367421,
+                42.2775794
+              ],
+              [
+                -71.1363343,
+                42.2773274
+              ],
+              [
+                -71.1360617,
+                42.2771469
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Mercedes View",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251401062",
+            "debug_color": "#355ea6",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bani",
+        "Pleasant Cafe",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281524,
+      "centroid_lng": -71.133356,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.274769,
+      "centroid_lng": -71.134714,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.277945,
+    "centroid_lng": -71.137023,
+    "radius_m": 129.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 2,
+      "office": 1
+    },
+    "road_name": "Mercedes View",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1372804,
+              42.277319
+            ],
+            [
+              -71.1369463,
+              42.277596
+            ],
+            [
+              -71.1368544,
+              42.2776068
+            ],
+            [
+              -71.1367895,
+              42.2776001
+            ],
+            [
+              -71.1367421,
+              42.2775794
+            ],
+            [
+              -71.1363343,
+              42.2773274
+            ],
+            [
+              -71.1360617,
+              42.2771469
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Mercedes View",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251401062",
+          "debug_color": "#355ea6",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bani",
+      "Pleasant Cafe",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2774229,
+      "lng": -71.1371551,
+      "heading": 41.7,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2775267,
+      "lng": -71.1370298,
+      "heading": 41.7,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2775974,
+      "lng": -71.1369348,
+      "heading": 81.0,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2776014,
+      "lng": -71.1369004,
+      "heading": 81.0,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2776055,
+      "lng": -71.1368659,
+      "heading": 81.0,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2776051,
+      "lng": -71.1368382,
+      "heading": 97.9,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2776026,
+      "lng": -71.1368138,
+      "heading": 97.9,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2776001,
+      "lng": -71.1367895,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2775923,
+      "lng": -71.1367717,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2775846,
+      "lng": -71.136754,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2775479,
+      "lng": -71.1366911,
+      "heading": 129.9,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2774534,
+      "lng": -71.1365382,
+      "heading": 129.9,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2773589,
+      "lng": -71.1363853,
+      "heading": 129.9,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2772823,
+      "lng": -71.1362661,
+      "heading": 131.8,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2772146,
+      "lng": -71.1361639,
+      "heading": 131.8,
+      "corridor_idx": 0,
+      "road_name": "Mercedes View",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Mercedes View",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:52Z"
+}

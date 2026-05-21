@@ -1,0 +1,2572 @@
+{
+  "geoid": "250250103002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33980818976274,
+    "lng": -71.10399469176173
+  },
+  "income": 0,
+  "total_pois": 500,
+  "commercial_pois": 255,
+  "commercial_ratio": 0.51,
+  "poi_composition": {
+    "transit": 3,
+    "civic": 32,
+    "other": 133,
+    "retail": 141,
+    "services": 14,
+    "food_drink": 77,
+    "recreation": 77,
+    "office": 14,
+    "finance": 7,
+    "entertainment": 2
+  },
+  "dominant_usage": "retail",
+  "commercial_corridors": [
+    {
+      "poi_count": 59,
+      "centroid_lat": 42.344492,
+      "centroid_lng": -71.100735,
+      "radius_m": 195.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 18,
+        "retail": 31,
+        "services": 4,
+        "finance": 4,
+        "office": 2
+      },
+      "road_name": "Avenue Louis Pasteur",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1010569,
+                42.3401642
+              ],
+              [
+                -71.1010077,
+                42.3401943
+              ],
+              [
+                -71.1009613,
+                42.3402139
+              ],
+              [
+                -71.1009082,
+                42.3402313
+              ],
+              [
+                -71.1008562,
+                42.3402442
+              ],
+              [
+                -71.100833,
+                42.3402481
+              ],
+              [
+                -71.1007937,
+                42.3402517
+              ],
+              [
+                -71.1007701,
+                42.3402514
+              ],
+              [
+                -71.1007469,
+                42.3402512
+              ],
+              [
+                -71.100711,
+                42.3402484
+              ],
+              [
+                -71.1006641,
+                42.340252
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Avenue Louis Pasteur",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 59,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Starbucks",
+        "west elm",
+        "Lapels",
+        "Chipotle",
+        "Blue Bikes - BIDMC - Brookline at Burlington St",
+        "Blue Bikes - Landmark Centre",
+        "Target",
+        "Fenway Health Pharmacy",
+        "Tatte Bakery & Cafe",
+        "Starbucks"
+      ]
+    },
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.346086,
+      "centroid_lng": -71.107421,
+      "radius_m": 216.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 8,
+        "food_drink": 17,
+        "office": 1,
+        "services": 2
+      },
+      "road_name": "Pilgrim Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1034615,
+                42.3425564
+              ],
+              [
+                -71.103631,
+                42.3426184
+              ],
+              [
+                -71.103777,
+                42.3426333
+              ],
+              [
+                -71.1039234,
+                42.3426456
+              ],
+              [
+                -71.104211,
+                42.3426437
+              ],
+              [
+                -71.104395,
+                42.3426328
+              ],
+              [
+                -71.1045036,
+                42.3426201
+              ],
+              [
+                -71.104649,
+                42.342589
+              ],
+              [
+                -71.10494,
+                42.342504
+              ],
+              [
+                -71.1051856,
+                42.3423997
+              ],
+              [
+                -71.1053839,
+                42.3422886
+              ],
+              [
+                -71.105735,
+                42.3419621
+              ],
+              [
+                -71.1061262,
+                42.3415922
+              ],
+              [
+                -71.1062675,
+                42.3414549
+              ],
+              [
+                -71.1066393,
+                42.3411034
+              ],
+              [
+                -71.1067202,
+                42.3410237
+              ],
+              [
+                -71.1067672,
+                42.3409785
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Pilgrim Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 28,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tatte Bakery",
+        "Japonaise Bakery",
+        "Gyu-Kaku",
+        "Sol Azteca",
+        "Baby Cafe",
+        "Kyo Matcha",
+        "H Mart",
+        "Taberna de Haro",
+        "Sushi Express",
+        "Tbaar"
+      ]
+    },
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.338332,
+      "centroid_lng": -71.106401,
+      "radius_m": 232.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 14,
+        "food_drink": 8,
+        "services": 2,
+        "office": 1
+      },
+      "road_name": "Longwood Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1061449,
+                42.3382801
+              ],
+              [
+                -71.1062055,
+                42.3383141
+              ],
+              [
+                -71.1064447,
+                42.3384488
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1064447,
+                42.3384488
+              ],
+              [
+                -71.1068038,
+                42.3386509
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1058539,
+                42.3381163
+              ],
+              [
+                -71.10608,
+                42.3382435
+              ],
+              [
+                -71.1061449,
+                42.3382801
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1056352,
+                42.3379932
+              ],
+              [
+                -71.1058539,
+                42.3381163
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.105152,
+                42.3377985
+              ],
+              [
+                -71.105232,
+                42.3378274
+              ],
+              [
+                -71.1055529,
+                42.3379526
+              ],
+              [
+                -71.1055887,
+                42.3379691
+              ],
+              [
+                -71.1056352,
+                42.3379932
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1048136,
+                42.3376661
+              ],
+              [
+                -71.105077,
+                42.3377692
+              ],
+              [
+                -71.105152,
+                42.3377985
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1043183,
+                42.3374725
+              ],
+              [
+                -71.1045264,
+                42.3375538
+              ],
+              [
+                -71.1048136,
+                42.3376661
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1033973,
+                42.3371178
+              ],
+              [
+                -71.103567,
+                42.3371831
+              ],
+              [
+                -71.1043183,
+                42.3374725
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Longwood Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Starbucks",
+        "Starbucks",
+        "Boloco",
+        "Harvard Medical Center Coop",
+        "CVS Pharmacy",
+        "Longwood Galleria Food Court",
+        "Longwood Optical",
+        "Blue Bikes - Longwood Ave / Binney St",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.333908,
+      "centroid_lng": -71.104373,
+      "radius_m": 177.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 11,
+        "services": 3,
+        "finance": 3
+      },
+      "road_name": "Oscar C. Tugo Circle",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1030559,
+                42.3369832
+              ],
+              [
+                -71.1030142,
+                42.3370458
+              ],
+              [
+                -71.1029853,
+                42.3370888
+              ],
+              [
+                -71.1029634,
+                42.3371507
+              ],
+              [
+                -71.1029801,
+                42.3372145
+              ],
+              [
+                -71.1030128,
+                42.3372566
+              ],
+              [
+                -71.1030354,
+                42.3372806
+              ],
+              [
+                -71.1030552,
+                42.3372983
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Oscar C. Tugo Circle",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 21,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1030552,
+                42.3372983
+              ],
+              [
+                -71.1030914,
+                42.3373
+              ],
+              [
+                -71.1031607,
+                42.3373025
+              ],
+              [
+                -71.1032394,
+                42.3372953
+              ],
+              [
+                -71.1032884,
+                42.3372692
+              ],
+              [
+                -71.1033384,
+                42.3372101
+              ],
+              [
+                -71.1033585,
+                42.337178
+              ],
+              [
+                -71.1033973,
+                42.3371178
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Oscar C. Tugo Circle",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 21,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Penguin Pizza",
+        "Blue Bikes - Brigham Cir / Huntington Ave",
+        "Great Hill Dental Partners",
+        "Walgreens",
+        "Stop & Shop",
+        "Blue Bikes - One Brigham Circle",
+        "TGI Fridays",
+        "7-Eleven",
+        "Bank of America",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.3435,
+      "centroid_lng": -71.098698,
+      "radius_m": 149.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 13,
+        "office": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thornton's",
+        "Phinista",
+        "Rod Dee",
+        "El Pelon",
+        "Blackjack Pasta Bar",
+        "Basho",
+        "The Handle Bar",
+        "Pavement Coffeehouse",
+        "Regina Pizzeria",
+        "Citizen Public House & Oyster Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.334944,
+      "centroid_lng": -71.102652,
+      "radius_m": 215.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "services": 1,
+        "retail": 11
+      },
+      "road_name": "Blackfan Circle",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.105152,
+                42.3377985
+              ],
+              [
+                -71.1050955,
+                42.3378455
+              ],
+              [
+                -71.1045981,
+                42.3382554
+              ],
+              [
+                -71.1045279,
+                42.3383173
+              ],
+              [
+                -71.1043529,
+                42.3384636
+              ],
+              [
+                -71.1041892,
+                42.3386173
+              ],
+              [
+                -71.1039711,
+                42.3388121
+              ],
+              [
+                -71.1035907,
+                42.3391512
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blackfan Circle",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1022629,
+                42.3395395
+              ],
+              [
+                -71.1018477,
+                42.3393675
+              ],
+              [
+                -71.1018138,
+                42.3393538
+              ],
+              [
+                -71.1016632,
+                42.3392932
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blackfan Circle",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1035907,
+                42.3391512
+              ],
+              [
+                -71.1029478,
+                42.3397245
+              ],
+              [
+                -71.1028817,
+                42.3397556
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blackfan Circle",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1028817,
+                42.3397556
+              ],
+              [
+                -71.1028147,
+                42.3397676
+              ],
+              [
+                -71.1027511,
+                42.3397649
+              ],
+              [
+                -71.1026809,
+                42.339747
+              ],
+              [
+                -71.1025723,
+                42.3396965
+              ],
+              [
+                -71.1024233,
+                42.3396221
+              ],
+              [
+                -71.1022629,
+                42.3395395
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blackfan Circle",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Squealing Pig",
+        "US Post Office",
+        "Courtyard Cafe",
+        "Bluebikes - St. Alphonsus St at Tremont St",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.33717,
+      "centroid_lng": -71.102689,
+      "radius_m": 191.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 11,
+        "office": 1
+      },
+      "road_name": "Binney Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1061449,
+                42.3382801
+              ],
+              [
+                -71.1060841,
+                42.3383426
+              ],
+              [
+                -71.105935,
+                42.338502
+              ],
+              [
+                -71.1055259,
+                42.3389014
+              ],
+              [
+                -71.1054035,
+                42.3390145
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Binney Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 12,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Paul F. Glenn Center for Biology of Aging Research",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.33893,
+      "centroid_lng": -71.108511,
+      "radius_m": 180.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 9
+      },
+      "road_name": "Brookline Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1065003,
+                42.3396379
+              ],
+              [
+                -71.1062248,
+                42.3399026
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Brookline Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1062248,
+                42.3399026
+              ],
+              [
+                -71.1059669,
+                42.3401503
+              ],
+              [
+                -71.1058883,
+                42.3402258
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Brookline Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.345131,
+      "centroid_lng": -71.098118,
+      "radius_m": 156.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "office": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jersey St at Boylston St.",
+        "CorePower Yoga",
+        "Official Red Sox Team Store",
+        "Invictus Fenway",
+        "Unknown",
+        "Blaze Pizza",
+        "Bluebikes",
+        "Unknown",
+        "Red Sox Team Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.336277,
+      "centroid_lng": -71.099833,
+      "radius_m": 39.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "MassArt Film Society",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.33356,
+      "centroid_lng": -71.105938,
+      "radius_m": 136.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Massachusetts Eye and Ear, Longwood",
+        "Laughing Monk",
+        "Tbaar",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.336694,
+      "centroid_lng": -71.097728,
+      "radius_m": 105.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.339682,
+      "centroid_lng": -71.100695,
+      "radius_m": 174.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1010569,
+                42.3401642
+              ],
+              [
+                -71.1010077,
+                42.3401943
+              ],
+              [
+                -71.1009613,
+                42.3402139
+              ],
+              [
+                -71.1009082,
+                42.3402313
+              ],
+              [
+                -71.1008562,
+                42.3402442
+              ],
+              [
+                -71.100833,
+                42.3402481
+              ],
+              [
+                -71.1007937,
+                42.3402517
+              ],
+              [
+                -71.1007701,
+                42.3402514
+              ],
+              [
+                -71.1007469,
+                42.3402512
+              ],
+              [
+                -71.100711,
+                42.3402484
+              ],
+              [
+                -71.1006641,
+                42.340252
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1010569,
+                42.3401642
+              ],
+              [
+                -71.1012934,
+                42.3398244
+              ],
+              [
+                -71.101556,
+                42.3394472
+              ],
+              [
+                -71.1016632,
+                42.3392932
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1022629,
+                42.3395395
+              ],
+              [
+                -71.1018477,
+                42.3393675
+              ],
+              [
+                -71.1018138,
+                42.3393538
+              ],
+              [
+                -71.1016632,
+                42.3392932
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Colleges of the Fenway",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.340659,
+      "centroid_lng": -71.109747,
+      "radius_m": 139.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": "Short Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.107381,
+                42.3413182
+              ],
+              [
+                -71.1074029,
+                42.3413319
+              ],
+              [
+                -71.1075294,
+                42.3414103
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Short Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1073423,
+                42.3412941
+              ],
+              [
+                -71.107381,
+                42.3413182
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Short Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1072726,
+                42.3412528
+              ],
+              [
+                -71.1073423,
+                42.3412941
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Short Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1067672,
+                42.3409785
+              ],
+              [
+                -71.1068204,
+                42.3410178
+              ],
+              [
+                -71.1068878,
+                42.3410576
+              ],
+              [
+                -71.1070156,
+                42.3411006
+              ],
+              [
+                -71.1072726,
+                42.3412528
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Short Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.339839,
+      "centroid_lng": -71.108217,
+      "radius_m": 78.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1083055,
+                42.3395108
+              ],
+              [
+                -71.1082615,
+                42.3395561
+              ],
+              [
+                -71.1080067,
+                42.3398218
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1095394,
+                42.3402154
+              ],
+              [
+                -71.1095926,
+                42.3402387
+              ],
+              [
+                -71.1096365,
+                42.3402556
+              ],
+              [
+                -71.1096847,
+                42.3402726
+              ],
+              [
+                -71.1097043,
+                42.3402783
+              ],
+              [
+                -71.1097238,
+                42.340284
+              ],
+              [
+                -71.1097306,
+                42.3402857
+              ],
+              [
+                -71.1097649,
+                42.340293
+              ],
+              [
+                -71.1097864,
+                42.3402977
+              ],
+              [
+                -71.1099145,
+                42.3403154
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1073423,
+                42.3412941
+              ],
+              [
+                -71.107381,
+                42.3413182
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.341739,
+      "centroid_lng": -71.096937,
+      "radius_m": 122.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thaitation",
+        "7-Eleven",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.338745,
+      "centroid_lng": -71.095491,
+      "radius_m": 131.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Museum of Fine Arts Bookstore & Shop",
+        "Taste cafe & wine bar",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.338201,
+      "centroid_lng": -71.099341,
+      "radius_m": 68.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe G"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.339802,
+      "centroid_lng": -71.105297,
+      "radius_m": 135.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1062248,
+                42.3399026
+              ],
+              [
+                -71.1059669,
+                42.3401503
+              ],
+              [
+                -71.1058883,
+                42.3402258
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1065003,
+                42.3396379
+              ],
+              [
+                -71.1062248,
+                42.3399026
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1061449,
+                42.3382801
+              ],
+              [
+                -71.1060841,
+                42.3383426
+              ],
+              [
+                -71.105935,
+                42.338502
+              ],
+              [
+                -71.1055259,
+                42.3389014
+              ],
+              [
+                -71.1054035,
+                42.3390145
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.3361,
+      "centroid_lng": -71.107848,
+      "radius_m": 42.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Panera Bread",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.341708,
+      "centroid_lng": -71.105187,
+      "radius_m": 82.7,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1034615,
+                42.3425564
+              ],
+              [
+                -71.103631,
+                42.3426184
+              ],
+              [
+                -71.103777,
+                42.3426333
+              ],
+              [
+                -71.1039234,
+                42.3426456
+              ],
+              [
+                -71.104211,
+                42.3426437
+              ],
+              [
+                -71.104395,
+                42.3426328
+              ],
+              [
+                -71.1045036,
+                42.3426201
+              ],
+              [
+                -71.104649,
+                42.342589
+              ],
+              [
+                -71.10494,
+                42.342504
+              ],
+              [
+                -71.1051856,
+                42.3423997
+              ],
+              [
+                -71.1053839,
+                42.3422886
+              ],
+              [
+                -71.105735,
+                42.3419621
+              ],
+              [
+                -71.1061262,
+                42.3415922
+              ],
+              [
+                -71.1062675,
+                42.3414549
+              ],
+              [
+                -71.1066393,
+                42.3411034
+              ],
+              [
+                -71.1067202,
+                42.3410237
+              ],
+              [
+                -71.1067672,
+                42.3409785
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "entertainment",
+            "poi_count": 2,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1058883,
+                42.3402258
+              ],
+              [
+                -71.1058414,
+                42.3402708
+              ],
+              [
+                -71.1058169,
+                42.3402944
+              ],
+              [
+                -71.1057471,
+                42.3403614
+              ],
+              [
+                -71.1050549,
+                42.3410262
+              ],
+              [
+                -71.1034615,
+                42.3425564
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "entertainment",
+            "poi_count": 2,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1062248,
+                42.3399026
+              ],
+              [
+                -71.1059669,
+                42.3401503
+              ],
+              [
+                -71.1058883,
+                42.3402258
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "entertainment",
+            "poi_count": 2,
+            "geoid": "250250103002",
+            "debug_color": "#48bf5a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Wheelock Family Theatre",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.339976,
+      "centroid_lng": -71.097915,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 59,
+    "centroid_lat": 42.344492,
+    "centroid_lng": -71.100735,
+    "radius_m": 195.7,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 18,
+      "retail": 31,
+      "services": 4,
+      "finance": 4,
+      "office": 2
+    },
+    "road_name": "Avenue Louis Pasteur",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1010569,
+              42.3401642
+            ],
+            [
+              -71.1010077,
+              42.3401943
+            ],
+            [
+              -71.1009613,
+              42.3402139
+            ],
+            [
+              -71.1009082,
+              42.3402313
+            ],
+            [
+              -71.1008562,
+              42.3402442
+            ],
+            [
+              -71.100833,
+              42.3402481
+            ],
+            [
+              -71.1007937,
+              42.3402517
+            ],
+            [
+              -71.1007701,
+              42.3402514
+            ],
+            [
+              -71.1007469,
+              42.3402512
+            ],
+            [
+              -71.100711,
+              42.3402484
+            ],
+            [
+              -71.1006641,
+              42.340252
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Avenue Louis Pasteur",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 59,
+          "geoid": "250250103002",
+          "debug_color": "#48bf5a",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Starbucks",
+      "west elm",
+      "Lapels",
+      "Chipotle",
+      "Blue Bikes - BIDMC - Brookline at Burlington St",
+      "Blue Bikes - Landmark Centre",
+      "Target",
+      "Fenway Health Pharmacy",
+      "Tatte Bakery & Cafe",
+      "Starbucks"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3401767,
+      "lng": -71.1010364,
+      "heading": 50.4,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3401893,
+      "lng": -71.1010159,
+      "heading": 50.4,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3401992,
+      "lng": -71.1009961,
+      "heading": 60.3,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402074,
+      "lng": -71.1009768,
+      "heading": 60.3,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402154,
+      "lng": -71.1009569,
+      "heading": 66.1,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402226,
+      "lng": -71.1009347,
+      "heading": 66.1,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402299,
+      "lng": -71.1009126,
+      "heading": 66.1,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402356,
+      "lng": -71.1008909,
+      "heading": 71.4,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.340241,
+      "lng": -71.1008692,
+      "heading": 71.4,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402448,
+      "lng": -71.1008523,
+      "heading": 77.2,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402465,
+      "lng": -71.1008427,
+      "heading": 77.2,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402481,
+      "lng": -71.100833,
+      "heading": 82.9,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402496,
+      "lng": -71.1008166,
+      "heading": 82.9,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402511,
+      "lng": -71.1008002,
+      "heading": 82.9,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402516,
+      "lng": -71.1007878,
+      "heading": 91.0,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402515,
+      "lng": -71.100778,
+      "heading": 91.0,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402514,
+      "lng": -71.1007682,
+      "heading": 90.7,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402513,
+      "lng": -71.1007585,
+      "heading": 90.7,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402512,
+      "lng": -71.1007488,
+      "heading": 90.7,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402503,
+      "lng": -71.1007349,
+      "heading": 96.0,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402491,
+      "lng": -71.10072,
+      "heading": 96.0,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.340249,
+      "lng": -71.1007032,
+      "heading": 84.1,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402505,
+      "lng": -71.1006836,
+      "heading": 84.1,
+      "corridor_idx": 0,
+      "road_name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3426234,
+      "lng": -71.1036797,
+      "heading": 277.9,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426415,
+      "lng": -71.1038746,
+      "heading": 276.5,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426437,
+      "lng": -71.104211,
+      "heading": 265.4,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426286,
+      "lng": -71.1044312,
+      "heading": 261.0,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3425994,
+      "lng": -71.1046005,
+      "heading": 253.9,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.342504,
+      "lng": -71.10494,
+      "heading": 240.1,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3423627,
+      "lng": -71.1052517,
+      "heading": 232.8,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3420709,
+      "lng": -71.105618,
+      "heading": 218.5,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3415922,
+      "lng": -71.1061262,
+      "heading": 217.3,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3413377,
+      "lng": -71.1063914,
+      "heading": 218.0,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3410503,
+      "lng": -71.1066932,
+      "heading": 216.9,
+      "corridor_idx": 1,
+      "road_name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3383141,
+      "lng": -71.1062055,
+      "heading": 307.3,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3385498,
+      "lng": -71.1066242,
+      "heading": 307.3,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3382435,
+      "lng": -71.10608,
+      "heading": 307.3,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3380547,
+      "lng": -71.1057445,
+      "heading": 307.3,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3379526,
+      "lng": -71.1055529,
+      "heading": 301.9,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3377692,
+      "lng": -71.105077,
+      "heading": 297.9,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3375538,
+      "lng": -71.1045264,
+      "heading": 297.9,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3371831,
+      "lng": -71.103567,
+      "heading": 297.5,
+      "corridor_idx": 2,
+      "road_name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.337063,
+      "lng": -71.1030026,
+      "heading": 26.4,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3371383,
+      "lng": -71.1029678,
+      "heading": 14.7,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3372229,
+      "lng": -71.1029866,
+      "heading": 330.1,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.337271,
+      "lng": -71.1030264,
+      "heading": 325.2,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.337301,
+      "lng": -71.1031191,
+      "heading": 272.8,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3372967,
+      "lng": -71.1032237,
+      "heading": 262.9,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3372574,
+      "lng": -71.1032984,
+      "heading": 212.0,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3371908,
+      "lng": -71.1033505,
+      "heading": 204.8,
+      "corridor_idx": 3,
+      "road_name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3383904,
+      "lng": -71.1044404,
+      "heading": 41.5,
+      "corridor_idx": 5,
+      "road_name": "Blackfan Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3393607,
+      "lng": -71.1018308,
+      "heading": 118.7,
+      "corridor_idx": 5,
+      "road_name": "Blackfan Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3397245,
+      "lng": -71.1029478,
+      "heading": 57.5,
+      "corridor_idx": 5,
+      "road_name": "Blackfan Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.339747,
+      "lng": -71.1026809,
+      "heading": 122.2,
+      "corridor_idx": 5,
+      "road_name": "Blackfan Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3383218,
+      "lng": -71.1061044,
+      "heading": 35.7,
+      "corridor_idx": 6,
+      "road_name": "Binney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3383957,
+      "lng": -71.1060344,
+      "heading": 34.7,
+      "corridor_idx": 6,
+      "road_name": "Binney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.338502,
+      "lng": -71.105935,
+      "heading": 37.1,
+      "corridor_idx": 6,
+      "road_name": "Binney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3387683,
+      "lng": -71.1056623,
+      "heading": 37.1,
+      "corridor_idx": 6,
+      "road_name": "Binney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3389391,
+      "lng": -71.1054851,
+      "heading": 38.7,
+      "corridor_idx": 6,
+      "road_name": "Binney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3397261,
+      "lng": -71.1064085,
+      "heading": 37.6,
+      "corridor_idx": 7,
+      "road_name": "Brookline Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3398144,
+      "lng": -71.1063166,
+      "heading": 37.6,
+      "corridor_idx": 7,
+      "road_name": "Brookline Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3400677,
+      "lng": -71.1060529,
+      "heading": 37.6,
+      "corridor_idx": 7,
+      "road_name": "Brookline Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3401755,
+      "lng": -71.1059407,
+      "heading": 37.6,
+      "corridor_idx": 7,
+      "road_name": "Brookline Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402481,
+      "lng": -71.100833,
+      "heading": 82.9,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3396358,
+      "lng": -71.1014247,
+      "heading": 207.2,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3413319,
+      "lng": -71.1074029,
+      "heading": 310.0,
+      "corridor_idx": 13,
+      "road_name": "Short Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3413062,
+      "lng": -71.1073617,
+      "heading": 310.1,
+      "corridor_idx": 13,
+      "road_name": "Short Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3395561,
+      "lng": -71.1082615,
+      "heading": 35.3,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3402811,
+      "lng": -71.1097141,
+      "heading": 291.6,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3401503,
+      "lng": -71.1059669,
+      "heading": 37.6,
+      "corridor_idx": 18,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3397703,
+      "lng": -71.1063626,
+      "heading": 37.6,
+      "corridor_idx": 18,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.342504,
+      "lng": -71.10494,
+      "heading": 240.1,
+      "corridor_idx": 20,
+      "road_name": null,
+      "dominant_category": "entertainment"
+    },
+    {
+      "lat": 42.3403279,
+      "lng": -71.105782,
+      "heading": 37.6,
+      "corridor_idx": 20,
+      "road_name": null,
+      "dominant_category": "entertainment"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Avenue Louis Pasteur",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Pilgrim Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Longwood Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Oscar C. Tugo Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Blackfan Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Binney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Brookline Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Short Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:47Z"
+}

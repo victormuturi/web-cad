@@ -1,0 +1,622 @@
+{
+  "geoid": "250250810011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.330155707008075,
+    "lng": -71.1038703226637
+  },
+  "income": 0,
+  "total_pois": 246,
+  "commercial_pois": 99,
+  "commercial_ratio": 0.402,
+  "poi_composition": {
+    "civic": 24,
+    "services": 8,
+    "food_drink": 22,
+    "recreation": 71,
+    "retail": 52,
+    "other": 51,
+    "finance": 5,
+    "entertainment": 1,
+    "transit": 1,
+    "office": 11
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.333908,
+      "centroid_lng": -71.104373,
+      "radius_m": 177.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 11,
+        "services": 3,
+        "finance": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Penguin Pizza",
+        "Blue Bikes - Brigham Cir / Huntington Ave",
+        "Great Hill Dental Partners",
+        "Walgreens",
+        "Stop & Shop",
+        "Blue Bikes - One Brigham Circle",
+        "TGI Fridays",
+        "7-Eleven",
+        "Bank of America",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.334944,
+      "centroid_lng": -71.102652,
+      "radius_m": 215.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "services": 1,
+        "retail": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Squealing Pig",
+        "US Post Office",
+        "Courtyard Cafe",
+        "Bluebikes - St. Alphonsus St at Tremont St",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.336776,
+      "centroid_lng": -71.102778,
+      "radius_m": 181.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.331334,
+      "centroid_lng": -71.111594,
+      "radius_m": 203.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "services": 1,
+        "food_drink": 4,
+        "office": 1
+      },
+      "road_name": "Iroquois Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.107315,
+                42.330873
+              ],
+              [
+                -71.1070791,
+                42.330825
+              ],
+              [
+                -71.1069679,
+                42.330804
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Iroquois Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250810011",
+            "debug_color": "#a6b8be",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Citgo",
+        "Dunkin'",
+        "Subway",
+        "Wok n Tak",
+        "Unknown",
+        "Unknown",
+        "Caf\u00e9 La Paz",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.336277,
+      "centroid_lng": -71.099833,
+      "radius_m": 39.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "MassArt Film Society",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.33356,
+      "centroid_lng": -71.105938,
+      "radius_m": 136.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.107315,
+                42.330873
+              ],
+              [
+                -71.1070791,
+                42.330825
+              ],
+              [
+                -71.1069679,
+                42.330804
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 7,
+            "geoid": "250250810011",
+            "debug_color": "#a6b8be",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Massachusetts Eye and Ear, Longwood",
+        "Laughing Monk",
+        "Tbaar",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.331001,
+      "centroid_lng": -71.095443,
+      "radius_m": 168.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 3,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Roxbury Crossing Station",
+        "Roxbury Community College Bookstore",
+        "Domino's",
+        "Dunkin'",
+        "Ashur",
+        "Eastern Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.332238,
+      "centroid_lng": -71.099055,
+      "radius_m": 144.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Milkweed",
+        "Unknown",
+        "Needham Bank",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.32387,
+      "centroid_lng": -71.102984,
+      "radius_m": 104.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Dental",
+        "Unknown",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.3361,
+      "centroid_lng": -71.107848,
+      "radius_m": 42.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Panera Bread",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328272,
+      "centroid_lng": -71.101705,
+      "radius_m": 93.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329522,
+      "centroid_lng": -71.103187,
+      "radius_m": 99.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hillside Market",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.328103,
+      "centroid_lng": -71.111039,
+      "radius_m": 28.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Sherrill House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.332932,
+      "centroid_lng": -71.110267,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330442,
+      "centroid_lng": -71.09837,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 21,
+    "centroid_lat": 42.333908,
+    "centroid_lng": -71.104373,
+    "radius_m": 177.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 11,
+      "services": 3,
+      "finance": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Penguin Pizza",
+      "Blue Bikes - Brigham Cir / Huntington Ave",
+      "Great Hill Dental Partners",
+      "Walgreens",
+      "Stop & Shop",
+      "Blue Bikes - One Brigham Circle",
+      "TGI Fridays",
+      "7-Eleven",
+      "Bank of America",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3308634,
+      "lng": -71.1072678,
+      "heading": 105.4,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308538,
+      "lng": -71.1072206,
+      "heading": 105.4,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308442,
+      "lng": -71.1071735,
+      "heading": 105.4,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308346,
+      "lng": -71.1071263,
+      "heading": 105.4,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.330825,
+      "lng": -71.1070791,
+      "heading": 104.3,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308208,
+      "lng": -71.1070569,
+      "heading": 104.3,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308166,
+      "lng": -71.1070346,
+      "heading": 104.3,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308124,
+      "lng": -71.1070124,
+      "heading": 104.3,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308082,
+      "lng": -71.1069901,
+      "heading": 104.3,
+      "corridor_idx": 3,
+      "road_name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.330861,
+      "lng": -71.107256,
+      "heading": 105.4,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.330849,
+      "lng": -71.107197,
+      "heading": 105.4,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.330837,
+      "lng": -71.1071381,
+      "heading": 105.4,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.330825,
+      "lng": -71.1070791,
+      "heading": 104.3,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308197,
+      "lng": -71.1070513,
+      "heading": 104.3,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308145,
+      "lng": -71.1070235,
+      "heading": 104.3,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308093,
+      "lng": -71.1069957,
+      "heading": 104.3,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Iroquois Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:09Z"
+}

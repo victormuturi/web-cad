@@ -1,0 +1,512 @@
+{
+  "geoid": "250250913001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31931451965838,
+    "lng": -71.064652203519
+  },
+  "income": 0,
+  "total_pois": 147,
+  "commercial_pois": 51,
+  "commercial_ratio": 0.347,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 16,
+    "retail": 19,
+    "other": 35,
+    "recreation": 43,
+    "food_drink": 22,
+    "services": 4,
+    "office": 4,
+    "finance": 1,
+    "entertainment": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.318991,
+      "centroid_lng": -71.056722,
+      "radius_m": 179.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "T&T Hair Salon",
+        "Cappy's Convenience",
+        "Unknown",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "Blue Bikes",
+        "The Banshee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.325263,
+      "centroid_lng": -71.062308,
+      "radius_m": 84.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 3,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Pearl",
+        "Totto Ramen",
+        "Wahlburgers",
+        "110 Grill",
+        "Gyu-Kaku",
+        "Chipotle",
+        "Carter's",
+        "J.P. Licks",
+        "Converse",
+        "Express"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.325796,
+      "centroid_lng": -71.063707,
+      "radius_m": 124.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Applebee's",
+        "Starbucks",
+        "Ulta Beauty",
+        "Kura Sushi",
+        "Bank of America",
+        "Olive Garden",
+        "Stop & Shop Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.321806,
+      "centroid_lng": -71.056727,
+      "radius_m": 164.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Euromart",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.321788,
+      "centroid_lng": -71.061496,
+      "radius_m": 111.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3
+      },
+      "road_name": "Cawfield Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.063664,
+                42.320461
+              ],
+              [
+                -71.0636955,
+                42.3197113
+              ],
+              [
+                -71.0637004,
+                42.3196694
+              ],
+              [
+                -71.063724,
+                42.319576
+              ],
+              [
+                -71.063759,
+                42.319499
+              ],
+              [
+                -71.063807,
+                42.319429
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cawfield Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250913001",
+            "debug_color": "#d569ff",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dorchester Brewing Company",
+        "Dunkin'",
+        "224 Boston Street Neighborhood"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.319412,
+      "centroid_lng": -71.071084,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Salvation Army Field",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.31735,
+      "centroid_lng": -71.064737,
+      "radius_m": 58.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Belden Square",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0658489,
+                42.3180993
+              ],
+              [
+                -71.0656858,
+                42.3180373
+              ],
+              [
+                -71.0653782,
+                42.3179205
+              ],
+              [
+                -71.0651658,
+                42.3178398
+              ],
+              [
+                -71.0649629,
+                42.3177627
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belden Square",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250913001",
+            "debug_color": "#d569ff",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Uphams Corner - Ramsey St at Dudley St",
+        "Comfort Kitchen"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315021,
+      "centroid_lng": -71.063124,
+      "radius_m": 96.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alves Market",
+        "St. Mary's Center for Women and Children"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.314436,
+      "centroid_lng": -71.059966,
+      "radius_m": 41.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Delicias Del Caribe",
+        "US Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318651,
+      "centroid_lng": -71.061098,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coleen's Flower Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320939,
+      "centroid_lng": -71.06516,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Belden Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0650003,
+                42.3192315
+              ],
+              [
+                -71.0649404,
+                42.3193111
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belden Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250913001",
+            "debug_color": "#d569ff",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Hastone"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.318991,
+    "centroid_lng": -71.056722,
+    "radius_m": 179.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "food_drink": 3,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "T&T Hair Salon",
+      "Cappy's Convenience",
+      "Unknown",
+      "The Banshee",
+      "Pantry Pizza",
+      "Columbia Road Gulf",
+      "Unknown",
+      "Coleen's Flower Shop",
+      "Blue Bikes",
+      "The Banshee"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3199255,
+      "lng": -71.0636865,
+      "heading": 181.8,
+      "corridor_idx": 4,
+      "road_name": "Cawfield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3196933,
+      "lng": -71.0636976,
+      "heading": 184.9,
+      "corridor_idx": 4,
+      "road_name": "Cawfield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3196561,
+      "lng": -71.0637038,
+      "heading": 190.6,
+      "corridor_idx": 4,
+      "road_name": "Cawfield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3195893,
+      "lng": -71.0637206,
+      "heading": 190.6,
+      "corridor_idx": 4,
+      "road_name": "Cawfield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.319532,
+      "lng": -71.063744,
+      "heading": 198.6,
+      "corridor_idx": 4,
+      "road_name": "Cawfield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.319479,
+      "lng": -71.0637727,
+      "heading": 206.9,
+      "corridor_idx": 4,
+      "road_name": "Cawfield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3180497,
+      "lng": -71.0657184,
+      "heading": 117.2,
+      "corridor_idx": 6,
+      "road_name": "Belden Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179672,
+      "lng": -71.0655012,
+      "heading": 117.2,
+      "corridor_idx": 6,
+      "road_name": "Belden Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3178882,
+      "lng": -71.0652932,
+      "heading": 117.2,
+      "corridor_idx": 6,
+      "road_name": "Belden Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3178244,
+      "lng": -71.0651252,
+      "heading": 117.2,
+      "corridor_idx": 6,
+      "road_name": "Belden Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.319258,
+      "lng": -71.0649803,
+      "heading": 29.1,
+      "corridor_idx": 11,
+      "road_name": "Belden Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3192846,
+      "lng": -71.0649604,
+      "heading": 29.1,
+      "corridor_idx": 11,
+      "road_name": "Belden Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Cawfield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Belden Square",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Belden Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:56Z"
+}

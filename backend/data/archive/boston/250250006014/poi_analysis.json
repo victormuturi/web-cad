@@ -1,0 +1,791 @@
+{
+  "geoid": "250250006014",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.354701270143885,
+    "lng": -71.14728309168785
+  },
+  "income": 0,
+  "total_pois": 219,
+  "commercial_pois": 79,
+  "commercial_ratio": 0.361,
+  "poi_composition": {
+    "other": 47,
+    "civic": 19,
+    "retail": 22,
+    "food_drink": 28,
+    "services": 12,
+    "recreation": 74,
+    "finance": 6,
+    "office": 11
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.34921,
+      "centroid_lng": -71.152263,
+      "radius_m": 131.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "services": 1,
+        "finance": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Gentle Dental",
+        "Corrib Pub",
+        "Rockland Trust",
+        "TD Bank",
+        "Santander",
+        "Peka Restaurant",
+        "Cafe Lava and Bento"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.352965,
+      "centroid_lng": -71.139564,
+      "radius_m": 223.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 4,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Dunkin'",
+        "All Bright Nails & Spa",
+        "Yomie's Rice X Yogurt",
+        "Unknown",
+        "Soft Touch Dentistry",
+        "Merwin Animal Clinic",
+        "7-Eleven",
+        "Boston Foreign Motor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.353705,
+      "centroid_lng": -71.138135,
+      "radius_m": 64.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 6,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Gloria's Beauty Center",
+        "Model Cafe",
+        "Fashion Pienoc",
+        "Family Barber Shop",
+        "Citizens Bank",
+        "Saigon Boutique Nails & Spa Hair Essentials",
+        "Unknown",
+        "Twin Donuts"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356558,
+      "centroid_lng": -71.148466,
+      "radius_m": 168.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 4,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": "Saybrook Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1488072,
+                42.3547931
+              ],
+              [
+                -71.1487885,
+                42.3548314
+              ],
+              [
+                -71.1487789,
+                42.3548512
+              ],
+              [
+                -71.1487406,
+                42.354916
+              ],
+              [
+                -71.1485293,
+                42.3552611
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Saybrook Terrace",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250006014",
+            "debug_color": "#940ba9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - New Balance - 20 Guest St.",
+        "Brato Brewhouse Kitchen",
+        "Unknown",
+        "Sets & Reps Fitness Training",
+        "Bank of America",
+        "Stockyard Restaurant",
+        "New Balance Factory Store",
+        "Tin Tin Buffet",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356827,
+      "centroid_lng": -71.142905,
+      "radius_m": 186.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 2
+      },
+      "road_name": "Ridge Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1444621,
+                42.3544021
+              ],
+              [
+                -71.1445245,
+                42.3544197
+              ],
+              [
+                -71.1446855,
+                42.354465
+              ],
+              [
+                -71.1449647,
+                42.3545612
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ridge Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250006014",
+            "debug_color": "#940ba9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1454754,
+                42.3545812
+              ],
+              [
+                -71.1454315,
+                42.3545712
+              ],
+              [
+                -71.145347,
+                42.3545519
+              ],
+              [
+                -71.1452675,
+                42.3545338
+              ],
+              [
+                -71.1451403,
+                42.3545287
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ridge Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250006014",
+            "debug_color": "#940ba9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Kohi Coffee company",
+        "Mainely Burgers",
+        "German Performance",
+        "Kohi coffee",
+        "Rail Stop Restaurant and Bar",
+        "The Bagel Table",
+        "Unknown",
+        "American Flatbread",
+        "New Balance"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.359724,
+      "centroid_lng": -71.145784,
+      "radius_m": 109.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1,
+        "finance": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Big Dog Barbershop",
+        "Mayani Dental Brighton",
+        "Sovereign Bank",
+        "Unknown",
+        "Murray Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.358926,
+      "centroid_lng": -71.153663,
+      "radius_m": 132.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Staples",
+        "California Closets",
+        "Alfa Romeo-Maserati",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348976,
+      "centroid_lng": -71.150125,
+      "radius_m": 61.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Taco Bell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.355481,
+      "centroid_lng": -71.150054,
+      "radius_m": 88.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 2
+      },
+      "road_name": "Cypress Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1500447,
+                42.3546526
+              ],
+              [
+                -71.1499506,
+                42.3546229
+              ],
+              [
+                -71.1493179,
+                42.3544524
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cypress Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 3,
+            "geoid": "250250006014",
+            "debug_color": "#940ba9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "7-Eleven",
+        "CVS Pharmacy",
+        "Gulf"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.354792,
+      "centroid_lng": -71.140644,
+      "radius_m": 122.1,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Polestar Boston",
+        "Stop & Shop",
+        "Boston Volvo Cars"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.353041,
+      "centroid_lng": -71.152715,
+      "radius_m": 15.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359455,
+      "centroid_lng": -71.150727,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Acura of Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.356422,
+      "centroid_lng": -71.137956,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1444621,
+                42.3544021
+              ],
+              [
+                -71.1445245,
+                42.3544197
+              ],
+              [
+                -71.1446855,
+                42.354465
+              ],
+              [
+                -71.1449647,
+                42.3545612
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250006014",
+            "debug_color": "#940ba9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.355328,
+      "centroid_lng": -71.152709,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.34921,
+    "centroid_lng": -71.152263,
+    "radius_m": 131.2,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 7,
+      "services": 1,
+      "finance": 3,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Dunkin'",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Gentle Dental",
+      "Corrib Pub",
+      "Rockland Trust",
+      "TD Bank",
+      "Santander",
+      "Peka Restaurant",
+      "Cafe Lava and Bento"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3548059,
+      "lng": -71.148801,
+      "heading": 19.8,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3548186,
+      "lng": -71.1487947,
+      "heading": 19.8,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3548314,
+      "lng": -71.1487885,
+      "heading": 19.7,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.354838,
+      "lng": -71.1487853,
+      "heading": 19.7,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3548446,
+      "lng": -71.1487821,
+      "heading": 19.7,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3548512,
+      "lng": -71.1487789,
+      "heading": 23.6,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3548728,
+      "lng": -71.1487661,
+      "heading": 23.6,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3548944,
+      "lng": -71.1487534,
+      "heading": 23.6,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.354916,
+      "lng": -71.1487406,
+      "heading": 24.3,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.355031,
+      "lng": -71.1486702,
+      "heading": 24.3,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3551461,
+      "lng": -71.1485997,
+      "heading": 24.3,
+      "corridor_idx": 3,
+      "road_name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3544109,
+      "lng": -71.1444933,
+      "heading": 290.9,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3544197,
+      "lng": -71.1445245,
+      "heading": 290.8,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3544423,
+      "lng": -71.144605,
+      "heading": 290.8,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.354465,
+      "lng": -71.1446855,
+      "heading": 295.0,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3545131,
+      "lng": -71.1448251,
+      "heading": 295.0,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3545745,
+      "lng": -71.1454461,
+      "heading": 107.1,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3545648,
+      "lng": -71.1454033,
+      "heading": 107.2,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3545519,
+      "lng": -71.145347,
+      "heading": 107.1,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3545398,
+      "lng": -71.145294,
+      "heading": 107.1,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3545321,
+      "lng": -71.1452251,
+      "heading": 93.1,
+      "corridor_idx": 4,
+      "road_name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3546407,
+      "lng": -71.1500071,
+      "heading": 113.1,
+      "corridor_idx": 8,
+      "road_name": "Cypress Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3546288,
+      "lng": -71.1499694,
+      "heading": 113.1,
+      "corridor_idx": 8,
+      "road_name": "Cypress Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3545888,
+      "lng": -71.1498241,
+      "heading": 110.0,
+      "corridor_idx": 8,
+      "road_name": "Cypress Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3545206,
+      "lng": -71.149571,
+      "heading": 110.0,
+      "corridor_idx": 8,
+      "road_name": "Cypress Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3544197,
+      "lng": -71.1445245,
+      "heading": 290.8,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.354465,
+      "lng": -71.1446855,
+      "heading": 295.0,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Saybrook Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Ridge Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Cypress Road",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:51Z"
+}

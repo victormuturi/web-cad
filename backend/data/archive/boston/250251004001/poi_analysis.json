@@ -1,0 +1,824 @@
+{
+  "geoid": "250251004001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28408977871641,
+    "lng": -71.06850112351738
+  },
+  "income": 0,
+  "total_pois": 82,
+  "commercial_pois": 31,
+  "commercial_ratio": 0.378,
+  "poi_composition": {
+    "civic": 13,
+    "services": 3,
+    "food_drink": 5,
+    "retail": 13,
+    "office": 10,
+    "other": 12,
+    "recreation": 25,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.285591,
+      "centroid_lng": -71.064391,
+      "radius_m": 128.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0645265,
+                42.284911
+              ],
+              [
+                -71.0645656,
+                42.2847736
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251004001",
+            "debug_color": "#406c8f",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0645656,
+                42.2847736
+              ],
+              [
+                -71.0645728,
+                42.2847479
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251004001",
+            "debug_color": "#406c8f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Ashmont Grill",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Flat Black",
+        "Dunkin'",
+        "Unknown",
+        "Tedeschi Food Shops"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.2835,
+      "centroid_lng": -71.064902,
+      "radius_m": 70.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0645656,
+                42.2847736
+              ],
+              [
+                -71.0645728,
+                42.2847479
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251004001",
+            "debug_color": "#406c8f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0645265,
+                42.284911
+              ],
+              [
+                -71.0645656,
+                42.2847736
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251004001",
+            "debug_color": "#406c8f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tavolo",
+        "Unknown",
+        "Ashmont Cycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "The Local Hand"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.290341,
+      "centroid_lng": -71.066631,
+      "radius_m": 116.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Center Post Office",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.285291,
+      "centroid_lng": -71.071998,
+      "radius_m": 103.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester YMCA",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.289951,
+      "centroid_lng": -71.071962,
+      "radius_m": 58.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's",
+        "Codman Square Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283324,
+      "centroid_lng": -71.077875,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289046,
+      "centroid_lng": -71.063473,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278726,
+      "centroid_lng": -71.069119,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sunoco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280594,
+      "centroid_lng": -71.066836,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Boston Home"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278186,
+      "centroid_lng": -71.063453,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Peter Greene Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.28559,
+      "centroid_lng": -71.073888,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.285591,
+    "centroid_lng": -71.064391,
+    "radius_m": 128.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 5
+    },
+    "road_name": "Dorchester Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0645265,
+              42.284911
+            ],
+            [
+              -71.0645656,
+              42.2847736
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 8,
+          "geoid": "250251004001",
+          "debug_color": "#406c8f",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0645656,
+              42.2847736
+            ],
+            [
+              -71.0645728,
+              42.2847479
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 8,
+          "geoid": "250251004001",
+          "debug_color": "#406c8f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Ashmont Grill",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Flat Black",
+      "Dunkin'",
+      "Unknown",
+      "Tedeschi Food Shops"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2849012,
+      "lng": -71.0645293,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848914,
+      "lng": -71.0645321,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848816,
+      "lng": -71.0645349,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848717,
+      "lng": -71.0645377,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848619,
+      "lng": -71.0645405,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848521,
+      "lng": -71.0645433,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848423,
+      "lng": -71.064546,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848325,
+      "lng": -71.0645488,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848227,
+      "lng": -71.0645516,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848129,
+      "lng": -71.0645544,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.284803,
+      "lng": -71.0645572,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847932,
+      "lng": -71.06456,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847834,
+      "lng": -71.0645628,
+      "heading": 191.9,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847718,
+      "lng": -71.0645661,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847699,
+      "lng": -71.0645666,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847681,
+      "lng": -71.0645671,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847663,
+      "lng": -71.0645677,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847644,
+      "lng": -71.0645682,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847626,
+      "lng": -71.0645687,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847608,
+      "lng": -71.0645692,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847589,
+      "lng": -71.0645697,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847571,
+      "lng": -71.0645702,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847552,
+      "lng": -71.0645707,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847534,
+      "lng": -71.0645713,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847516,
+      "lng": -71.0645718,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847497,
+      "lng": -71.0645723,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847718,
+      "lng": -71.0645661,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847699,
+      "lng": -71.0645666,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847681,
+      "lng": -71.0645671,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847663,
+      "lng": -71.0645677,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847644,
+      "lng": -71.0645682,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847626,
+      "lng": -71.0645687,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847608,
+      "lng": -71.0645692,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847589,
+      "lng": -71.0645697,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847571,
+      "lng": -71.0645702,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847552,
+      "lng": -71.0645707,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847534,
+      "lng": -71.0645713,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847516,
+      "lng": -71.0645718,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847497,
+      "lng": -71.0645723,
+      "heading": 191.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2849012,
+      "lng": -71.0645293,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848914,
+      "lng": -71.0645321,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848816,
+      "lng": -71.0645349,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848717,
+      "lng": -71.0645377,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848619,
+      "lng": -71.0645405,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848521,
+      "lng": -71.0645433,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848423,
+      "lng": -71.064546,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848325,
+      "lng": -71.0645488,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848227,
+      "lng": -71.0645516,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2848129,
+      "lng": -71.0645544,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.284803,
+      "lng": -71.0645572,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847932,
+      "lng": -71.06456,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2847834,
+      "lng": -71.0645628,
+      "heading": 191.9,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:36Z"
+}

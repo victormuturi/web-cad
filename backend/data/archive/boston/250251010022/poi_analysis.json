@@ -1,0 +1,466 @@
+{
+  "geoid": "250251010022",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.274159892525134,
+    "lng": -71.08490587918237
+  },
+  "income": 0,
+  "total_pois": 84,
+  "commercial_pois": 22,
+  "commercial_ratio": 0.262,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 8,
+    "retail": 4,
+    "office": 17,
+    "recreation": 16,
+    "other": 37,
+    "food_drink": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.270255,
+      "centroid_lng": -71.085579,
+      "radius_m": 34.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": "Briarcliff Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0873619,
+                42.271054
+              ],
+              [
+                -71.0873216,
+                42.271049
+              ],
+              [
+                -71.0872793,
+                42.2710497
+              ],
+              [
+                -71.0872363,
+                42.2710557
+              ],
+              [
+                -71.087189,
+                42.2710672
+              ],
+              [
+                -71.0871469,
+                42.2710798
+              ],
+              [
+                -71.0867468,
+                42.2712215
+              ],
+              [
+                -71.0866603,
+                42.2712506
+              ],
+              [
+                -71.0865735,
+                42.2712771
+              ],
+              [
+                -71.0864867,
+                42.2713013
+              ],
+              [
+                -71.0858036,
+                42.271486
+              ],
+              [
+                -71.0857602,
+                42.2714969
+              ],
+              [
+                -71.0857224,
+                42.2715039
+              ],
+              [
+                -71.0856783,
+                42.2715109
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Briarcliff Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250251010022",
+            "debug_color": "#f83d81",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.273276,
+      "centroid_lng": -71.081764,
+      "radius_m": 37.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Entre Familia",
+        "Foley Senior Residences",
+        "Entre Familia Greater Boston Food Bank Food Pantry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.278118,
+      "centroid_lng": -71.09007,
+      "radius_m": 20.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.271954,
+      "centroid_lng": -71.080059,
+      "radius_m": 16.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Wyman's Reentry Center",
+        "Boston Public Health Commission Transitions Program"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.267429,
+      "centroid_lng": -71.087204,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271959,
+      "centroid_lng": -71.083272,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "SPARK Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275395,
+      "centroid_lng": -71.083307,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mattapan Heights Adult Day Health Program"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278637,
+      "centroid_lng": -71.080407,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Norfolk Hardware and Home Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280478,
+      "centroid_lng": -71.084132,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.270255,
+    "centroid_lng": -71.085579,
+    "radius_m": 34.3,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 2,
+      "office": 7
+    },
+    "road_name": "Briarcliff Terrace",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0873619,
+              42.271054
+            ],
+            [
+              -71.0873216,
+              42.271049
+            ],
+            [
+              -71.0872793,
+              42.2710497
+            ],
+            [
+              -71.0872363,
+              42.2710557
+            ],
+            [
+              -71.087189,
+              42.2710672
+            ],
+            [
+              -71.0871469,
+              42.2710798
+            ],
+            [
+              -71.0867468,
+              42.2712215
+            ],
+            [
+              -71.0866603,
+              42.2712506
+            ],
+            [
+              -71.0865735,
+              42.2712771
+            ],
+            [
+              -71.0864867,
+              42.2713013
+            ],
+            [
+              -71.0858036,
+              42.271486
+            ],
+            [
+              -71.0857602,
+              42.2714969
+            ],
+            [
+              -71.0857224,
+              42.2715039
+            ],
+            [
+              -71.0856783,
+              42.2715109
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Briarcliff Terrace",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 9,
+          "geoid": "250251010022",
+          "debug_color": "#f83d81",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2710494,
+      "lng": -71.0873245,
+      "heading": 99.5,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2710496,
+      "lng": -71.0872853,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2710544,
+      "lng": -71.0872455,
+      "heading": 79.3,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2710639,
+      "lng": -71.0872025,
+      "heading": 71.8,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2710753,
+      "lng": -71.0871619,
+      "heading": 68.0,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2711608,
+      "lng": -71.0869183,
+      "heading": 64.4,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.271236,
+      "lng": -71.0867036,
+      "heading": 65.6,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.271262,
+      "lng": -71.0866231,
+      "heading": 67.6,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2712857,
+      "lng": -71.0865425,
+      "heading": 69.4,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2713541,
+      "lng": -71.0862915,
+      "heading": 69.9,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2714883,
+      "lng": -71.0857943,
+      "heading": 71.3,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2714979,
+      "lng": -71.0857548,
+      "heading": 75.9,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2715044,
+      "lng": -71.0857192,
+      "heading": 77.9,
+      "corridor_idx": 0,
+      "road_name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Briarcliff Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:36Z"
+}

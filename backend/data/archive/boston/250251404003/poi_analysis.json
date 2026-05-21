@@ -1,0 +1,360 @@
+{
+  "geoid": "250251404003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.26220949085646,
+    "lng": -71.10306574230316
+  },
+  "income": 0,
+  "total_pois": 22,
+  "commercial_pois": 7,
+  "commercial_ratio": 0.318,
+  "poi_composition": {
+    "retail": 3,
+    "recreation": 10,
+    "office": 3,
+    "civic": 5,
+    "food_drink": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.261721,
+      "centroid_lng": -71.108597,
+      "radius_m": 182.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Poydras Street Extension",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1057212,
+                42.2624136
+              ],
+              [
+                -71.1057015,
+                42.261741
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Poydras Street Extension",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250251404003",
+            "debug_color": "#b232ef",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1057015,
+                42.261741
+              ],
+              [
+                -71.1056586,
+                42.2618031
+              ],
+              [
+                -71.1056454,
+                42.2618355
+              ],
+              [
+                -71.1056421,
+                42.2618637
+              ],
+              [
+                -71.1056657,
+                42.2624451
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Poydras Street Extension",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250251404003",
+            "debug_color": "#b232ef",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Goodwill",
+        "Price Rite",
+        "Planet Fitness",
+        "Unknown",
+        "Burger King"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.260698,
+      "centroid_lng": -71.095239,
+      "radius_m": 1.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.261721,
+    "centroid_lng": -71.108597,
+    "radius_m": 182.1,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3,
+      "retail": 1,
+      "food_drink": 1
+    },
+    "road_name": "Poydras Street Extension",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1057212,
+              42.2624136
+            ],
+            [
+              -71.1057015,
+              42.261741
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Poydras Street Extension",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 5,
+          "geoid": "250251404003",
+          "debug_color": "#b232ef",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1057015,
+              42.261741
+            ],
+            [
+              -71.1056586,
+              42.2618031
+            ],
+            [
+              -71.1056454,
+              42.2618355
+            ],
+            [
+              -71.1056421,
+              42.2618637
+            ],
+            [
+              -71.1056657,
+              42.2624451
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Poydras Street Extension",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 5,
+          "geoid": "250251404003",
+          "debug_color": "#b232ef",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Goodwill",
+      "Price Rite",
+      "Planet Fitness",
+      "Unknown",
+      "Burger King"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2623463,
+      "lng": -71.1057192,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2622791,
+      "lng": -71.1057173,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2622118,
+      "lng": -71.1057153,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2621446,
+      "lng": -71.1057133,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2620773,
+      "lng": -71.1057114,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.26201,
+      "lng": -71.1057094,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2619428,
+      "lng": -71.1057074,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618755,
+      "lng": -71.1057054,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618083,
+      "lng": -71.1057035,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2617658,
+      "lng": -71.1056843,
+      "heading": 27.1,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2617907,
+      "lng": -71.1056672,
+      "heading": 27.1,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618096,
+      "lng": -71.105656,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618225,
+      "lng": -71.1056507,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618355,
+      "lng": -71.1056454,
+      "heading": 4.9,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618468,
+      "lng": -71.1056441,
+      "heading": 4.9,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618581,
+      "lng": -71.1056428,
+      "heading": 4.9,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.26198,
+      "lng": -71.1056468,
+      "heading": 358.3,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2622125,
+      "lng": -71.1056563,
+      "heading": 358.3,
+      "corridor_idx": 0,
+      "road_name": "Poydras Street Extension",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Poydras Street Extension",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:05Z"
+}

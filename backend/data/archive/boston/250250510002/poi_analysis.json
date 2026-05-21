@@ -1,0 +1,904 @@
+{
+  "geoid": "250250510002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.389558955570386,
+    "lng": -71.01503786107803
+  },
+  "income": 0,
+  "total_pois": 181,
+  "commercial_pois": 56,
+  "commercial_ratio": 0.309,
+  "poi_composition": {
+    "civic": 6,
+    "other": 72,
+    "office": 16,
+    "food_drink": 16,
+    "retail": 17,
+    "finance": 3,
+    "services": 4,
+    "transit": 1,
+    "recreation": 46
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.386884,
+      "centroid_lng": -71.006922,
+      "radius_m": 231.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 6,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Beauty Nails",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Angela's Cafe",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.385923,
+      "centroid_lng": -71.008956,
+      "radius_m": 159.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 8,
+        "finance": 3,
+        "services": 2
+      },
+      "road_name": "Brandywyne Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0128906,
+                42.3853685
+              ],
+              [
+                -71.0129368,
+                42.385437
+              ],
+              [
+                -71.0131831,
+                42.3858011
+              ],
+              [
+                -71.0132921,
+                42.3859624
+              ],
+              [
+                -71.013325,
+                42.386011
+              ],
+              [
+                -71.013395,
+                42.386109
+              ],
+              [
+                -71.01343,
+                42.386181
+              ],
+              [
+                -71.0134521,
+                42.3863316
+              ],
+              [
+                -71.0134083,
+                42.3865478
+              ],
+              [
+                -71.0133936,
+                42.3866158
+              ],
+              [
+                -71.0133704,
+                42.3867286
+              ],
+              [
+                -71.0132449,
+                42.3873124
+              ],
+              [
+                -71.0132264,
+                42.3874048
+              ],
+              [
+                -71.0132,
+                42.387458
+              ],
+              [
+                -71.013182,
+                42.387499
+              ],
+              [
+                -71.0131341,
+                42.387549
+              ],
+              [
+                -71.0130547,
+                42.3876038
+              ],
+              [
+                -71.0129987,
+                42.3876309
+              ],
+              [
+                -71.0128033,
+                42.3876991
+              ],
+              [
+                -71.0124786,
+                42.387816
+              ],
+              [
+                -71.0124217,
+                42.3878348
+              ],
+              [
+                -71.012319,
+                42.3878658
+              ],
+              [
+                -71.012254,
+                42.3878763
+              ],
+              [
+                -71.0121136,
+                42.3878564
+              ],
+              [
+                -71.012017,
+                42.387813
+              ],
+              [
+                -71.011962,
+                42.387745
+              ],
+              [
+                -71.0118617,
+                42.3876036
+              ],
+              [
+                -71.0113515,
+                42.3868431
+              ],
+              [
+                -71.0112982,
+                42.3867723
+              ],
+              [
+                -71.0109139,
+                42.3862048
+              ],
+              [
+                -71.0108791,
+                42.3861575
+              ],
+              [
+                -71.0108539,
+                42.3861284
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Brandywyne Drive",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 16,
+            "geoid": "250250510002",
+            "debug_color": "#637a07",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Burger King",
+        "Dunkin'",
+        "Rockland Trust",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Subway",
+        "Bluebikes",
+        "Royal's Roast Beef"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.383571,
+      "centroid_lng": -71.01255,
+      "radius_m": 126.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Selma's Kitchen",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.388404,
+      "centroid_lng": -71.01069,
+      "radius_m": 75.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.385028,
+      "centroid_lng": -71.015616,
+      "radius_m": 135.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 1
+      },
+      "road_name": "Trustman Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0143414,
+                42.3867407
+              ],
+              [
+                -71.0140664,
+                42.3866838
+              ],
+              [
+                -71.0134756,
+                42.3865617
+              ],
+              [
+                -71.0134083,
+                42.3865478
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Trustman Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250510002",
+            "debug_color": "#637a07",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Planet Fitness",
+        "Richdale's",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.391678,
+      "centroid_lng": -71.013474,
+      "radius_m": 44.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0133701,
+                42.3911082
+              ],
+              [
+                -71.0133305,
+                42.3911359
+              ],
+              [
+                -71.013298,
+                42.3911563
+              ],
+              [
+                -71.0132727,
+                42.3911697
+              ],
+              [
+                -71.013249,
+                42.3911814
+              ],
+              [
+                -71.0132259,
+                42.391191
+              ],
+              [
+                -71.0132011,
+                42.3911996
+              ],
+              [
+                -71.0131755,
+                42.3912065
+              ],
+              [
+                -71.0131513,
+                42.3912109
+              ],
+              [
+                -71.0131225,
+                42.3912139
+              ],
+              [
+                -71.0130904,
+                42.3912133
+              ],
+              [
+                -71.0130735,
+                42.3912123
+              ],
+              [
+                -71.0130484,
+                42.3912083
+              ],
+              [
+                -71.0130264,
+                42.3912029
+              ],
+              [
+                -71.0130009,
+                42.3911952
+              ],
+              [
+                -71.0129712,
+                42.3911827
+              ],
+              [
+                -71.0129283,
+                42.3911607
+              ],
+              [
+                -71.0128702,
+                42.3911265
+              ],
+              [
+                -71.0128049,
+                42.3910836
+              ],
+              [
+                -71.0127312,
+                42.3910284
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary_link",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250510002",
+            "debug_color": "#637a07",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0122979,
+                42.3905253
+              ],
+              [
+                -71.0123539,
+                42.3905848
+              ],
+              [
+                -71.0124208,
+                42.3906559
+              ],
+              [
+                -71.0124871,
+                42.39073
+              ],
+              [
+                -71.0125466,
+                42.3907994
+              ],
+              [
+                -71.0126261,
+                42.3908941
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary_link",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250510002",
+            "debug_color": "#637a07",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Starbucks",
+        "Avis"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.388527,
+      "centroid_lng": -71.023577,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.383568,
+      "centroid_lng": -71.016131,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.38739,
+      "centroid_lng": -71.015691,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.387036,
+      "centroid_lng": -71.010172,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.393264,
+      "centroid_lng": -71.010744,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 18,
+    "centroid_lat": 42.386884,
+    "centroid_lng": -71.006922,
+    "radius_m": 231.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 10,
+      "food_drink": 6,
+      "services": 1,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Beauty Nails",
+      "Unknown",
+      "Bluebikes",
+      "Unknown",
+      "Angela's Cafe",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3854491,
+      "lng": -71.012945,
+      "heading": 333.5,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3858119,
+      "lng": -71.0131904,
+      "heading": 333.5,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3859673,
+      "lng": -71.0132954,
+      "heading": 333.4,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3860241,
+      "lng": -71.0133343,
+      "heading": 332.2,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.386121,
+      "lng": -71.0134008,
+      "heading": 340.2,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3862111,
+      "lng": -71.0134344,
+      "heading": 353.8,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.386382,
+      "lng": -71.0134419,
+      "heading": 8.5,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3865659,
+      "lng": -71.0134044,
+      "heading": 9.1,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3866496,
+      "lng": -71.0133866,
+      "heading": 8.6,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3869232,
+      "lng": -71.0133286,
+      "heading": 9.0,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3873463,
+      "lng": -71.0132381,
+      "heading": 8.4,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3874261,
+      "lng": -71.0132158,
+      "heading": 20.1,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3874758,
+      "lng": -71.0131922,
+      "heading": 18.0,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3875223,
+      "lng": -71.0131596,
+      "heading": 35.3,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3875764,
+      "lng": -71.0130944,
+      "heading": 46.9,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3876183,
+      "lng": -71.0130248,
+      "heading": 56.8,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3876695,
+      "lng": -71.012888,
+      "heading": 64.7,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3877692,
+      "lng": -71.0126085,
+      "heading": 64.0,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3878279,
+      "lng": -71.0124426,
+      "heading": 65.9,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3878555,
+      "lng": -71.0123532,
+      "heading": 67.8,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3878732,
+      "lng": -71.0122735,
+      "heading": 77.7,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3878617,
+      "lng": -71.012151,
+      "heading": 100.9,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3878231,
+      "lng": -71.0120395,
+      "heading": 121.3,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3877586,
+      "lng": -71.011973,
+      "heading": 149.1,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3876272,
+      "lng": -71.0118784,
+      "heading": 152.3,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3869445,
+      "lng": -71.0114195,
+      "heading": 153.6,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3867794,
+      "lng": -71.0113035,
+      "heading": 150.9,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3862426,
+      "lng": -71.0109395,
+      "heading": 153.4,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3861591,
+      "lng": -71.0108803,
+      "heading": 151.5,
+      "corridor_idx": 1,
+      "road_name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3867123,
+      "lng": -71.0142039,
+      "heading": 105.6,
+      "corridor_idx": 4,
+      "road_name": "Trustman Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3866838,
+      "lng": -71.0140664,
+      "heading": 105.6,
+      "corridor_idx": 4,
+      "road_name": "Trustman Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3866228,
+      "lng": -71.013771,
+      "heading": 105.6,
+      "corridor_idx": 4,
+      "road_name": "Trustman Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3865617,
+      "lng": -71.0134756,
+      "heading": 105.6,
+      "corridor_idx": 4,
+      "road_name": "Trustman Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3865548,
+      "lng": -71.013442,
+      "heading": 105.6,
+      "corridor_idx": 4,
+      "road_name": "Trustman Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3912019,
+      "lng": -71.0131926,
+      "heading": 70.0,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3912047,
+      "lng": -71.0130337,
+      "heading": 108.4,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3906322,
+      "lng": -71.0123985,
+      "heading": 325.2,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3907531,
+      "lng": -71.0125069,
+      "heading": 327.7,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Brandywyne Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Trustman Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:46Z"
+}

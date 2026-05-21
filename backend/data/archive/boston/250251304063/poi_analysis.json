@@ -1,0 +1,315 @@
+{
+  "geoid": "250251304063",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.2578187586363,
+    "lng": -71.15832873248931
+  },
+  "income": 0,
+  "total_pois": 31,
+  "commercial_pois": 13,
+  "commercial_ratio": 0.419,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 3,
+    "services": 2,
+    "retail": 3,
+    "recreation": 10,
+    "food_drink": 3,
+    "other": 3,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.259013,
+      "centroid_lng": -71.160927,
+      "radius_m": 102.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": "Meshaka Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.160893,
+                42.2571686
+              ],
+              [
+                -71.1601267,
+                42.2577581
+              ],
+              [
+                -71.1599706,
+                42.2578782
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Meshaka Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251304063",
+            "debug_color": "#bbc774",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Speedway",
+        "Speedway",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.257773,
+      "centroid_lng": -71.167642,
+      "radius_m": 59.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dick's Sporting Goods",
+        "Panda Express",
+        "Chipotle"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.261339,
+      "centroid_lng": -71.156868,
+      "radius_m": 67.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Greek International Food Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.254938,
+      "centroid_lng": -71.165418,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sushinoya"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.260835,
+      "centroid_lng": -71.160946,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.257845,
+      "centroid_lng": -71.164628,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.260768,
+      "centroid_lng": -71.150153,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.259013,
+    "centroid_lng": -71.160927,
+    "radius_m": 102.7,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 1,
+      "office": 2
+    },
+    "road_name": "Meshaka Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.160893,
+              42.2571686
+            ],
+            [
+              -71.1601267,
+              42.2577581
+            ],
+            [
+              -71.1599706,
+              42.2578782
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Meshaka Street",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 4,
+          "geoid": "250251304063",
+          "debug_color": "#bbc774",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Speedway",
+      "Speedway",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2572758,
+      "lng": -71.1607537,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.257383,
+      "lng": -71.1606143,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2574901,
+      "lng": -71.160475,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2575973,
+      "lng": -71.1603357,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2577045,
+      "lng": -71.1601964,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.257769,
+      "lng": -71.1601125,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2577909,
+      "lng": -71.1600841,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2578127,
+      "lng": -71.1600557,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2578345,
+      "lng": -71.1600274,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2578564,
+      "lng": -71.159999,
+      "heading": 43.9,
+      "corridor_idx": 0,
+      "road_name": "Meshaka Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Meshaka Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:49Z"
+}

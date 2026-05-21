@@ -1,0 +1,782 @@
+{
+  "geoid": "250250814004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.328731866448436,
+    "lng": -71.09804191384167
+  },
+  "income": 0,
+  "total_pois": 225,
+  "commercial_pois": 65,
+  "commercial_ratio": 0.289,
+  "poi_composition": {
+    "recreation": 84,
+    "civic": 24,
+    "food_drink": 10,
+    "retail": 27,
+    "other": 51,
+    "services": 7,
+    "finance": 4,
+    "office": 17,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.333632,
+      "centroid_lng": -71.104384,
+      "radius_m": 88.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 6,
+        "food_drink": 1,
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Walgreens",
+        "Stop & Shop",
+        "Blue Bikes - One Brigham Circle",
+        "TGI Fridays",
+        "7-Eleven",
+        "Bank of America",
+        "Citizens Bank",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.333671,
+      "centroid_lng": -71.102812,
+      "radius_m": 134.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "services": 3,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Squealing Pig",
+        "Great Hill Dental Partners",
+        "US Post Office",
+        "Unknown",
+        "Dunkin'",
+        "Bluebikes - St. Alphonsus St at Tremont St",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.331001,
+      "centroid_lng": -71.095443,
+      "radius_m": 168.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 3,
+        "finance": 1
+      },
+      "road_name": "Terrace Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0963883,
+                42.3310775
+              ],
+              [
+                -71.096333,
+                42.331193
+              ],
+              [
+                -71.096308,
+                42.3312521
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Terrace Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250814004",
+            "debug_color": "#6a0a4a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0964642,
+                42.3309423
+              ],
+              [
+                -71.0963883,
+                42.3310775
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Terrace Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250814004",
+            "debug_color": "#6a0a4a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.096564,
+                42.330779
+              ],
+              [
+                -71.0964642,
+                42.3309423
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Terrace Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250814004",
+            "debug_color": "#6a0a4a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.097081,
+                42.3301292
+              ],
+              [
+                -71.096733,
+                42.33056
+              ],
+              [
+                -71.096564,
+                42.330779
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Terrace Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250814004",
+            "debug_color": "#6a0a4a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0989074,
+                42.3263585
+              ],
+              [
+                -71.0988981,
+                42.3263647
+              ],
+              [
+                -71.0988901,
+                42.3263732
+              ],
+              [
+                -71.0988845,
+                42.3263838
+              ],
+              [
+                -71.0984132,
+                42.3277297
+              ],
+              [
+                -71.0983903,
+                42.3278032
+              ],
+              [
+                -71.0983708,
+                42.3278722
+              ],
+              [
+                -71.0983517,
+                42.3279402
+              ],
+              [
+                -71.0982246,
+                42.3284257
+              ],
+              [
+                -71.0982136,
+                42.3284562
+              ],
+              [
+                -71.0981986,
+                42.3284886
+              ],
+              [
+                -71.0981814,
+                42.32852
+              ],
+              [
+                -71.0981376,
+                42.3285955
+              ],
+              [
+                -71.0977572,
+                42.3292238
+              ],
+              [
+                -71.0976708,
+                42.329357
+              ],
+              [
+                -71.097582,
+                42.329514
+              ],
+              [
+                -71.0974782,
+                42.3296564
+              ],
+              [
+                -71.097337,
+                42.329834
+              ],
+              [
+                -71.097081,
+                42.3301292
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Terrace Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250814004",
+            "debug_color": "#6a0a4a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Roxbury Crossing Station",
+        "Roxbury Community College Bookstore",
+        "Domino's",
+        "Dunkin'",
+        "Ashur",
+        "Eastern Bank"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335516,
+      "centroid_lng": -71.095466,
+      "radius_m": 186.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.332238,
+      "centroid_lng": -71.099055,
+      "radius_m": 144.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": "French Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.097168,
+                42.3305957
+              ],
+              [
+                -71.097063,
+                42.330894
+              ]
+            ]
+          },
+          "properties": {
+            "name": "French Terrace",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250814004",
+            "debug_color": "#6a0a4a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Milkweed",
+        "Unknown",
+        "Needham Bank",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.333637,
+      "centroid_lng": -71.092275,
+      "radius_m": 102.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whittier Street Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.32387,
+      "centroid_lng": -71.102984,
+      "radius_m": 104.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Dental",
+        "Unknown",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328272,
+      "centroid_lng": -71.101705,
+      "radius_m": 93.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329522,
+      "centroid_lng": -71.103187,
+      "radius_m": 99.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hillside Market",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330702,
+      "centroid_lng": -71.091942,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330094,
+      "centroid_lng": -71.089392,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unitarian Universalist Urban Ministry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330442,
+      "centroid_lng": -71.09837,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Alleghany Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0984827,
+                42.3300773
+              ],
+              [
+                -71.0984388,
+                42.3300468
+              ],
+              [
+                -71.098346,
+                42.329998
+              ],
+              [
+                -71.097772,
+                42.329764
+              ],
+              [
+                -71.0975662,
+                42.3296868
+              ],
+              [
+                -71.0975322,
+                42.3296716
+              ],
+              [
+                -71.0974782,
+                42.3296564
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alleghany Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250814004",
+            "debug_color": "#6a0a4a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.333632,
+    "centroid_lng": -71.104384,
+    "radius_m": 88.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 6,
+      "food_drink": 1,
+      "finance": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Walgreens",
+      "Stop & Shop",
+      "Blue Bikes - One Brigham Circle",
+      "TGI Fridays",
+      "7-Eleven",
+      "Bank of America",
+      "Citizens Bank",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.331193,
+      "lng": -71.096333,
+      "heading": 17.4,
+      "corridor_idx": 3,
+      "road_name": "Terrace Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3310099,
+      "lng": -71.0964263,
+      "heading": 22.5,
+      "corridor_idx": 3,
+      "road_name": "Terrace Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308606,
+      "lng": -71.0965141,
+      "heading": 24.3,
+      "corridor_idx": 3,
+      "road_name": "Terrace Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.33056,
+      "lng": -71.096733,
+      "heading": 29.7,
+      "corridor_idx": 3,
+      "road_name": "Terrace Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3284562,
+      "lng": -71.0982136,
+      "heading": 18.9,
+      "corridor_idx": 3,
+      "road_name": "Terrace Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3306288,
+      "lng": -71.0971563,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.330662,
+      "lng": -71.0971447,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3306951,
+      "lng": -71.097133,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3307283,
+      "lng": -71.0971213,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3307614,
+      "lng": -71.0971097,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3307946,
+      "lng": -71.097098,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308277,
+      "lng": -71.0970863,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3308609,
+      "lng": -71.0970747,
+      "heading": 14.6,
+      "corridor_idx": 5,
+      "road_name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.329998,
+      "lng": -71.098346,
+      "heading": 118.9,
+      "corridor_idx": 15,
+      "road_name": "Alleghany Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3296868,
+      "lng": -71.0975662,
+      "heading": 121.2,
+      "corridor_idx": 15,
+      "road_name": "Alleghany Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Terrace Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "French Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Alleghany Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:21Z"
+}

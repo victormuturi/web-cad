@@ -1,0 +1,754 @@
+{
+  "geoid": "250250608002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33466166688955,
+    "lng": -71.05117298149105
+  },
+  "income": 0,
+  "total_pois": 192,
+  "commercial_pois": 99,
+  "commercial_ratio": 0.516,
+  "poi_composition": {
+    "other": 14,
+    "transit": 1,
+    "retail": 42,
+    "food_drink": 29,
+    "office": 21,
+    "civic": 10,
+    "recreation": 68,
+    "finance": 5,
+    "services": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": "West Seventh Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0497825,
+                42.3335983
+              ],
+              [
+                -71.049726,
+                42.3335404
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Seventh Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250608002",
+            "debug_color": "#f68625",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.33901,
+      "centroid_lng": -71.051944,
+      "radius_m": 160.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "W Broadway at D St",
+        "Unknown",
+        "Unknown",
+        "Broadway's Pastry & Coffee Shop",
+        "Lulu Green",
+        "Pizzeria 260",
+        "Croke",
+        "TD Bank",
+        "Burger King"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.32999,
+      "centroid_lng": -71.056855,
+      "radius_m": 82.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Tedeschi food shops",
+        "Bluebikes",
+        "Unknown",
+        "Small Victories",
+        "Andrew Square House Of Pizza",
+        "Unknown",
+        "Unknown",
+        "Armani Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.328342,
+      "centroid_lng": -71.050515,
+      "radius_m": 143.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 9
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.340549,
+      "centroid_lng": -71.053351,
+      "radius_m": 123.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Rondo's Submarine Sandwiches",
+        "City of Boston Credit Union",
+        "J&J Mini-Mart",
+        "Unknown",
+        "Unknown",
+        "Bar Volpe",
+        "Olga's Kafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334957,
+      "centroid_lng": -71.056207,
+      "radius_m": 94.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Speedway",
+        "Cannonball Cafe",
+        "Unknown",
+        "Speedway",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337285,
+      "centroid_lng": -71.056233,
+      "radius_m": 81.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "PKL Boston",
+        "Shy Bird",
+        "Castle Island",
+        "B/SPOKE"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.340325,
+      "centroid_lng": -71.056299,
+      "radius_m": 46.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Doughboy Donuts & Deli",
+        "Mass Bay Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0497825,
+                42.3335983
+              ],
+              [
+                -71.049726,
+                42.3335404
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250608002",
+            "debug_color": "#f68625",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0511455,
+                42.3344986
+              ],
+              [
+                -71.0508635,
+                42.3343072
+              ],
+              [
+                -71.0507869,
+                42.3342588
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250608002",
+            "debug_color": "#f68625",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337786,
+      "centroid_lng": -71.044204,
+      "radius_m": 74.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Publico",
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329504,
+      "centroid_lng": -71.049076,
+      "radius_m": 57.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Lilly Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0511455,
+                42.3344986
+              ],
+              [
+                -71.0511028,
+                42.3345373
+              ],
+              [
+                -71.0507986,
+                42.3347899
+              ],
+              [
+                -71.0507853,
+                42.3348003
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lilly Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250608002",
+            "debug_color": "#f68625",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Boys & Girls Club"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337095,
+      "centroid_lng": -71.051444,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": "West Seventh Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0497825,
+              42.3335983
+            ],
+            [
+              -71.049726,
+              42.3335404
+            ]
+          ]
+        },
+        "properties": {
+          "name": "West Seventh Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 25,
+          "geoid": "250250608002",
+          "debug_color": "#f68625",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3335961,
+      "lng": -71.0497803,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335938,
+      "lng": -71.0497782,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335916,
+      "lng": -71.049776,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335894,
+      "lng": -71.0497738,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335872,
+      "lng": -71.0497716,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335849,
+      "lng": -71.0497695,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335827,
+      "lng": -71.0497673,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335805,
+      "lng": -71.0497651,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335783,
+      "lng": -71.0497629,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.333576,
+      "lng": -71.0497608,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335738,
+      "lng": -71.0497586,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335716,
+      "lng": -71.0497564,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335693,
+      "lng": -71.0497543,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335671,
+      "lng": -71.0497521,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335649,
+      "lng": -71.0497499,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335627,
+      "lng": -71.0497477,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335604,
+      "lng": -71.0497456,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335582,
+      "lng": -71.0497434,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.333556,
+      "lng": -71.0497412,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335538,
+      "lng": -71.049739,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335515,
+      "lng": -71.0497369,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335493,
+      "lng": -71.0497347,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335471,
+      "lng": -71.0497325,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335449,
+      "lng": -71.0497303,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335426,
+      "lng": -71.0497282,
+      "heading": 144.2,
+      "corridor_idx": 0,
+      "road_name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3335693,
+      "lng": -71.0497543,
+      "heading": 144.2,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3343072,
+      "lng": -71.0508635,
+      "heading": 130.5,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3345373,
+      "lng": -71.0511028,
+      "heading": 41.7,
+      "corridor_idx": 13,
+      "road_name": "Lilly Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3347899,
+      "lng": -71.0507986,
+      "heading": 43.4,
+      "corridor_idx": 13,
+      "road_name": "Lilly Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "West Seventh Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Lilly Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:15Z"
+}

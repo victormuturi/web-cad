@@ -1,0 +1,423 @@
+{
+  "geoid": "250251007005",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28142199339445,
+    "lng": -71.05583438670097
+  },
+  "income": 0,
+  "total_pois": 111,
+  "commercial_pois": 33,
+  "commercial_ratio": 0.297,
+  "poi_composition": {
+    "civic": 6,
+    "food_drink": 7,
+    "retail": 16,
+    "other": 54,
+    "recreation": 18,
+    "services": 2,
+    "finance": 3,
+    "office": 5
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.282606,
+      "centroid_lng": -71.055714,
+      "radius_m": 92.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 4,
+        "finance": 2
+      },
+      "road_name": "Beaufield Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0560864,
+                42.2816709
+              ],
+              [
+                -71.0554649,
+                42.2818225
+              ],
+              [
+                -71.0553837,
+                42.2818418
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Beaufield Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 10,
+            "geoid": "250251007005",
+            "debug_color": "#4452b1",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0560089,
+                42.2813445
+              ],
+              [
+                -71.0560864,
+                42.2816709
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Beaufield Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 10,
+            "geoid": "250251007005",
+            "debug_color": "#4452b1",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Landmark Public House",
+        "Greenhills Irish Bakery",
+        "Bluebikes",
+        "Eire Pub",
+        "Unknown",
+        "Unknown",
+        "Diamond Nails Spa",
+        "Lucy's American Tavern",
+        "McDonald's",
+        "Rockland Trust"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.283609,
+      "centroid_lng": -71.064851,
+      "radius_m": 103.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tavolo",
+        "Flat Black",
+        "Unknown",
+        "Ashmont Cycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "The Local Hand"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.283731,
+      "centroid_lng": -71.04837,
+      "radius_m": 120.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Speedway",
+        "Unknown",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277874,
+      "centroid_lng": -71.052436,
+      "radius_m": 119.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Tremont Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277007,
+      "centroid_lng": -71.062702,
+      "radius_m": 144.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Peter Greene Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286014,
+      "centroid_lng": -71.054527,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280806,
+      "centroid_lng": -71.047635,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288188,
+      "centroid_lng": -71.05506,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Deli"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.284009,
+      "centroid_lng": -71.050115,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.282606,
+    "centroid_lng": -71.055714,
+    "radius_m": 92.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 4,
+      "finance": 2
+    },
+    "road_name": "Beaufield Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0560864,
+              42.2816709
+            ],
+            [
+              -71.0554649,
+              42.2818225
+            ],
+            [
+              -71.0553837,
+              42.2818418
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Beaufield Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 10,
+          "geoid": "250251007005",
+          "debug_color": "#4452b1",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0560089,
+              42.2813445
+            ],
+            [
+              -71.0560864,
+              42.2816709
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Beaufield Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 10,
+          "geoid": "250251007005",
+          "debug_color": "#4452b1",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Landmark Public House",
+      "Greenhills Irish Bakery",
+      "Bluebikes",
+      "Eire Pub",
+      "Unknown",
+      "Unknown",
+      "Diamond Nails Spa",
+      "Lucy's American Tavern",
+      "McDonald's",
+      "Rockland Trust"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2817214,
+      "lng": -71.0558792,
+      "heading": 71.8,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.281772,
+      "lng": -71.0556721,
+      "heading": 71.8,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2818225,
+      "lng": -71.0554649,
+      "heading": 72.2,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2818289,
+      "lng": -71.0554378,
+      "heading": 72.2,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2818354,
+      "lng": -71.0554108,
+      "heading": 72.2,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2813989,
+      "lng": -71.0560218,
+      "heading": 350.0,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2814533,
+      "lng": -71.0560347,
+      "heading": 350.0,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2815077,
+      "lng": -71.0560476,
+      "heading": 350.0,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2815621,
+      "lng": -71.0560606,
+      "heading": 350.0,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2816165,
+      "lng": -71.0560735,
+      "heading": 350.0,
+      "corridor_idx": 0,
+      "road_name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Beaufield Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:22Z"
+}

@@ -1,0 +1,934 @@
+{
+  "geoid": "250251201031",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.311755325814396,
+    "lng": -71.1181419589785
+  },
+  "income": 0,
+  "total_pois": 314,
+  "commercial_pois": 133,
+  "commercial_ratio": 0.424,
+  "poi_composition": {
+    "transit": 3,
+    "civic": 15,
+    "other": 112,
+    "services": 12,
+    "retail": 72,
+    "office": 14,
+    "food_drink": 29,
+    "entertainment": 1,
+    "finance": 5,
+    "recreation": 51
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 56,
+      "centroid_lat": 42.311468,
+      "centroid_lng": -71.114571,
+      "radius_m": 194.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 26,
+        "office": 5,
+        "food_drink": 17,
+        "entertainment": 1,
+        "finance": 4
+      },
+      "road_name": "Burroughs Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1153335,
+                42.3115941
+              ],
+              [
+                -71.1150882,
+                42.3117443
+              ],
+              [
+                -71.1149102,
+                42.311871
+              ],
+              [
+                -71.1148606,
+                42.3119067
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Burroughs Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 56,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Atlantic Dental Partners.",
+        "City Feed and Supply",
+        "On Centre",
+        "Goodwill",
+        "Purple Cactus Burritos",
+        "Vee Vee",
+        "Caff\u00e8 Nero",
+        "JP Seafood Cafe",
+        "The Footlight Club",
+        "The Real Deal"
+      ]
+    },
+    {
+      "poi_count": 30,
+      "centroid_lat": 42.308054,
+      "centroid_lng": -71.115281,
+      "radius_m": 232.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 21,
+        "food_drink": 4,
+        "office": 5
+      },
+      "road_name": "Thomas Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1148227,
+                42.3104567
+              ],
+              [
+                -71.1149296,
+                42.3104964
+              ],
+              [
+                -71.1149805,
+                42.3105153
+              ],
+              [
+                -71.1153316,
+                42.3107877
+              ],
+              [
+                -71.115422,
+                42.310862
+              ],
+              [
+                -71.1154336,
+                42.3108792
+              ],
+              [
+                -71.115617,
+                42.311012
+              ],
+              [
+                -71.1156442,
+                42.311033
+              ],
+              [
+                -71.115682,
+                42.311062
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Thomas Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 30,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.115682,
+                42.311062
+              ],
+              [
+                -71.116136,
+                42.3114277
+              ],
+              [
+                -71.1161652,
+                42.3114512
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Thomas Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 30,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ferris Wheels Bike Shop",
+        "Papercuts Bookshop",
+        "Unknown",
+        "Unknown",
+        "Miss Laura's Beauty Culture",
+        "Monumental Market",
+        "Viza Cafe",
+        "Fiore's Bakery",
+        "Unknown",
+        "Blue Bikes"
+      ]
+    },
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.314042,
+      "centroid_lng": -71.114106,
+      "radius_m": 200.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 13,
+        "services": 7
+      },
+      "road_name": "Park Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1150809,
+                42.3129491
+              ],
+              [
+                -71.1150417,
+                42.3129769
+              ],
+              [
+                -71.1150109,
+                42.3130205
+              ],
+              [
+                -71.1149881,
+                42.313083
+              ],
+              [
+                -71.114968,
+                42.3131336
+              ],
+              [
+                -71.114972,
+                42.3131713
+              ],
+              [
+                -71.1150096,
+                42.313198
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Park Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1150096,
+                42.313198
+              ],
+              [
+                -71.1150404,
+                42.3131941
+              ],
+              [
+                -71.1150793,
+                42.3131663
+              ],
+              [
+                -71.1151182,
+                42.3131147
+              ],
+              [
+                -71.1151383,
+                42.3130602
+              ],
+              [
+                -71.115137,
+                42.3130126
+              ],
+              [
+                -71.1151195,
+                42.3129789
+              ],
+              [
+                -71.1150809,
+                42.3129491
+              ],
+              [
+                -71.1150766,
+                42.3129164
+              ],
+              [
+                -71.1150672,
+                42.3128747
+              ],
+              [
+                -71.1150471,
+                42.3128351
+              ],
+              [
+                -71.1150216,
+                42.3128043
+              ],
+              [
+                -71.1149626,
+                42.3127765
+              ],
+              [
+                -71.1149117,
+                42.3127527
+              ],
+              [
+                -71.1148647,
+                42.312726
+              ],
+              [
+                -71.1146957,
+                42.3126149
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Park Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Joint",
+        "New Leaf Flores",
+        "TT Bar",
+        "Ten Tables",
+        "Caf\u00e9 Siete",
+        "Southern Jamaica Plain Health Center",
+        "Classic Cleaners",
+        "The Blue Frog Bakery",
+        "Jamaica Plain Animal Clinic",
+        "Eye Q Optical"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.305277,
+      "centroid_lng": -71.114544,
+      "radius_m": 46.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JKC Deluxe Cleaners",
+        "Jeanie Johnston Pub & Grill",
+        "Maria's Hair Fashion & Day Spa",
+        "Professional Barber Shop",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.31284,
+      "centroid_lng": -71.114151,
+      "radius_m": 25.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 1,
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1150096,
+                42.313198
+              ],
+              [
+                -71.1150404,
+                42.3131941
+              ],
+              [
+                -71.1150793,
+                42.3131663
+              ],
+              [
+                -71.1151182,
+                42.3131147
+              ],
+              [
+                -71.1151383,
+                42.3130602
+              ],
+              [
+                -71.115137,
+                42.3130126
+              ],
+              [
+                -71.1151195,
+                42.3129789
+              ],
+              [
+                -71.1150809,
+                42.3129491
+              ],
+              [
+                -71.1150766,
+                42.3129164
+              ],
+              [
+                -71.1150672,
+                42.3128747
+              ],
+              [
+                -71.1150471,
+                42.3128351
+              ],
+              [
+                -71.1150216,
+                42.3128043
+              ],
+              [
+                -71.1149626,
+                42.3127765
+              ],
+              [
+                -71.1149117,
+                42.3127527
+              ],
+              [
+                -71.1148647,
+                42.312726
+              ],
+              [
+                -71.1146957,
+                42.3126149
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1150809,
+                42.3129491
+              ],
+              [
+                -71.1150417,
+                42.3129769
+              ],
+              [
+                -71.1150109,
+                42.3130205
+              ],
+              [
+                -71.1149881,
+                42.313083
+              ],
+              [
+                -71.114968,
+                42.3131336
+              ],
+              [
+                -71.114972,
+                42.3131713
+              ],
+              [
+                -71.1150096,
+                42.313198
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ace Hardware City",
+        "Chilacates",
+        "Unknown",
+        "JP Licks"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.317462,
+      "centroid_lng": -71.113805,
+      "radius_m": 139.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Rockland Trust",
+        "Rogerson House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.311386,
+      "centroid_lng": -71.108843,
+      "radius_m": 6.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Red Sun Press"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.306937,
+      "centroid_lng": -71.120729,
+      "radius_m": 63.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.313974,
+      "centroid_lng": -71.120573,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314825,
+      "centroid_lng": -71.123003,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315729,
+      "centroid_lng": -71.117398,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.309613,
+      "centroid_lng": -71.116381,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Hagar Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.115682,
+                42.311062
+              ],
+              [
+                -71.115983,
+                42.310844
+              ],
+              [
+                -71.1163511,
+                42.310593
+              ],
+              [
+                -71.116395,
+                42.310563
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hagar Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251201031",
+            "debug_color": "#d53629",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Pondside Dental Associates"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 56,
+    "centroid_lat": 42.311468,
+    "centroid_lng": -71.114571,
+    "radius_m": 194.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 3,
+      "retail": 26,
+      "office": 5,
+      "food_drink": 17,
+      "entertainment": 1,
+      "finance": 4
+    },
+    "road_name": "Burroughs Place",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1153335,
+              42.3115941
+            ],
+            [
+              -71.1150882,
+              42.3117443
+            ],
+            [
+              -71.1149102,
+              42.311871
+            ],
+            [
+              -71.1148606,
+              42.3119067
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Burroughs Place",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 56,
+          "geoid": "250251201031",
+          "debug_color": "#d53629",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Atlantic Dental Partners.",
+      "City Feed and Supply",
+      "On Centre",
+      "Goodwill",
+      "Purple Cactus Burritos",
+      "Vee Vee",
+      "Caff\u00e8 Nero",
+      "JP Seafood Cafe",
+      "The Footlight Club",
+      "The Real Deal"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3116288,
+      "lng": -71.1152769,
+      "heading": 50.4,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3116634,
+      "lng": -71.1152203,
+      "heading": 50.4,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3116981,
+      "lng": -71.1151637,
+      "heading": 50.4,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3117327,
+      "lng": -71.1151071,
+      "heading": 50.4,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3117638,
+      "lng": -71.1150608,
+      "heading": 46.1,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.311793,
+      "lng": -71.1150197,
+      "heading": 46.1,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3118223,
+      "lng": -71.1149787,
+      "heading": 46.1,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3118515,
+      "lng": -71.1149376,
+      "heading": 46.1,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3118737,
+      "lng": -71.1149064,
+      "heading": 45.8,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.311882,
+      "lng": -71.1148949,
+      "heading": 45.8,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3118902,
+      "lng": -71.1148835,
+      "heading": 45.8,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3118985,
+      "lng": -71.114872,
+      "heading": 45.8,
+      "corridor_idx": 0,
+      "road_name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3105153,
+      "lng": -71.1149805,
+      "heading": 316.4,
+      "corridor_idx": 1,
+      "road_name": "Thomas Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310862,
+      "lng": -71.115422,
+      "heading": 333.5,
+      "corridor_idx": 1,
+      "road_name": "Thomas Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.311012,
+      "lng": -71.115617,
+      "heading": 316.2,
+      "corridor_idx": 1,
+      "road_name": "Thomas Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3112449,
+      "lng": -71.115909,
+      "heading": 317.4,
+      "corridor_idx": 1,
+      "road_name": "Thomas Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3114277,
+      "lng": -71.116136,
+      "heading": 317.4,
+      "corridor_idx": 1,
+      "road_name": "Thomas Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3114395,
+      "lng": -71.1161506,
+      "heading": 317.4,
+      "corridor_idx": 1,
+      "road_name": "Thomas Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3130205,
+      "lng": -71.1150109,
+      "heading": 15.1,
+      "corridor_idx": 2,
+      "road_name": "Park Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3131336,
+      "lng": -71.114968,
+      "heading": 355.5,
+      "corridor_idx": 2,
+      "road_name": "Park Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3130126,
+      "lng": -71.115137,
+      "heading": 159.0,
+      "corridor_idx": 2,
+      "road_name": "Park Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3128351,
+      "lng": -71.1150471,
+      "heading": 148.5,
+      "corridor_idx": 2,
+      "road_name": "Park Place",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Burroughs Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Thomas Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Park Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Hagar Street",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:05Z"
+}

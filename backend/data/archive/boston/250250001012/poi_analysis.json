@@ -1,0 +1,991 @@
+{
+  "geoid": "250250001012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35973208303488,
+    "lng": -71.13302692034902
+  },
+  "income": 0,
+  "total_pois": 526,
+  "commercial_pois": 209,
+  "commercial_ratio": 0.397,
+  "poi_composition": {
+    "food_drink": 71,
+    "retail": 96,
+    "office": 21,
+    "finance": 6,
+    "services": 12,
+    "other": 200,
+    "civic": 11,
+    "recreation": 105,
+    "entertainment": 3,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 50,
+      "centroid_lat": 42.353402,
+      "centroid_lng": -71.132857,
+      "radius_m": 191.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 30,
+        "retail": 16,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thai Place",
+        "The Silhouette Lounge",
+        "Fish Market",
+        "Dunkin'",
+        "Mala Kung Fu",
+        "Da Long Yi Hot Pot",
+        "OneZo Tapioca",
+        "Myung Dong 1st Ave",
+        "Kaju Tofu House",
+        "kimchipapi kitchen"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.363534,
+      "centroid_lng": -71.129578,
+      "radius_m": 221.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 22,
+        "food_drink": 5,
+        "services": 2,
+        "office": 2
+      },
+      "road_name": "Myrick Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1308244,
+                42.3590388
+              ],
+              [
+                -71.1308486,
+                42.3590806
+              ],
+              [
+                -71.1308589,
+                42.3590911
+              ],
+              [
+                -71.1310634,
+                42.359302
+              ],
+              [
+                -71.1312546,
+                42.3595377
+              ],
+              [
+                -71.13129,
+                42.3595813
+              ],
+              [
+                -71.1313161,
+                42.3596139
+              ],
+              [
+                -71.1314636,
+                42.3597975
+              ],
+              [
+                -71.1315651,
+                42.3599017
+              ],
+              [
+                -71.1318042,
+                42.3600693
+              ],
+              [
+                -71.1323638,
+                42.360426
+              ],
+              [
+                -71.1324022,
+                42.3604505
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Myrick Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 31,
+            "geoid": "250250001012",
+            "debug_color": "#5d6450",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - 175 North Harvard St",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Sofra",
+        "Trader Joe's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.353705,
+      "centroid_lng": -71.13715,
+      "radius_m": 151.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 12,
+        "retail": 11,
+        "office": 2,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "La Befana Pizzeria",
+        "Lone Star Taco Bar",
+        "Gloria's Beauty Center",
+        "Alfredo's Italian Restaurant"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.355293,
+      "centroid_lng": -71.133496,
+      "radius_m": 141.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 8,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "LuLu's Allston",
+        "Buried Treasures",
+        "Ten Seconds Yunnan Rice Noodle",
+        "Asia Wok",
+        "O'Brien's Pub",
+        "MG Hair Artistic",
+        "Nelum Beauty Salon",
+        "Sunday Market",
+        "9 Thai Express",
+        "MABWorks"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.353042,
+      "centroid_lng": -71.130446,
+      "radius_m": 99.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 8,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Punjab Palace",
+        "Bonchon Chicken",
+        "Carlo's Cucina Italiana",
+        "Blue Asia Cafe",
+        "Mala Restaurant",
+        "Pizza Days",
+        "REALR Skin Care",
+        "Friendship BBQ",
+        "Unknown",
+        "F45 Training"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.360476,
+      "centroid_lng": -71.137858,
+      "radius_m": 143.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4,
+        "services": 2,
+        "retail": 4,
+        "food_drink": 1
+      },
+      "road_name": "Bagnal Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.136162,
+                42.359169
+              ],
+              [
+                -71.1361348,
+                42.3592319
+              ],
+              [
+                -71.135828,
+                42.3599416
+              ],
+              [
+                -71.1358153,
+                42.3599709
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bagnal Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250001012",
+            "debug_color": "#5d6450",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Boston Fencing Club",
+        "Osco Pharmacy",
+        "Bluebikes - Brighton Mills - 370 Western Ave",
+        "Unknown",
+        "Unknown",
+        "Boston Boxing and Fitness",
+        "Jump on In!",
+        "Blackbird Doughnuts Brighton",
+        "CrossFit",
+        "Star Market Pharmacy"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.36242,
+      "centroid_lng": -71.140123,
+      "radius_m": 179.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Big Daddy's",
+        "Granite City Electric Supply",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Pavement Coffeehouse",
+        "Article 24",
+        "H.W. Foote Benjamin Moore"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.363034,
+      "centroid_lng": -71.135503,
+      "radius_m": 130.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 4,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eastern Bank",
+        "Bank of America",
+        "Unknown",
+        "Westen Ave at Everett St",
+        "Unknown",
+        "Unknown",
+        "Joseph M. Smith Community Health Center",
+        "McDonald's",
+        "Spring Shabu-Shabu Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.363998,
+      "centroid_lng": -71.131978,
+      "radius_m": 101.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 3,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Willie O'Ree Community Street Hockey Rink",
+        "Unknown",
+        "Unknown",
+        "Major General Casey Amphitheater"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.356975,
+      "centroid_lng": -71.132775,
+      "radius_m": 102.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": "Fern Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1335358,
+                42.3594478
+              ],
+              [
+                -71.1330472,
+                42.3597476
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fern Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250001012",
+            "debug_color": "#5d6450",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Maytag Self-Serve Laundromat",
+        "Red City Fitness",
+        "Vivant Vintage",
+        "Hobson's Bar & Kitchen",
+        "Neighborhood Market"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.360919,
+      "centroid_lng": -71.127273,
+      "radius_m": 77.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.358392,
+      "centroid_lng": -71.126285,
+      "radius_m": 18.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shell",
+        "Dunkin'",
+        "Joe's Kwik Marts"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.359967,
+      "centroid_lng": -71.128924,
+      "radius_m": 98.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1308244,
+                42.3590388
+              ],
+              [
+                -71.1308486,
+                42.3590806
+              ],
+              [
+                -71.1308589,
+                42.3590911
+              ],
+              [
+                -71.1310634,
+                42.359302
+              ],
+              [
+                -71.1312546,
+                42.3595377
+              ],
+              [
+                -71.13129,
+                42.3595813
+              ],
+              [
+                -71.1313161,
+                42.3596139
+              ],
+              [
+                -71.1314636,
+                42.3597975
+              ],
+              [
+                -71.1315651,
+                42.3599017
+              ],
+              [
+                -71.1318042,
+                42.3600693
+              ],
+              [
+                -71.1323638,
+                42.360426
+              ],
+              [
+                -71.1324022,
+                42.3604505
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250001012",
+            "debug_color": "#5d6450",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Coolidge Market",
+        "Unknown",
+        "Bluebikes - Honan Library Dock"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.362881,
+      "centroid_lng": -71.137894,
+      "radius_m": 29.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Ariana Restaurant",
+        "Shield System Car Wash"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.362742,
+      "centroid_lng": -71.12662,
+      "radius_m": 115.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.361686,
+      "centroid_lng": -71.130717,
+      "radius_m": 7.4,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Rockland Trust"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.356561,
+      "centroid_lng": -71.140398,
+      "radius_m": 89.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355603,
+      "centroid_lng": -71.130534,
+      "radius_m": 19.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mentor Adult Day Health Joyful Living Center",
+        "Garage Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.366147,
+      "centroid_lng": -71.134929,
+      "radius_m": 56.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes",
+        "Herter Park Amphitheater"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.363231,
+      "centroid_lng": -71.125051,
+      "radius_m": 13.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.365851,
+      "centroid_lng": -71.130988,
+      "radius_m": 38.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359779,
+      "centroid_lng": -71.132888,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1335358,
+                42.3594478
+              ],
+              [
+                -71.1330472,
+                42.3597476
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250001012",
+            "debug_color": "#5d6450",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1308244,
+                42.3590388
+              ],
+              [
+                -71.1308486,
+                42.3590806
+              ],
+              [
+                -71.1308589,
+                42.3590911
+              ],
+              [
+                -71.1310634,
+                42.359302
+              ],
+              [
+                -71.1312546,
+                42.3595377
+              ],
+              [
+                -71.13129,
+                42.3595813
+              ],
+              [
+                -71.1313161,
+                42.3596139
+              ],
+              [
+                -71.1314636,
+                42.3597975
+              ],
+              [
+                -71.1315651,
+                42.3599017
+              ],
+              [
+                -71.1318042,
+                42.3600693
+              ],
+              [
+                -71.1323638,
+                42.360426
+              ],
+              [
+                -71.1324022,
+                42.3604505
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250001012",
+            "debug_color": "#5d6450",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Van Mini Market"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.357678,
+      "centroid_lng": -71.128558,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Lincoln St at Empire St Dock"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.356422,
+      "centroid_lng": -71.137956,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 50,
+    "centroid_lat": 42.353402,
+    "centroid_lng": -71.132857,
+    "radius_m": 191.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 30,
+      "retail": 16,
+      "finance": 1,
+      "services": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Thai Place",
+      "The Silhouette Lounge",
+      "Fish Market",
+      "Dunkin'",
+      "Mala Kung Fu",
+      "Da Long Yi Hot Pot",
+      "OneZo Tapioca",
+      "Myung Dong 1st Ave",
+      "Kaju Tofu House",
+      "kimchipapi kitchen"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3590845,
+      "lng": -71.1308525,
+      "heading": 324.1,
+      "corridor_idx": 1,
+      "road_name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3592493,
+      "lng": -71.1310123,
+      "heading": 324.4,
+      "corridor_idx": 1,
+      "road_name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3595432,
+      "lng": -71.131259,
+      "heading": 329.0,
+      "corridor_idx": 1,
+      "road_name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3595976,
+      "lng": -71.1313031,
+      "heading": 329.4,
+      "corridor_idx": 1,
+      "road_name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3597745,
+      "lng": -71.1314452,
+      "heading": 329.3,
+      "corridor_idx": 1,
+      "road_name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3599436,
+      "lng": -71.1316249,
+      "heading": 313.5,
+      "corridor_idx": 1,
+      "road_name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3602922,
+      "lng": -71.132154,
+      "heading": 310.8,
+      "corridor_idx": 1,
+      "road_name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3592162,
+      "lng": -71.1361416,
+      "heading": 17.7,
+      "corridor_idx": 5,
+      "road_name": "Bagnal Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3595867,
+      "lng": -71.1359814,
+      "heading": 17.7,
+      "corridor_idx": 5,
+      "road_name": "Bagnal Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3599489,
+      "lng": -71.1358248,
+      "heading": 17.8,
+      "corridor_idx": 5,
+      "road_name": "Bagnal Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3595477,
+      "lng": -71.1333729,
+      "heading": 50.3,
+      "corridor_idx": 9,
+      "road_name": "Fern Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3596477,
+      "lng": -71.1332101,
+      "heading": 50.3,
+      "corridor_idx": 9,
+      "road_name": "Fern Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3594591,
+      "lng": -71.1311909,
+      "heading": 329.1,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3598322,
+      "lng": -71.1314974,
+      "heading": 324.3,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3595977,
+      "lng": -71.1332915,
+      "heading": 50.3,
+      "corridor_idx": 21,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3595976,
+      "lng": -71.1313031,
+      "heading": 329.4,
+      "corridor_idx": 21,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Myrick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Bagnal Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Fern Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:32:01Z"
+}

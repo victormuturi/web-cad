@@ -1,0 +1,485 @@
+{
+  "geoid": "250251008004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.273772404403566,
+    "lng": -71.0594240988842
+  },
+  "income": 0,
+  "total_pois": 87,
+  "commercial_pois": 19,
+  "commercial_ratio": 0.218,
+  "poi_composition": {
+    "civic": 5,
+    "other": 56,
+    "retail": 6,
+    "finance": 2,
+    "services": 2,
+    "food_drink": 4,
+    "recreation": 7,
+    "office": 5
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.270186,
+      "centroid_lng": -71.06676,
+      "radius_m": 117.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": "Medway Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0645303,
+                42.2709926
+              ],
+              [
+                -71.064677,
+                42.2712177
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Medway Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250251008004",
+            "debug_color": "#60e701",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0634418,
+                42.2702803
+              ],
+              [
+                -71.0639074,
+                42.2706619
+              ],
+              [
+                -71.0639541,
+                42.2706925
+              ],
+              [
+                -71.0640011,
+                42.2707152
+              ],
+              [
+                -71.0640587,
+                42.2707391
+              ],
+              [
+                -71.0641745,
+                42.2707813
+              ],
+              [
+                -71.06426,
+                42.270812
+              ],
+              [
+                -71.0643332,
+                42.2708415
+              ],
+              [
+                -71.0643855,
+                42.2708674
+              ],
+              [
+                -71.0644317,
+                42.2708947
+              ],
+              [
+                -71.0644701,
+                42.2709236
+              ],
+              [
+                -71.0644997,
+                42.2709551
+              ],
+              [
+                -71.0645303,
+                42.2709926
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Medway Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250251008004",
+            "debug_color": "#60e701",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Adi's Bike World",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Milton Village Post Office",
+        "Madre Osteria Bar & Resturant"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.273202,
+      "centroid_lng": -71.067927,
+      "radius_m": 103.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 1,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Rockland Trust",
+        "The Ice Creamsmith",
+        "CVS Pharmacy",
+        "Pat's Pizza",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.276954,
+      "centroid_lng": -71.062853,
+      "radius_m": 145.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Peter Greene Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.277519,
+      "centroid_lng": -71.052607,
+      "radius_m": 94.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Tremont Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.272613,
+      "centroid_lng": -71.062468,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Butler Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0618274,
+                42.2713586
+              ],
+              [
+                -71.0621215,
+                42.2716047
+              ],
+              [
+                -71.0624156,
+                42.2718508
+              ],
+              [
+                -71.0626532,
+                42.272042
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Butler Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251008004",
+            "debug_color": "#60e701",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271927,
+      "centroid_lng": -71.066122,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0645303,
+                42.2709926
+              ],
+              [
+                -71.064677,
+                42.2712177
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251008004",
+            "debug_color": "#60e701",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Standish Village"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.270186,
+    "centroid_lng": -71.06676,
+    "radius_m": 117.1,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 4,
+      "services": 1,
+      "food_drink": 1
+    },
+    "road_name": "Medway Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0645303,
+              42.2709926
+            ],
+            [
+              -71.064677,
+              42.2712177
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Medway Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 6,
+          "geoid": "250251008004",
+          "debug_color": "#60e701",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0634418,
+              42.2702803
+            ],
+            [
+              -71.0639074,
+              42.2706619
+            ],
+            [
+              -71.0639541,
+              42.2706925
+            ],
+            [
+              -71.0640011,
+              42.2707152
+            ],
+            [
+              -71.0640587,
+              42.2707391
+            ],
+            [
+              -71.0641745,
+              42.2707813
+            ],
+            [
+              -71.06426,
+              42.270812
+            ],
+            [
+              -71.0643332,
+              42.2708415
+            ],
+            [
+              -71.0643855,
+              42.2708674
+            ],
+            [
+              -71.0644317,
+              42.2708947
+            ],
+            [
+              -71.0644701,
+              42.2709236
+            ],
+            [
+              -71.0644997,
+              42.2709551
+            ],
+            [
+              -71.0645303,
+              42.2709926
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Medway Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 6,
+          "geoid": "250251008004",
+          "debug_color": "#60e701",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Adi's Bike World",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Milton Village Post Office",
+      "Madre Osteria Bar & Resturant"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2710376,
+      "lng": -71.0645596,
+      "heading": 334.3,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2710826,
+      "lng": -71.064589,
+      "heading": 334.3,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2711277,
+      "lng": -71.0646183,
+      "heading": 334.3,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2711727,
+      "lng": -71.0646477,
+      "heading": 334.3,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2707016,
+      "lng": -71.0639729,
+      "heading": 303.1,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2707729,
+      "lng": -71.0641513,
+      "heading": 296.2,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2708467,
+      "lng": -71.0643437,
+      "heading": 303.8,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.270912,
+      "lng": -71.0644547,
+      "heading": 315.5,
+      "corridor_idx": 0,
+      "road_name": "Medway Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Medway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Butler Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:25Z"
+}

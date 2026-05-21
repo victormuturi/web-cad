@@ -1,0 +1,930 @@
+{
+  "geoid": "250250002013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.352133911861976,
+    "lng": -71.16498084931807
+  },
+  "income": 0,
+  "total_pois": 106,
+  "commercial_pois": 51,
+  "commercial_ratio": 0.481,
+  "poi_composition": {
+    "services": 4,
+    "civic": 9,
+    "retail": 11,
+    "recreation": 30,
+    "other": 15,
+    "food_drink": 18,
+    "finance": 1,
+    "transit": 1,
+    "office": 17
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.350582,
+      "centroid_lng": -71.167242,
+      "radius_m": 204.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 12,
+        "retail": 6,
+        "services": 1,
+        "office": 2
+      },
+      "road_name": "Faneuil Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1675533,
+                42.3512043
+              ],
+              [
+                -71.1674994,
+                42.3512218
+              ],
+              [
+                -71.1674774,
+                42.3512293
+              ],
+              [
+                -71.1674202,
+                42.3512483
+              ],
+              [
+                -71.1668172,
+                42.3514719
+              ],
+              [
+                -71.166707,
+                42.3515109
+              ],
+              [
+                -71.1666334,
+                42.3515359
+              ],
+              [
+                -71.1665846,
+                42.3515525
+              ],
+              [
+                -71.1664626,
+                42.3515905
+              ],
+              [
+                -71.1651015,
+                42.3519929
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Faneuil Street",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 21,
+            "geoid": "250250002013",
+            "debug_color": "#b6e340",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1651015,
+                42.3519929
+              ],
+              [
+                -71.164719,
+                42.352114
+              ],
+              [
+                -71.164329,
+                42.352208
+              ],
+              [
+                -71.163946,
+                42.352285
+              ],
+              [
+                -71.163623,
+                42.352334
+              ],
+              [
+                -71.1632709,
+                42.3523893
+              ],
+              [
+                -71.1631995,
+                42.3524049
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Faneuil Street",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 21,
+            "geoid": "250250002013",
+            "debug_color": "#b6e340",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Bluebikes - Oak Square - 615 Washington St",
+        "Energize",
+        "Glasser Coffee Co",
+        "Ziggy's",
+        "Teresa Market",
+        "From Scratch",
+        "New Hong Kong",
+        "Brighton Nails",
+        "Flo Salon"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.348398,
+      "centroid_lng": -71.158228,
+      "radius_m": 190.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 3,
+        "food_drink": 2,
+        "finance": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "CVS Pharmacy",
+        "Domino's",
+        "Chase",
+        "Chipotle",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.358593,
+      "centroid_lng": -71.167813,
+      "radius_m": 94.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Daly Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34952,
+      "centroid_lng": -71.163635,
+      "radius_m": 65.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Oak Square Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.163623,
+                42.352334
+              ],
+              [
+                -71.163644,
+                42.3522615
+              ],
+              [
+                -71.163657,
+                42.352085
+              ],
+              [
+                -71.163744,
+                42.351284
+              ],
+              [
+                -71.1638,
+                42.350748
+              ],
+              [
+                -71.163823,
+                42.350597
+              ],
+              [
+                -71.163869,
+                42.350469
+              ],
+              [
+                -71.164021,
+                42.35015
+              ],
+              [
+                -71.164222,
+                42.349754
+              ],
+              [
+                -71.1642621,
+                42.3496683
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Oak Square Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250002013",
+            "debug_color": "#b6e340",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Papa John's",
+        "Thonglor"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355924,
+      "centroid_lng": -71.161765,
+      "radius_m": 45.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Solodko Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3455,
+      "centroid_lng": -71.161968,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352779,
+      "centroid_lng": -71.165749,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Adair Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.166707,
+                42.3515109
+              ],
+              [
+                -71.166716,
+                42.3515296
+              ],
+              [
+                -71.1667262,
+                42.3515527
+              ],
+              [
+                -71.1667332,
+                42.3515762
+              ],
+              [
+                -71.1667349,
+                42.3515886
+              ],
+              [
+                -71.1667364,
+                42.3516134
+              ],
+              [
+                -71.1666804,
+                42.352963
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adair Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250002013",
+            "debug_color": "#b6e340",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Crittenton Hastings House"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 21,
+    "centroid_lat": 42.350582,
+    "centroid_lng": -71.167242,
+    "radius_m": 204.2,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 12,
+      "retail": 6,
+      "services": 1,
+      "office": 2
+    },
+    "road_name": "Faneuil Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1675533,
+              42.3512043
+            ],
+            [
+              -71.1674994,
+              42.3512218
+            ],
+            [
+              -71.1674774,
+              42.3512293
+            ],
+            [
+              -71.1674202,
+              42.3512483
+            ],
+            [
+              -71.1668172,
+              42.3514719
+            ],
+            [
+              -71.166707,
+              42.3515109
+            ],
+            [
+              -71.1666334,
+              42.3515359
+            ],
+            [
+              -71.1665846,
+              42.3515525
+            ],
+            [
+              -71.1664626,
+              42.3515905
+            ],
+            [
+              -71.1651015,
+              42.3519929
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Faneuil Street",
+          "highway": "tertiary",
+          "dominant_category": "food_drink",
+          "poi_count": 21,
+          "geoid": "250250002013",
+          "debug_color": "#b6e340",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1651015,
+              42.3519929
+            ],
+            [
+              -71.164719,
+              42.352114
+            ],
+            [
+              -71.164329,
+              42.352208
+            ],
+            [
+              -71.163946,
+              42.352285
+            ],
+            [
+              -71.163623,
+              42.352334
+            ],
+            [
+              -71.1632709,
+              42.3523893
+            ],
+            [
+              -71.1631995,
+              42.3524049
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Faneuil Street",
+          "highway": "tertiary",
+          "dominant_category": "food_drink",
+          "poi_count": 21,
+          "geoid": "250250002013",
+          "debug_color": "#b6e340",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Dunkin'",
+      "Bluebikes - Oak Square - 615 Washington St",
+      "Energize",
+      "Glasser Coffee Co",
+      "Ziggy's",
+      "Teresa Market",
+      "From Scratch",
+      "New Hong Kong",
+      "Brighton Nails",
+      "Flo Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3512118,
+      "lng": -71.1675302,
+      "heading": 66.3,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3512193,
+      "lng": -71.1675071,
+      "heading": 66.3,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3512239,
+      "lng": -71.1674931,
+      "heading": 65.2,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3512272,
+      "lng": -71.1674837,
+      "heading": 65.2,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.351232,
+      "lng": -71.1674692,
+      "heading": 65.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3512402,
+      "lng": -71.1674447,
+      "heading": 65.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3512483,
+      "lng": -71.1674202,
+      "heading": 63.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3513441,
+      "lng": -71.1671618,
+      "heading": 63.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35144,
+      "lng": -71.1669033,
+      "heading": 63.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.351483,
+      "lng": -71.1667857,
+      "heading": 64.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3514998,
+      "lng": -71.1667385,
+      "heading": 64.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3515145,
+      "lng": -71.1666965,
+      "heading": 65.3,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3515252,
+      "lng": -71.1666649,
+      "heading": 65.3,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3515359,
+      "lng": -71.1666334,
+      "heading": 65.3,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.351543,
+      "lng": -71.1666125,
+      "heading": 65.3,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3515501,
+      "lng": -71.1665916,
+      "heading": 65.3,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3515634,
+      "lng": -71.1665497,
+      "heading": 67.1,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3515796,
+      "lng": -71.1664975,
+      "heading": 67.1,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.351648,
+      "lng": -71.1662682,
+      "heading": 68.2,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518204,
+      "lng": -71.1656848,
+      "heading": 68.2,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3520275,
+      "lng": -71.1649922,
+      "heading": 66.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3520621,
+      "lng": -71.1648829,
+      "heading": 66.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3520967,
+      "lng": -71.1647736,
+      "heading": 66.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3521274,
+      "lng": -71.1646633,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3521543,
+      "lng": -71.1645519,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3521811,
+      "lng": -71.1644404,
+      "heading": 71.9,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352208,
+      "lng": -71.164329,
+      "heading": 74.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35223,
+      "lng": -71.1642196,
+      "heading": 74.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352252,
+      "lng": -71.1641101,
+      "heading": 74.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352274,
+      "lng": -71.1640007,
+      "heading": 74.8,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352292,
+      "lng": -71.1638999,
+      "heading": 78.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352306,
+      "lng": -71.1638076,
+      "heading": 78.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35232,
+      "lng": -71.1637153,
+      "heading": 78.4,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352334,
+      "lng": -71.163623,
+      "heading": 78.0,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523498,
+      "lng": -71.1635224,
+      "heading": 78.0,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523656,
+      "lng": -71.1634218,
+      "heading": 78.0,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523814,
+      "lng": -71.1633212,
+      "heading": 78.0,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523915,
+      "lng": -71.1632607,
+      "heading": 73.5,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352396,
+      "lng": -71.1632403,
+      "heading": 73.5,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524004,
+      "lng": -71.1632199,
+      "heading": 73.5,
+      "corridor_idx": 0,
+      "road_name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3521203,
+      "lng": -71.1636544,
+      "heading": 183.1,
+      "corridor_idx": 5,
+      "road_name": "Oak Square Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3509624,
+      "lng": -71.1637776,
+      "heading": 184.4,
+      "corridor_idx": 5,
+      "road_name": "Oak Square Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505458,
+      "lng": -71.1638414,
+      "heading": 194.9,
+      "corridor_idx": 5,
+      "road_name": "Oak Square Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3500708,
+      "lng": -71.1640612,
+      "heading": 200.6,
+      "corridor_idx": 5,
+      "road_name": "Oak Square Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3515527,
+      "lng": -71.1667262,
+      "heading": 347.6,
+      "corridor_idx": 8,
+      "road_name": "Adair Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3515886,
+      "lng": -71.1667349,
+      "heading": 357.4,
+      "corridor_idx": 8,
+      "road_name": "Adair Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Faneuil Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Oak Square Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Adair Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:25Z"
+}

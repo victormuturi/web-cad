@@ -1,0 +1,1018 @@
+{
+  "geoid": "250250004022",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.343303899190836,
+    "lng": -71.16148590458899
+  },
+  "income": 0,
+  "total_pois": 131,
+  "commercial_pois": 47,
+  "commercial_ratio": 0.359,
+  "poi_composition": {
+    "services": 5,
+    "transit": 1,
+    "civic": 13,
+    "other": 12,
+    "finance": 2,
+    "food_drink": 19,
+    "recreation": 58,
+    "office": 18,
+    "retail": 3
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.348478,
+      "centroid_lng": -71.15785,
+      "radius_m": 185.1,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 2,
+        "office": 4
+      },
+      "road_name": "Trapelo Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1592491,
+                42.3459841
+              ],
+              [
+                -71.1592593,
+                42.346036
+              ],
+              [
+                -71.159292,
+                42.346202
+              ],
+              [
+                -71.159323,
+                42.346279
+              ],
+              [
+                -71.159378,
+                42.34632
+              ],
+              [
+                -71.159632,
+                42.34641
+              ],
+              [
+                -71.1606595,
+                42.3466802
+              ],
+              [
+                -71.1607142,
+                42.3466928
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Trapelo Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 12,
+            "geoid": "250250004022",
+            "debug_color": "#c572c9",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Domino's",
+        "Chase",
+        "Chipotle",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341967,
+      "centroid_lng": -71.153822,
+      "radius_m": 109.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 1,
+        "food_drink": 5,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "2 Life Communities",
+        "Cumberland Farms",
+        "Fuel America",
+        "Cumberland Farms",
+        "In House Cafe",
+        "Moogys",
+        "Gyro City",
+        "Achilito's Taqueria",
+        "2Life Communities Brighton Campus"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.337716,
+      "centroid_lng": -71.167232,
+      "radius_m": 128.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Corcoran Commons",
+        "Lower Live",
+        "The Loft at Addies",
+        "The Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.340117,
+      "centroid_lng": -71.166961,
+      "radius_m": 38.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "White Mountain Creamery",
+        "Dunkin'",
+        "Crazy Dough's",
+        "El Pelon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344557,
+      "centroid_lng": -71.161283,
+      "radius_m": 138.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": "Willoughby Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.161153,
+                42.345823
+              ],
+              [
+                -71.1611317,
+                42.3458718
+              ],
+              [
+                -71.160976,
+                42.346228
+              ],
+              [
+                -71.1607394,
+                42.3466501
+              ],
+              [
+                -71.1607142,
+                42.3466928
+              ],
+              [
+                -71.1606955,
+                42.346724
+              ],
+              [
+                -71.1604197,
+                42.3472599
+              ],
+              [
+                -71.1603901,
+                42.3473114
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Willoughby Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250004022",
+            "debug_color": "#c572c9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cafe 129",
+        "Eddie Pellagrini Diamond",
+        "Unknown",
+        "Boston College Softball Field"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.161153,
+                42.345823
+              ],
+              [
+                -71.1611317,
+                42.3458718
+              ],
+              [
+                -71.160976,
+                42.346228
+              ],
+              [
+                -71.1607394,
+                42.3466501
+              ],
+              [
+                -71.1607142,
+                42.3466928
+              ],
+              [
+                -71.1606955,
+                42.346724
+              ],
+              [
+                -71.1604197,
+                42.3472599
+              ],
+              [
+                -71.1603901,
+                42.3473114
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250004022",
+            "debug_color": "#c572c9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1592491,
+                42.3459841
+              ],
+              [
+                -71.1592593,
+                42.346036
+              ],
+              [
+                -71.159292,
+                42.346202
+              ],
+              [
+                -71.159323,
+                42.346279
+              ],
+              [
+                -71.159378,
+                42.34632
+              ],
+              [
+                -71.159632,
+                42.34641
+              ],
+              [
+                -71.1606595,
+                42.3466802
+              ],
+              [
+                -71.1607142,
+                42.3466928
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250004022",
+            "debug_color": "#c572c9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34952,
+      "centroid_lng": -71.163635,
+      "radius_m": 65.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Papa John's",
+        "Thonglor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34505,
+      "centroid_lng": -71.159842,
+      "radius_m": 15.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Anselm Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.159137,
+                42.345356
+              ],
+              [
+                -71.1592221,
+                42.3454797
+              ],
+              [
+                -71.159283,
+                42.3456167
+              ],
+              [
+                -71.1593472,
+                42.3459282
+              ],
+              [
+                -71.1593537,
+                42.3459737
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Anselm Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250004022",
+            "debug_color": "#c572c9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.159137,
+                42.345356
+              ],
+              [
+                -71.159098,
+                42.345285
+              ],
+              [
+                -71.159098,
+                42.345202
+              ],
+              [
+                -71.1590897,
+                42.3451265
+              ],
+              [
+                -71.159051,
+                42.345083
+              ],
+              [
+                -71.158996,
+                42.345059
+              ],
+              [
+                -71.15894,
+                42.345059
+              ],
+              [
+                -71.158884,
+                42.345083
+              ],
+              [
+                -71.158844,
+                42.345136
+              ],
+              [
+                -71.158844,
+                42.345183
+              ],
+              [
+                -71.158899,
+                42.345237
+              ],
+              [
+                -71.158979,
+                42.345266
+              ],
+              [
+                -71.159137,
+                42.345356
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Anselm Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250004022",
+            "debug_color": "#c572c9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.342626,
+      "centroid_lng": -71.1706,
+      "radius_m": 7.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.347191,
+      "centroid_lng": -71.153639,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337081,
+      "centroid_lng": -71.165681,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.348478,
+    "centroid_lng": -71.15785,
+    "radius_m": 185.1,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "services": 4,
+      "finance": 2,
+      "food_drink": 2,
+      "office": 4
+    },
+    "road_name": "Trapelo Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1592491,
+              42.3459841
+            ],
+            [
+              -71.1592593,
+              42.346036
+            ],
+            [
+              -71.159292,
+              42.346202
+            ],
+            [
+              -71.159323,
+              42.346279
+            ],
+            [
+              -71.159378,
+              42.34632
+            ],
+            [
+              -71.159632,
+              42.34641
+            ],
+            [
+              -71.1606595,
+              42.3466802
+            ],
+            [
+              -71.1607142,
+              42.3466928
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Trapelo Street",
+          "highway": "residential",
+          "dominant_category": "services",
+          "poi_count": 12,
+          "geoid": "250250004022",
+          "debug_color": "#c572c9",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Dr. Maria Vasilakis, DMD",
+      "Unknown",
+      "CVS Pharmacy",
+      "Unknown",
+      "Domino's",
+      "Chase",
+      "Chipotle",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3459976,
+      "lng": -71.1592517,
+      "heading": 351.7,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.346011,
+      "lng": -71.1592544,
+      "heading": 351.7,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3460245,
+      "lng": -71.159257,
+      "heading": 351.7,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3460421,
+      "lng": -71.1592605,
+      "heading": 351.7,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3460852,
+      "lng": -71.159269,
+      "heading": 351.7,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3461282,
+      "lng": -71.1592775,
+      "heading": 351.7,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3461713,
+      "lng": -71.1592859,
+      "heading": 351.7,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462077,
+      "lng": -71.1592943,
+      "heading": 343.4,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462277,
+      "lng": -71.1593023,
+      "heading": 343.4,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462476,
+      "lng": -71.1593104,
+      "heading": 343.4,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462676,
+      "lng": -71.1593184,
+      "heading": 343.4,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462836,
+      "lng": -71.1593291,
+      "heading": 315.2,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462942,
+      "lng": -71.1593434,
+      "heading": 315.2,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463048,
+      "lng": -71.1593576,
+      "heading": 315.2,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463154,
+      "lng": -71.1593719,
+      "heading": 315.2,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463333,
+      "lng": -71.1594156,
+      "heading": 295.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463567,
+      "lng": -71.1594815,
+      "heading": 295.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.34638,
+      "lng": -71.1595473,
+      "heading": 295.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3464033,
+      "lng": -71.1596132,
+      "heading": 295.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.34646,
+      "lng": -71.1598223,
+      "heading": 289.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3465301,
+      "lng": -71.1600887,
+      "heading": 289.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3466001,
+      "lng": -71.1603551,
+      "heading": 289.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3466702,
+      "lng": -71.1606214,
+      "heading": 289.6,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.346683,
+      "lng": -71.1606717,
+      "heading": 287.3,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3466863,
+      "lng": -71.1606858,
+      "heading": 287.3,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3466895,
+      "lng": -71.1607,
+      "heading": 287.3,
+      "corridor_idx": 0,
+      "road_name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3458572,
+      "lng": -71.1611381,
+      "heading": 17.9,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3460143,
+      "lng": -71.1610694,
+      "heading": 17.9,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3462702,
+      "lng": -71.1609523,
+      "heading": 22.5,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3465657,
+      "lng": -71.1607867,
+      "heading": 22.5,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3466715,
+      "lng": -71.1607268,
+      "heading": 23.6,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.346699,
+      "lng": -71.1607105,
+      "heading": 23.9,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3467209,
+      "lng": -71.1606974,
+      "heading": 23.9,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3470455,
+      "lng": -71.16053,
+      "heading": 20.8,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3472753,
+      "lng": -71.1604108,
+      "heading": 23.0,
+      "corridor_idx": 4,
+      "road_name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3460143,
+      "lng": -71.1610694,
+      "heading": 17.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3465657,
+      "lng": -71.1607867,
+      "heading": 22.5,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.346699,
+      "lng": -71.1607105,
+      "heading": 23.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3470455,
+      "lng": -71.16053,
+      "heading": 20.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3461024,
+      "lng": -71.1592724,
+      "heading": 351.7,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3462636,
+      "lng": -71.1593168,
+      "heading": 343.4,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.346338,
+      "lng": -71.1594288,
+      "heading": 295.6,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3465721,
+      "lng": -71.1602485,
+      "heading": 289.6,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3455254,
+      "lng": -71.1592424,
+      "heading": 341.8,
+      "corridor_idx": 7,
+      "road_name": "Anselm Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3458244,
+      "lng": -71.1593258,
+      "heading": 351.3,
+      "corridor_idx": 7,
+      "road_name": "Anselm Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.345083,
+      "lng": -71.159051,
+      "heading": 120.6,
+      "corridor_idx": 7,
+      "road_name": "Anselm Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.345136,
+      "lng": -71.158844,
+      "heading": 0.0,
+      "corridor_idx": 7,
+      "road_name": "Anselm Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Trapelo Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Willoughby Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Anselm Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:37Z"
+}

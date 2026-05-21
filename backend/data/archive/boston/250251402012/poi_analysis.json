@@ -1,0 +1,493 @@
+{
+  "geoid": "250251402012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.23367037282027,
+    "lng": -71.13158625599647
+  },
+  "income": 0,
+  "total_pois": 56,
+  "commercial_pois": 17,
+  "commercial_ratio": 0.304,
+  "poi_composition": {
+    "recreation": 19,
+    "other": 16,
+    "civic": 3,
+    "services": 3,
+    "food_drink": 1,
+    "retail": 2,
+    "transit": 1,
+    "office": 11
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.239261,
+      "centroid_lng": -71.134936,
+      "radius_m": 62.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": "Milton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1353036,
+                42.2380836
+              ],
+              [
+                -71.1352529,
+                42.238171
+              ],
+              [
+                -71.1351629,
+                42.2383261
+              ],
+              [
+                -71.1351193,
+                42.2384035
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Milton Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250251402012",
+            "debug_color": "#293a7a",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.237203,
+      "centroid_lng": -71.131782,
+      "radius_m": 81.8,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 2,
+        "retail": 1
+      },
+      "road_name": "Hyde Park Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1327806,
+                42.2383572
+              ],
+              [
+                -71.132794,
+                42.2383803
+              ],
+              [
+                -71.1328044,
+                42.238404
+              ],
+              [
+                -71.1328091,
+                42.2384267
+              ],
+              [
+                -71.1328092,
+                42.2384487
+              ],
+              [
+                -71.1328036,
+                42.2384732
+              ],
+              [
+                -71.1327942,
+                42.2384958
+              ],
+              [
+                -71.1327813,
+                42.2385186
+              ],
+              [
+                -71.1327639,
+                42.2385412
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250251402012",
+            "debug_color": "#293a7a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Readville Post Office",
+        "Roger's Services",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.234852,
+      "centroid_lng": -71.132196,
+      "radius_m": 71.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Parkson Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1330637,
+                42.2346968
+              ],
+              [
+                -71.1329716,
+                42.2346717
+              ],
+              [
+                -71.1320652,
+                42.2344368
+              ],
+              [
+                -71.1316484,
+                42.2343311
+              ],
+              [
+                -71.1311758,
+                42.2342099
+              ],
+              [
+                -71.1310953,
+                42.2341881
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Parkson Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251402012",
+            "debug_color": "#293a7a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.23639,
+      "centroid_lng": -71.127677,
+      "radius_m": 9.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mobil",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.232252,
+      "centroid_lng": -71.122758,
+      "radius_m": 27.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.239261,
+    "centroid_lng": -71.134936,
+    "radius_m": 62.7,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 5
+    },
+    "road_name": "Milton Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1353036,
+              42.2380836
+            ],
+            [
+              -71.1352529,
+              42.238171
+            ],
+            [
+              -71.1351629,
+              42.2383261
+            ],
+            [
+              -71.1351193,
+              42.2384035
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Milton Street",
+          "highway": "primary",
+          "dominant_category": "office",
+          "poi_count": 5,
+          "geoid": "250251402012",
+          "debug_color": "#293a7a",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2381127,
+      "lng": -71.1352867,
+      "heading": 23.2,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2381419,
+      "lng": -71.1352698,
+      "heading": 23.2,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.238171,
+      "lng": -71.1352529,
+      "heading": 23.2,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2382227,
+      "lng": -71.1352229,
+      "heading": 23.2,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2382744,
+      "lng": -71.1351929,
+      "heading": 23.2,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2383261,
+      "lng": -71.1351629,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2383519,
+      "lng": -71.1351484,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2383777,
+      "lng": -71.1351338,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2383803,
+      "lng": -71.132794,
+      "heading": 342.0,
+      "corridor_idx": 1,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.238404,
+      "lng": -71.1328044,
+      "heading": 351.3,
+      "corridor_idx": 1,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2384267,
+      "lng": -71.1328091,
+      "heading": 359.8,
+      "corridor_idx": 1,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2384487,
+      "lng": -71.1328092,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2384732,
+      "lng": -71.1328036,
+      "heading": 17.1,
+      "corridor_idx": 1,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2384958,
+      "lng": -71.1327942,
+      "heading": 22.7,
+      "corridor_idx": 1,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2385186,
+      "lng": -71.1327813,
+      "heading": 29.7,
+      "corridor_idx": 1,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2346811,
+      "lng": -71.1330061,
+      "heading": 110.2,
+      "corridor_idx": 2,
+      "road_name": "Parkson Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.234613,
+      "lng": -71.132745,
+      "heading": 109.3,
+      "corridor_idx": 2,
+      "road_name": "Parkson Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2344662,
+      "lng": -71.1321785,
+      "heading": 109.3,
+      "corridor_idx": 2,
+      "road_name": "Parkson Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2343839,
+      "lng": -71.1318568,
+      "heading": 108.9,
+      "corridor_idx": 2,
+      "road_name": "Parkson Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2343159,
+      "lng": -71.1315893,
+      "heading": 109.1,
+      "corridor_idx": 2,
+      "road_name": "Parkson Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2342402,
+      "lng": -71.1312939,
+      "heading": 109.1,
+      "corridor_idx": 2,
+      "road_name": "Parkson Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2342017,
+      "lng": -71.1311456,
+      "heading": 110.1,
+      "corridor_idx": 2,
+      "road_name": "Parkson Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Parkson Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:57Z"
+}

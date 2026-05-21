@@ -1,0 +1,347 @@
+{
+  "geoid": "250250901003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30223489506807,
+    "lng": -71.08374835234879
+  },
+  "income": 0,
+  "total_pois": 97,
+  "commercial_pois": 18,
+  "commercial_ratio": 0.186,
+  "poi_composition": {
+    "transit": 3,
+    "civic": 13,
+    "other": 28,
+    "retail": 6,
+    "recreation": 35,
+    "food_drink": 5,
+    "services": 2,
+    "entertainment": 1,
+    "office": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.308235,
+      "centroid_lng": -71.081652,
+      "radius_m": 156.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 1,
+        "services": 1,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Don Teque\u00f1o y Do\u00f1a Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "CVS Pharmacy",
+        "William E. Reed Auditorium",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303327,
+      "centroid_lng": -71.085209,
+      "radius_m": 25.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Blue Hill Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0852424,
+                42.3029026
+              ],
+              [
+                -71.0851144,
+                42.3033019
+              ],
+              [
+                -71.0851045,
+                42.3033355
+              ],
+              [
+                -71.0850865,
+                42.3033961
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blue Hill Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250901003",
+            "debug_color": "#4f244a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0855764,
+                42.3018738
+              ],
+              [
+                -71.0855449,
+                42.3019655
+              ],
+              [
+                -71.0852424,
+                42.3029026
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blue Hill Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250901003",
+            "debug_color": "#4f244a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Stash's Pizza"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.304421,
+      "centroid_lng": -71.089399,
+      "radius_m": 83.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Things Wild",
+        "Farmhouse Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.29935,
+      "centroid_lng": -71.076069,
+      "radius_m": 39.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.295993,
+      "centroid_lng": -71.087297,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Niecy's New & Used Furniture"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305263,
+      "centroid_lng": -71.080062,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sage Family Dental"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.30521,
+      "centroid_lng": -71.087484,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303177,
+      "centroid_lng": -71.079615,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.308235,
+    "centroid_lng": -71.081652,
+    "radius_m": 156.5,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 1,
+      "services": 1,
+      "entertainment": 1,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Don Teque\u00f1o y Do\u00f1a Arepa",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "CVS Pharmacy",
+      "William E. Reed Auditorium",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3031023,
+      "lng": -71.0851784,
+      "heading": 13.3,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3033019,
+      "lng": -71.0851144,
+      "heading": 12.3,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3033187,
+      "lng": -71.0851095,
+      "heading": 12.3,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3033355,
+      "lng": -71.0851045,
+      "heading": 12.4,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3033658,
+      "lng": -71.0850955,
+      "heading": 12.4,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3019044,
+      "lng": -71.0855659,
+      "heading": 14.3,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3019349,
+      "lng": -71.0855554,
+      "heading": 14.3,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3019655,
+      "lng": -71.0855449,
+      "heading": 13.4,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3022779,
+      "lng": -71.0854441,
+      "heading": 13.4,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3025902,
+      "lng": -71.0853432,
+      "heading": 13.4,
+      "corridor_idx": 1,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:32Z"
+}

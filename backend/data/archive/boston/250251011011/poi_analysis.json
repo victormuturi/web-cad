@@ -1,0 +1,77 @@
+{
+  "geoid": "250251011011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.282413299228274,
+    "lng": -71.09417598512486
+  },
+  "income": 0,
+  "total_pois": 36,
+  "commercial_pois": 4,
+  "commercial_ratio": 0.111,
+  "poi_composition": {
+    "other": 6,
+    "civic": 12,
+    "recreation": 14,
+    "services": 1,
+    "office": 3
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.278118,
+      "centroid_lng": -71.09007,
+      "radius_m": 20.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281545,
+      "centroid_lng": -71.08772,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Walgreens"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.278118,
+    "centroid_lng": -71.09007,
+    "radius_m": 20.6,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [],
+  "analysed_at": "2026-05-08T03:52:35Z"
+}

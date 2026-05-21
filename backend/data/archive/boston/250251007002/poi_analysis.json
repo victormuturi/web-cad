@@ -1,0 +1,531 @@
+{
+  "geoid": "250251007002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28092711469244,
+    "lng": -71.04588967417234
+  },
+  "income": 0,
+  "total_pois": 118,
+  "commercial_pois": 29,
+  "commercial_ratio": 0.246,
+  "poi_composition": {
+    "civic": 2,
+    "retail": 8,
+    "other": 60,
+    "services": 4,
+    "food_drink": 3,
+    "recreation": 26,
+    "office": 13,
+    "finance": 1,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.282552,
+      "centroid_lng": -71.043111,
+      "radius_m": 106.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.283911,
+      "centroid_lng": -71.046712,
+      "radius_m": 155.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": "Hallet Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0465275,
+                42.2847628
+              ],
+              [
+                -71.0465498,
+                42.2848089
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hallet Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250251007002",
+            "debug_color": "#f23199",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0466399,
+                42.2804939
+              ],
+              [
+                -71.046673,
+                42.2805067
+              ],
+              [
+                -71.0467103,
+                42.2805178
+              ],
+              [
+                -71.0467502,
+                42.2805265
+              ],
+              [
+                -71.0467989,
+                42.2805373
+              ],
+              [
+                -71.046837,
+                42.280547
+              ],
+              [
+                -71.0468715,
+                42.2805601
+              ],
+              [
+                -71.0472238,
+                42.2807239
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hallet Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250251007002",
+            "debug_color": "#f23199",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Gulf",
+        "CVS Pharmacy",
+        "Speedway",
+        "Staples",
+        "Papa Gino's",
+        "Speedway"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.287338,
+      "centroid_lng": -71.04537,
+      "radius_m": 71.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McGonagles",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277874,
+      "centroid_lng": -71.052436,
+      "radius_m": 119.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": "Rockne Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.05183,
+                42.27929
+              ],
+              [
+                -71.052144,
+                42.2800107
+              ],
+              [
+                -71.052311,
+                42.280394
+              ],
+              [
+                -71.0525402,
+                42.2808825
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rockne Avenue",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250251007002",
+            "debug_color": "#f23199",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Tremont Credit Union"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.282577,
+      "centroid_lng": -71.054916,
+      "radius_m": 33.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.285678,
+      "centroid_lng": -71.041094,
+      "radius_m": 90.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Planet Fitness"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283888,
+      "centroid_lng": -71.049972,
+      "radius_m": 17.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.279989,
+      "centroid_lng": -71.045421,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0466399,
+                42.2804939
+              ],
+              [
+                -71.046673,
+                42.2805067
+              ],
+              [
+                -71.0467103,
+                42.2805178
+              ],
+              [
+                -71.0467502,
+                42.2805265
+              ],
+              [
+                -71.0467989,
+                42.2805373
+              ],
+              [
+                -71.046837,
+                42.280547
+              ],
+              [
+                -71.0468715,
+                42.2805601
+              ],
+              [
+                -71.0472238,
+                42.2807239
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251007002",
+            "debug_color": "#f23199",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280806,
+      "centroid_lng": -71.047635,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Cedar Grove Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.050268,
+                42.280784
+              ],
+              [
+                -71.049154,
+                42.2810559
+              ],
+              [
+                -71.0480399,
+                42.2813277
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cedar Grove Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251007002",
+            "debug_color": "#f23199",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275976,
+      "centroid_lng": -71.039296,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.282552,
+    "centroid_lng": -71.043111,
+    "radius_m": 106.7,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 7
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.284772,
+      "lng": -71.046532,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2847812,
+      "lng": -71.0465364,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2847905,
+      "lng": -71.0465409,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2847997,
+      "lng": -71.0465453,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2805111,
+      "lng": -71.0466879,
+      "heading": 291.9,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2805248,
+      "lng": -71.0467422,
+      "heading": 286.4,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2805392,
+      "lng": -71.0468065,
+      "heading": 289.0,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2805549,
+      "lng": -71.0468577,
+      "heading": 297.2,
+      "corridor_idx": 1,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2797224,
+      "lng": -71.0520184,
+      "heading": 342.1,
+      "corridor_idx": 3,
+      "road_name": "Rockne Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2800874,
+      "lng": -71.0521774,
+      "heading": 342.1,
+      "corridor_idx": 3,
+      "road_name": "Rockne Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2803173,
+      "lng": -71.0522776,
+      "heading": 342.1,
+      "corridor_idx": 3,
+      "road_name": "Rockne Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2805894,
+      "lng": -71.0524027,
+      "heading": 340.9,
+      "corridor_idx": 3,
+      "road_name": "Rockne Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Rockne Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Cedar Grove Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:17Z"
+}

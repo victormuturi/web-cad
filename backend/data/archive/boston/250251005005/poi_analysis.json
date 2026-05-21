@@ -1,0 +1,690 @@
+{
+  "geoid": "250251005005",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28865917339517,
+    "lng": -71.07351776846612
+  },
+  "income": 0,
+  "total_pois": 73,
+  "commercial_pois": 20,
+  "commercial_ratio": 0.274,
+  "poi_composition": {
+    "civic": 12,
+    "services": 4,
+    "food_drink": 3,
+    "retail": 2,
+    "office": 11,
+    "recreation": 30,
+    "other": 11
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.29549,
+      "centroid_lng": -71.072022,
+      "radius_m": 52.9,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1,
+        "office": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "KFC",
+        "Lucy Stone Schoolyard Park",
+        "Daily Table"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.290341,
+      "centroid_lng": -71.066631,
+      "radius_m": 116.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Center Post Office",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.285291,
+      "centroid_lng": -71.071998,
+      "radius_m": 103.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Wentworth Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0748821,
+                42.2863354
+              ],
+              [
+                -71.0735746,
+                42.2866036
+              ],
+              [
+                -71.073403,
+                42.2866259
+              ],
+              [
+                -71.0732615,
+                42.2866231
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wentworth Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250251005005",
+            "debug_color": "#8cd242",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dorchester YMCA",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.286146,
+      "centroid_lng": -71.064522,
+      "radius_m": 10.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Grill",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.291324,
+      "centroid_lng": -71.071672,
+      "radius_m": 97.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.071512,
+                42.289869
+              ],
+              [
+                -71.0715807,
+                42.2900758
+              ],
+              [
+                -71.0715848,
+                42.2901004
+              ],
+              [
+                -71.0715997,
+                42.2901907
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "secondary",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251005005",
+            "debug_color": "#8cd242",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0713834,
+                42.2895367
+              ],
+              [
+                -71.0714688,
+                42.2897573
+              ],
+              [
+                -71.071512,
+                42.289869
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "secondary",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251005005",
+            "debug_color": "#8cd242",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Codman Square Post Office",
+        "McDonald's"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.292133,
+      "centroid_lng": -71.081482,
+      "radius_m": 53.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283324,
+      "centroid_lng": -71.077875,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289448,
+      "centroid_lng": -71.072154,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Epping Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0725359,
+                42.2897544
+              ],
+              [
+                -71.0724369,
+                42.2897453
+              ],
+              [
+                -71.0724065,
+                42.2897426
+              ],
+              [
+                -71.072088,
+                42.28978
+              ],
+              [
+                -71.0717788,
+                42.2898278
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Epping Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251005005",
+            "debug_color": "#8cd242",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0717788,
+                42.2898278
+              ],
+              [
+                -71.0716172,
+                42.2898528
+              ],
+              [
+                -71.071512,
+                42.289869
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Epping Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251005005",
+            "debug_color": "#8cd242",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Codman Square Health Center"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.28559,
+      "centroid_lng": -71.073888,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0748821,
+                42.2863354
+              ],
+              [
+                -71.0735746,
+                42.2866036
+              ],
+              [
+                -71.073403,
+                42.2866259
+              ],
+              [
+                -71.0732615,
+                42.2866231
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251005005",
+            "debug_color": "#8cd242",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.29549,
+    "centroid_lng": -71.072022,
+    "radius_m": 52.9,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "services": 1,
+      "food_drink": 1,
+      "office": 1,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "CVS Pharmacy",
+      "KFC",
+      "Lucy Stone Schoolyard Park",
+      "Daily Table"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2863857,
+      "lng": -71.0746369,
+      "heading": 74.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.286436,
+      "lng": -71.0743918,
+      "heading": 74.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2864863,
+      "lng": -71.0741466,
+      "heading": 74.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2865366,
+      "lng": -71.0739015,
+      "heading": 74.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2865868,
+      "lng": -71.0736563,
+      "heading": 74.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866064,
+      "lng": -71.0735531,
+      "heading": 80.0,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866106,
+      "lng": -71.073521,
+      "heading": 80.0,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866147,
+      "lng": -71.0734888,
+      "heading": 80.0,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866189,
+      "lng": -71.0734566,
+      "heading": 80.0,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866231,
+      "lng": -71.0734245,
+      "heading": 80.0,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866257,
+      "lng": -71.0733942,
+      "heading": 91.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866252,
+      "lng": -71.0733676,
+      "heading": 91.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866247,
+      "lng": -71.0733411,
+      "heading": 91.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866242,
+      "lng": -71.0733146,
+      "heading": 91.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866236,
+      "lng": -71.073288,
+      "heading": 91.5,
+      "corridor_idx": 2,
+      "road_name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2899724,
+      "lng": -71.0715464,
+      "heading": 346.2,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2900758,
+      "lng": -71.0715807,
+      "heading": 353.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2900881,
+      "lng": -71.0715828,
+      "heading": 353.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2901004,
+      "lng": -71.0715848,
+      "heading": 353.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2901455,
+      "lng": -71.0715922,
+      "heading": 353.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2896102,
+      "lng": -71.0714119,
+      "heading": 344.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2896838,
+      "lng": -71.0714403,
+      "heading": 344.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2897573,
+      "lng": -71.0714688,
+      "heading": 344.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2897945,
+      "lng": -71.0714832,
+      "heading": 344.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2898318,
+      "lng": -71.0714976,
+      "heading": 344.0,
+      "corridor_idx": 4,
+      "road_name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2897444,
+      "lng": -71.0724268,
+      "heading": 96.8,
+      "corridor_idx": 7,
+      "road_name": "Epping Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2897675,
+      "lng": -71.0721942,
+      "heading": 81.0,
+      "corridor_idx": 7,
+      "road_name": "Epping Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2898445,
+      "lng": -71.0716711,
+      "heading": 78.2,
+      "corridor_idx": 7,
+      "road_name": "Epping Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2898582,
+      "lng": -71.0715821,
+      "heading": 78.2,
+      "corridor_idx": 7,
+      "road_name": "Epping Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2864695,
+      "lng": -71.0742283,
+      "heading": 74.5,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866036,
+      "lng": -71.0735746,
+      "heading": 80.0,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866147,
+      "lng": -71.0734888,
+      "heading": 80.0,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866259,
+      "lng": -71.073403,
+      "heading": 91.5,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2866245,
+      "lng": -71.0733322,
+      "heading": 91.5,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Wentworth Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Washington Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Epping Street",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:44Z"
+}

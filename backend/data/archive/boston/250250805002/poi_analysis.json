@@ -1,0 +1,1080 @@
+{
+  "geoid": "250250805002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.336029581002414,
+    "lng": -71.08100294501627
+  },
+  "income": 0,
+  "total_pois": 561,
+  "commercial_pois": 203,
+  "commercial_ratio": 0.362,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 30,
+    "entertainment": 11,
+    "food_drink": 65,
+    "retail": 79,
+    "finance": 7,
+    "other": 200,
+    "services": 8,
+    "office": 33,
+    "recreation": 126
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 36,
+      "centroid_lat": 42.341526,
+      "centroid_lng": -71.086014,
+      "radius_m": 223.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "entertainment": 9,
+        "retail": 8,
+        "food_drink": 14,
+        "services": 2,
+        "finance": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Huntington Theatre Company",
+        "Symphony Market",
+        "Pavement Coffeehouse",
+        "Symphony Cleaners",
+        "Boston House of Pizza",
+        "Unknown",
+        "Sal's Barber Shop",
+        "Boston Shawarma",
+        "Ruby Nails",
+        "The UPS Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 36,
+      "centroid_lat": 42.339242,
+      "centroid_lng": -71.087978,
+      "radius_m": 212.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 20,
+        "food_drink": 12,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bank of America",
+        "Northeastern University Bookstore",
+        "Kigo Kitchen",
+        "Starbucks",
+        "Popeyes",
+        "Sweet Tomatoes Pizza",
+        "Burger 373",
+        "Chaat House",
+        "Argo Tea",
+        "Mamacitas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.340983,
+      "centroid_lng": -71.081556,
+      "radius_m": 189.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 8,
+        "retail": 8,
+        "services": 3,
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": "People's Baptist Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0824526,
+                42.3375745
+              ],
+              [
+                -71.0824117,
+                42.3376072
+              ],
+              [
+                -71.082183,
+                42.33779
+              ],
+              [
+                -71.0821323,
+                42.3378308
+              ]
+            ]
+          },
+          "properties": {
+            "name": "People's Baptist Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 21,
+            "geoid": "250250805002",
+            "debug_color": "#801ee0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Render Coffee",
+        "A-1 Barber Shop",
+        "Bijan Cleaners",
+        "Cut-N-Edge",
+        "Darcy Barber Shop",
+        "New York Pizza",
+        "Make Shift Boston",
+        "Darryl's Corner Bar & Kitchen",
+        "Five Horses Tavern - South End",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.336935,
+      "centroid_lng": -71.08565,
+      "radius_m": 187.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 7,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": "Hammond Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0819228,
+                42.3344503
+              ],
+              [
+                -71.0819786,
+                42.3344815
+              ],
+              [
+                -71.0820115,
+                42.3345059
+              ],
+              [
+                -71.0820354,
+                42.3345236
+              ],
+              [
+                -71.0820771,
+                42.3345681
+              ],
+              [
+                -71.0823946,
+                42.3350305
+              ],
+              [
+                -71.0828233,
+                42.3356851
+              ],
+              [
+                -71.0828597,
+                42.3357385
+              ],
+              [
+                -71.0832117,
+                42.3362545
+              ],
+              [
+                -71.0832946,
+                42.3363802
+              ],
+              [
+                -71.0835726,
+                42.3367729
+              ],
+              [
+                -71.0837258,
+                42.336991
+              ],
+              [
+                -71.083885,
+                42.3372176
+              ],
+              [
+                -71.0839014,
+                42.337241
+              ],
+              [
+                -71.0839178,
+                42.3372643
+              ],
+              [
+                -71.0839736,
+                42.3373445
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hammond Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250250805002",
+            "debug_color": "#801ee0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Streets Boutique",
+        "Bangkok Pinto",
+        "Pe\u00f1a's Market",
+        "Ali's Roti",
+        "T&J Nails Design",
+        "Elegance Salon",
+        "Subway",
+        "Papa John's",
+        "Quick Pick",
+        "Sun rise Chinese Food"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.335916,
+      "centroid_lng": -71.08881,
+      "radius_m": 210.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 7,
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cafe Crossing",
+        "Ruggles Pizza & Cafe",
+        "Bank of America",
+        "Bank of America",
+        "Blue Bikes - Ruggles Station / Columbus Ave.",
+        "Unknown",
+        "Unknown",
+        "International Village Dining Hall",
+        "Unknown",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.329977,
+      "centroid_lng": -71.084172,
+      "radius_m": 153.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Daily Table",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341257,
+      "centroid_lng": -71.076178,
+      "radius_m": 111.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 7,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Upper Crust",
+        "Heartbreak Hill Running Company",
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.334722,
+      "centroid_lng": -71.080031,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0796054,
+                42.3344457
+              ],
+              [
+                -71.079936,
+                42.334196
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250805002",
+            "debug_color": "#801ee0",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.079936,
+                42.334196
+              ],
+              [
+                -71.0800399,
+                42.3341149
+              ],
+              [
+                -71.080187,
+                42.334
+              ],
+              [
+                -71.0804748,
+                42.3337626
+              ],
+              [
+                -71.0805391,
+                42.33369
+              ],
+              [
+                -71.0805827,
+                42.3336053
+              ],
+              [
+                -71.0805856,
+                42.3335989
+              ],
+              [
+                -71.0806353,
+                42.3334892
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250805002",
+            "debug_color": "#801ee0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Washington St. at Lenox St.",
+        "restoration resources",
+        "Jim Rice Field at Ramsey Park",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.337277,
+      "centroid_lng": -71.090072,
+      "radius_m": 88.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 5,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "Subway",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Raytheon Amphitheater"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.332578,
+      "centroid_lng": -71.08661,
+      "radius_m": 107.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.339593,
+      "centroid_lng": -71.084353,
+      "radius_m": 68.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.338556,
+      "centroid_lng": -71.074787,
+      "radius_m": 99.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Flour",
+        "Blue Bikes - Washington St. at Rutland St.",
+        "Jaho Coffee Roaster & Wine Bar",
+        "The Shawmut Inn",
+        "anoush\u2019ella"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.338999,
+      "centroid_lng": -71.080482,
+      "radius_m": 179.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": "Brannon-Harris Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.080541,
+                42.3366226
+              ],
+              [
+                -71.0798939,
+                42.336184
+              ],
+              [
+                -71.0798317,
+                42.3361439
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Brannon-Harris Way",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250805002",
+            "debug_color": "#801ee0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "MIDA",
+        "ilona",
+        "Bluebikes",
+        "Gulf",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.336676,
+      "centroid_lng": -71.076581,
+      "radius_m": 115.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 3
+      },
+      "road_name": "Camden Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0791189,
+                42.3364878
+              ],
+              [
+                -71.0790253,
+                42.3364134
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Camden Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250805002",
+            "debug_color": "#801ee0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Olympia Flower Store",
+        "Yunnan Kitchen",
+        "Unknown",
+        "Dunkin'",
+        "Mike's City Diner"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.331444,
+      "centroid_lng": -71.086136,
+      "radius_m": 131.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roxbury Post Office",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33596,
+      "centroid_lng": -71.073888,
+      "radius_m": 84.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Boston Medical Center - East Concord at Harrison Ave",
+        "Blunch"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.334057,
+      "centroid_lng": -71.082858,
+      "radius_m": 99.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Trotter Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0816562,
+                42.3352461
+              ],
+              [
+                -71.0816106,
+                42.335283
+              ],
+              [
+                -71.08105,
+                42.335737
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Trotter Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250805002",
+            "debug_color": "#801ee0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tropical Foods",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331177,
+      "centroid_lng": -71.080126,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Goodwill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.332127,
+      "centroid_lng": -71.073512,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334944,
+      "centroid_lng": -71.075343,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Teriyaki and Sushi Express"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.329646,
+      "centroid_lng": -71.076676,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342844,
+      "centroid_lng": -71.078606,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Petit Robert Bistro"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 36,
+    "centroid_lat": 42.341526,
+    "centroid_lng": -71.086014,
+    "radius_m": 223.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "entertainment": 9,
+      "retail": 8,
+      "food_drink": 14,
+      "services": 2,
+      "finance": 2,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Huntington Theatre Company",
+      "Symphony Market",
+      "Pavement Coffeehouse",
+      "Symphony Cleaners",
+      "Boston House of Pizza",
+      "Unknown",
+      "Sal's Barber Shop",
+      "Boston Shawarma",
+      "Ruby Nails",
+      "The UPS Store"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3375834,
+      "lng": -71.0824414,
+      "heading": 42.8,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3375923,
+      "lng": -71.0824303,
+      "heading": 42.8,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376013,
+      "lng": -71.0824191,
+      "heading": 42.8,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376238,
+      "lng": -71.0823909,
+      "heading": 42.8,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376737,
+      "lng": -71.0823285,
+      "heading": 42.8,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3377235,
+      "lng": -71.0822662,
+      "heading": 42.8,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3377734,
+      "lng": -71.0822038,
+      "heading": 42.8,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3377974,
+      "lng": -71.0821738,
+      "heading": 42.6,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3378085,
+      "lng": -71.08216,
+      "heading": 42.6,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3378197,
+      "lng": -71.0821461,
+      "heading": 42.6,
+      "corridor_idx": 2,
+      "road_name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3344937,
+      "lng": -71.081995,
+      "heading": 315.1,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345236,
+      "lng": -71.0820354,
+      "heading": 325.3,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347993,
+      "lng": -71.0822359,
+      "heading": 333.1,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3356851,
+      "lng": -71.0828233,
+      "heading": 333.3,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3359965,
+      "lng": -71.0830357,
+      "heading": 333.2,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3363802,
+      "lng": -71.0832946,
+      "heading": 332.4,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3368819,
+      "lng": -71.0836492,
+      "heading": 332.6,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3372176,
+      "lng": -71.083885,
+      "heading": 332.6,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3372526,
+      "lng": -71.0839096,
+      "heading": 332.5,
+      "corridor_idx": 3,
+      "road_name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3343625,
+      "lng": -71.0797156,
+      "heading": 224.4,
+      "corridor_idx": 7,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3342792,
+      "lng": -71.0798258,
+      "heading": 224.4,
+      "corridor_idx": 7,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3339209,
+      "lng": -71.0802829,
+      "heading": 221.9,
+      "corridor_idx": 7,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3336335,
+      "lng": -71.0805682,
+      "heading": 200.8,
+      "corridor_idx": 7,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3363302,
+      "lng": -71.0801096,
+      "heading": 132.5,
+      "corridor_idx": 12,
+      "road_name": "Brannon-Harris Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3361706,
+      "lng": -71.0798732,
+      "heading": 131.1,
+      "corridor_idx": 12,
+      "road_name": "Brannon-Harris Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.336463,
+      "lng": -71.0790877,
+      "heading": 137.1,
+      "corridor_idx": 13,
+      "road_name": "Camden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3364382,
+      "lng": -71.0790565,
+      "heading": 137.1,
+      "corridor_idx": 13,
+      "road_name": "Camden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3352707,
+      "lng": -71.0816258,
+      "heading": 42.4,
+      "corridor_idx": 16,
+      "road_name": "Trotter Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354343,
+      "lng": -71.0814237,
+      "heading": 42.4,
+      "corridor_idx": 16,
+      "road_name": "Trotter Court",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "People's Baptist Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Hammond Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Brannon-Harris Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Camden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Trotter Court",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:01Z"
+}

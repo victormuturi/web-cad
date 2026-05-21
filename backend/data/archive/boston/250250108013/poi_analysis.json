@@ -1,0 +1,1320 @@
+{
+  "geoid": "250250108013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35345922758545,
+    "lng": -71.07924483993561
+  },
+  "income": 0,
+  "total_pois": 1584,
+  "commercial_pois": 544,
+  "commercial_ratio": 0.343,
+  "poi_composition": {
+    "transit": 4,
+    "civic": 24,
+    "recreation": 170,
+    "other": 842,
+    "entertainment": 6,
+    "office": 17,
+    "food_drink": 144,
+    "retail": 324,
+    "finance": 22,
+    "services": 31
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 112,
+      "centroid_lat": 42.35017,
+      "centroid_lng": -71.07978,
+      "radius_m": 229.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 1,
+        "food_drink": 36,
+        "retail": 68,
+        "finance": 2,
+        "office": 1,
+        "services": 4
+      },
+      "road_name": "Marlborough Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0808635,
+                42.352282
+              ],
+              [
+                -71.0807783,
+                42.3523052
+              ],
+              [
+                -71.0788932,
+                42.3528186
+              ],
+              [
+                -71.0788444,
+                42.3528319
+              ],
+              [
+                -71.0787292,
+                42.3528633
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Marlborough Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 112,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Exeter Street Theatre",
+        "Stephany's on Newbury",
+        "Atlantic Fish",
+        "Newsfeed Cafe",
+        "Marathon Sports",
+        "Nike",
+        "GRECO",
+        "Joe\u2019s American Bar & Grill",
+        "7-Eleven",
+        "Bank of America"
+      ]
+    },
+    {
+      "poi_count": 106,
+      "centroid_lat": 42.348655,
+      "centroid_lng": -71.083882,
+      "radius_m": 212.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 3,
+        "food_drink": 39,
+        "retail": 55,
+        "services": 6,
+        "finance": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "John B Hayes Auditorium",
+        "Back Bay Social",
+        "Trader Joe's",
+        "Eva",
+        "Johnny Cupcakes",
+        "Select Oyster Bar",
+        "Phoreal",
+        "Walgreens",
+        "McGreevy's",
+        "Madewell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 70,
+      "centroid_lat": 42.350878,
+      "centroid_lng": -71.076427,
+      "radius_m": 259.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 42,
+        "food_drink": 15,
+        "finance": 4,
+        "services": 6,
+        "office": 3
+      },
+      "road_name": "Dartmouth Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0787292,
+                42.3528633
+              ],
+              [
+                -71.0787661,
+                42.3529367
+              ],
+              [
+                -71.0789227,
+                42.3532487
+              ],
+              [
+                -71.0790589,
+                42.3535199
+              ],
+              [
+                -71.0790763,
+                42.3535547
+              ],
+              [
+                -71.07912,
+                42.3536377
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dartmouth Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 70,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bromer Booksellers",
+        "Fogo de Ch\u00e3o",
+        "Sorellina",
+        "ETHIC Wealth Bank",
+        "Citizens Bank",
+        "H&M",
+        "CVS Pharmacy",
+        "Santander",
+        "Wendy's",
+        "Chipotle"
+      ]
+    },
+    {
+      "poi_count": 68,
+      "centroid_lat": 42.351488,
+      "centroid_lng": -71.072613,
+      "radius_m": 286.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 9,
+        "finance": 5,
+        "retail": 49,
+        "office": 3,
+        "services": 2
+      },
+      "road_name": "Beacon Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0769453,
+                42.354224
+              ],
+              [
+                -71.0770133,
+                42.3542056
+              ],
+              [
+                -71.0789487,
+                42.3536834
+              ],
+              [
+                -71.0789955,
+                42.3536707
+              ],
+              [
+                -71.07912,
+                42.3536377
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Beacon Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 68,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "FiRE + iCE",
+        "M&T Bank",
+        "Citizens Bank",
+        "Lux Bond & Green",
+        "L'elite Bridal",
+        "Modell's Sporting Goods",
+        "Grill 23",
+        "The Parish Cafe",
+        "Tatte Bakery & Cafe",
+        "Nero Express"
+      ]
+    },
+    {
+      "poi_count": 44,
+      "centroid_lat": 42.348553,
+      "centroid_lng": -71.074209,
+      "radius_m": 203.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 13,
+        "retail": 23,
+        "services": 2,
+        "entertainment": 1,
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "YWCA",
+        "Starbucks",
+        "Healthworks",
+        "Mistral",
+        "Flour Bakery + Cafe",
+        "Unknown",
+        "United States Post Office",
+        "Lyric Stage",
+        "Harvard Vanguard Medical Associates",
+        "Mitchell Gold & Bob Williams"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 44,
+      "centroid_lat": 42.347421,
+      "centroid_lng": -71.080503,
+      "radius_m": 229.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 27,
+        "food_drink": 11,
+        "finance": 3,
+        "entertainment": 1,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market",
+        "SOL Mexican Cocina",
+        "Champions",
+        "Starbucks",
+        "California Pizza Kitchen",
+        "Luke's Lobster Back Bay",
+        "Jaho Coffee Roaster & Wine Bar",
+        "Citizens Bank",
+        "Storyville",
+        "Porto"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.349378,
+      "centroid_lng": -71.082404,
+      "radius_m": 111.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 17,
+        "food_drink": 11,
+        "office": 1,
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Apple Store",
+        "Deluca's Market",
+        "Abe & Louie's",
+        "Wen's Yunnan Noodle & Ramen",
+        "Caf\u00e9 Susu by Suitsupply",
+        "Frette",
+        "Barbershop Lounge",
+        "Safar",
+        "Serafina",
+        "The Bittersweet Shoppe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.351907,
+      "centroid_lng": -71.074638,
+      "radius_m": 165.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 22,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thinking Cup",
+        "Georgetown Cupcake",
+        "Sephora",
+        "Victoria's Secret",
+        "Tea Forte",
+        "Indochino",
+        "Alton Lane",
+        "Derosa Clinic",
+        "Patrice Vinci Salon",
+        "Polo Ralph Lauren"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.352331,
+      "centroid_lng": -71.071052,
+      "radius_m": 122.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 7,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Oyster Club @ The Heritage",
+        "Burberry",
+        "Thos. Moser",
+        "St. John",
+        "Herm\u00e8s",
+        "Bespoke Dental",
+        "Mario Russo Salon",
+        "Massachusetts Eye Plastic Surgery Center",
+        "Tiffany & Company",
+        "Contessa"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.347384,
+      "centroid_lng": -71.076513,
+      "radius_m": 115.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Salty Pig",
+        "Unknown",
+        "Neiman Marcus",
+        "Barry's",
+        "Rev'd Indoor Cycling",
+        "Parm Famous Italian"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.352989,
+      "centroid_lng": -71.072279,
+      "radius_m": 156.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dental Arts of Boston",
+        "SalonCapri",
+        "Oral Design Boston",
+        "Will Charles Salon",
+        "Rogue Barbers"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.356178,
+      "centroid_lng": -71.071977,
+      "radius_m": 117.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cheers Beacon Hill",
+        "75 Chestnut",
+        "Bluebikes",
+        "UBC Clubhouse"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.353949,
+      "centroid_lng": -71.080122,
+      "radius_m": 72.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": "Exeter Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0812627,
+                42.3530596
+              ],
+              [
+                -71.0812298,
+                42.3529954
+              ],
+              [
+                -71.0810632,
+                42.352671
+              ],
+              [
+                -71.0809081,
+                42.3523688
+              ],
+              [
+                -71.080896,
+                42.3523453
+              ],
+              [
+                -71.0808635,
+                42.352282
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Exeter Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Passport Health Boston - Back Bay Travel Clinic",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35096,
+      "centroid_lng": -71.086407,
+      "radius_m": 100.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Back Bay Oral & Maxillofacial Surgery",
+        "Unknown",
+        "Rittners School of Floral Design"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.356023,
+      "centroid_lng": -71.074746,
+      "radius_m": 7.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Little Free Library"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.357722,
+      "centroid_lng": -71.073144,
+      "radius_m": 4.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3537,
+      "centroid_lng": -71.076437,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0769453,
+                42.354224
+              ],
+              [
+                -71.0770133,
+                42.3542056
+              ],
+              [
+                -71.0789487,
+                42.3536834
+              ],
+              [
+                -71.0789955,
+                42.3536707
+              ],
+              [
+                -71.07912,
+                42.3536377
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Hale House"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352632,
+      "centroid_lng": -71.071986,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brunello Cucinelli"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.347048,
+      "centroid_lng": -71.082199,
+      "radius_m": 50.0,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Chase"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352637,
+      "centroid_lng": -71.087189,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352685,
+      "centroid_lng": -71.080817,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0812627,
+                42.3530596
+              ],
+              [
+                -71.0812298,
+                42.3529954
+              ],
+              [
+                -71.0810632,
+                42.352671
+              ],
+              [
+                -71.0809081,
+                42.3523688
+              ],
+              [
+                -71.080896,
+                42.3523453
+              ],
+              [
+                -71.0808635,
+                42.352282
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.07912,
+                42.3536377
+              ],
+              [
+                -71.0792462,
+                42.3536031
+              ],
+              [
+                -71.0811489,
+                42.3530903
+              ],
+              [
+                -71.0811869,
+                42.35308
+              ],
+              [
+                -71.0812627,
+                42.3530596
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0808635,
+                42.352282
+              ],
+              [
+                -71.0807783,
+                42.3523052
+              ],
+              [
+                -71.0788932,
+                42.3528186
+              ],
+              [
+                -71.0788444,
+                42.3528319
+              ],
+              [
+                -71.0787292,
+                42.3528633
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250108013",
+            "debug_color": "#b39121",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 112,
+    "centroid_lat": 42.35017,
+    "centroid_lng": -71.07978,
+    "radius_m": 229.4,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "entertainment": 1,
+      "food_drink": 36,
+      "retail": 68,
+      "finance": 2,
+      "office": 1,
+      "services": 4
+    },
+    "road_name": "Marlborough Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0808635,
+              42.352282
+            ],
+            [
+              -71.0807783,
+              42.3523052
+            ],
+            [
+              -71.0788932,
+              42.3528186
+            ],
+            [
+              -71.0788444,
+              42.3528319
+            ],
+            [
+              -71.0787292,
+              42.3528633
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Marlborough Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 112,
+          "geoid": "250250108013",
+          "debug_color": "#b39121",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Exeter Street Theatre",
+      "Stephany's on Newbury",
+      "Atlantic Fish",
+      "Newsfeed Cafe",
+      "Marathon Sports",
+      "Nike",
+      "GRECO",
+      "Joe\u2019s American Bar & Grill",
+      "7-Eleven",
+      "Bank of America"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3522862,
+      "lng": -71.080848,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522904,
+      "lng": -71.0808325,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522947,
+      "lng": -71.080817,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522989,
+      "lng": -71.0808015,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523031,
+      "lng": -71.080786,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523519,
+      "lng": -71.0806069,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524452,
+      "lng": -71.0802642,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3525386,
+      "lng": -71.0799214,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3526319,
+      "lng": -71.0795787,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3527253,
+      "lng": -71.0792359,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528186,
+      "lng": -71.0788932,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352821,
+      "lng": -71.0788843,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528234,
+      "lng": -71.0788755,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528259,
+      "lng": -71.0788666,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528283,
+      "lng": -71.0788577,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528307,
+      "lng": -71.0788488,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528348,
+      "lng": -71.0788339,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528405,
+      "lng": -71.078813,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528462,
+      "lng": -71.078792,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528519,
+      "lng": -71.0787711,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528576,
+      "lng": -71.0787501,
+      "heading": 69.8,
+      "corridor_idx": 0,
+      "road_name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528895,
+      "lng": -71.0787424,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3529157,
+      "lng": -71.0787556,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352959,
+      "lng": -71.0787773,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3530704,
+      "lng": -71.0788332,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3531818,
+      "lng": -71.0788891,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3532874,
+      "lng": -71.0789422,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3533843,
+      "lng": -71.0789908,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3534812,
+      "lng": -71.0790394,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3535274,
+      "lng": -71.0790626,
+      "heading": 339.7,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3535398,
+      "lng": -71.0790688,
+      "heading": 339.7,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3535522,
+      "lng": -71.0790751,
+      "heading": 339.7,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3535784,
+      "lng": -71.0790888,
+      "heading": 338.7,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3536081,
+      "lng": -71.0791044,
+      "heading": 338.7,
+      "corridor_idx": 2,
+      "road_name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3542183,
+      "lng": -71.0769662,
+      "heading": 249.9,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3542127,
+      "lng": -71.0769871,
+      "heading": 249.9,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.354207,
+      "lng": -71.0770081,
+      "heading": 249.9,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3540851,
+      "lng": -71.0774599,
+      "heading": 249.9,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3539244,
+      "lng": -71.0780554,
+      "heading": 249.9,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3537637,
+      "lng": -71.0786509,
+      "heading": 249.9,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3536814,
+      "lng": -71.0789559,
+      "heading": 249.8,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3536775,
+      "lng": -71.0789703,
+      "heading": 249.8,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3536736,
+      "lng": -71.0789847,
+      "heading": 249.8,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3536682,
+      "lng": -71.0790051,
+      "heading": 250.3,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.353658,
+      "lng": -71.0790434,
+      "heading": 250.3,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3536479,
+      "lng": -71.0790817,
+      "heading": 250.3,
+      "corridor_idx": 3,
+      "road_name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3527791,
+      "lng": -71.0811187,
+      "heading": 159.2,
+      "corridor_idx": 12,
+      "road_name": "Exeter Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352361,
+      "lng": -71.0809041,
+      "heading": 159.2,
+      "corridor_idx": 12,
+      "road_name": "Exeter Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3540315,
+      "lng": -71.0776584,
+      "heading": 249.9,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3536749,
+      "lng": -71.0789799,
+      "heading": 249.8,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525199,
+      "lng": -71.0809857,
+      "heading": 159.2,
+      "corridor_idx": 20,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3530903,
+      "lng": -71.0811489,
+      "heading": 249.9,
+      "corridor_idx": 20,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Marlborough Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Dartmouth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Exeter Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:19:27Z"
+}

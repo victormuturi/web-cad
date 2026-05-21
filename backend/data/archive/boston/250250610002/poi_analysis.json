@@ -1,0 +1,559 @@
+{
+  "geoid": "250250610002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33135064763551,
+    "lng": -71.04983692085713
+  },
+  "income": 0,
+  "total_pois": 168,
+  "commercial_pois": 87,
+  "commercial_ratio": 0.518,
+  "poi_composition": {
+    "civic": 10,
+    "food_drink": 19,
+    "other": 18,
+    "retail": 35,
+    "office": 29,
+    "recreation": 53,
+    "finance": 2,
+    "services": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.329279,
+      "centroid_lng": -71.05672,
+      "radius_m": 120.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Baltic European Delicatessen",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe Polonia",
+        "Small Victories",
+        "Andrew Square House Of Pizza",
+        "Unknown",
+        "Unknown",
+        "Armani Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.328061,
+      "centroid_lng": -71.050681,
+      "radius_m": 197.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 11
+      },
+      "road_name": "Reverend Burke Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0512893,
+                42.3314025
+              ],
+              [
+                -71.0509439,
+                42.3311866
+              ],
+              [
+                -71.0506306,
+                42.3309907
+              ],
+              [
+                -71.0500788,
+                42.3306432
+              ],
+              [
+                -71.0500179,
+                42.3306049
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Reverend Burke Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250610002",
+            "debug_color": "#072e17",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.32495,
+      "centroid_lng": -71.050862,
+      "radius_m": 136.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334957,
+      "centroid_lng": -71.056207,
+      "radius_m": 94.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Speedway",
+        "Cannonball Cafe",
+        "Unknown",
+        "Speedway",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.330399,
+      "centroid_lng": -71.056961,
+      "radius_m": 35.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tedeschi food shops",
+        "Bluebikes",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337794,
+      "centroid_lng": -71.050969,
+      "radius_m": 87.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0512893,
+                42.3314025
+              ],
+              [
+                -71.0509439,
+                42.3311866
+              ],
+              [
+                -71.0506306,
+                42.3309907
+              ],
+              [
+                -71.0500788,
+                42.3306432
+              ],
+              [
+                -71.0500179,
+                42.3306049
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250610002",
+            "debug_color": "#072e17",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329504,
+      "centroid_lng": -71.049076,
+      "radius_m": 57.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.336578,
+      "centroid_lng": -71.055976,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "B/SPOKE"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325812,
+      "centroid_lng": -71.049341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3313408,
+      "lng": -71.0511906,
+      "heading": 130.2,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3312791,
+      "lng": -71.0510919,
+      "heading": 130.2,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3312174,
+      "lng": -71.0509932,
+      "heading": 130.2,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3311586,
+      "lng": -71.0508991,
+      "heading": 130.2,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3311026,
+      "lng": -71.0508096,
+      "heading": 130.2,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3310467,
+      "lng": -71.0507201,
+      "heading": 130.2,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3309907,
+      "lng": -71.0506306,
+      "heading": 130.4,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3308914,
+      "lng": -71.0504729,
+      "heading": 130.4,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3307921,
+      "lng": -71.0503153,
+      "heading": 130.4,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3306928,
+      "lng": -71.0501576,
+      "heading": 130.4,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3306377,
+      "lng": -71.0500701,
+      "heading": 130.4,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3306268,
+      "lng": -71.0500527,
+      "heading": 130.4,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3306158,
+      "lng": -71.0500353,
+      "heading": 130.4,
+      "corridor_idx": 2,
+      "road_name": "Reverend Burke Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3311213,
+      "lng": -71.0508395,
+      "heading": 130.2,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.330759,
+      "lng": -71.0502627,
+      "heading": 130.4,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Reverend Burke Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:19Z"
+}

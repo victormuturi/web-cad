@@ -1,0 +1,476 @@
+{
+  "geoid": "250251104032",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28107835124288,
+    "lng": -71.12562401014057
+  },
+  "income": 0,
+  "total_pois": 135,
+  "commercial_pois": 52,
+  "commercial_ratio": 0.385,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 10,
+    "other": 7,
+    "services": 6,
+    "retail": 32,
+    "finance": 3,
+    "food_drink": 10,
+    "recreation": 65,
+    "office": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 23,
+      "centroid_lat": 42.286301,
+      "centroid_lng": -71.12886,
+      "radius_m": 241.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 17,
+        "food_drink": 5
+      },
+      "road_name": "Sherman Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1275215,
+                42.2822493
+              ],
+              [
+                -71.1272966,
+                42.2823413
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sherman Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 23,
+            "geoid": "250251104032",
+            "debug_color": "#aa0eb9",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.127577,
+                42.282215
+              ],
+              [
+                -71.1275215,
+                42.2822493
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sherman Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 23,
+            "geoid": "250251104032",
+            "debug_color": "#aa0eb9",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1269626,
+                42.2824325
+              ],
+              [
+                -71.1261025,
+                42.2827264
+              ],
+              [
+                -71.126049,
+                42.282745
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sherman Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 23,
+            "geoid": "250251104032",
+            "debug_color": "#aa0eb9",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Roslindale Post Office",
+        "Rozzie Bound Co-op",
+        "Napper Tandy",
+        "Shanti",
+        "Chilacates",
+        "Mi Finca Mexican Food & Pizzeria",
+        "sweeties",
+        "Village Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.286592,
+      "centroid_lng": -71.130171,
+      "radius_m": 104.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 4,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Fornax",
+        "Unknown",
+        "Unknown",
+        "Blue Star",
+        "Sophia\u2019s Grotto",
+        "Midnight Morning",
+        "Tremont Credit Union",
+        "Sullivan\u2019s Pharmacy & Medical Supply",
+        "the Square Root",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.279589,
+      "centroid_lng": -71.118994,
+      "radius_m": 84.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Asia Nails & Spa",
+        "R & S Jamaican Restaurant",
+        "Laundromax",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283466,
+      "centroid_lng": -71.131076,
+      "radius_m": 4.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.287975,
+      "centroid_lng": -71.126658,
+      "radius_m": 9.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281524,
+      "centroid_lng": -71.133356,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.283859,
+      "centroid_lng": -71.128576,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Same Day Flower Delivery Boston MA"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.287759,
+      "centroid_lng": -71.123459,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 23,
+    "centroid_lat": 42.286301,
+    "centroid_lng": -71.12886,
+    "radius_m": 241.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 17,
+      "food_drink": 5
+    },
+    "road_name": "Sherman Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1275215,
+              42.2822493
+            ],
+            [
+              -71.1272966,
+              42.2823413
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Sherman Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 23,
+          "geoid": "250251104032",
+          "debug_color": "#aa0eb9",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.127577,
+              42.282215
+            ],
+            [
+              -71.1275215,
+              42.2822493
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Sherman Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 23,
+          "geoid": "250251104032",
+          "debug_color": "#aa0eb9",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1269626,
+              42.2824325
+            ],
+            [
+              -71.1261025,
+              42.2827264
+            ],
+            [
+              -71.126049,
+              42.282745
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Sherman Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 23,
+          "geoid": "250251104032",
+          "debug_color": "#aa0eb9",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Roslindale Post Office",
+      "Rozzie Bound Co-op",
+      "Napper Tandy",
+      "Shanti",
+      "Chilacates",
+      "Mi Finca Mexican Food & Pizzeria",
+      "sweeties",
+      "Village Market",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2822677,
+      "lng": -71.1274765,
+      "heading": 61.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822861,
+      "lng": -71.1274315,
+      "heading": 61.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2823045,
+      "lng": -71.1273866,
+      "heading": 61.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2823229,
+      "lng": -71.1273416,
+      "heading": 61.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822219,
+      "lng": -71.1275659,
+      "heading": 50.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822287,
+      "lng": -71.1275548,
+      "heading": 50.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822356,
+      "lng": -71.1275437,
+      "heading": 50.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822424,
+      "lng": -71.1275326,
+      "heading": 50.1,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2825501,
+      "lng": -71.1266186,
+      "heading": 65.2,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2826676,
+      "lng": -71.1262745,
+      "heading": 65.2,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2827301,
+      "lng": -71.1260918,
+      "heading": 64.8,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2827376,
+      "lng": -71.1260704,
+      "heading": 64.8,
+      "corridor_idx": 0,
+      "road_name": "Sherman Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Sherman Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:52Z"
+}

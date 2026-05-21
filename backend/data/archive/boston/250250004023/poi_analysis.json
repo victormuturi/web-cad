@@ -1,0 +1,1048 @@
+{
+  "geoid": "250250004023",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.346781159358194,
+    "lng": -71.15629858344931
+  },
+  "income": 0,
+  "total_pois": 219,
+  "commercial_pois": 77,
+  "commercial_ratio": 0.352,
+  "poi_composition": {
+    "services": 6,
+    "other": 33,
+    "transit": 1,
+    "civic": 23,
+    "finance": 6,
+    "food_drink": 33,
+    "retail": 15,
+    "office": 17,
+    "recreation": 85
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.349051,
+      "centroid_lng": -71.153593,
+      "radius_m": 206.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 14,
+        "retail": 6,
+        "services": 1
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1541295,
+                42.3491369
+              ],
+              [
+                -71.1540251,
+                42.3491348
+              ],
+              [
+                -71.1538725,
+                42.3491284
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250004023",
+            "debug_color": "#61f01e",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1544202,
+                42.3491352
+              ],
+              [
+                -71.15418,
+                42.349137
+              ],
+              [
+                -71.1541295,
+                42.3491369
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250004023",
+            "debug_color": "#61f01e",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Daniel's Bakery",
+        "Little Pizza King",
+        "Dunkin'",
+        "Jim's Deli & Restaurant",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Europe Today Furniture",
+        "Gentle Dental",
+        "Tina's Hair Salon"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.348563,
+      "centroid_lng": -71.157492,
+      "radius_m": 198.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 3,
+        "office": 5
+      },
+      "road_name": "Eastburn Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.156475,
+                42.349105
+              ],
+              [
+                -71.1564879,
+                42.3490152
+              ],
+              [
+                -71.156545,
+                42.348686
+              ],
+              [
+                -71.15661,
+                42.348409
+              ],
+              [
+                -71.1566169,
+                42.3483851
+              ],
+              [
+                -71.156683,
+                42.348155
+              ],
+              [
+                -71.156708,
+                42.348074
+              ],
+              [
+                -71.156861,
+                42.347654
+              ],
+              [
+                -71.1569345,
+                42.3474552
+              ],
+              [
+                -71.1569818,
+                42.3473272
+              ],
+              [
+                -71.15699,
+                42.347305
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eastburn Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 14,
+            "geoid": "250250004023",
+            "debug_color": "#61f01e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Domino's",
+        "Chase",
+        "Subway",
+        "Chipotle",
+        "Allston-Brighton Food Pantry",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.34164,
+      "centroid_lng": -71.153275,
+      "radius_m": 184.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 2,
+        "food_drink": 7,
+        "services": 1
+      },
+      "road_name": "William Jackson Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1551285,
+                42.3452357
+              ],
+              [
+                -71.1550864,
+                42.3452214
+              ],
+              [
+                -71.15429,
+                42.344956
+              ],
+              [
+                -71.1533928,
+                42.3446926
+              ],
+              [
+                -71.153296,
+                42.344653
+              ]
+            ]
+          },
+          "properties": {
+            "name": "William Jackson Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250004023",
+            "debug_color": "#61f01e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "2 Life Communities",
+        "Cumberland Farms",
+        "Fuel America",
+        "Huntington Market",
+        "Cumberland Farms",
+        "In House Cafe",
+        "Moogys",
+        "Gyro City",
+        "Achilito's Taqueria",
+        "Yamato"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348923,
+      "centroid_lng": -71.150556,
+      "radius_m": 89.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344557,
+      "centroid_lng": -71.161283,
+      "radius_m": 138.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cafe 129",
+        "Eddie Pellagrini Diamond",
+        "Unknown",
+        "Boston College Softball Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.349743,
+      "centroid_lng": -71.164028,
+      "radius_m": 105.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Papa John's",
+        "Teresa Market",
+        "Thonglor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34505,
+      "centroid_lng": -71.159842,
+      "radius_m": 15.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.353041,
+      "centroid_lng": -71.152715,
+      "radius_m": 15.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.349051,
+    "centroid_lng": -71.153593,
+    "radius_m": 206.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "finance": 4,
+      "food_drink": 14,
+      "retail": 6,
+      "services": 1
+    },
+    "road_name": "Washington Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1541295,
+              42.3491369
+            ],
+            [
+              -71.1540251,
+              42.3491348
+            ],
+            [
+              -71.1538725,
+              42.3491284
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Washington Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250004023",
+          "debug_color": "#61f01e",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1544202,
+              42.3491352
+            ],
+            [
+              -71.15418,
+              42.349137
+            ],
+            [
+              -71.1541295,
+              42.3491369
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Washington Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250004023",
+          "debug_color": "#61f01e",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bank of America",
+      "Daniel's Bakery",
+      "Little Pizza King",
+      "Dunkin'",
+      "Jim's Deli & Restaurant",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Europe Today Furniture",
+      "Gentle Dental",
+      "Tina's Hair Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3491367,
+      "lng": -71.1541172,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491364,
+      "lng": -71.1541049,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491362,
+      "lng": -71.1540927,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491359,
+      "lng": -71.1540804,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491357,
+      "lng": -71.1540681,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491354,
+      "lng": -71.1540558,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491352,
+      "lng": -71.1540435,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491349,
+      "lng": -71.1540312,
+      "heading": 91.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491344,
+      "lng": -71.1540161,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491337,
+      "lng": -71.1539982,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491329,
+      "lng": -71.1539802,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491322,
+      "lng": -71.1539623,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491314,
+      "lng": -71.1539443,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491307,
+      "lng": -71.1539264,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491299,
+      "lng": -71.1539084,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491292,
+      "lng": -71.1538905,
+      "heading": 93.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491354,
+      "lng": -71.1543919,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491356,
+      "lng": -71.1543637,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491358,
+      "lng": -71.1543354,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349136,
+      "lng": -71.1543072,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491363,
+      "lng": -71.1542789,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491365,
+      "lng": -71.1542506,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491367,
+      "lng": -71.1542224,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491369,
+      "lng": -71.1541941,
+      "heading": 89.4,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349137,
+      "lng": -71.154177,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349137,
+      "lng": -71.1541711,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349137,
+      "lng": -71.1541651,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349137,
+      "lng": -71.1541592,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491369,
+      "lng": -71.1541533,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491369,
+      "lng": -71.1541473,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491369,
+      "lng": -71.1541414,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491369,
+      "lng": -71.1541354,
+      "heading": 90.2,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490577,
+      "lng": -71.1564818,
+      "heading": 186.1,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3489979,
+      "lng": -71.1564909,
+      "heading": 187.3,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3488246,
+      "lng": -71.156521,
+      "heading": 187.3,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3486568,
+      "lng": -71.1565518,
+      "heading": 189.8,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3485111,
+      "lng": -71.1565861,
+      "heading": 189.8,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3484052,
+      "lng": -71.1566111,
+      "heading": 192.0,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3483926,
+      "lng": -71.1566147,
+      "heading": 192.0,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3483367,
+      "lng": -71.1566308,
+      "heading": 192.0,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3482156,
+      "lng": -71.1566656,
+      "heading": 192.0,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3481337,
+      "lng": -71.1566896,
+      "heading": 192.8,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3480911,
+      "lng": -71.1567027,
+      "heading": 192.8,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3479414,
+      "lng": -71.1567563,
+      "heading": 195.1,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3477203,
+      "lng": -71.1568368,
+      "heading": 195.1,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3475808,
+      "lng": -71.1568881,
+      "heading": 195.3,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3474761,
+      "lng": -71.1569268,
+      "heading": 195.3,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3474013,
+      "lng": -71.1569544,
+      "heading": 195.3,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3473339,
+      "lng": -71.1569793,
+      "heading": 195.3,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3473167,
+      "lng": -71.1569857,
+      "heading": 195.3,
+      "corridor_idx": 1,
+      "road_name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3452323,
+      "lng": -71.1551186,
+      "heading": 114.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.345229,
+      "lng": -71.1551087,
+      "heading": 114.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3452256,
+      "lng": -71.1550988,
+      "heading": 114.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3452222,
+      "lng": -71.1550889,
+      "heading": 114.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3451746,
+      "lng": -71.1549459,
+      "heading": 114.3,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3451121,
+      "lng": -71.1547585,
+      "heading": 114.3,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3450497,
+      "lng": -71.1545711,
+      "heading": 114.3,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3449872,
+      "lng": -71.1543837,
+      "heading": 114.3,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.344925,
+      "lng": -71.1541844,
+      "heading": 111.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.344863,
+      "lng": -71.1539733,
+      "heading": 111.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3448011,
+      "lng": -71.1537622,
+      "heading": 111.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3447391,
+      "lng": -71.1535511,
+      "heading": 111.7,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446903,
+      "lng": -71.1533871,
+      "heading": 119.0,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.344681,
+      "lng": -71.1533643,
+      "heading": 119.0,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446716,
+      "lng": -71.1533416,
+      "heading": 119.0,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446623,
+      "lng": -71.1533188,
+      "heading": 119.0,
+      "corridor_idx": 2,
+      "road_name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Eastburn Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "William Jackson Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:37Z"
+}

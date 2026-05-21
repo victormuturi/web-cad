@@ -1,0 +1,470 @@
+{
+  "geoid": "250251007001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28699744594653,
+    "lng": -71.05070760729522
+  },
+  "income": 0,
+  "total_pois": 122,
+  "commercial_pois": 46,
+  "commercial_ratio": 0.377,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 7,
+    "retail": 13,
+    "other": 39,
+    "services": 4,
+    "food_drink": 9,
+    "recreation": 28,
+    "office": 18,
+    "finance": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.282606,
+      "centroid_lng": -71.055714,
+      "radius_m": 92.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 4,
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Landmark Public House",
+        "Greenhills Irish Bakery",
+        "Bluebikes",
+        "Eire Pub",
+        "Unknown",
+        "Unknown",
+        "Diamond Nails Spa",
+        "Lucy's American Tavern",
+        "McDonald's",
+        "Rockland Trust"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.287753,
+      "centroid_lng": -71.045468,
+      "radius_m": 118.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 6
+      },
+      "road_name": "Minot Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0469884,
+                42.2857175
+              ],
+              [
+                -71.0471396,
+                42.2856782
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Minot Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250251007001",
+            "debug_color": "#c34e15",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "McGonagles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.283911,
+      "centroid_lng": -71.046712,
+      "radius_m": 155.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0469884,
+                42.2857175
+              ],
+              [
+                -71.0471396,
+                42.2856782
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250251007001",
+            "debug_color": "#c34e15",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Gulf",
+        "CVS Pharmacy",
+        "Speedway",
+        "Staples",
+        "Papa Gino's",
+        "Speedway"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.293019,
+      "centroid_lng": -71.050794,
+      "radius_m": 155.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "APC Integrated / A Plus Computer Services",
+        "Salon Serenity",
+        "Unknown",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.282662,
+      "centroid_lng": -71.043383,
+      "radius_m": 82.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.291568,
+      "centroid_lng": -71.056445,
+      "radius_m": 29.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.288331,
+      "centroid_lng": -71.046745,
+      "radius_m": 19.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Tedeschi Food Shops"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.293634,
+      "centroid_lng": -71.047962,
+      "radius_m": 13.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Subway",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.290645,
+      "centroid_lng": -71.042859,
+      "radius_m": 13.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283888,
+      "centroid_lng": -71.049972,
+      "radius_m": 17.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286014,
+      "centroid_lng": -71.054527,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280806,
+      "centroid_lng": -71.047635,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288188,
+      "centroid_lng": -71.05506,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Deli"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286138,
+      "centroid_lng": -71.041994,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.282606,
+    "centroid_lng": -71.055714,
+    "radius_m": 92.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 4,
+      "finance": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Landmark Public House",
+      "Greenhills Irish Bakery",
+      "Bluebikes",
+      "Eire Pub",
+      "Unknown",
+      "Unknown",
+      "Diamond Nails Spa",
+      "Lucy's American Tavern",
+      "McDonald's",
+      "Rockland Trust"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2857119,
+      "lng": -71.04701,
+      "heading": 250.6,
+      "corridor_idx": 1,
+      "road_name": "Minot Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2857063,
+      "lng": -71.0470316,
+      "heading": 250.6,
+      "corridor_idx": 1,
+      "road_name": "Minot Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2857007,
+      "lng": -71.0470532,
+      "heading": 250.6,
+      "corridor_idx": 1,
+      "road_name": "Minot Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.285695,
+      "lng": -71.0470748,
+      "heading": 250.6,
+      "corridor_idx": 1,
+      "road_name": "Minot Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2856894,
+      "lng": -71.0470964,
+      "heading": 250.6,
+      "corridor_idx": 1,
+      "road_name": "Minot Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2856838,
+      "lng": -71.047118,
+      "heading": 250.6,
+      "corridor_idx": 1,
+      "road_name": "Minot Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2857119,
+      "lng": -71.04701,
+      "heading": 250.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2857063,
+      "lng": -71.0470316,
+      "heading": 250.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2857007,
+      "lng": -71.0470532,
+      "heading": 250.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.285695,
+      "lng": -71.0470748,
+      "heading": 250.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2856894,
+      "lng": -71.0470964,
+      "heading": 250.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2856838,
+      "lng": -71.047118,
+      "heading": 250.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Minot Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:17Z"
+}

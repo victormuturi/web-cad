@@ -1,0 +1,804 @@
+{
+  "geoid": "250250607002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.337529333040436,
+    "lng": -71.0546728353999
+  },
+  "income": 0,
+  "total_pois": 190,
+  "commercial_pois": 99,
+  "commercial_ratio": 0.521,
+  "poi_composition": {
+    "other": 18,
+    "transit": 1,
+    "recreation": 65,
+    "food_drink": 31,
+    "retail": 39,
+    "office": 11,
+    "civic": 7,
+    "finance": 5,
+    "services": 13
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.336118,
+      "centroid_lng": -71.046629,
+      "radius_m": 158.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 7,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.340664,
+      "centroid_lng": -71.057603,
+      "radius_m": 200.9,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "services": 10,
+        "retail": 1
+      },
+      "road_name": "Dalessio Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0559973,
+                42.3380003
+              ],
+              [
+                -71.0561955,
+                42.3378251
+              ],
+              [
+                -71.0562436,
+                42.3377821
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dalessio Court",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 14,
+            "geoid": "250250607002",
+            "debug_color": "#313243",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Doughboy Donuts & Deli",
+        "Mass Bay Credit Union",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.338773,
+      "centroid_lng": -71.051874,
+      "radius_m": 150.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 2,
+        "finance": 1,
+        "office": 4
+      },
+      "road_name": "Linskey-Barry Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0543405,
+                42.3369189
+              ],
+              [
+                -71.0545271,
+                42.3367652
+              ],
+              [
+                -71.0545961,
+                42.3367083
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Linskey-Barry Court",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 10,
+            "geoid": "250250607002",
+            "debug_color": "#313243",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "W Broadway at D St",
+        "Unknown",
+        "Unknown",
+        "Croke",
+        "TD Bank",
+        "Burger King",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.342859,
+      "centroid_lng": -71.057127,
+      "radius_m": 131.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 4,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Starbucks",
+        "Sunny Florists",
+        "South Boston Animal Hospital",
+        "Unknown",
+        "Unknown",
+        "Fox & The Knife",
+        "Agavero Guac and Margs",
+        "Teriyaki House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.339863,
+      "centroid_lng": -71.052185,
+      "radius_m": 108.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Broadway's Pastry & Coffee Shop",
+        "Bar Volpe",
+        "Olga's Kafe",
+        "Lulu Green",
+        "Pizzeria 260",
+        "Foodie's Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.341568,
+      "centroid_lng": -71.054669,
+      "radius_m": 96.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "finance": 1,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Reunion Cafe",
+        "Rondo's Submarine Sandwiches",
+        "City of Boston Credit Union",
+        "J&J Mini-Mart",
+        "Lenox Sophia",
+        "True Fitness",
+        "Amrheins"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334957,
+      "centroid_lng": -71.056207,
+      "radius_m": 94.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0543405,
+                42.3369189
+              ],
+              [
+                -71.0545271,
+                42.3367652
+              ],
+              [
+                -71.0545961,
+                42.3367083
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250607002",
+            "debug_color": "#313243",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Speedway",
+        "Cannonball Cafe",
+        "Unknown",
+        "Speedway",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337285,
+      "centroid_lng": -71.056233,
+      "radius_m": 81.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0559973,
+                42.3380003
+              ],
+              [
+                -71.0561955,
+                42.3378251
+              ],
+              [
+                -71.0562436,
+                42.3377821
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250607002",
+            "debug_color": "#313243",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0543405,
+                42.3369189
+              ],
+              [
+                -71.0545271,
+                42.3367652
+              ],
+              [
+                -71.0545961,
+                42.3367083
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250607002",
+            "debug_color": "#313243",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "PKL Boston",
+        "Shy Bird",
+        "Castle Island",
+        "B/SPOKE"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34379,
+      "centroid_lng": -71.053014,
+      "radius_m": 52.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330716,
+      "centroid_lng": -71.057044,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337095,
+      "centroid_lng": -71.051444,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338583,
+      "centroid_lng": -71.053811,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 24,
+    "centroid_lat": 42.336118,
+    "centroid_lng": -71.046629,
+    "radius_m": 158.5,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 7,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3379769,
+      "lng": -71.0560237,
+      "heading": 219.9,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3379536,
+      "lng": -71.0560502,
+      "heading": 219.9,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3379302,
+      "lng": -71.0560766,
+      "heading": 219.9,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3379069,
+      "lng": -71.056103,
+      "heading": 219.9,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3378835,
+      "lng": -71.0561294,
+      "heading": 219.9,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3378601,
+      "lng": -71.0561559,
+      "heading": 219.9,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3378368,
+      "lng": -71.0561823,
+      "heading": 219.9,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3378222,
+      "lng": -71.0561987,
+      "heading": 219.6,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3378165,
+      "lng": -71.0562051,
+      "heading": 219.6,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3378108,
+      "lng": -71.0562115,
+      "heading": 219.6,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.337805,
+      "lng": -71.0562179,
+      "heading": 219.6,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3377993,
+      "lng": -71.0562244,
+      "heading": 219.6,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3377936,
+      "lng": -71.0562308,
+      "heading": 219.6,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3377878,
+      "lng": -71.0562372,
+      "heading": 219.6,
+      "corridor_idx": 1,
+      "road_name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.336891,
+      "lng": -71.0543744,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.336863,
+      "lng": -71.0544084,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3368351,
+      "lng": -71.0544423,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3368071,
+      "lng": -71.0544762,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3367792,
+      "lng": -71.0545101,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.33676,
+      "lng": -71.0545334,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3367497,
+      "lng": -71.0545459,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3367393,
+      "lng": -71.0545585,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.336729,
+      "lng": -71.054571,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3367186,
+      "lng": -71.0545836,
+      "heading": 221.9,
+      "corridor_idx": 2,
+      "road_name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3368677,
+      "lng": -71.0544027,
+      "heading": 221.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3368164,
+      "lng": -71.0544649,
+      "heading": 221.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3367652,
+      "lng": -71.0545271,
+      "heading": 221.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3367462,
+      "lng": -71.0545501,
+      "heading": 221.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3367273,
+      "lng": -71.0545731,
+      "heading": 221.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3378835,
+      "lng": -71.0561294,
+      "heading": 219.9,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3378108,
+      "lng": -71.0562115,
+      "heading": 219.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3368164,
+      "lng": -71.0544649,
+      "heading": 221.9,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3367462,
+      "lng": -71.0545501,
+      "heading": 221.9,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dalessio Court",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Linskey-Barry Court",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:15Z"
+}

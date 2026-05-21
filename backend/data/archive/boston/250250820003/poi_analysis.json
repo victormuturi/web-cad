@@ -1,0 +1,459 @@
+{
+  "geoid": "250250820003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.315244637784666,
+    "lng": -71.08536950473584
+  },
+  "income": 0,
+  "total_pois": 92,
+  "commercial_pois": 30,
+  "commercial_ratio": 0.326,
+  "poi_composition": {
+    "other": 3,
+    "civic": 22,
+    "food_drink": 5,
+    "recreation": 37,
+    "retail": 13,
+    "office": 11,
+    "services": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.320888,
+      "centroid_lng": -71.089434,
+      "radius_m": 92.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.309258,
+      "centroid_lng": -71.082226,
+      "radius_m": 151.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New York Fried Chicken",
+        "Food For The Soul",
+        "Don Teque\u00f1o y Do\u00f1a Arepa",
+        "Unknown",
+        "Unknown",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.315672,
+      "centroid_lng": -71.0926,
+      "radius_m": 71.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317552,
+      "centroid_lng": -71.082525,
+      "radius_m": 38.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Quincy Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0829597,
+                42.3163847
+              ],
+              [
+                -71.0828546,
+                42.3163587
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Quincy Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250820003",
+            "debug_color": "#dabfcd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Food Mart",
+        "Roxbury YMCA"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.311769,
+      "centroid_lng": -71.080989,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Carmelo Bakery & Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.312764,
+      "centroid_lng": -71.089999,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Prieto Empanadas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.316396,
+      "centroid_lng": -71.086054,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0865581,
+                42.3155543
+              ],
+              [
+                -71.086489,
+                42.315705
+              ],
+              [
+                -71.0862547,
+                42.3162016
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250820003",
+            "debug_color": "#dabfcd",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0869087,
+                42.3163836
+              ],
+              [
+                -71.0862547,
+                42.3162016
+              ],
+              [
+                -71.0860398,
+                42.3161418
+              ],
+              [
+                -71.0838722,
+                42.3155385
+              ],
+              [
+                -71.0834481,
+                42.3154205
+              ],
+              [
+                -71.083306,
+                42.3153809
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250820003",
+            "debug_color": "#dabfcd",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.087094,
+                42.314238
+              ],
+              [
+                -71.0870714,
+                42.3142892
+              ],
+              [
+                -71.086992,
+                42.314469
+              ],
+              [
+                -71.086878,
+                42.314764
+              ],
+              [
+                -71.086743,
+                42.315113
+              ],
+              [
+                -71.086593,
+                42.315477
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250820003",
+            "debug_color": "#dabfcd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315169,
+      "centroid_lng": -71.089015,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31464,
+      "centroid_lng": -71.079822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.320888,
+    "centroid_lng": -71.089434,
+    "radius_m": 92.8,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 2,
+      "office": 7
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3163815,
+      "lng": -71.0829466,
+      "heading": 108.5,
+      "corridor_idx": 3,
+      "road_name": "Quincy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3163782,
+      "lng": -71.0829334,
+      "heading": 108.5,
+      "corridor_idx": 3,
+      "road_name": "Quincy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.316375,
+      "lng": -71.0829203,
+      "heading": 108.5,
+      "corridor_idx": 3,
+      "road_name": "Quincy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3163717,
+      "lng": -71.0829072,
+      "heading": 108.5,
+      "corridor_idx": 3,
+      "road_name": "Quincy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3163684,
+      "lng": -71.082894,
+      "heading": 108.5,
+      "corridor_idx": 3,
+      "road_name": "Quincy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3163652,
+      "lng": -71.0828809,
+      "heading": 108.5,
+      "corridor_idx": 3,
+      "road_name": "Quincy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.316362,
+      "lng": -71.0828677,
+      "heading": 108.5,
+      "corridor_idx": 3,
+      "road_name": "Quincy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.315705,
+      "lng": -71.086489,
+      "heading": 19.2,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3158401,
+      "lng": -71.084956,
+      "heading": 110.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3146165,
+      "lng": -71.086935,
+      "heading": 15.9,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Quincy Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:30Z"
+}

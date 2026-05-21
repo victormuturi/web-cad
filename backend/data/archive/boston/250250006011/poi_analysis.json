@@ -1,0 +1,1095 @@
+{
+  "geoid": "250250006011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35296803676839,
+    "lng": -71.14270610133978
+  },
+  "income": 0,
+  "total_pois": 425,
+  "commercial_pois": 121,
+  "commercial_ratio": 0.285,
+  "poi_composition": {
+    "other": 126,
+    "civic": 26,
+    "food_drink": 47,
+    "retail": 37,
+    "recreation": 151,
+    "finance": 3,
+    "office": 18,
+    "services": 16,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 37,
+      "centroid_lat": 42.353615,
+      "centroid_lng": -71.137563,
+      "radius_m": 179.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 16,
+        "retail": 15,
+        "office": 2,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": "North Beacon Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.138085,
+                42.353676
+              ],
+              [
+                -71.1377628,
+                42.3536066
+              ],
+              [
+                -71.1377015,
+                42.3535924
+              ],
+              [
+                -71.1374877,
+                42.3535475
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Beacon Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 37,
+            "geoid": "250250006011",
+            "debug_color": "#320dfd",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Dunkin'",
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Lone Star Taco Bar"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.353395,
+      "centroid_lng": -71.133952,
+      "radius_m": 141.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 5,
+        "finance": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thai Place",
+        "The Silhouette Lounge",
+        "Dunkin'",
+        "Luiz Hair Salon",
+        "C Fruit Life",
+        "Coreanos",
+        "Sabor do Brasil",
+        "IFresh Noodle",
+        "Bank of America",
+        "Metro by T-Mobile"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356558,
+      "centroid_lng": -71.148466,
+      "radius_m": 168.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 4,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - New Balance - 20 Guest St.",
+        "Brato Brewhouse Kitchen",
+        "Unknown",
+        "Sets & Reps Fitness Training",
+        "Bank of America",
+        "Stockyard Restaurant",
+        "New Balance Factory Store",
+        "Tin Tin Buffet",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356827,
+      "centroid_lng": -71.142905,
+      "radius_m": 186.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 2
+      },
+      "road_name": "Pomeroy Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1425023,
+                42.3537503
+              ],
+              [
+                -71.1421031,
+                42.3536342
+              ],
+              [
+                -71.1420385,
+                42.3536243
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Pomeroy Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250006011",
+            "debug_color": "#320dfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Kohi Coffee company",
+        "Mainely Burgers",
+        "German Performance",
+        "Kohi coffee",
+        "Rail Stop Restaurant and Bar",
+        "The Bagel Table",
+        "Unknown",
+        "American Flatbread",
+        "New Balance"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348108,
+      "centroid_lng": -71.137732,
+      "radius_m": 161.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Lee's 2 Market",
+        "All-Brite Laundromat",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Central Pharmacy",
+        "Charlie's Pizza & Cafe",
+        "NakSan BBQ",
+        "Allston Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.355158,
+      "centroid_lng": -71.134564,
+      "radius_m": 91.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "LuLu's Allston",
+        "Ten Seconds Yunnan Rice Noodle",
+        "Sunday Market",
+        "9 Thai Express",
+        "MABWorks",
+        "Curio Coffee",
+        "MAB Adult Disability Services"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.348317,
+      "centroid_lng": -71.140318,
+      "radius_m": 187.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.350981,
+      "centroid_lng": -71.138457,
+      "radius_m": 101.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.138085,
+                42.353676
+              ],
+              [
+                -71.1377628,
+                42.3536066
+              ],
+              [
+                -71.1377015,
+                42.3535924
+              ],
+              [
+                -71.1374877,
+                42.3535475
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250006011",
+            "debug_color": "#320dfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.352362,
+      "centroid_lng": -71.140815,
+      "radius_m": 104.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": "Guilford Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1410743,
+                42.3533912
+              ],
+              [
+                -71.1410955,
+                42.3533375
+              ],
+              [
+                -71.1411537,
+                42.3531912
+              ],
+              [
+                -71.1411964,
+                42.3531057
+              ],
+              [
+                -71.1412591,
+                42.3530518
+              ],
+              [
+                -71.141324,
+                42.353015
+              ],
+              [
+                -71.141504,
+                42.352965
+              ],
+              [
+                -71.141858,
+                42.3528684
+              ],
+              [
+                -71.1419286,
+                42.3528521
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Guilford Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250006011",
+            "debug_color": "#320dfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown",
+        "Soft Touch Dentistry"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.355481,
+      "centroid_lng": -71.150054,
+      "radius_m": 88.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "7-Eleven",
+        "CVS Pharmacy",
+        "Gulf"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.354792,
+      "centroid_lng": -71.140644,
+      "radius_m": 122.1,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 1
+      },
+      "road_name": "Pomeroy Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1420385,
+                42.3536243
+              ],
+              [
+                -71.1419735,
+                42.3536192
+              ],
+              [
+                -71.1410743,
+                42.3533912
+              ],
+              [
+                -71.1408791,
+                42.3533479
+              ],
+              [
+                -71.1407691,
+                42.3533445
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Pomeroy Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 3,
+            "geoid": "250250006011",
+            "debug_color": "#320dfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Polestar Boston",
+        "Stop & Shop",
+        "Boston Volvo Cars"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.359345,
+      "centroid_lng": -71.145261,
+      "radius_m": 50.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Murray Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.349141,
+      "centroid_lng": -71.149937,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359404,
+      "centroid_lng": -71.138612,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CrossFit"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.356422,
+      "centroid_lng": -71.137956,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Barstow Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1428278,
+                42.3531932
+              ],
+              [
+                -71.14269,
+                42.353177
+              ],
+              [
+                -71.1424453,
+                42.3531575
+              ],
+              [
+                -71.1423162,
+                42.353173
+              ],
+              [
+                -71.1421409,
+                42.3532139
+              ],
+              [
+                -71.142082,
+                42.3532321
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Barstow Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250006011",
+            "debug_color": "#320dfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 37,
+    "centroid_lat": 42.353615,
+    "centroid_lng": -71.137563,
+    "radius_m": 179.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 16,
+      "retail": 15,
+      "office": 2,
+      "finance": 1,
+      "services": 3
+    },
+    "road_name": "North Beacon Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.138085,
+              42.353676
+            ],
+            [
+              -71.1377628,
+              42.3536066
+            ],
+            [
+              -71.1377015,
+              42.3535924
+            ],
+            [
+              -71.1374877,
+              42.3535475
+            ]
+          ]
+        },
+        "properties": {
+          "name": "North Beacon Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 37,
+          "geoid": "250250006011",
+          "debug_color": "#320dfd",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Yoma",
+      "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+      "Taqueria El Carrizal",
+      "La Sirenita",
+      "Exclusive Barber Shop",
+      "Lazuri Chicken 'N' Pizza",
+      "Dunkin'",
+      "La Befana Pizzeria",
+      "Hong Kong Hair Place",
+      "Lone Star Taco Bar"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3536695,
+      "lng": -71.1380548,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353663,
+      "lng": -71.1380246,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536565,
+      "lng": -71.1379944,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35365,
+      "lng": -71.1379642,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536435,
+      "lng": -71.137934,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353637,
+      "lng": -71.1379038,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536305,
+      "lng": -71.1378736,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536239,
+      "lng": -71.1378433,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536174,
+      "lng": -71.1378131,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536109,
+      "lng": -71.1377829,
+      "heading": 106.2,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536062,
+      "lng": -71.1377609,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536048,
+      "lng": -71.1377551,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536035,
+      "lng": -71.1377494,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536022,
+      "lng": -71.1377436,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536008,
+      "lng": -71.1377379,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535995,
+      "lng": -71.1377322,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535982,
+      "lng": -71.1377264,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535968,
+      "lng": -71.1377207,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535955,
+      "lng": -71.1377149,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535942,
+      "lng": -71.1377092,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535928,
+      "lng": -71.1377034,
+      "heading": 107.4,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535896,
+      "lng": -71.1376881,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535854,
+      "lng": -71.1376681,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535812,
+      "lng": -71.137648,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353577,
+      "lng": -71.137628,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535728,
+      "lng": -71.137608,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535685,
+      "lng": -71.1375879,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535643,
+      "lng": -71.1375679,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535601,
+      "lng": -71.1375478,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535559,
+      "lng": -71.1375278,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535517,
+      "lng": -71.1375077,
+      "heading": 105.9,
+      "corridor_idx": 0,
+      "road_name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3537213,
+      "lng": -71.1424025,
+      "heading": 111.5,
+      "corridor_idx": 3,
+      "road_name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536923,
+      "lng": -71.1423027,
+      "heading": 111.5,
+      "corridor_idx": 3,
+      "road_name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536632,
+      "lng": -71.1422029,
+      "heading": 111.5,
+      "corridor_idx": 3,
+      "road_name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536342,
+      "lng": -71.1421031,
+      "heading": 101.7,
+      "corridor_idx": 3,
+      "road_name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536317,
+      "lng": -71.1420869,
+      "heading": 101.7,
+      "corridor_idx": 3,
+      "road_name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536292,
+      "lng": -71.1420708,
+      "heading": 101.7,
+      "corridor_idx": 3,
+      "road_name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536268,
+      "lng": -71.1420547,
+      "heading": 101.7,
+      "corridor_idx": 3,
+      "road_name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536344,
+      "lng": -71.1378917,
+      "heading": 106.2,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3536038,
+      "lng": -71.1377505,
+      "heading": 107.4,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3535952,
+      "lng": -71.1377138,
+      "heading": 107.4,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3535744,
+      "lng": -71.137616,
+      "heading": 105.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3531912,
+      "lng": -71.1411537,
+      "heading": 200.3,
+      "corridor_idx": 8,
+      "road_name": "Guilford Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3530518,
+      "lng": -71.1412591,
+      "heading": 232.5,
+      "corridor_idx": 8,
+      "road_name": "Guilford Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352965,
+      "lng": -71.141504,
+      "heading": 249.7,
+      "corridor_idx": 8,
+      "road_name": "Guilford Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3535432,
+      "lng": -71.1416738,
+      "heading": 108.9,
+      "corridor_idx": 10,
+      "road_name": "Pomeroy Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3533623,
+      "lng": -71.1409442,
+      "heading": 106.7,
+      "corridor_idx": 10,
+      "road_name": "Pomeroy Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.353164,
+      "lng": -71.1425269,
+      "heading": 96.2,
+      "corridor_idx": 16,
+      "road_name": "Barstow Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3531866,
+      "lng": -71.1422578,
+      "heading": 72.5,
+      "corridor_idx": 16,
+      "road_name": "Barstow Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "North Beacon Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Pomeroy Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Guilford Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Pomeroy Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Barstow Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:52Z"
+}

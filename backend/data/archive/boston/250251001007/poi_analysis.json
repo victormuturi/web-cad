@@ -1,0 +1,338 @@
+{
+  "geoid": "250251001007",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.290136713864484,
+    "lng": -71.0812533458827
+  },
+  "income": 0,
+  "total_pois": 75,
+  "commercial_pois": 17,
+  "commercial_ratio": 0.227,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 7,
+    "recreation": 24,
+    "services": 2,
+    "office": 10,
+    "food_drink": 1,
+    "other": 26,
+    "retail": 4
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.293596,
+      "centroid_lng": -71.087655,
+      "radius_m": 92.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Harvard Street Neighborhood Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.292179,
+      "centroid_lng": -71.082032,
+      "radius_m": 84.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.292215,
+      "centroid_lng": -71.084961,
+      "radius_m": 98.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Westview Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0837868,
+                42.2898761
+              ],
+              [
+                -71.083944,
+                42.290183
+              ],
+              [
+                -71.084007,
+                42.290361
+              ],
+              [
+                -71.084031,
+                42.290514
+              ],
+              [
+                -71.0840557,
+                42.2907219
+              ],
+              [
+                -71.0840618,
+                42.290773
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Westview Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250251001007",
+            "debug_color": "#f8bb7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.289951,
+      "centroid_lng": -71.071962,
+      "radius_m": 58.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's",
+        "Codman Square Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.28559,
+      "centroid_lng": -71.073888,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.293596,
+    "centroid_lng": -71.087655,
+    "radius_m": 92.2,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 4,
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Harvard Street Neighborhood Health Center",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2899569,
+      "lng": -71.0838282,
+      "heading": 339.2,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2900376,
+      "lng": -71.0838695,
+      "heading": 339.2,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2901184,
+      "lng": -71.0839109,
+      "heading": 339.2,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2901924,
+      "lng": -71.0839473,
+      "heading": 345.3,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2902392,
+      "lng": -71.0839639,
+      "heading": 345.3,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2902861,
+      "lng": -71.0839805,
+      "heading": 345.3,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2903329,
+      "lng": -71.0839971,
+      "heading": 345.3,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2903771,
+      "lng": -71.0840095,
+      "heading": 353.4,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2904174,
+      "lng": -71.0840158,
+      "heading": 353.4,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2904576,
+      "lng": -71.0840222,
+      "heading": 353.4,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2904979,
+      "lng": -71.0840285,
+      "heading": 353.4,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2905468,
+      "lng": -71.0840349,
+      "heading": 355.0,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2906015,
+      "lng": -71.0840414,
+      "heading": 355.0,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2906562,
+      "lng": -71.0840479,
+      "heading": 355.0,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.290711,
+      "lng": -71.0840544,
+      "heading": 355.0,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2907327,
+      "lng": -71.084057,
+      "heading": 355.0,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2907461,
+      "lng": -71.0840586,
+      "heading": 355.0,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2907596,
+      "lng": -71.0840602,
+      "heading": 355.0,
+      "corridor_idx": 2,
+      "road_name": "Westview Way",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Westview Way",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:32Z"
+}

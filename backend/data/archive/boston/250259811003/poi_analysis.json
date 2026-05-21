@@ -1,0 +1,299 @@
+{
+  "geoid": "250259811003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.288129711524,
+    "lng": -71.10134452932422
+  },
+  "income": 0,
+  "total_pois": 20,
+  "commercial_pois": 8,
+  "commercial_ratio": 0.4,
+  "poi_composition": {
+    "other": 1,
+    "civic": 4,
+    "recreation": 7,
+    "food_drink": 2,
+    "retail": 3,
+    "services": 1,
+    "office": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.287197,
+      "centroid_lng": -71.107336,
+      "radius_m": 98.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Wendy's",
+        "ScrubaDub Car Wash",
+        "Frosty Freeze"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.285786,
+      "centroid_lng": -71.109955,
+      "radius_m": 34.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brother\u2019s Supermarket",
+        "Exotic Flowers"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.292119,
+      "centroid_lng": -71.101747,
+      "radius_m": 80.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "American Legion Highway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0975021,
+                42.2912423
+              ],
+              [
+                -71.098112,
+                42.291048
+              ],
+              [
+                -71.1000027,
+                42.2904483
+              ],
+              [
+                -71.101417,
+                42.289987
+              ],
+              [
+                -71.10249,
+                42.289652
+              ],
+              [
+                -71.103092,
+                42.289458
+              ],
+              [
+                -71.103734,
+                42.289234
+              ],
+              [
+                -71.104445,
+                42.288949
+              ],
+              [
+                -71.105309,
+                42.288555
+              ],
+              [
+                -71.105881,
+                42.28825
+              ],
+              [
+                -71.1061473,
+                42.2881171
+              ]
+            ]
+          },
+          "properties": {
+            "name": "American Legion Highway",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250259811003",
+            "debug_color": "#193c5d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288002,
+      "centroid_lng": -71.101284,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Warbler Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0999444,
+                42.2862938
+              ],
+              [
+                -71.1001991,
+                42.2865113
+              ],
+              [
+                -71.1003535,
+                42.2866737
+              ],
+              [
+                -71.1004543,
+                42.2868649
+              ],
+              [
+                -71.1004679,
+                42.2870357
+              ],
+              [
+                -71.1004748,
+                42.2871151
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Warbler Way",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250259811003",
+            "debug_color": "#193c5d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.287197,
+    "centroid_lng": -71.107336,
+    "radius_m": 98.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Wendy's",
+      "ScrubaDub Car Wash",
+      "Frosty Freeze"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.290791,
+      "lng": -71.0989223,
+      "heading": 246.8,
+      "corridor_idx": 2,
+      "road_name": "American Legion Highway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2900529,
+      "lng": -71.101215,
+      "heading": 246.2,
+      "corridor_idx": 2,
+      "road_name": "American Legion Highway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2895966,
+      "lng": -71.102662,
+      "heading": 246.5,
+      "corridor_idx": 2,
+      "road_name": "American Legion Highway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.289298,
+      "lng": -71.1035506,
+      "heading": 244.7,
+      "corridor_idx": 2,
+      "road_name": "American Legion Highway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2888927,
+      "lng": -71.1045684,
+      "heading": 238.3,
+      "corridor_idx": 2,
+      "road_name": "American Legion Highway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2883807,
+      "lng": -71.1056359,
+      "heading": 234.2,
+      "corridor_idx": 2,
+      "road_name": "American Legion Highway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2865519,
+      "lng": -71.1002377,
+      "heading": 324.9,
+      "corridor_idx": 3,
+      "road_name": "Warbler Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2867693,
+      "lng": -71.1004039,
+      "heading": 338.7,
+      "corridor_idx": 3,
+      "road_name": "Warbler Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.286993,
+      "lng": -71.1004645,
+      "heading": 356.6,
+      "corridor_idx": 3,
+      "road_name": "Warbler Way",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "American Legion Highway",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Warbler Way",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:16Z"
+}

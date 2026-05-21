@@ -1,0 +1,592 @@
+{
+  "geoid": "250251304024",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.274859516563794,
+    "lng": -71.16868488975184
+  },
+  "income": 0,
+  "total_pois": 84,
+  "commercial_pois": 21,
+  "commercial_ratio": 0.25,
+  "poi_composition": {
+    "civic": 6,
+    "other": 7,
+    "food_drink": 3,
+    "office": 14,
+    "retail": 2,
+    "recreation": 50,
+    "services": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.272271,
+      "centroid_lng": -71.174893,
+      "radius_m": 25.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.278673,
+      "centroid_lng": -71.164891,
+      "radius_m": 134.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": "Springvale Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.164099,
+                42.277257
+              ],
+              [
+                -71.1641419,
+                42.2773483
+              ],
+              [
+                -71.1644213,
+                42.2779434
+              ],
+              [
+                -71.1644588,
+                42.2780245
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Springvale Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Star Market",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.279517,
+      "centroid_lng": -71.166524,
+      "radius_m": 97.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Baker Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.166925,
+                42.27768
+              ],
+              [
+                -71.166924,
+                42.277701
+              ],
+              [
+                -71.166922,
+                42.277853
+              ],
+              [
+                -71.166938,
+                42.277982
+              ],
+              [
+                -71.166972,
+                42.278103
+              ],
+              [
+                -71.167126,
+                42.278481
+              ],
+              [
+                -71.1673368,
+                42.2790055
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Baker Street",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.271094,
+      "centroid_lng": -71.172752,
+      "radius_m": 86.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Spring Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1730351,
+                42.27114
+              ],
+              [
+                -71.1728759,
+                42.2712991
+              ],
+              [
+                -71.1728526,
+                42.2713224
+              ],
+              [
+                -71.1727216,
+                42.2714566
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Spring Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1731907,
+                42.2709805
+              ],
+              [
+                -71.1730351,
+                42.27114
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Spring Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Waterford's",
+        "Joe\u2019s 320 Cafe"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.277791,
+      "centroid_lng": -71.161029,
+      "radius_m": 6.4,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.279579,
+      "centroid_lng": -71.17464,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Home Depot"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278061,
+      "centroid_lng": -71.169539,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Simbroco Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1689661,
+                42.2784813
+              ],
+              [
+                -71.168983,
+                42.2783685
+              ],
+              [
+                -71.1691073,
+                42.2773735
+              ],
+              [
+                -71.1691119,
+                42.2773365
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Simbroco Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Savers"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.277434,
+      "centroid_lng": -71.17265,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Charles Park Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1721003,
+                42.2768667
+              ],
+              [
+                -71.1723371,
+                42.2769543
+              ],
+              [
+                -71.1724377,
+                42.2769904
+              ],
+              [
+                -71.1729074,
+                42.277082
+              ],
+              [
+                -71.17319,
+                42.2770873
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Charles Park Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.17319,
+                42.2770873
+              ],
+              [
+                -71.1729423,
+                42.2769877
+              ],
+              [
+                -71.1725034,
+                42.2768995
+              ],
+              [
+                -71.1724718,
+                42.2768931
+              ],
+              [
+                -71.1723624,
+                42.2768854
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Charles Park Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1723624,
+                42.2768854
+              ],
+              [
+                -71.1721003,
+                42.2768667
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Charles Park Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251304024",
+            "debug_color": "#39f500",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Marino's Market and Deli"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.272271,
+    "centroid_lng": -71.174893,
+    "radius_m": 25.9,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 6
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2772961,
+      "lng": -71.1641174,
+      "heading": 340.8,
+      "corridor_idx": 1,
+      "road_name": "Springvale Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2773353,
+      "lng": -71.1641358,
+      "heading": 340.8,
+      "corridor_idx": 1,
+      "road_name": "Springvale Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2775183,
+      "lng": -71.1642217,
+      "heading": 340.8,
+      "corridor_idx": 1,
+      "road_name": "Springvale Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2777734,
+      "lng": -71.1643415,
+      "heading": 340.8,
+      "corridor_idx": 1,
+      "road_name": "Springvale Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.277955,
+      "lng": -71.1644267,
+      "heading": 341.1,
+      "corridor_idx": 1,
+      "road_name": "Springvale Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2779897,
+      "lng": -71.1644427,
+      "heading": 341.1,
+      "corridor_idx": 1,
+      "road_name": "Springvale Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.277698,
+      "lng": -71.1669241,
+      "heading": 2.0,
+      "corridor_idx": 2,
+      "road_name": "Baker Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2778096,
+      "lng": -71.1669226,
+      "heading": 0.6,
+      "corridor_idx": 2,
+      "road_name": "Baker Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2779267,
+      "lng": -71.1669311,
+      "heading": 354.8,
+      "corridor_idx": 2,
+      "road_name": "Baker Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2780339,
+      "lng": -71.1669526,
+      "heading": 348.3,
+      "corridor_idx": 2,
+      "road_name": "Baker Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.278211,
+      "lng": -71.167016,
+      "heading": 343.2,
+      "corridor_idx": 2,
+      "road_name": "Baker Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2785559,
+      "lng": -71.1671561,
+      "heading": 343.4,
+      "corridor_idx": 2,
+      "road_name": "Baker Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2713107,
+      "lng": -71.1728643,
+      "heading": 36.5,
+      "corridor_idx": 3,
+      "road_name": "Spring Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2710603,
+      "lng": -71.1731129,
+      "heading": 35.8,
+      "corridor_idx": 3,
+      "road_name": "Spring Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Springvale Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Baker Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Spring Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Simbroco Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Charles Park Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:46Z"
+}

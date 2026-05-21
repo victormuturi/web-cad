@@ -1,0 +1,721 @@
+import os
+import time
+import json
+import asyncio
+from collections import OrderedDict
+
+# Disable torch dynamo/compile to prevent "cache limit exceeded" errors
+# that occur when many images with varying shapes are processed sequentially.
+os.environ.setdefault("TORCHDYNAMO_DISABLE", "1")
+import base64
+import colorsys
+from io import BytesIO
+from typing import Dict, Any, List, Tuple, Optional
+
+import torch
+import numpy as np
+from PIL import Image, ImageFont, ImageDraw
+from transformers import CLIPSegProcessor, CLIPSegForImageSegmentation
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  Comprehensive urban scene categories with distinct colours
+# ─────────────────────────────────────────────────────────────────────────────
+URBAN_LABELS = [
+    {"id": "building", "color": (0.70, 0.85, 1.00)},
+    {"id": "road",     "color": (0.60, 0.20, 0.90)}, # Vibrant Purple
+    {"id": "sidewalk", "color": (1.00, 0.60, 0.20)}, # Orange
+    {"id": "vehicle",  "color": (1.00, 0.80, 0.00)},
+    {"id": "sky",      "color": (0.30, 0.60, 1.00)},
+    {"id": "tree",     "color": (0.20, 0.80, 0.30)},
+    {"id": "signage",  "color": (1.00, 0.20, 0.20)}, # Red
+    {"id": "window",   "color": (0.20, 1.00, 1.00)}, # Cyan
+]
+
+PROMPTS = [u["id"] for u in URBAN_LABELS]
+COLORS  = [u["color"] for u in URBAN_LABELS]
+
+DEFAULT_THRESHOLDS = {
+    "building": 0.35,
+    "building facade": 0.35,
+    "road": 0.40,
+    "sidewalk": 0.40,
+    "vehicle": 0.50,
+    "sky": 0.25,
+    "tree": 0.30,
+    "signage": 0.40
+}
+
+# Label → short human-readable alias for UI
+LABEL_DISPLAY = {u["id"]: u["id"].upper() for u in URBAN_LABELS}
+
+
+class SegformerService:
+    def __init__(self):
+        self.device = torch.device("cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu")
+        self.model_id = "CIDAS/clipseg-rd64-refined"
+
+        self.processor = None
+        self.model = None
+        self._is_running = False
+        self._cached_probs: OrderedDict = OrderedDict()  # { filename: (img_pil, probs) }, capped at _MAX_CACHE_SIZE
+        self._MAX_CACHE_SIZE = 50  # max in-memory inference cache
+        self._current_thresholds = DEFAULT_THRESHOLDS.copy()
+
+        # Use absolute paths relative to this file's location
+        backend_dir = os.path.dirname(os.path.abspath(__file__))
+        self.data_dir = os.path.join(backend_dir, "data")
+        self.image_dir = os.path.join(self.data_dir, "storefront_images")
+        self.result_dir = os.path.join(self.data_dir, "segmentation_results")
+        self.jobs_file  = os.path.join(self.data_dir, "pending_jobs.json")
+        self._wake     = asyncio.Event()
+
+        os.makedirs(self.image_dir, exist_ok=True)
+        os.makedirs(self.result_dir, exist_ok=True)
+
+        self.load_models()
+        self.llm = None # Lazy load
+        
+    def get_thresholds(self) -> Dict[str, float]:
+        return self._current_thresholds
+
+    def set_thresholds(self, thresholds: Dict[str, float]):
+        self._current_thresholds.update(thresholds)
+        print(f"DEBUG: [Segformer] Thresholds updated: {thresholds}")
+        print(f"DEBUG: [Segformer] FULL thresholds: {self._current_thresholds}")
+
+    # ── utilities ──────────────────────────────────────────────────────────
+    def _load_jobs(self) -> Dict[str, str]:
+        if os.path.exists(self.jobs_file):
+            try:
+                with open(self.jobs_file) as f:
+                    return json.load(f)
+            except Exception:
+                pass
+        return {}
+
+    def _save_jobs(self, jobs: Dict[str, str]):
+        with open(self.jobs_file, "w") as f:
+            json.dump(jobs, f, indent=2)
+
+    # ── model ──────────────────────────────────────────────────────────────
+    def load_models(self):
+        print(f"[Segformer] Loading '{self.model_id}' on {self.device}…")
+        try:
+            self.processor = CLIPSegProcessor.from_pretrained(self.model_id)
+            self.model = CLIPSegForImageSegmentation.from_pretrained(self.model_id).to(self.device)
+            self.model.eval()
+            print("[Segformer] Model loaded ✓")
+        except Exception as e:
+            print(f"[Segformer] FAILED to load model: {e}")
+
+    # ── inference ──────────────────────────────────────────────────────────
+
+
+    def _run_segformer(self, img_pil: Image.Image):
+        """Returns list of probability maps (one per class, all at model resolution)."""
+        inputs = self.processor(
+            text=PROMPTS,
+            images=[img_pil] * len(PROMPTS),
+            padding="max_length",
+            return_tensors="pt",
+        ).to(self.device)
+
+        with torch.no_grad():
+            logits = self.model(**inputs).logits
+
+        logits = logits.detach().cpu()
+        if logits.ndim == 4:
+            logits = logits.squeeze(1)   # (N, H, W)
+
+        # Soft probabilities per class
+        probs = [torch.sigmoid(logits[i]).numpy() for i in range(len(PROMPTS))]
+        return probs, img_pil
+    def _build_overlay(self, img_pil: Image.Image, probs, thresholds: Dict[str, float] = None) -> Image.Image:
+        """Create a colour-coded segmentation overlay blended over the original image, respecting thresholds."""
+        if thresholds is None:
+            thresholds = self._current_thresholds
+
+        base = np.array(img_pil, dtype=np.float32) / 255.0
+        h, w = base.shape[:2]
+        out = base.copy()
+
+        # Build winner-takes-all map, BUT zero out any pixel below its config threshold
+        stacked = []
+        for p in probs:
+            # ── Mask Alignment Fix ──────────────────────────────────────────────
+            # User reported a right-shift in the mask. We nudge it ~6 pixels left
+            # (assuming model res 352) to realign with the GSV optics.
+            nudged_p = np.roll(p, shift=-6, axis=1) # Negative = Left shift
+            
+            # Map back to image dimensions
+            resized_p = np.array(
+                Image.fromarray((nudged_p * 255).astype(np.uint8)).resize((w, h), Image.Resampling.BILINEAR),
+                dtype=np.float32
+            ) / 255.0
+            stacked.append(resized_p)
+            
+        stacked = np.stack(stacked, axis=0)  # (N, H, W)
+
+        winner_idx = np.argmax(stacked, axis=0)  # (H, W)
+        max_conf = np.max(stacked, axis=0)       # (H, W)
+
+        # Create a boolean mask: pixel passed its respective threshold
+        valid_mask = np.zeros((h, w), dtype=bool)
+        for i, lbl in enumerate(PROMPTS):
+            # Invert UI math so 0% means hide completely, 100% means show all.
+            ui_thresh = float(thresholds.get(lbl, 0.3))
+            true_thresh = max(0.0, 1.0 - ui_thresh)
+            mask_count = np.sum(winner_idx == i)
+            valid_count = np.sum((winner_idx == i) & (max_conf >= true_thresh))
+            valid_mask |= (winner_idx == i) & (max_conf >= true_thresh)
+
+        # Build colour map
+        color_map = np.array(COLORS, dtype=np.float32)  # (N, 3)
+        seg_color = color_map[winner_idx]  # (H, W, 3)
+
+        # Mask alpha out where validity failed, and cap max alpha to 0.75
+        alpha = (max_conf * 0.7).clip(0.0, 0.75)
+        alpha[np.logical_not(valid_mask)] = 0.0
+
+
+
+        alpha = alpha[:, :, np.newaxis]
+
+        out = out * (1.0 - alpha) + seg_color * alpha
+        overlay = Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
+
+        # ── Draw legend ──
+        # We will make the legend an edge-to-edge stacked bar chart!
+        legend_h = 10  # Make it thinner and sleeker
+        legend = Image.new("RGB", (w, legend_h), (10, 10, 10))
+        draw = ImageDraw.Draw(legend)
+        
+        # Calculate percent of image covered per class; exclude sky from legend
+        SKY_IDX = next((i for i, u in enumerate(URBAN_LABELS) if u["id"] == "sky"), None)
+        present = []
+        total_valid = 0
+        for i, lbl in enumerate(PROMPTS):
+            if i == SKY_IDX:
+                continue  # Sky excluded from legend dominance bar
+            pct = np.mean((winner_idx == i) & valid_mask)
+            if pct > 0.005:  # 0.5% visible
+                present.append((i, pct))
+                total_valid += pct
+                
+        # Draw proportional, edge-to-edge color bars
+        if total_valid > 0:
+            current_x = 0
+            for idx2, (i, pct) in enumerate(present):
+                # Normalize width so they fill the whole edge-to-edge
+                bar_w = int((pct / total_valid) * w)
+                
+                # Make sure the last item gets to the very edge exactly
+                if idx2 == len(present) - 1:
+                    bar_w = w - current_x
+                    
+                c = tuple(int(v * 255) for v in COLORS[i])
+                draw.rectangle([current_x, 0, current_x + bar_w, legend_h], fill=c)
+                current_x += bar_w
+
+        combined = Image.new("RGB", (w, h + legend_h))
+        combined.paste(overlay, (0, 0))
+        combined.paste(legend, (0, h))
+        return combined, winner_idx, valid_mask
+
+    def _build_category_masks(self, img_crop: Image.Image, winner_idx: np.ndarray, valid_mask: np.ndarray) -> Dict[str, str]:
+        """Generate one per-category tinted overlay image encoded as base64 JPEG.
+        
+        For each label, pixels where that category 'wins' are highlighted in the
+        label's colour at 70% alpha. Everything else remains the original photo.
+        Categories with <1% valid pixel coverage are omitted.
+        """
+        base = np.array(img_crop, dtype=np.float32) / 255.0
+        h, w = base.shape[:2]
+        category_masks: Dict[str, str] = {}
+
+        for i, label_info in enumerate(URBAN_LABELS):
+            label_id = label_info["id"]
+            label_color = np.array(label_info["color"], dtype=np.float32)  # (3,)
+
+            # Only pixels where this category won AND passed the threshold
+            cat_px = (winner_idx == i) & valid_mask
+            if np.mean(cat_px) < 0.01:  # skip if <1% coverage
+                continue
+
+            # Build the blended image
+            out = base.copy()
+            alpha = np.zeros((h, w, 1), dtype=np.float32)
+            alpha[cat_px] = 0.7
+            out = out * (1.0 - alpha) + label_color * alpha
+
+            img_out = Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
+            buf = BytesIO()
+            img_out.save(buf, format="JPEG", quality=80)
+            category_masks[label_id] = (
+                "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+            )
+
+        return category_masks
+
+    def _kmeans(self, data: np.ndarray, k: int = 3, max_iters: int = 15, weights: np.ndarray = None) -> List[Tuple[np.ndarray, float]]:
+        """NumPy-based K-Means with K-Means++ initialization and weighting."""
+
+        if len(data) == 0: return []
+        if len(data) <= k: return [(p, 1.0/len(data)) for p in data]
+
+        def _safe_prob(arr: np.ndarray) -> np.ndarray:
+            """Guarantee a valid probability vector: no NaN, no negative, sums to 1."""
+            arr = np.nan_to_num(arr, nan=0.0, posinf=0.0, neginf=0.0)
+            arr = np.maximum(arr, 0.0)
+            s = arr.sum()
+            if s <= 0:
+                return np.ones(len(arr), dtype=float) / len(arr)   # uniform fallback
+            return arr / s
+
+        # K-Means++ Initialization
+        centroids = []
+        if weights is not None:
+            norm_weights = _safe_prob(weights.copy())
+            idx = np.random.choice(len(data), p=norm_weights)
+        else:
+            idx = np.random.choice(len(data))
+        centroids.append(data[idx])
+
+        for _ in range(1, k):
+            # Distance to nearest already picked centroid
+            dist_sq = np.min([np.sum((data - c)**2, axis=1) for c in centroids], axis=0)
+            if weights is not None:
+                raw = dist_sq * weights
+            else:
+                raw = dist_sq
+            probs = _safe_prob(raw)
+            idx = np.random.choice(len(data), p=probs)
+            centroids.append(data[idx])
+
+            
+        centroids = np.array(centroids)
+        
+        # Standard EM steps
+        for _ in range(max_iters):
+            dists = np.linalg.norm(data[:, np.newaxis] - centroids, axis=2)
+            labels = np.argmin(dists, axis=1)
+            
+            new_centroids = np.zeros_like(centroids)
+            for i in range(k):
+                mask = (labels == i)
+                if np.any(mask):
+                    if weights is not None:
+                        new_centroids[i] = np.average(data[mask], axis=0, weights=weights[mask])
+                    else:
+                        new_centroids[i] = data[mask].mean(axis=0)
+                else:
+                    new_centroids[i] = centroids[i]
+                    
+            if np.allclose(centroids, new_centroids, atol=1e-4): break
+            centroids = new_centroids
+            
+        # Cluster weighting
+        if weights is not None:
+            cluster_weights = np.array([weights[labels == i].sum() for i in range(k)])
+        else:
+            cluster_weights = np.bincount(labels, minlength=k).astype(float)
+            
+        total_weight = cluster_weights.sum()
+        weights_norm = cluster_weights / total_weight if total_weight > 0 else cluster_weights
+        
+        return sorted(zip(centroids, weights_norm), key=lambda x: x[1], reverse=True)
+
+    def _generate_color_chip(self, rgb: Tuple[int, int, int], size: Tuple[int, int] = (20, 20)) -> str:
+        """Generates a small base64 color rectangle for markdown display."""
+        chip = Image.new("RGB", size, rgb)
+        buf = BytesIO()
+        chip.save(buf, format="PNG")
+        return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
+
+    SKY_LABEL = "sky"  # class attribute for easy reference
+
+    def _get_color_analysis(self, img_np: np.ndarray, winner_idx: np.ndarray, valid_mask: np.ndarray, config: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        """Extracts dominant colors and generates research maps (Vibrancy, Hue, Palette).
+        
+        Sky pixels are excluded from all color analysis so they do not dominate
+        the overall palette or the color-dominance map.
+        """
+        if config is None:
+            config = {"vibrancy_weight": 1.0, "chroma_min": 10, "hue_bias": 0}
+            
+        analysis = {}
+        v_weight_factor = config.get("vibrancy_weight", 1.0)
+        chroma_min = config.get("chroma_min", 10) / 255.0
+        
+        h, w = img_np.shape[:2]
+        vibrancy_map = np.zeros((h, w, 3), dtype=np.float32)
+        hue_map      = np.zeros((h, w, 3), dtype=np.float32)
+        palette_map  = img_np.copy() * 0.2 # Dim background
+
+        # Build a sky-exclusion mask so sky doesn't pollute dominant colour results
+        sky_idx = next((i for i, u in enumerate(URBAN_LABELS) if u["id"] == self.SKY_LABEL), None)
+        non_sky_mask = valid_mask.copy()
+        if sky_idx is not None:
+            non_sky_mask &= (winner_idx != sky_idx)
+        
+        # 1. Overall Palette across all valid NON-SKY segments
+        if np.any(non_sky_mask):
+            all_valid_pixels = img_np[non_sky_mask]
+            all_vibrancy = np.max(all_valid_pixels, axis=1) - np.min(all_valid_pixels, axis=1)
+            all_w_vals = 1.0 + (all_vibrancy ** 2) * (v_weight_factor * 20.0)
+            overall_clusters = self._kmeans(all_valid_pixels, k=5, weights=all_w_vals)
+            
+            overall_colors = []
+            for centroid, weight in overall_clusters:
+                r_int, g_int, b_int = (np.clip(centroid, 0, 1) * 255).astype(int).tolist()
+                hex_c = f"#{r_int:02x}{g_int:02x}{b_int:02x}"
+                if any(c["hex"] == hex_c for c in overall_colors): continue
+                overall_colors.append({
+                    "hex": hex_c,
+                    "rgb": [int(r_int), int(g_int), int(b_int)],
+                    "weight": float(f"{weight:.3f}"),
+                    "chip": self._generate_color_chip((int(r_int), int(g_int), int(b_int)))
+                })
+            analysis["overall_palette"] = overall_colors
+
+        # Accumulate per-category raw vibrancy scores for the vibrancy matrix
+        _vibrancy_scores: Dict[str, float] = {}
+            
+        for i, lbl in enumerate(PROMPTS):
+            # Sky is fully excluded from color extraction (still visible in overlay)
+            if lbl == self.SKY_LABEL:
+                continue
+            mask = (winner_idx == i) & valid_mask
+            if np.mean(mask) < 0.01: continue # Skip if less than 1% of the image
+            
+            pixels = img_np[mask]
+            pixel_vibrancy = np.max(pixels, axis=1) - np.min(pixels, axis=1)
+            
+            # 1. Fill Vibrancy Map (Heatmap style: Blue -> Red)
+            # Vectorized Heatmap: Red for high, Blue for low, constant green
+            v_norm = (pixel_vibrancy - pixel_vibrancy.min()) / (pixel_vibrancy.max() - pixel_vibrancy.min() + 1e-6)
+            v_colors = np.stack([v_norm, np.full_like(v_norm, 0.2), 1.0 - v_norm], axis=-1)
+            vibrancy_map[mask] = v_colors
+
+            # 2. Fill Hue Map (Vectorized Hue extraction)
+            # Basic R-G-B Hue formula vectorized
+            r, g, b = pixels[:, 0], pixels[:, 1], pixels[:, 2]
+            max_c = np.max(pixels, axis=1)
+            min_c = np.min(pixels, axis=1)
+            diff = max_c - min_c + 1e-6
+            
+            hues = np.zeros_like(max_c)
+            r_mask = max_c == r
+            g_mask = (max_c == g) & ~r_mask
+            b_mask = (max_c == b) & ~r_mask & ~g_mask
+            
+            hues[r_mask] = ((g[r_mask] - b[r_mask]) / diff[r_mask]) % 6
+            hues[g_mask] = ((b[g_mask] - r[g_mask]) / diff[g_mask]) + 2
+            hues[b_mask] = ((r[b_mask] - g[b_mask]) / diff[b_mask]) + 4
+            hues /= 6.0
+            
+            # Convert Hues to fully saturated RGB for visualization (Vectorized)
+            hh = (hues * 6.0)
+            xx = (1.0 - np.abs(hh % 2.0 - 1.0))
+            h_rgb = np.zeros((len(pixels), 3))
+            
+            m0 = (hh >= 0) & (hh < 1); h_rgb[m0] = np.stack([np.ones_like(hh[m0]), xx[m0], np.zeros_like(hh[m0])], axis=-1)
+            m1 = (hh >= 1) & (hh < 2); h_rgb[m1] = np.stack([xx[m1], np.ones_like(hh[m1]), np.zeros_like(hh[m1])], axis=-1)
+            m2 = (hh >= 2) & (hh < 3); h_rgb[m2] = np.stack([np.zeros_like(hh[m2]), np.ones_like(hh[m2]), xx[m2]], axis=-1)
+            m3 = (hh >= 3) & (hh < 4); h_rgb[m3] = np.stack([np.zeros_like(hh[m3]), xx[m3], np.ones_like(hh[m3])], axis=-1)
+            m4 = (hh >= 4) & (hh < 5); h_rgb[m4] = np.stack([xx[m4], np.zeros_like(hh[m4]), np.ones_like(hh[m4])], axis=-1)
+            m5 = (hh >= 5) & (hh <= 6); h_rgb[m5] = np.stack([np.ones_like(hh[m5]), np.zeros_like(hh[m5]), xx[m5]], axis=-1)
+            
+            hue_map[mask] = h_rgb
+
+            # 3. K-Means & Palette Map
+            effective_k = 5 if len(pixels) > 50 else (3 if len(pixels) > 10 else 1)
+            
+            if chroma_min > 0:
+                high_chroma = pixel_vibrancy >= chroma_min
+                if np.any(high_chroma):
+                    pixels = pixels[high_chroma]
+                    pixel_vibrancy = pixel_vibrancy[high_chroma]
+                    # Note: We use original pixels for map indexing but high_chroma for kmeans
+            
+            w_vals = 1.0 + (pixel_vibrancy ** 2) * (v_weight_factor * 20.0)
+            top_clusters = self._kmeans(pixels, k=effective_k, weights=w_vals)
+            
+            # For palette map assignment (Vectorized)
+            centroids = np.array([c for c, _ in top_clusters])
+            if len(centroids) > 0:
+                # Re-calculate labels for ALL pixels in mask for the palette map
+                all_pixels_seg = img_np[mask]
+                dists = np.linalg.norm(all_pixels_seg[:, np.newaxis] - centroids, axis=2)
+                p_labels = np.argmin(dists, axis=1)
+                palette_map[mask] = centroids[p_labels]
+
+            dominant_colors = []
+            for centroid, weight in top_clusters:
+                r_int, g_int, b_int = (np.clip(centroid, 0, 1) * 255).astype(int).tolist()
+                hex_c = f"#{r_int:02x}{g_int:02x}{b_int:02x}"
+                if any(c["hex"] == hex_c for c in dominant_colors): continue
+                dominant_colors.append({
+                    "hex": hex_c,
+                    "rgb": [int(r_int), int(g_int), int(b_int)],
+                    "weight": float(f"{weight:.3f}"),
+                    "chip": self._generate_color_chip((int(r_int), int(g_int), int(b_int)))
+                })
+            
+            mean_rgb = np.mean(pixels, axis=0) if len(pixels) > 0 else np.array([0,0,0])
+            h_val, s_val, v_val = colorsys.rgb_to_hsv(mean_rgb[0], mean_rgb[1], mean_rgb[2])
+            raw_vibrancy = float(np.mean(pixel_vibrancy)) if len(pixel_vibrancy) > 0 else 0
+            _vibrancy_scores[lbl] = raw_vibrancy
+            
+            cat_analysis = {
+                "dominant_colors": dominant_colors[:5],
+                "hsv": [float(round(h_val, 3)), float(round(s_val, 3)), float(round(v_val, 3))],
+                "chroma": float(round(s_val * v_val, 3)),
+                "vibrancy_score": raw_vibrancy,
+                "spatial_weight": float(round(np.mean(mask) * 100, 2)),
+            }
+
+            if lbl == "signage":
+                import cv2
+                mask_uint8 = (mask.astype(np.uint8) * 255)
+                num_labels, labels_img, stats_cv, centroids = cv2.connectedComponentsWithStats(mask_uint8, connectivity=8)
+                
+                valid_signs = []
+                for label_id in range(1, num_labels):
+                    area = stats_cv[label_id, cv2.CC_STAT_AREA]
+                    if area >= 50:
+                        sign_mask = (labels_img == label_id)
+                        sign_pixels = img_np[sign_mask]
+                        if len(sign_pixels) > 0:
+                            valid_signs.append(np.mean(sign_pixels, axis=0))
+                            
+                density_count = len(valid_signs)
+                dissonance_score = 0.0
+                if density_count > 1:
+                    distances = []
+                    for k1 in range(density_count):
+                        for k2 in range(k1 + 1, density_count):
+                            distances.append(np.linalg.norm(valid_signs[k1] - valid_signs[k2]))
+                    
+                    avg_dist = float(np.mean(distances))
+                    dissonance_score = min(100.0, (avg_dist / 1.7320508) * 100.0)
+                
+                cat_analysis["signage_density"] = density_count
+                cat_analysis["visual_dissonance"] = float(round(dissonance_score, 2))
+
+            analysis[lbl] = cat_analysis
+
+        # ── Build vibrancy matrix (sorted by vibrancy, normalised 0–1) ──────────
+        if _vibrancy_scores:
+            max_v = max(_vibrancy_scores.values()) or 1.0
+            min_v = min(_vibrancy_scores.values())
+            v_range = max(max_v - min_v, 1e-6)
+            sorted_entries = sorted(_vibrancy_scores.items(), key=lambda x: x[1], reverse=True)
+            vibrancy_matrix = []
+            for rank, (cat_lbl, score) in enumerate(sorted_entries):
+                vibrancy_matrix.append({
+                    "label": cat_lbl,
+                    "vibrancy_score": round(score, 4),
+                    "vibrancy_rank": round((score - min_v) / v_range, 4),  # 0-1 normalized
+                    "rank": rank,
+                    "is_dominant": rank == 0,
+                    "dominant_color": analysis.get(cat_lbl, {}).get("dominant_colors", [{}])[0].get("hex", "#888")
+                })
+            analysis["vibrancy_matrix"] = vibrancy_matrix
+            
+        # Convert research maps to base64
+        def b64_img(arr):
+            pil = Image.fromarray((np.clip(arr, 0, 1) * 255).astype(np.uint8))
+            buf = BytesIO()
+            pil.save(buf, format="JPEG", quality=85)
+            return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+        analysis["_research_maps"] = {
+            "vibrancy": b64_img(vibrancy_map),
+            "hue": b64_img(hue_map),
+            "palette": b64_img(palette_map)
+        }
+        
+        return analysis
+
+    def _get_area_stats(self, probs) -> Dict[str, float]:
+        """Coverage fraction per class (0–1), using current thresholds."""
+        return {
+            PROMPTS[i]: float(np.mean(probs[i] > max(0.0, 1.0 - self._current_thresholds.get(PROMPTS[i], 0.3)))) 
+            for i in range(len(PROMPTS))
+        }
+
+    # ── process one image ──────────────────────────────────────────────────
+    def process_image(self, input_data: str, config: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        is_b64 = input_data.startswith("data:image") or len(input_data) > 1000
+        
+        if is_b64:
+            try:
+                b64_str = input_data.split(",")[1] if "," in input_data else input_data
+                img_data = base64.b64decode(b64_str)
+                img = Image.open(BytesIO(img_data)).convert("RGB")
+                filename = f"b64_{hash(input_data)}"
+            except Exception as e:
+                print(f"[Segformer] Invalid base64: {e}")
+                return {}
+        else:
+            filename = input_data
+            filepath = os.path.join(self.image_dir, filename)
+            if not os.path.exists(filepath):
+                print(f"[Segformer] Image not found: {filepath}")
+                return {}
+            try:
+                img = Image.open(filepath).convert("RGB")
+            except Exception as e:
+                print(f"[Segformer] Cannot open {filepath}: {e}")
+                return {}
+
+        try:
+            print(f"[Segformer] Processing {filename[:30]}…")
+            
+            # Use cache if available to avoid redundant ML inference
+            if filename in self._cached_probs:
+                probs, img_crop = self._cached_probs[filename]
+                print(f"[Segformer]   (Using cached probabilities for {filename})")
+            else:
+                probs, img_crop = self._run_segformer(img)
+                # Cap cache size — evict oldest entry when full (LRU-style)
+                if len(self._cached_probs) >= self._MAX_CACHE_SIZE:
+                    self._cached_probs.popitem(last=False)
+                self._cached_probs[filename] = (probs, img_crop)
+                
+            overlay, winner_idx, valid_mask = self._build_overlay(img_crop, probs)
+            stats   = self._get_area_stats(probs)
+            
+            # Extract color analysis
+            img_np = np.array(img_crop, dtype=np.float32) / 255.0
+            colors  = self._get_color_analysis(img_np, winner_idx, valid_mask, config=config)
+
+            # --- Save original as base64 (so frontend can flip between original/overlay) ---
+            orig_buf = BytesIO()
+            img_crop.save(orig_buf, format="JPEG", quality=85)
+            orig_b64 = "data:image/jpeg;base64," + base64.b64encode(orig_buf.getvalue()).decode()
+
+            # --- Save overlay as base64 ---
+            ov_buf = BytesIO()
+            overlay.save(ov_buf, format="JPEG", quality=85)
+            ov_b64 = "data:image/jpeg;base64," + base64.b64encode(ov_buf.getvalue()).decode()
+
+            # --- Sign Recognition (OCR) ---
+            signs = "None detected."
+            try:
+                if self.llm is None:
+                    from llm_service import llm_service
+                    self.llm = llm_service
+                
+                # Use a specific prompt for storefront sign recognition
+                prompt = "Recognize and list ALL text, shop names, or signs visible in this storefront image. Be extremely precise. If you see a brand name or address, list it. Return a comma-separated list or 'None'."
+                signs = self.llm.analyze_visual_context(orig_b64) # This calls GPT-4o-mini
+            except Exception as e:
+                print(f"[Segformer] Sign recognition failed: {e}")
+
+            # --- Per-category segmentation masks ---
+            category_masks = self._build_category_masks(img_crop, winner_idx, valid_mask)
+
+            # Persist result JSON (contains both b64 strings + stats + signs)
+            result = {
+                "filename": filename,
+                "original_b64": orig_b64,
+                "overlay_b64": ov_b64,
+                "masked_b64": ov_b64,  # Legacy compat for UI expecting masked_b64
+                "stats": stats,
+                "colors": colors,
+                "signs": signs,
+                "category_masks": category_masks,
+            }
+            if not is_b64:
+                out_path = os.path.join(self.result_dir, f"{filename}.json")
+                with open(out_path, "w") as f:
+                    json.dump(result, f)
+                print(f"[Segformer] ✓ Saved result for {filename}")
+            else:
+                print(f"[Segformer] ✓ Processed inline b64 image")
+            return result
+
+        except Exception as exc:
+            import traceback
+            print(f"[Segformer] Error on {filename}: {exc}")
+            traceback.print_exc()
+            return {}
+
+    def clear_results(self):
+        """
+        Clears the in-memory cache and deletes all segmentation results from disk.
+        """
+        self._cached_probs.clear()
+        if os.path.exists(self.result_dir):
+            for f in os.listdir(self.result_dir):
+                if f.endswith(".json"):
+                    try:
+                        os.remove(os.path.join(self.result_dir, f))
+                    except: pass
+        
+        # Reset jobs file
+        if os.path.exists(self.jobs_file):
+            try:
+                with open(self.jobs_file, "w") as f:
+                    json.dump({}, f)
+            except: pass
+            
+        print("[Segformer] Cache and disk results cleared.")
+        return True
+
+    async def start(self):
+        print("[Segformer] Background loop active.")
+        self._is_running = True
+        self._wake = asyncio.Event()
+        while self._is_running:
+            try:
+                jobs = self._load_jobs()
+                changed = False
+
+                for fname, status in list(jobs.items()):
+                    if status == "pending":
+                        ok = self.process_image(fname)
+                        jobs[fname] = "completed" if ok else "failed"
+                        changed = True
+
+                if changed:
+                    self._save_jobs(jobs)
+
+            except Exception as e:
+                print(f"[Segformer] Loop error: {e}")
+
+            # Wait up to 3s, but return immediately if woken by trigger
+            try:
+                await asyncio.wait_for(self._wake.wait(), timeout=3.0)
+            except asyncio.TimeoutError:
+                pass
+            self._wake.clear()
+
+    def update_thresholds(self, thresholds: Dict[str, float]):
+        """Sets new thresholds and instantly re-processes cached images."""
+        self._current_thresholds.update(thresholds)
+        
+        # Instantly re-process any image already in cache 
+        # (This avoids hitting ML model & runs fast NumPy array ops)
+        count = 0
+        for filename in list(self._cached_probs.keys()):
+            self.process_image(filename)
+            count += 1
+            
+        return count
+
+    def wake(self):
+        """Signal the background loop to process immediately."""
+        if hasattr(self, '_wake') and self._wake is not None:
+            try:
+                self._wake.set()
+            except Exception:
+                pass
+
+    def stop(self):
+        self._is_running = False
+
+
+segformer_service = SegformerService()

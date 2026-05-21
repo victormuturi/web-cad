@@ -1,0 +1,912 @@
+{
+  "geoid": "250250005023",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.339670896103954,
+    "lng": -71.15420887945447
+  },
+  "income": 0,
+  "total_pois": 324,
+  "commercial_pois": 60,
+  "commercial_ratio": 0.185,
+  "poi_composition": {
+    "transit": 1,
+    "other": 65,
+    "food_drink": 23,
+    "services": 7,
+    "retail": 15,
+    "finance": 1,
+    "office": 14,
+    "recreation": 193,
+    "civic": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 26,
+      "centroid_lat": 42.336154,
+      "centroid_lng": -71.150176,
+      "radius_m": 165.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 13,
+        "services": 2,
+        "retail": 7,
+        "finance": 1,
+        "office": 3
+      },
+      "road_name": "Commonwealth Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1530647,
+                42.3383602
+              ],
+              [
+                -71.1532235,
+                42.3382742
+              ],
+              [
+                -71.1532377,
+                42.3382663
+              ],
+              [
+                -71.1532527,
+                42.3382602
+              ],
+              [
+                -71.1532886,
+                42.3382475
+              ],
+              [
+                -71.1533241,
+                42.3382359
+              ],
+              [
+                -71.1533632,
+                42.3382232
+              ],
+              [
+                -71.1534024,
+                42.3382112
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Commonwealth Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 26,
+            "geoid": "250250005023",
+            "debug_color": "#046c2c",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Cityside American Tavern",
+        "CVS Pharmacy",
+        "7-Eleven",
+        "Ccc's Cleveland Circle Convenience",
+        "Agoro's Pizza Bar & Grill Brighton",
+        "Bank of America",
+        "Fin's Sushi & Grill",
+        "Amelia's Taqueria",
+        "My Happy Hunan Kitchen",
+        "Cleveland Circle Hardware"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.341536,
+      "centroid_lng": -71.153147,
+      "radius_m": 186.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 3,
+        "food_drink": 7,
+        "services": 1
+      },
+      "road_name": "Lothian Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.153778,
+                42.340855
+              ],
+              [
+                -71.1537981,
+                42.3407914
+              ],
+              [
+                -71.1538287,
+                42.3406969
+              ],
+              [
+                -71.1538635,
+                42.340551
+              ],
+              [
+                -71.1538797,
+                42.3403582
+              ],
+              [
+                -71.1538735,
+                42.3402205
+              ],
+              [
+                -71.153868,
+                42.3401587
+              ],
+              [
+                -71.1538521,
+                42.3399816
+              ],
+              [
+                -71.1538222,
+                42.3398641
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lothian Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 13,
+            "geoid": "250250005023",
+            "debug_color": "#046c2c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "2 Life Communities",
+        "Cumberland Farms",
+        "Fuel America",
+        "Huntington Market",
+        "Blue Bikes",
+        "Cumberland Farms",
+        "In House Cafe",
+        "Moogys",
+        "Gyro City",
+        "Achilito's Taqueria"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341222,
+      "centroid_lng": -71.146431,
+      "radius_m": 113.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "office": 1,
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Health First Pharmacy",
+        "Beacon Hill Athletic Club",
+        "Divers Laundry",
+        "Andalus Cafe and Pizza",
+        "Vaisakhi Indian Kitchen",
+        "Chansky's Super Market",
+        "Dolce Vita Caf\u00e8",
+        "Primos Barber Shop",
+        "Brighton Pharmacy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334383,
+      "centroid_lng": -71.153015,
+      "radius_m": 80.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.344684,
+      "centroid_lng": -71.159833,
+      "radius_m": 81.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eddie Pellagrini Diamond",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334837,
+      "centroid_lng": -71.148606,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337401,
+      "centroid_lng": -71.145447,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Smile Institute"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 26,
+    "centroid_lat": 42.336154,
+    "centroid_lng": -71.150176,
+    "radius_m": 165.9,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 13,
+      "services": 2,
+      "retail": 7,
+      "finance": 1,
+      "office": 3
+    },
+    "road_name": "Commonwealth Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1530647,
+              42.3383602
+            ],
+            [
+              -71.1532235,
+              42.3382742
+            ],
+            [
+              -71.1532377,
+              42.3382663
+            ],
+            [
+              -71.1532527,
+              42.3382602
+            ],
+            [
+              -71.1532886,
+              42.3382475
+            ],
+            [
+              -71.1533241,
+              42.3382359
+            ],
+            [
+              -71.1533632,
+              42.3382232
+            ],
+            [
+              -71.1534024,
+              42.3382112
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Commonwealth Avenue",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 26,
+          "geoid": "250250005023",
+          "debug_color": "#046c2c",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Cityside American Tavern",
+      "CVS Pharmacy",
+      "7-Eleven",
+      "Ccc's Cleveland Circle Convenience",
+      "Agoro's Pizza Bar & Grill Brighton",
+      "Bank of America",
+      "Fin's Sushi & Grill",
+      "Amelia's Taqueria",
+      "My Happy Hunan Kitchen",
+      "Cleveland Circle Hardware"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3383465,
+      "lng": -71.15309,
+      "heading": 233.8,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3383328,
+      "lng": -71.1531152,
+      "heading": 233.8,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3383192,
+      "lng": -71.1531405,
+      "heading": 233.8,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3383055,
+      "lng": -71.1531658,
+      "heading": 233.8,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382918,
+      "lng": -71.153191,
+      "heading": 233.8,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382781,
+      "lng": -71.1532163,
+      "heading": 233.8,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382733,
+      "lng": -71.1532251,
+      "heading": 233.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338272,
+      "lng": -71.1532274,
+      "heading": 233.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382708,
+      "lng": -71.1532296,
+      "heading": 233.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382695,
+      "lng": -71.1532319,
+      "heading": 233.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382683,
+      "lng": -71.1532342,
+      "heading": 233.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338267,
+      "lng": -71.1532364,
+      "heading": 233.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382659,
+      "lng": -71.1532387,
+      "heading": 241.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382649,
+      "lng": -71.1532411,
+      "heading": 241.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382639,
+      "lng": -71.1532435,
+      "heading": 241.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338263,
+      "lng": -71.1532459,
+      "heading": 241.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338262,
+      "lng": -71.1532483,
+      "heading": 241.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338261,
+      "lng": -71.1532507,
+      "heading": 241.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382599,
+      "lng": -71.1532535,
+      "heading": 244.4,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382579,
+      "lng": -71.1532592,
+      "heading": 244.4,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382559,
+      "lng": -71.1532649,
+      "heading": 244.4,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382539,
+      "lng": -71.1532706,
+      "heading": 244.4,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382518,
+      "lng": -71.1532764,
+      "heading": 244.4,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382498,
+      "lng": -71.1532821,
+      "heading": 244.4,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382478,
+      "lng": -71.1532878,
+      "heading": 244.4,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382459,
+      "lng": -71.1532934,
+      "heading": 246.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382441,
+      "lng": -71.1532991,
+      "heading": 246.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382422,
+      "lng": -71.1533047,
+      "heading": 246.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382404,
+      "lng": -71.1533104,
+      "heading": 246.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382385,
+      "lng": -71.153316,
+      "heading": 246.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382367,
+      "lng": -71.1533217,
+      "heading": 246.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382347,
+      "lng": -71.1533277,
+      "heading": 246.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382327,
+      "lng": -71.1533339,
+      "heading": 246.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382307,
+      "lng": -71.1533401,
+      "heading": 246.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382287,
+      "lng": -71.1533463,
+      "heading": 246.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382267,
+      "lng": -71.1533525,
+      "heading": 246.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382246,
+      "lng": -71.1533588,
+      "heading": 246.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382227,
+      "lng": -71.153365,
+      "heading": 247.5,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382207,
+      "lng": -71.1533712,
+      "heading": 247.5,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382188,
+      "lng": -71.1533775,
+      "heading": 247.5,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382169,
+      "lng": -71.1533837,
+      "heading": 247.5,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338215,
+      "lng": -71.1533899,
+      "heading": 247.5,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382131,
+      "lng": -71.1533962,
+      "heading": 247.5,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3408329,
+      "lng": -71.153785,
+      "heading": 193.1,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3408108,
+      "lng": -71.153792,
+      "heading": 193.1,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3407873,
+      "lng": -71.1537994,
+      "heading": 193.5,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3407544,
+      "lng": -71.1538101,
+      "heading": 193.5,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3407216,
+      "lng": -71.1538207,
+      "heading": 193.5,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3406842,
+      "lng": -71.1538317,
+      "heading": 190.0,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3406335,
+      "lng": -71.1538438,
+      "heading": 190.0,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3405827,
+      "lng": -71.1538559,
+      "heading": 190.0,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3405259,
+      "lng": -71.1538656,
+      "heading": 183.6,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3404588,
+      "lng": -71.1538712,
+      "heading": 183.6,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3403917,
+      "lng": -71.1538769,
+      "heading": 183.6,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3403343,
+      "lng": -71.1538786,
+      "heading": 178.1,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3402864,
+      "lng": -71.1538765,
+      "heading": 178.1,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3402385,
+      "lng": -71.1538743,
+      "heading": 178.1,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3402071,
+      "lng": -71.1538723,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3401856,
+      "lng": -71.1538704,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3401641,
+      "lng": -71.1538685,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3401125,
+      "lng": -71.1538639,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3400509,
+      "lng": -71.1538583,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399893,
+      "lng": -71.1538528,
+      "heading": 176.2,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399458,
+      "lng": -71.153843,
+      "heading": 169.3,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.339905,
+      "lng": -71.1538326,
+      "heading": 169.3,
+      "corridor_idx": 1,
+      "road_name": "Lothian Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Lothian Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:41Z"
+}

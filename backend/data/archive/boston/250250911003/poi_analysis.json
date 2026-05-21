@@ -1,0 +1,688 @@
+{
+  "geoid": "250250911003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31485518682003,
+    "lng": -71.0557562513419
+  },
+  "income": 0,
+  "total_pois": 129,
+  "commercial_pois": 57,
+  "commercial_ratio": 0.442,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 10,
+    "retail": 27,
+    "recreation": 29,
+    "other": 32,
+    "food_drink": 16,
+    "services": 4,
+    "finance": 1,
+    "office": 9
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.312275,
+      "centroid_lng": -71.057629,
+      "radius_m": 119.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5,
+        "office": 3
+      },
+      "road_name": "Doris Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0559086,
+                42.3133044
+              ],
+              [
+                -71.056124,
+                42.313331
+              ],
+              [
+                -71.0561482,
+                42.3133351
+              ],
+              [
+                -71.056743,
+                42.313436
+              ],
+              [
+                -71.0568687,
+                42.3134517
+              ],
+              [
+                -71.0569987,
+                42.313468
+              ],
+              [
+                -71.057087,
+                42.313479
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Doris Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250911003",
+            "debug_color": "#128c87",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "King Do",
+        "Unknown",
+        "Unknown",
+        "JJ's Irish Pub & Grill",
+        "Shanti",
+        "Blue Bikes",
+        "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+        "Yeanie's Burgers and Social",
+        "Harp + Bard Restaurant & Bar"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.318991,
+      "centroid_lng": -71.056722,
+      "radius_m": 179.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "T&T Hair Salon",
+        "Cappy's Convenience",
+        "Unknown",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "Blue Bikes",
+        "The Banshee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.309104,
+      "centroid_lng": -71.057934,
+      "radius_m": 120.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "dbar",
+        "Burger King",
+        "Phu Cuong"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.321436,
+      "centroid_lng": -71.05674,
+      "radius_m": 44.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31999,
+      "centroid_lng": -71.051346,
+      "radius_m": 162.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - JFK / UMASS Station",
+        "Santander",
+        "Blue Bikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31166,
+      "centroid_lng": -71.05384,
+      "radius_m": 14.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McKenna's Cafe",
+        "The Daily",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.308602,
+      "centroid_lng": -71.052904,
+      "radius_m": 50.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315021,
+      "centroid_lng": -71.063124,
+      "radius_m": 96.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alves Market",
+        "St. Mary's Center for Women and Children"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.314436,
+      "centroid_lng": -71.059966,
+      "radius_m": 41.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Delicias Del Caribe",
+        "US Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.318321,
+      "centroid_lng": -71.050797,
+      "radius_m": 12.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market Pharmacy",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.310131,
+      "centroid_lng": -71.048639,
+      "radius_m": 6.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318651,
+      "centroid_lng": -71.061098,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coleen's Flower Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320882,
+      "centroid_lng": -71.060928,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314737,
+      "centroid_lng": -71.056609,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0559086,
+                42.3133044
+              ],
+              [
+                -71.056124,
+                42.313331
+              ],
+              [
+                -71.0561482,
+                42.3133351
+              ],
+              [
+                -71.056743,
+                42.313436
+              ],
+              [
+                -71.0568687,
+                42.3134517
+              ],
+              [
+                -71.0569987,
+                42.313468
+              ],
+              [
+                -71.057087,
+                42.313479
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250911003",
+            "debug_color": "#128c87",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ba Le"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317475,
+      "centroid_lng": -71.064052,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Comfort Kitchen"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.312275,
+    "centroid_lng": -71.057629,
+    "radius_m": 119.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 5,
+      "office": 3
+    },
+    "road_name": "Doris Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0559086,
+              42.3133044
+            ],
+            [
+              -71.056124,
+              42.313331
+            ],
+            [
+              -71.0561482,
+              42.3133351
+            ],
+            [
+              -71.056743,
+              42.313436
+            ],
+            [
+              -71.0568687,
+              42.3134517
+            ],
+            [
+              -71.0569987,
+              42.313468
+            ],
+            [
+              -71.057087,
+              42.313479
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Doris Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 12,
+          "geoid": "250250911003",
+          "debug_color": "#128c87",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "King Do",
+      "Unknown",
+      "Unknown",
+      "JJ's Irish Pub & Grill",
+      "Shanti",
+      "Blue Bikes",
+      "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+      "Yeanie's Burgers and Social",
+      "Harp + Bard Restaurant & Bar"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3133117,
+      "lng": -71.0559673,
+      "heading": 279.5,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133189,
+      "lng": -71.0560261,
+      "heading": 279.5,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133262,
+      "lng": -71.0560848,
+      "heading": 279.5,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133314,
+      "lng": -71.0561262,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133325,
+      "lng": -71.0561328,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133336,
+      "lng": -71.0561394,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133347,
+      "lng": -71.056146,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133534,
+      "lng": -71.0562563,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.313381,
+      "lng": -71.0564186,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134085,
+      "lng": -71.0565808,
+      "heading": 282.9,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.313436,
+      "lng": -71.056743,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134403,
+      "lng": -71.0567773,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134446,
+      "lng": -71.0568116,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134488,
+      "lng": -71.0568458,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134532,
+      "lng": -71.0568805,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134576,
+      "lng": -71.056916,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134621,
+      "lng": -71.0569514,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134665,
+      "lng": -71.0569869,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.31347,
+      "lng": -71.0570148,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.313473,
+      "lng": -71.0570388,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.313476,
+      "lng": -71.0570629,
+      "heading": 279.6,
+      "corridor_idx": 0,
+      "road_name": "Doris Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133351,
+      "lng": -71.0561482,
+      "heading": 282.9,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3134517,
+      "lng": -71.0568687,
+      "heading": 279.6,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Doris Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:51Z"
+}

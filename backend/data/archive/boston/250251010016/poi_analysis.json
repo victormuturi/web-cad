@@ -1,0 +1,296 @@
+{
+  "geoid": "250251010016",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.273256242074076,
+    "lng": -71.09830083683582
+  },
+  "income": 0,
+  "total_pois": 49,
+  "commercial_pois": 18,
+  "commercial_ratio": 0.367,
+  "poi_composition": {
+    "civic": 9,
+    "services": 2,
+    "recreation": 19,
+    "food_drink": 2,
+    "office": 8,
+    "retail": 6,
+    "other": 3
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.274791,
+      "centroid_lng": -71.097231,
+      "radius_m": 72.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 7
+      },
+      "road_name": "Monterey Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.098803,
+                42.275928
+              ],
+              [
+                -71.098107,
+                42.275938
+              ],
+              [
+                -71.097906,
+                42.275912
+              ],
+              [
+                -71.097803,
+                42.275854
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Monterey Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250251010016",
+            "debug_color": "#7a1ba4",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.268992,
+      "centroid_lng": -71.093763,
+      "radius_m": 100.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mattapan Community Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.267668,
+      "centroid_lng": -71.094539,
+      "radius_m": 118.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Right Taste Jamaican Restaurant",
+        "Unknown",
+        "Burger King"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.27145,
+      "centroid_lng": -71.106098,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sunoco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275511,
+      "centroid_lng": -71.104496,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.274791,
+    "centroid_lng": -71.097231,
+    "radius_m": 72.4,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 7
+    },
+    "road_name": "Monterey Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.098803,
+              42.275928
+            ],
+            [
+              -71.098107,
+              42.275938
+            ],
+            [
+              -71.097906,
+              42.275912
+            ],
+            [
+              -71.097803,
+              42.275854
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Monterey Avenue",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 7,
+          "geoid": "250251010016",
+          "debug_color": "#7a1ba4",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2759307,
+      "lng": -71.0986132,
+      "heading": 88.9,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759335,
+      "lng": -71.0984234,
+      "heading": 88.9,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759362,
+      "lng": -71.0982335,
+      "heading": 88.9,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759356,
+      "lng": -71.0980887,
+      "heading": 99.9,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759285,
+      "lng": -71.0980339,
+      "heading": 99.9,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759215,
+      "lng": -71.0979791,
+      "heading": 99.9,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759144,
+      "lng": -71.0979243,
+      "heading": 99.9,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759015,
+      "lng": -71.0978873,
+      "heading": 127.3,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2758856,
+      "lng": -71.0978592,
+      "heading": 127.3,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2758698,
+      "lng": -71.0978311,
+      "heading": 127.3,
+      "corridor_idx": 0,
+      "road_name": "Monterey Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Monterey Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:32Z"
+}

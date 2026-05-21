@@ -1,0 +1,536 @@
+{
+  "geoid": "250250006042",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35055500207011,
+    "lng": -71.14243057925279
+  },
+  "income": 0,
+  "total_pois": 408,
+  "commercial_pois": 117,
+  "commercial_ratio": 0.287,
+  "poi_composition": {
+    "other": 118,
+    "civic": 23,
+    "food_drink": 47,
+    "retail": 36,
+    "services": 21,
+    "recreation": 149,
+    "finance": 2,
+    "office": 11,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 37,
+      "centroid_lat": 42.353615,
+      "centroid_lng": -71.137563,
+      "radius_m": 179.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 16,
+        "retail": 15,
+        "office": 2,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Dunkin'",
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Lone Star Taco Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.353358,
+      "centroid_lng": -71.134197,
+      "radius_m": 114.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "finance": 1,
+        "retail": 4,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thai Place",
+        "The Silhouette Lounge",
+        "Dunkin'",
+        "IFresh Noodle",
+        "Bank of America",
+        "Metro by T-Mobile",
+        "La Mamma",
+        "Vit\u00f3ria Meat Market",
+        "Chez Bella Salon",
+        "Irving"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356827,
+      "centroid_lng": -71.142905,
+      "radius_m": 186.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kohi Coffee company",
+        "Mainely Burgers",
+        "German Performance",
+        "Kohi coffee",
+        "Rail Stop Restaurant and Bar",
+        "The Bagel Table",
+        "Unknown",
+        "American Flatbread",
+        "New Balance"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348108,
+      "centroid_lng": -71.137732,
+      "radius_m": 161.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Lee's 2 Market",
+        "All-Brite Laundromat",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Central Pharmacy",
+        "Charlie's Pizza & Cafe",
+        "NakSan BBQ",
+        "Allston Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348909,
+      "centroid_lng": -71.150815,
+      "radius_m": 107.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2,
+        "food_drink": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Gentle Dental",
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Peka Restaurant",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.344049,
+      "centroid_lng": -71.143023,
+      "radius_m": 112.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 5,
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Arandia & Meola Dental Group",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health",
+        "D'Flacco Barber Shop",
+        "Brighton Dental Group",
+        "Mobil"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.348317,
+      "centroid_lng": -71.140318,
+      "radius_m": 187.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Ridgemont Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1433099,
+                42.3510249
+              ],
+              [
+                -71.142832,
+                42.3510964
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ridgemont Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250006042",
+            "debug_color": "#f8c69f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.34887,
+      "centroid_lng": -71.133833,
+      "radius_m": 99.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Hopewell Bar + Kitchen",
+        "Mafei Hair Salon",
+        "Commonwealth Laundry",
+        "City Title Barber",
+        "Proof Pizzaria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.350981,
+      "centroid_lng": -71.138457,
+      "radius_m": 101.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.352362,
+      "centroid_lng": -71.140815,
+      "radius_m": 104.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1433099,
+                42.3510249
+              ],
+              [
+                -71.142832,
+                42.3510964
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250006042",
+            "debug_color": "#f8c69f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown",
+        "Soft Touch Dentistry"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.356094,
+      "centroid_lng": -71.14755,
+      "radius_m": 129.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brato Brewhouse Kitchen",
+        "Unknown",
+        "Tin Tin Buffet"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.354792,
+      "centroid_lng": -71.140644,
+      "radius_m": 122.1,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Polestar Boston",
+        "Stop & Shop",
+        "Boston Volvo Cars"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.354737,
+      "centroid_lng": -71.13505,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Curio Coffee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.356422,
+      "centroid_lng": -71.137956,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 37,
+    "centroid_lat": 42.353615,
+    "centroid_lng": -71.137563,
+    "radius_m": 179.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 16,
+      "retail": 15,
+      "office": 2,
+      "finance": 1,
+      "services": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Yoma",
+      "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+      "Taqueria El Carrizal",
+      "La Sirenita",
+      "Exclusive Barber Shop",
+      "Lazuri Chicken 'N' Pizza",
+      "Dunkin'",
+      "La Befana Pizzeria",
+      "Hong Kong Hair Place",
+      "Lone Star Taco Bar"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3510351,
+      "lng": -71.1432416,
+      "heading": 78.6,
+      "corridor_idx": 6,
+      "road_name": "Ridgemont Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510453,
+      "lng": -71.1431734,
+      "heading": 78.6,
+      "corridor_idx": 6,
+      "road_name": "Ridgemont Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510555,
+      "lng": -71.1431051,
+      "heading": 78.6,
+      "corridor_idx": 6,
+      "road_name": "Ridgemont Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510658,
+      "lng": -71.1430368,
+      "heading": 78.6,
+      "corridor_idx": 6,
+      "road_name": "Ridgemont Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.351076,
+      "lng": -71.1429685,
+      "heading": 78.6,
+      "corridor_idx": 6,
+      "road_name": "Ridgemont Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510862,
+      "lng": -71.1429003,
+      "heading": 78.6,
+      "corridor_idx": 6,
+      "road_name": "Ridgemont Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510428,
+      "lng": -71.1431904,
+      "heading": 78.6,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510607,
+      "lng": -71.143071,
+      "heading": 78.6,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510785,
+      "lng": -71.1429515,
+      "heading": 78.6,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Ridgemont Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:57Z"
+}

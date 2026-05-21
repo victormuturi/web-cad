@@ -1,0 +1,1046 @@
+{
+  "geoid": "250250003021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34843743265678,
+    "lng": -71.16617761666176
+  },
+  "income": 0,
+  "total_pois": 112,
+  "commercial_pois": 49,
+  "commercial_ratio": 0.438,
+  "poi_composition": {
+    "services": 3,
+    "civic": 13,
+    "food_drink": 18,
+    "retail": 10,
+    "recreation": 41,
+    "other": 8,
+    "finance": 1,
+    "transit": 1,
+    "office": 17
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.350582,
+      "centroid_lng": -71.167242,
+      "radius_m": 204.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 12,
+        "retail": 6,
+        "services": 1,
+        "office": 2
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1675378,
+                42.3505742
+              ],
+              [
+                -71.1672233,
+                42.3505395
+              ],
+              [
+                -71.1669389,
+                42.3505134
+              ],
+              [
+                -71.1668352,
+                42.3505042
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 21,
+            "geoid": "250250003021",
+            "debug_color": "#43ab17",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1681216,
+                42.3506071
+              ],
+              [
+                -71.1678013,
+                42.3505693
+              ],
+              [
+                -71.1677465,
+                42.3505646
+              ],
+              [
+                -71.1677107,
+                42.3505632
+              ],
+              [
+                -71.1676726,
+                42.3505632
+              ],
+              [
+                -71.1676559,
+                42.3505632
+              ],
+              [
+                -71.1675378,
+                42.3505742
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 21,
+            "geoid": "250250003021",
+            "debug_color": "#43ab17",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Bluebikes - Oak Square - 615 Washington St",
+        "Energize",
+        "Glasser Coffee Co",
+        "Ziggy's",
+        "Teresa Market",
+        "From Scratch",
+        "New Hong Kong",
+        "Brighton Nails",
+        "Flo Salon"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.348289,
+      "centroid_lng": -71.158439,
+      "radius_m": 179.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 2,
+        "food_drink": 2,
+        "finance": 1,
+        "office": 4
+      },
+      "road_name": "Dickinson Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1622306,
+                42.3478318
+              ],
+              [
+                -71.162212,
+                42.347856
+              ],
+              [
+                -71.162007,
+                42.348148
+              ],
+              [
+                -71.161671,
+                42.348576
+              ],
+              [
+                -71.1614276,
+                42.3488795
+              ],
+              [
+                -71.1613766,
+                42.3489558
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dickinson Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250003021",
+            "debug_color": "#43ab17",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Domino's",
+        "Chase",
+        "Chipotle",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344557,
+      "centroid_lng": -71.161283,
+      "radius_m": 138.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cafe 129",
+        "Eddie Pellagrini Diamond",
+        "Unknown",
+        "Boston College Softball Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1622306,
+                42.3478318
+              ],
+              [
+                -71.162212,
+                42.347856
+              ],
+              [
+                -71.162007,
+                42.348148
+              ],
+              [
+                -71.161671,
+                42.348576
+              ],
+              [
+                -71.1614276,
+                42.3488795
+              ],
+              [
+                -71.1613766,
+                42.3489558
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250003021",
+            "debug_color": "#43ab17",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34952,
+      "centroid_lng": -71.163635,
+      "radius_m": 65.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Papa John's",
+        "Thonglor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34505,
+      "centroid_lng": -71.159842,
+      "radius_m": 15.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.342626,
+      "centroid_lng": -71.1706,
+      "radius_m": 7.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352779,
+      "centroid_lng": -71.165749,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Crittenton Hastings House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.34699,
+      "centroid_lng": -71.172365,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 21,
+    "centroid_lat": 42.350582,
+    "centroid_lng": -71.167242,
+    "radius_m": 204.2,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 12,
+      "retail": 6,
+      "services": 1,
+      "office": 2
+    },
+    "road_name": "Washington Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1675378,
+              42.3505742
+            ],
+            [
+              -71.1672233,
+              42.3505395
+            ],
+            [
+              -71.1669389,
+              42.3505134
+            ],
+            [
+              -71.1668352,
+              42.3505042
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Washington Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 21,
+          "geoid": "250250003021",
+          "debug_color": "#43ab17",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1681216,
+              42.3506071
+            ],
+            [
+              -71.1678013,
+              42.3505693
+            ],
+            [
+              -71.1677465,
+              42.3505646
+            ],
+            [
+              -71.1677107,
+              42.3505632
+            ],
+            [
+              -71.1676726,
+              42.3505632
+            ],
+            [
+              -71.1676559,
+              42.3505632
+            ],
+            [
+              -71.1675378,
+              42.3505742
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Washington Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 21,
+          "geoid": "250250003021",
+          "debug_color": "#43ab17",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Dunkin'",
+      "Bluebikes - Oak Square - 615 Washington St",
+      "Energize",
+      "Glasser Coffee Co",
+      "Ziggy's",
+      "Teresa Market",
+      "From Scratch",
+      "New Hong Kong",
+      "Brighton Nails",
+      "Flo Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3505695,
+      "lng": -71.1674949,
+      "heading": 98.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505647,
+      "lng": -71.167452,
+      "heading": 98.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35056,
+      "lng": -71.1674091,
+      "heading": 98.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505553,
+      "lng": -71.1673663,
+      "heading": 98.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505505,
+      "lng": -71.1673234,
+      "heading": 98.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505458,
+      "lng": -71.1672805,
+      "heading": 98.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505411,
+      "lng": -71.1672376,
+      "heading": 98.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505371,
+      "lng": -71.1671974,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505336,
+      "lng": -71.1671587,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35053,
+      "lng": -71.1671199,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505264,
+      "lng": -71.1670811,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505229,
+      "lng": -71.1670423,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505193,
+      "lng": -71.1670035,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505158,
+      "lng": -71.1669648,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.350513,
+      "lng": -71.1669342,
+      "heading": 96.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505117,
+      "lng": -71.16692,
+      "heading": 96.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505105,
+      "lng": -71.1669059,
+      "heading": 96.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505092,
+      "lng": -71.1668918,
+      "heading": 96.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.350508,
+      "lng": -71.1668776,
+      "heading": 96.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505067,
+      "lng": -71.1668635,
+      "heading": 96.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505055,
+      "lng": -71.1668493,
+      "heading": 96.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505968,
+      "lng": -71.1680342,
+      "heading": 99.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505865,
+      "lng": -71.1679469,
+      "heading": 99.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505762,
+      "lng": -71.1678595,
+      "heading": 99.1,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505689,
+      "lng": -71.1677963,
+      "heading": 96.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505676,
+      "lng": -71.1677814,
+      "heading": 96.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505663,
+      "lng": -71.1677664,
+      "heading": 96.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.350565,
+      "lng": -71.1677515,
+      "heading": 96.6,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505643,
+      "lng": -71.16774,
+      "heading": 93.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.350564,
+      "lng": -71.1677302,
+      "heading": 93.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505636,
+      "lng": -71.1677205,
+      "heading": 93.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.1677107,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.1677003,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.1676899,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.1676795,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.1676711,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.1676665,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.167662,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505632,
+      "lng": -71.1676574,
+      "heading": 90.0,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505652,
+      "lng": -71.1676344,
+      "heading": 82.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505682,
+      "lng": -71.1676022,
+      "heading": 82.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505712,
+      "lng": -71.16757,
+      "heading": 82.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3478382,
+      "lng": -71.1622257,
+      "heading": 29.6,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3478445,
+      "lng": -71.1622208,
+      "heading": 29.6,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3478509,
+      "lng": -71.1622159,
+      "heading": 29.6,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3478714,
+      "lng": -71.1622012,
+      "heading": 27.4,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3479482,
+      "lng": -71.1621473,
+      "heading": 27.4,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3480251,
+      "lng": -71.1620933,
+      "heading": 27.4,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3481019,
+      "lng": -71.1620394,
+      "heading": 27.4,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3481931,
+      "lng": -71.1619716,
+      "heading": 30.1,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3483057,
+      "lng": -71.1618832,
+      "heading": 30.1,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3484183,
+      "lng": -71.1617948,
+      "heading": 30.1,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3485309,
+      "lng": -71.1617064,
+      "heading": 30.1,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3486239,
+      "lng": -71.1616326,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3487038,
+      "lng": -71.1615685,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3487837,
+      "lng": -71.1615045,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3488635,
+      "lng": -71.1614404,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3488956,
+      "lng": -71.1614169,
+      "heading": 26.3,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3489156,
+      "lng": -71.1614034,
+      "heading": 26.3,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3489357,
+      "lng": -71.16139,
+      "heading": 26.3,
+      "corridor_idx": 1,
+      "road_name": "Dickinson Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3478452,
+      "lng": -71.1622203,
+      "heading": 29.6,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3478884,
+      "lng": -71.1621892,
+      "heading": 27.4,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3480507,
+      "lng": -71.1620753,
+      "heading": 27.4,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3482431,
+      "lng": -71.1619323,
+      "heading": 30.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3484809,
+      "lng": -71.1617457,
+      "heading": 30.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3486772,
+      "lng": -71.1615899,
+      "heading": 30.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3488458,
+      "lng": -71.1614546,
+      "heading": 30.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3489134,
+      "lng": -71.1614049,
+      "heading": 26.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Dickinson Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:33Z"
+}

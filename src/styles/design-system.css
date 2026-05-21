@@ -1,0 +1,592 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   DATUM — Global Design System
+   Single source of truth for all design tokens, utility classes, and animations.
+   All screens (Landing, ProjectWorkspace, UrbanAnalysisLab) inherit from here.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Google Fonts ──────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ─── Design Tokens ─────────────────────────────────────────────────────────── */
+:root {
+    /* Brand */
+    --brand: DATUM;
+
+    /* Backgrounds */
+    --bg-root: #080808;
+    --bg-surface: #0d0d0d;
+    --bg-panel: rgba(10, 10, 10, 0.96);
+    --bg-panel-alt: rgba(18, 18, 18, 0.98);
+    --bg-card: rgba(255, 255, 255, 0.02);
+    --bg-card-hover: rgba(255, 255, 255, 0.04);
+    --bg-input: rgba(255, 255, 255, 0.04);
+    --bg-active: rgba(255, 255, 255, 0.08);
+    --bg-overlay: rgba(0, 0, 0, 0.75);
+
+    /* Borders */
+    --border: rgba(255, 255, 255, 0.07);
+    --border-dim: rgba(255, 255, 255, 0.04);
+    --border-bright: rgba(255, 255, 255, 0.18);
+    --border-focus: rgba(255, 255, 255, 0.35);
+
+    /* Text */
+    --text-primary: rgba(255, 255, 255, 0.92);
+    --text-secondary: rgba(255, 255, 255, 0.55);
+    --text-muted: rgba(255, 255, 255, 0.28);
+    --text-disabled: rgba(255, 255, 255, 0.15);
+
+    /* Accent — restrained white/silver system, no color accents */
+    --accent: #ffffff;
+    --accent-dim: rgba(255, 255, 255, 0.6);
+
+    /* Status */
+    --status-active: #4ade80;
+    --status-idle: rgba(255, 255, 255, 0.3);
+    --status-warn: #facc15;
+
+    /* Typography */
+    --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Font sizes */
+    --text-xs: 9px;
+    --text-sm: 11px;
+    --text-base: 13px;
+    --text-md: 14px;
+    --text-lg: 16px;
+    --text-xl: 20px;
+    --text-2xl: 28px;
+
+    /* Spacing */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+
+    /* Radii — all panels are sharp-edged (no border-radius) per LUCA aesthetic */
+    --radius-none: 0px;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+
+    /* Shadows */
+    --shadow-panel: 0 8px 32px rgba(0, 0, 0, 0.65);
+    --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.4);
+    --shadow-modal: 0 16px 64px rgba(0, 0, 0, 0.8);
+
+    /* Panel sizing */
+    --topbar-height: 48px;
+    --sidebar-width: 216px;
+    --header-h: 48px;
+
+    /* Transitions */
+    --transition-fast: 0.12s ease;
+    --transition-med: 0.22s ease;
+    --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── Light Theme Overrides ─────────────────────────────────────────────────── */
+[data-theme='light'] {
+    --bg-root: #f4f5f7;
+    --bg-surface: #ffffff;
+    --bg-panel: rgba(255, 255, 255, 0.94);
+    --bg-panel-alt: rgba(246, 248, 250, 0.98);
+    --bg-card: rgba(0, 0, 0, 0.02);
+    --bg-card-hover: rgba(0, 0, 0, 0.04);
+    --bg-input: rgba(0, 0, 0, 0.03);
+    --bg-active: rgba(0, 0, 0, 0.08);
+    --bg-overlay: rgba(255, 255, 255, 0.75);
+
+    /* Borders */
+    --border: rgba(0, 0, 0, 0.08);
+    --border-dim: rgba(0, 0, 0, 0.04);
+    --border-bright: rgba(0, 0, 0, 0.15);
+    --border-focus: rgba(0, 0, 0, 0.3);
+
+    /* Text */
+    --text-primary: #121212;
+    --text-secondary: #555555;
+    --text-muted: #888888;
+    --text-disabled: #bbbbbb;
+
+    /* Accent — solid black for light mode */
+    --accent: #000000;
+    --accent-dim: rgba(0, 0, 0, 0.6);
+
+    /* Shadows */
+    --shadow-panel: 0 8px 32px rgba(0, 0, 0, 0.08);
+    --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.04);
+    --shadow-modal: 0 16px 64px rgba(0, 0, 0, 0.12);
+    
+    /* Status dots for light mode */
+    --status-idle: rgba(0, 0, 0, 0.2);
+}
+
+/* ─── Base Reset ────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background-color: var(--bg-root);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow: hidden;
+}
+
+button {
+    font-family: var(--font-sans);
+    cursor: pointer;
+}
+
+button:focus,
+button:focus-visible {
+    outline: none;
+}
+
+/* ─── Utility Classes ───────────────────────────────────────────────────────── */
+
+/* Typography */
+.mono {
+    font-family: var(--font-mono);
+}
+
+.sans {
+    font-family: var(--font-sans);
+}
+
+.label-xs {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: 0.20em;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.label-sm {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+/* Panel */
+.panel {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-panel);
+}
+
+.panel-alt {
+    background: var(--bg-panel-alt);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-panel);
+}
+
+.panel-header {
+    height: var(--header-h);
+    padding: 0 var(--space-4);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border-dim);
+    flex-shrink: 0;
+}
+
+/* Cards */
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-dim);
+    transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.card:hover {
+    background: var(--bg-card-hover);
+    border-color: var(--border);
+}
+
+.card-active {
+    background: var(--bg-active);
+    border-color: var(--border-bright);
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    padding: 7px var(--space-4);
+    font-size: var(--text-base);
+    font-family: var(--font-sans);
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    letter-spacing: 0.01em;
+}
+
+.btn:hover {
+    color: var(--text-primary);
+    background: var(--bg-card-hover);
+    border-color: var(--border);
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #000;
+    border-color: var(--accent);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: rgba(255, 255, 255, 0.88);
+    color: #000;
+}
+
+.btn-outline {
+    border-color: var(--border-bright);
+    color: var(--text-primary);
+}
+
+.btn-outline:hover {
+    background: var(--bg-active);
+}
+
+.btn-icon {
+    padding: 6px;
+    color: var(--text-muted);
+    border: none;
+    background: none;
+}
+
+.btn-icon:hover {
+    color: var(--text-primary);
+    background: var(--bg-active);
+}
+
+/* Sidebar nav item */
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: 7px var(--space-3);
+    font-size: var(--text-base);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    border: 1px solid transparent;
+    font-weight: 400;
+    background: transparent;
+    width: 100%;
+    text-align: left;
+}
+
+.nav-item:hover {
+    color: var(--text-primary);
+    background: var(--bg-card-hover);
+}
+
+.nav-item.active {
+    color: var(--text-primary);
+    background: var(--bg-active);
+    font-weight: 500;
+}
+
+/* Inputs */
+.input {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: var(--text-md);
+    padding: 10px var(--space-4);
+    outline: none;
+    width: 100%;
+    transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+    border-color: var(--border-focus);
+}
+
+.input::placeholder {
+    color: var(--text-disabled);
+}
+
+/* Divider */
+.divider {
+    height: 1px;
+    background: var(--border-dim);
+    margin: var(--space-2) 0;
+}
+
+/* Scrollbars — matching LUCA style */
+.luca-scroll::-webkit-scrollbar {
+    width: 3px;
+}
+
+.luca-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.luca-scroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 2px;
+}
+
+.luca-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Status dots */
+.status-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--status-active);
+}
+
+.status-dot.idle {
+    background: var(--status-idle);
+}
+
+/* Table */
+.table-header {
+    display: flex;
+    align-items: center;
+    padding: 10px var(--space-4);
+    border-bottom: 1px solid var(--border-dim);
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.table-cell-label {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--text-muted);
+    letter-spacing: 0.12em;
+    font-weight: 500;
+}
+
+.table-row {
+    display: flex;
+    align-items: center;
+    padding: 12px var(--space-4);
+    border-bottom: 1px solid var(--border-dim);
+    cursor: pointer;
+    transition: background var(--transition-fast);
+}
+
+.table-row:hover {
+    background: var(--bg-card-hover);
+}
+
+.table-row:last-child {
+    border-bottom: none;
+}
+
+/* Tag / chip */
+.chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: 0.1em;
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+    background: transparent;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.chip:hover {
+    color: var(--text-primary);
+    border-color: var(--border-bright);
+}
+
+.chip.active {
+    color: #000;
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+/* ─── Keyframe Animations ───────────────────────────────────────────────────── */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes slowSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes phasePulse {
+
+    0%,
+    100% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes globe-rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes interpretFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}
+
+/* Animation utility classes */
+.animate-fade-up {
+    animation: fadeUp 0.3s ease;
+}
+
+.animate-slide-in {
+    animation: slideIn 0.3s ease;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.25s ease;
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+.animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-slow-spin {
+    animation: slowSpin 8s linear infinite;
+}
+
+/* ─── Overlay / Modal ───────────────────────────────────────────────────────── */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--bg-overlay);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: var(--bg-panel-alt);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-modal);
+    padding: var(--space-6) 28px;
+    width: 440px;
+    max-width: 90vw;
+    max-height: 80vh;
+    overflow-y: auto;
+    animation: fadeUp 0.2s ease;
+}
+
+/* ─── No Scrollbar ──────────────────────────────────────────────────────────── */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

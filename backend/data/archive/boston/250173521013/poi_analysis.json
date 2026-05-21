@@ -1,0 +1,943 @@
+{
+  "geoid": "250173521013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.3724550663922,
+    "lng": -71.07117445909347
+  },
+  "income": 0,
+  "total_pois": 527,
+  "commercial_pois": 201,
+  "commercial_ratio": 0.381,
+  "poi_composition": {
+    "other": 236,
+    "transit": 2,
+    "civic": 5,
+    "recreation": 83,
+    "entertainment": 1,
+    "retail": 122,
+    "services": 13,
+    "food_drink": 41,
+    "finance": 5,
+    "office": 19
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 53,
+      "centroid_lat": 42.367905,
+      "centroid_lng": -71.076428,
+      "radius_m": 173.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 30,
+        "food_drink": 20
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Blue Bikes - CambridgeSide Galleria - CambridgeSide PL at Land Blvd",
+        "The Cheesecake Factory",
+        "Blaze Pizza",
+        "Gato Exotico",
+        "H&M",
+        "Bambara",
+        "Unknown",
+        "LUX Dental Care",
+        "Journeys"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.372142,
+      "centroid_lng": -71.07542,
+      "radius_m": 141.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 23
+      },
+      "road_name": "Child Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0724364,
+                42.3730895
+              ],
+              [
+                -71.0717582,
+                42.3727888
+              ],
+              [
+                -71.0717454,
+                42.3727831
+              ],
+              [
+                -71.0717287,
+                42.3727739
+              ],
+              [
+                -71.0717126,
+                42.3727635
+              ],
+              [
+                -71.0717004,
+                42.372753
+              ],
+              [
+                -71.0716946,
+                42.3727442
+              ],
+              [
+                -71.0716908,
+                42.3727373
+              ],
+              [
+                -71.0716863,
+                42.3727237
+              ],
+              [
+                -71.0716868,
+                42.3727118
+              ],
+              [
+                -71.0716907,
+                42.3726976
+              ],
+              [
+                -71.0717003,
+                42.3726803
+              ],
+              [
+                -71.0717528,
+                42.3726225
+              ],
+              [
+                -71.0719879,
+                42.372347
+              ],
+              [
+                -71.0721395,
+                42.3721661
+              ],
+              [
+                -71.0721885,
+                42.3721161
+              ],
+              [
+                -71.0722578,
+                42.3720355
+              ],
+              [
+                -71.072373,
+                42.3719016
+              ],
+              [
+                -71.0726127,
+                42.3716103
+              ],
+              [
+                -71.0726643,
+                42.3715352
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Child Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 28,
+            "geoid": "250173521013",
+            "debug_color": "#e0f420",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Lexington",
+        "Cafe Beatrice",
+        "Lamplighter CX",
+        "Geppetto",
+        "Tatte Bakery",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.375779,
+      "centroid_lng": -71.06509,
+      "radius_m": 240.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 6,
+        "food_drink": 4,
+        "office": 5,
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Charlestown - Main St at Austin St",
+        "Whole Foods Market",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Charlestown Ace",
+        "Zume's Coffee House",
+        "Citizens Bank",
+        "Warren Tavern",
+        "Tuttles Dry Cleaners",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.37114,
+      "centroid_lng": -71.076485,
+      "radius_m": 221.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 2,
+        "food_drink": 2,
+        "retail": 16
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0724364,
+                42.3730895
+              ],
+              [
+                -71.0717582,
+                42.3727888
+              ],
+              [
+                -71.0717454,
+                42.3727831
+              ],
+              [
+                -71.0717287,
+                42.3727739
+              ],
+              [
+                -71.0717126,
+                42.3727635
+              ],
+              [
+                -71.0717004,
+                42.372753
+              ],
+              [
+                -71.0716946,
+                42.3727442
+              ],
+              [
+                -71.0716908,
+                42.3727373
+              ],
+              [
+                -71.0716863,
+                42.3727237
+              ],
+              [
+                -71.0716868,
+                42.3727118
+              ],
+              [
+                -71.0716907,
+                42.3726976
+              ],
+              [
+                -71.0717003,
+                42.3726803
+              ],
+              [
+                -71.0717528,
+                42.3726225
+              ],
+              [
+                -71.0719879,
+                42.372347
+              ],
+              [
+                -71.0721395,
+                42.3721661
+              ],
+              [
+                -71.0721885,
+                42.3721161
+              ],
+              [
+                -71.0722578,
+                42.3720355
+              ],
+              [
+                -71.072373,
+                42.3719016
+              ],
+              [
+                -71.0726127,
+                42.3716103
+              ],
+              [
+                -71.0726643,
+                42.3715352
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 20,
+            "geoid": "250173521013",
+            "debug_color": "#e0f420",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Citizens Bank",
+        "Bank of America",
+        "Love Art Sushi",
+        "Bom Dough",
+        "Kittie Knox Community Cycle Center",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.371731,
+      "centroid_lng": -71.072592,
+      "radius_m": 167.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 14,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0724364,
+                42.3730895
+              ],
+              [
+                -71.0717582,
+                42.3727888
+              ],
+              [
+                -71.0717454,
+                42.3727831
+              ],
+              [
+                -71.0717287,
+                42.3727739
+              ],
+              [
+                -71.0717126,
+                42.3727635
+              ],
+              [
+                -71.0717004,
+                42.372753
+              ],
+              [
+                -71.0716946,
+                42.3727442
+              ],
+              [
+                -71.0716908,
+                42.3727373
+              ],
+              [
+                -71.0716863,
+                42.3727237
+              ],
+              [
+                -71.0716868,
+                42.3727118
+              ],
+              [
+                -71.0716907,
+                42.3726976
+              ],
+              [
+                -71.0717003,
+                42.3726803
+              ],
+              [
+                -71.0717528,
+                42.3726225
+              ],
+              [
+                -71.0719879,
+                42.372347
+              ],
+              [
+                -71.0721395,
+                42.3721661
+              ],
+              [
+                -71.0721885,
+                42.3721161
+              ],
+              [
+                -71.0722578,
+                42.3720355
+              ],
+              [
+                -71.072373,
+                42.3719016
+              ],
+              [
+                -71.0726127,
+                42.3716103
+              ],
+              [
+                -71.0726643,
+                42.3715352
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 15,
+            "geoid": "250173521013",
+            "debug_color": "#e0f420",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.371632,
+      "centroid_lng": -71.079842,
+      "radius_m": 214.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 3,
+        "food_drink": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Cambridge Medical Supply",
+        "Anthony's",
+        "Avalon Dental Center",
+        "Unknown",
+        "Unknown",
+        "Cambridge Used Bicycles - Repair Service",
+        "Sweet Touch Cafe",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.370349,
+      "centroid_lng": -71.070153,
+      "radius_m": 192.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0724364,
+                42.3730895
+              ],
+              [
+                -71.0717582,
+                42.3727888
+              ],
+              [
+                -71.0717454,
+                42.3727831
+              ],
+              [
+                -71.0717287,
+                42.3727739
+              ],
+              [
+                -71.0717126,
+                42.3727635
+              ],
+              [
+                -71.0717004,
+                42.372753
+              ],
+              [
+                -71.0716946,
+                42.3727442
+              ],
+              [
+                -71.0716908,
+                42.3727373
+              ],
+              [
+                -71.0716863,
+                42.3727237
+              ],
+              [
+                -71.0716868,
+                42.3727118
+              ],
+              [
+                -71.0716907,
+                42.3726976
+              ],
+              [
+                -71.0717003,
+                42.3726803
+              ],
+              [
+                -71.0717528,
+                42.3726225
+              ],
+              [
+                -71.0719879,
+                42.372347
+              ],
+              [
+                -71.0721395,
+                42.3721661
+              ],
+              [
+                -71.0721885,
+                42.3721161
+              ],
+              [
+                -71.0722578,
+                42.3720355
+              ],
+              [
+                -71.072373,
+                42.3719016
+              ],
+              [
+                -71.0726127,
+                42.3716103
+              ],
+              [
+                -71.0726643,
+                42.3715352
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250173521013",
+            "debug_color": "#e0f420",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - EF - North Point Park",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Lynch Family Skatepark",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.369997,
+      "centroid_lng": -71.073277,
+      "radius_m": 88.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes - Elevate at One Leighton",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.376524,
+      "centroid_lng": -71.07274,
+      "radius_m": 135.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.373505,
+      "centroid_lng": -71.062509,
+      "radius_m": 157.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Figs",
+        "Legal Oysteria",
+        "Tangierino",
+        "Sullivan's Pub",
+        "element"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.367578,
+      "centroid_lng": -71.070938,
+      "radius_m": 102.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mugar Omni Theater",
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.378854,
+      "centroid_lng": -71.071439,
+      "radius_m": 94.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - 420 Rutherford Ave",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.37364,
+      "centroid_lng": -71.069799,
+      "radius_m": 15.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.367477,
+      "centroid_lng": -71.067074,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.371862,
+      "centroid_lng": -71.063179,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.378981,
+      "centroid_lng": -71.068581,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Edwards Playground - Main St at Eden St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.372666,
+      "centroid_lng": -71.078134,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Scoop N Scootery"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374893,
+      "centroid_lng": -71.067061,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ninety Nine Restaurant & Pub"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 53,
+    "centroid_lat": 42.367905,
+    "centroid_lng": -71.076428,
+    "radius_m": 173.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 3,
+      "retail": 30,
+      "food_drink": 20
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "CVS Pharmacy",
+      "Blue Bikes - CambridgeSide Galleria - CambridgeSide PL at Land Blvd",
+      "The Cheesecake Factory",
+      "Blaze Pizza",
+      "Gato Exotico",
+      "H&M",
+      "Bambara",
+      "Unknown",
+      "LUX Dental Care",
+      "Journeys"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3727765,
+      "lng": -71.0717335,
+      "heading": 126.7,
+      "corridor_idx": 1,
+      "road_name": "Child Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727492,
+      "lng": -71.0716979,
+      "heading": 154.0,
+      "corridor_idx": 1,
+      "road_name": "Child Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.372722,
+      "lng": -71.0716864,
+      "heading": 181.8,
+      "corridor_idx": 1,
+      "road_name": "Child Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3726828,
+      "lng": -71.0716989,
+      "heading": 202.3,
+      "corridor_idx": 1,
+      "road_name": "Child Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3722436,
+      "lng": -71.0720745,
+      "heading": 211.8,
+      "corridor_idx": 1,
+      "road_name": "Child Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3719972,
+      "lng": -71.0722907,
+      "heading": 212.4,
+      "corridor_idx": 1,
+      "road_name": "Child Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727656,
+      "lng": -71.0717158,
+      "heading": 131.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727291,
+      "lng": -71.0716881,
+      "heading": 166.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3726572,
+      "lng": -71.0717213,
+      "heading": 213.9,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3721,
+      "lng": -71.0722024,
+      "heading": 212.4,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Child Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:32:52Z"
+}

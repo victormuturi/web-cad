@@ -1,0 +1,1156 @@
+{
+  "geoid": "250250910011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31014393951937,
+    "lng": -71.05896487631412
+  },
+  "income": 0,
+  "total_pois": 120,
+  "commercial_pois": 38,
+  "commercial_ratio": 0.317,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 13,
+    "retail": 16,
+    "other": 40,
+    "food_drink": 13,
+    "recreation": 28,
+    "office": 8,
+    "services": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.312275,
+      "centroid_lng": -71.057629,
+      "radius_m": 119.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5,
+        "office": 3
+      },
+      "road_name": "Deer Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0582483,
+                42.312131
+              ],
+              [
+                -71.0582552,
+                42.3121024
+              ],
+              [
+                -71.058298,
+                42.311926
+              ],
+              [
+                -71.058391,
+                42.3115253
+              ],
+              [
+                -71.0584004,
+                42.3114762
+              ],
+              [
+                -71.058485,
+                42.311036
+              ],
+              [
+                -71.058518,
+                42.310921
+              ],
+              [
+                -71.058553,
+                42.310838
+              ],
+              [
+                -71.05864,
+                42.310693
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Deer Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "King Do",
+        "Unknown",
+        "Unknown",
+        "JJ's Irish Pub & Grill",
+        "Shanti",
+        "Blue Bikes",
+        "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+        "Yeanie's Burgers and Social",
+        "Harp + Bard Restaurant & Bar"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.308933,
+      "centroid_lng": -71.058005,
+      "radius_m": 139.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 2
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0582847,
+                42.3082538
+              ],
+              [
+                -71.0582676,
+                42.3083306
+              ],
+              [
+                -71.0581204,
+                42.3089912
+              ],
+              [
+                -71.0580815,
+                42.3091608
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0580815,
+                42.3091608
+              ],
+              [
+                -71.0580262,
+                42.3094018
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0580262,
+                42.3094018
+              ],
+              [
+                -71.0579891,
+                42.3095635
+              ],
+              [
+                -71.0578996,
+                42.3099534
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0583189,
+                42.3081005
+              ],
+              [
+                -71.0582847,
+                42.3082538
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0578996,
+                42.3099534
+              ],
+              [
+                -71.0578912,
+                42.3099902
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0583189,
+                42.3081005
+              ],
+              [
+                -71.0583477,
+                42.3080687
+              ],
+              [
+                -71.0583656,
+                42.3080456
+              ],
+              [
+                -71.0583786,
+                42.3080206
+              ],
+              [
+                -71.0583877,
+                42.3079931
+              ],
+              [
+                -71.0584545,
+                42.3077305
+              ],
+              [
+                -71.058459,
+                42.3076999
+              ],
+              [
+                -71.0584592,
+                42.307665
+              ],
+              [
+                -71.0584517,
+                42.30763
+              ],
+              [
+                -71.0584408,
+                42.3075835
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0578912,
+                42.3099902
+              ],
+              [
+                -71.0578632,
+                42.3101124
+              ],
+              [
+                -71.0578025,
+                42.3103768
+              ],
+              [
+                -71.057777,
+                42.3104881
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "dbar",
+        "Burger King",
+        "Phu Cuong"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31166,
+      "centroid_lng": -71.05384,
+      "radius_m": 14.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McKenna's Cafe",
+        "The Daily",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.305532,
+      "centroid_lng": -71.058833,
+      "radius_m": 126.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": "Hancock Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0583189,
+                42.3081005
+              ],
+              [
+                -71.0583486,
+                42.308108
+              ],
+              [
+                -71.0583774,
+                42.3081195
+              ],
+              [
+                -71.0584072,
+                42.3081393
+              ],
+              [
+                -71.0584438,
+                42.3081664
+              ],
+              [
+                -71.0584619,
+                42.3081838
+              ],
+              [
+                -71.0584799,
+                42.3082011
+              ],
+              [
+                -71.058517,
+                42.30824
+              ],
+              [
+                -71.0585611,
+                42.308292
+              ],
+              [
+                -71.0586614,
+                42.3084307
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hancock Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250910011",
+            "debug_color": "#cdd367",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blend",
+        "Ph\u1edf L\u00ea Restaurant",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.308602,
+      "centroid_lng": -71.052904,
+      "radius_m": 50.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315021,
+      "centroid_lng": -71.063124,
+      "radius_m": 96.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alves Market",
+        "St. Mary's Center for Women and Children"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.314436,
+      "centroid_lng": -71.059966,
+      "radius_m": 41.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Delicias Del Caribe",
+        "US Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303936,
+      "centroid_lng": -71.059066,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ph\u1edf H\u00f2a"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314737,
+      "centroid_lng": -71.056609,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ba Le"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.312275,
+    "centroid_lng": -71.057629,
+    "radius_m": 119.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 5,
+      "office": 3
+    },
+    "road_name": "Deer Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0582483,
+              42.312131
+            ],
+            [
+              -71.0582552,
+              42.3121024
+            ],
+            [
+              -71.058298,
+              42.311926
+            ],
+            [
+              -71.058391,
+              42.3115253
+            ],
+            [
+              -71.0584004,
+              42.3114762
+            ],
+            [
+              -71.058485,
+              42.311036
+            ],
+            [
+              -71.058518,
+              42.310921
+            ],
+            [
+              -71.058553,
+              42.310838
+            ],
+            [
+              -71.05864,
+              42.310693
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Deer Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 12,
+          "geoid": "250250910011",
+          "debug_color": "#cdd367",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "King Do",
+      "Unknown",
+      "Unknown",
+      "JJ's Irish Pub & Grill",
+      "Shanti",
+      "Blue Bikes",
+      "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+      "Yeanie's Burgers and Social",
+      "Harp + Bard Restaurant & Bar"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3121241,
+      "lng": -71.05825,
+      "heading": 190.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3121171,
+      "lng": -71.0582516,
+      "heading": 190.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3121102,
+      "lng": -71.0582533,
+      "heading": 190.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3121033,
+      "lng": -71.058255,
+      "heading": 190.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.312065,
+      "lng": -71.0582643,
+      "heading": 190.2,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3120222,
+      "lng": -71.0582747,
+      "heading": 190.2,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3119795,
+      "lng": -71.058285,
+      "heading": 190.2,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3119367,
+      "lng": -71.0582954,
+      "heading": 190.2,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3118531,
+      "lng": -71.0583149,
+      "heading": 189.7,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.311756,
+      "lng": -71.0583375,
+      "heading": 189.7,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3116589,
+      "lng": -71.05836,
+      "heading": 189.7,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3115617,
+      "lng": -71.0583825,
+      "heading": 189.7,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3115179,
+      "lng": -71.0583924,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.311506,
+      "lng": -71.0583947,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3114941,
+      "lng": -71.058397,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3114822,
+      "lng": -71.0583993,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3114228,
+      "lng": -71.0584107,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3113161,
+      "lng": -71.0584312,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3112094,
+      "lng": -71.0584517,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111027,
+      "lng": -71.0584722,
+      "heading": 188.1,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110255,
+      "lng": -71.058488,
+      "heading": 192.0,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3109977,
+      "lng": -71.058496,
+      "heading": 192.0,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3109698,
+      "lng": -71.058504,
+      "heading": 192.0,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3109419,
+      "lng": -71.058512,
+      "heading": 192.0,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.310916,
+      "lng": -71.0585201,
+      "heading": 197.3,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3108958,
+      "lng": -71.0585286,
+      "heading": 197.3,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3108757,
+      "lng": -71.0585371,
+      "heading": 197.3,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3108556,
+      "lng": -71.0585456,
+      "heading": 197.3,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3108336,
+      "lng": -71.0585556,
+      "heading": 203.9,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3107985,
+      "lng": -71.0585767,
+      "heading": 203.9,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3107633,
+      "lng": -71.0585978,
+      "heading": 203.9,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3107282,
+      "lng": -71.0586189,
+      "heading": 203.9,
+      "corridor_idx": 0,
+      "road_name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3083114,
+      "lng": -71.0582719,
+      "heading": 9.4,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3086609,
+      "lng": -71.058194,
+      "heading": 9.4,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3090336,
+      "lng": -71.0581107,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3092211,
+      "lng": -71.0580677,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3092813,
+      "lng": -71.0580538,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3093415,
+      "lng": -71.05804,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3094827,
+      "lng": -71.0580077,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3095635,
+      "lng": -71.0579891,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3097585,
+      "lng": -71.0579443,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3081388,
+      "lng": -71.0583103,
+      "heading": 9.4,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3081772,
+      "lng": -71.0583018,
+      "heading": 9.4,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3082155,
+      "lng": -71.0582933,
+      "heading": 9.4,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099626,
+      "lng": -71.0578975,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099718,
+      "lng": -71.0578954,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.309981,
+      "lng": -71.0578933,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080394,
+      "lng": -71.0583688,
+      "heading": 201.0,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3078618,
+      "lng": -71.0584211,
+      "heading": 190.7,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3076737,
+      "lng": -71.0584592,
+      "heading": 180.2,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3100819,
+      "lng": -71.0578702,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3102446,
+      "lng": -71.0578328,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3104046,
+      "lng": -71.0577961,
+      "heading": 9.6,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.308108,
+      "lng": -71.0583486,
+      "heading": 298.4,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3081195,
+      "lng": -71.0583774,
+      "heading": 311.9,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3081393,
+      "lng": -71.0584072,
+      "heading": 315.0,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3081664,
+      "lng": -71.0584438,
+      "heading": 322.4,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3081838,
+      "lng": -71.0584619,
+      "heading": 322.4,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3082011,
+      "lng": -71.0584799,
+      "heading": 324.8,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.30824,
+      "lng": -71.058517,
+      "heading": 327.9,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.308292,
+      "lng": -71.0585611,
+      "heading": 331.9,
+      "corridor_idx": 3,
+      "road_name": "Hancock Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Deer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Hancock Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:46Z"
+}

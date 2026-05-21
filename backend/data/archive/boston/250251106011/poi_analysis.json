@@ -1,0 +1,192 @@
+{
+  "geoid": "250251106011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29723209998178,
+    "lng": -71.13977842369523
+  },
+  "income": 0,
+  "total_pois": 29,
+  "commercial_pois": 3,
+  "commercial_ratio": 0.103,
+  "poi_composition": {
+    "food_drink": 2,
+    "civic": 3,
+    "recreation": 17,
+    "other": 6,
+    "office": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.292197,
+      "centroid_lng": -71.132987,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Little Free Library"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.293993,
+      "centroid_lng": -71.136803,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Centre Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1356888,
+                42.2947101
+              ],
+              [
+                -71.1358715,
+                42.29456
+              ],
+              [
+                -71.135912,
+                42.2945268
+              ],
+              [
+                -71.1360175,
+                42.2944401
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251106011",
+            "debug_color": "#fed197",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Yucatan Tacos"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.298264,
+      "centroid_lng": -71.130965,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sophia Snow Place"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 1,
+    "centroid_lat": 42.292197,
+    "centroid_lng": -71.132987,
+    "radius_m": 50.0,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Little Free Library"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2946601,
+      "lng": -71.1357497,
+      "heading": 222.0,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.29461,
+      "lng": -71.1358106,
+      "heading": 222.0,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.29456,
+      "lng": -71.1358715,
+      "heading": 222.1,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2945489,
+      "lng": -71.135885,
+      "heading": 222.1,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2945379,
+      "lng": -71.1358985,
+      "heading": 222.1,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2945268,
+      "lng": -71.135912,
+      "heading": 222.0,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2944979,
+      "lng": -71.1359472,
+      "heading": 222.0,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.294469,
+      "lng": -71.1359823,
+      "heading": 222.0,
+      "corridor_idx": 1,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Centre Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:59Z"
+}

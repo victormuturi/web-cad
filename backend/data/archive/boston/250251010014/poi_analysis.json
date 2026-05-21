@@ -1,0 +1,352 @@
+{
+  "geoid": "250251010014",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.268998282069276,
+    "lng": -71.0968345066703
+  },
+  "income": 0,
+  "total_pois": 49,
+  "commercial_pois": 16,
+  "commercial_ratio": 0.327,
+  "poi_composition": {
+    "civic": 7,
+    "services": 1,
+    "recreation": 18,
+    "food_drink": 2,
+    "office": 7,
+    "other": 8,
+    "retail": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.274791,
+      "centroid_lng": -71.097231,
+      "radius_m": 72.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.268992,
+      "centroid_lng": -71.093763,
+      "radius_m": 100.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 5
+      },
+      "road_name": "Oakland Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0944116,
+                42.2677215
+              ],
+              [
+                -71.0943878,
+                42.267737
+              ],
+              [
+                -71.0943681,
+                42.2677585
+              ],
+              [
+                -71.0943568,
+                42.2677831
+              ],
+              [
+                -71.0943535,
+                42.2678054
+              ],
+              [
+                -71.0943143,
+                42.2684617
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Oakland Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250251010014",
+            "debug_color": "#a2b79b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Mattapan Community Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.267668,
+      "centroid_lng": -71.094539,
+      "radius_m": 118.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": "Rexford Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0962012,
+                42.268982
+              ],
+              [
+                -71.0961669,
+                42.2690109
+              ],
+              [
+                -71.0961348,
+                42.2690434
+              ],
+              [
+                -71.0961131,
+                42.2690657
+              ],
+              [
+                -71.0944869,
+                42.2707112
+              ],
+              [
+                -71.094114,
+                42.271094
+              ],
+              [
+                -71.0940771,
+                42.271126
+              ],
+              [
+                -71.0940388,
+                42.2711504
+              ],
+              [
+                -71.0939908,
+                42.2711697
+              ],
+              [
+                -71.0939425,
+                42.2711818
+              ],
+              [
+                -71.0938927,
+                42.2711861
+              ],
+              [
+                -71.0938689,
+                42.2711854
+              ],
+              [
+                -71.0938441,
+                42.2711847
+              ],
+              [
+                -71.0937989,
+                42.2711786
+              ],
+              [
+                -71.0937581,
+                42.2711686
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rexford Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251010014",
+            "debug_color": "#a2b79b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Right Taste Jamaican Restaurant",
+        "Unknown",
+        "Burger King"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.274791,
+    "centroid_lng": -71.097231,
+    "radius_m": 72.4,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 7
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2677293,
+      "lng": -71.0943997,
+      "heading": 48.6,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.267737,
+      "lng": -71.0943878,
+      "heading": 34.1,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2677477,
+      "lng": -71.0943779,
+      "heading": 34.1,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2677585,
+      "lng": -71.0943681,
+      "heading": 18.8,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2677708,
+      "lng": -71.0943625,
+      "heading": 18.8,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2677831,
+      "lng": -71.0943568,
+      "heading": 6.2,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2677943,
+      "lng": -71.0943551,
+      "heading": 6.2,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2678054,
+      "lng": -71.0943535,
+      "heading": 2.5,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2681336,
+      "lng": -71.0943339,
+      "heading": 2.5,
+      "corridor_idx": 1,
+      "road_name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2690508,
+      "lng": -71.0961276,
+      "heading": 35.8,
+      "corridor_idx": 2,
+      "road_name": "Rexford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2709664,
+      "lng": -71.0942383,
+      "heading": 35.8,
+      "corridor_idx": 2,
+      "road_name": "Rexford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2711504,
+      "lng": -71.0940388,
+      "heading": 61.5,
+      "corridor_idx": 2,
+      "road_name": "Rexford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2711832,
+      "lng": -71.0939259,
+      "heading": 83.3,
+      "corridor_idx": 2,
+      "road_name": "Rexford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2711849,
+      "lng": -71.0938524,
+      "heading": 92.2,
+      "corridor_idx": 2,
+      "road_name": "Rexford Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Oakland Court",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Rexford Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:32Z"
+}

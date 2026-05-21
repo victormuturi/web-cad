@@ -1,0 +1,890 @@
+{
+  "geoid": "250250401002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.37382232935997,
+    "lng": -71.06192406585504
+  },
+  "income": 0,
+  "total_pois": 339,
+  "commercial_pois": 91,
+  "commercial_ratio": 0.268,
+  "poi_composition": {
+    "civic": 10,
+    "food_drink": 18,
+    "other": 153,
+    "retail": 39,
+    "recreation": 84,
+    "services": 8,
+    "office": 24,
+    "finance": 2,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.375779,
+      "centroid_lng": -71.06509,
+      "radius_m": 240.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 6,
+        "food_drink": 4,
+        "office": 5,
+        "finance": 2
+      },
+      "road_name": "Prescott Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0632879,
+                42.3738727
+              ],
+              [
+                -71.0633891,
+                42.3736454
+              ],
+              [
+                -71.0635527,
+                42.3730796
+              ],
+              [
+                -71.0636348,
+                42.3727955
+              ],
+              [
+                -71.0636473,
+                42.3727485
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Prescott Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250401002",
+            "debug_color": "#92d842",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Charlestown - Main St at Austin St",
+        "Whole Foods Market",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Charlestown Ace",
+        "Zume's Coffee House",
+        "Citizens Bank",
+        "Warren Tavern",
+        "Tuttles Dry Cleaners",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.368491,
+      "centroid_lng": -71.055855,
+      "radius_m": 115.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Langone Little League Baseball Field",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.367489,
+      "centroid_lng": -71.059095,
+      "radius_m": 169.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 2,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Night Shift Brewing",
+        "Row House",
+        "Alcove",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Prince Street Park Tennis Courts"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.370482,
+      "centroid_lng": -71.069847,
+      "radius_m": 171.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - EF - North Point Park",
+        "Unknown",
+        "Unknown",
+        "Lynch Family Skatepark",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.371626,
+      "centroid_lng": -71.061512,
+      "radius_m": 139.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": "Chelsea Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0611122,
+                42.3718036
+              ],
+              [
+                -71.0618681,
+                42.3712645
+              ],
+              [
+                -71.0618954,
+                42.3712448
+              ],
+              [
+                -71.0619359,
+                42.3712216
+              ],
+              [
+                -71.0620335,
+                42.371163
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Chelsea Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 7,
+            "geoid": "250250401002",
+            "debug_color": "#92d842",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Emmi Bakery and Cafe",
+        "Blackmoor",
+        "Legal Oysteria",
+        "Emack & Bolio's",
+        "Shell",
+        "Bluebikes - Warren St at Chelsea St",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.373826,
+      "centroid_lng": -71.062715,
+      "radius_m": 33.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": "Harvard Square",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.063163,
+                42.373023
+              ],
+              [
+                -71.0631062,
+                42.3730255
+              ],
+              [
+                -71.0628159,
+                42.3730353
+              ],
+              [
+                -71.0626999,
+                42.3730281
+              ],
+              [
+                -71.0626014,
+                42.3729799
+              ],
+              [
+                -71.0625436,
+                42.3729411
+              ],
+              [
+                -71.0625065,
+                42.3729061
+              ],
+              [
+                -71.0624825,
+                42.3728745
+              ],
+              [
+                -71.0624789,
+                42.3728121
+              ],
+              [
+                -71.0624956,
+                42.3727342
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Harvard Square",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250401002",
+            "debug_color": "#92d842",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Figs",
+        "Tangierino",
+        "Sullivan's Pub",
+        "element"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.377185,
+      "centroid_lng": -71.056313,
+      "radius_m": 90.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Hayes Square - Vine St at Moulton St",
+        "John F. Kennedy Center",
+        "The Brewer's Fork",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.371522,
+      "centroid_lng": -71.058616,
+      "radius_m": 77.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.37364,
+      "centroid_lng": -71.069799,
+      "radius_m": 15.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.380604,
+      "centroid_lng": -71.060205,
+      "radius_m": 47.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Medford St at Charlestown BCYF",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.374159,
+      "centroid_lng": -71.055577,
+      "radius_m": 60.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Charlestown Navy Yard",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379205,
+      "centroid_lng": -71.062917,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bunker Hill Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.37573,
+      "centroid_lng": -71.053461,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.378981,
+      "centroid_lng": -71.068581,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Edwards Playground - Main St at Eden St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374893,
+      "centroid_lng": -71.067061,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ninety Nine Restaurant & Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379581,
+      "centroid_lng": -71.057269,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 24,
+    "centroid_lat": 42.375779,
+    "centroid_lng": -71.06509,
+    "radius_m": 240.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "services": 6,
+      "food_drink": 4,
+      "office": 5,
+      "finance": 2
+    },
+    "road_name": "Prescott Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0632879,
+              42.3738727
+            ],
+            [
+              -71.0633891,
+              42.3736454
+            ],
+            [
+              -71.0635527,
+              42.3730796
+            ],
+            [
+              -71.0636348,
+              42.3727955
+            ],
+            [
+              -71.0636473,
+              42.3727485
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Prescott Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 24,
+          "geoid": "250250401002",
+          "debug_color": "#92d842",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Charlestown - Main St at Austin St",
+      "Whole Foods Market",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Charlestown Ace",
+      "Zume's Coffee House",
+      "Citizens Bank",
+      "Warren Tavern",
+      "Tuttles Dry Cleaners",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.373839,
+      "lng": -71.0633029,
+      "heading": 198.2,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3738054,
+      "lng": -71.0633179,
+      "heading": 198.2,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3737717,
+      "lng": -71.0633329,
+      "heading": 198.2,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.373738,
+      "lng": -71.0633479,
+      "heading": 198.2,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3737043,
+      "lng": -71.0633629,
+      "heading": 198.2,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3736707,
+      "lng": -71.0633779,
+      "heading": 198.2,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3736244,
+      "lng": -71.0633952,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3735406,
+      "lng": -71.0634194,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734568,
+      "lng": -71.0634436,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.373373,
+      "lng": -71.0634679,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3732892,
+      "lng": -71.0634921,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3732053,
+      "lng": -71.0635163,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3731215,
+      "lng": -71.0635406,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3730586,
+      "lng": -71.0635588,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3730165,
+      "lng": -71.0635709,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3729744,
+      "lng": -71.0635831,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3729323,
+      "lng": -71.0635953,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3728902,
+      "lng": -71.0636074,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3728481,
+      "lng": -71.0636196,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.372806,
+      "lng": -71.0636318,
+      "heading": 192.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727903,
+      "lng": -71.0636362,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727833,
+      "lng": -71.063638,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727764,
+      "lng": -71.0636399,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727694,
+      "lng": -71.0636417,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727624,
+      "lng": -71.0636436,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727555,
+      "lng": -71.0636454,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.371564,
+      "lng": -71.0614482,
+      "heading": 226.0,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3713244,
+      "lng": -71.0617841,
+      "heading": 226.0,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3712579,
+      "lng": -71.0618772,
+      "heading": 225.7,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3712492,
+      "lng": -71.0618893,
+      "heading": 225.7,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3712396,
+      "lng": -71.0619044,
+      "heading": 232.2,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3712293,
+      "lng": -71.0619224,
+      "heading": 232.2,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3712151,
+      "lng": -71.0619467,
+      "heading": 230.9,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.371189,
+      "lng": -71.0619901,
+      "heading": 230.9,
+      "corridor_idx": 4,
+      "road_name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3730333,
+      "lng": -71.062874,
+      "heading": 87.4,
+      "corridor_idx": 6,
+      "road_name": "Harvard Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3729992,
+      "lng": -71.0626408,
+      "heading": 123.5,
+      "corridor_idx": 6,
+      "road_name": "Harvard Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3729271,
+      "lng": -71.0625288,
+      "heading": 141.9,
+      "corridor_idx": 6,
+      "road_name": "Harvard Square",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.372862,
+      "lng": -71.0624818,
+      "heading": 177.6,
+      "corridor_idx": 6,
+      "road_name": "Harvard Square",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Prescott Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Chelsea Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Harvard Square",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:10Z"
+}

@@ -1,0 +1,1635 @@
+{
+  "geoid": "250250606042",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35141112490767,
+    "lng": -71.04885858075279
+  },
+  "income": 0,
+  "total_pois": 642,
+  "commercial_pois": 315,
+  "commercial_ratio": 0.491,
+  "poi_composition": {
+    "transit": 4,
+    "civic": 6,
+    "recreation": 88,
+    "other": 229,
+    "food_drink": 127,
+    "finance": 11,
+    "retail": 163,
+    "services": 5,
+    "entertainment": 3,
+    "office": 6
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 48,
+      "centroid_lat": 42.354935,
+      "centroid_lng": -71.054505,
+      "radius_m": 219.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 30,
+        "retail": 13,
+        "finance": 4,
+        "office": 1
+      },
+      "road_name": "Congress Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0513275,
+                42.3519629
+              ],
+              [
+                -71.0510203,
+                42.3518391
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Congress Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 48,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Biddy Early's",
+        "Dunkin'",
+        "Nebo Cucina & Enoteca",
+        "Denise Hajjar",
+        "Sorelle",
+        "Unknown",
+        "Haute Coiffure Salon",
+        "Wheelhouse",
+        "Unknown",
+        "Intelligentsia"
+      ]
+    },
+    {
+      "poi_count": 46,
+      "centroid_lat": 42.350505,
+      "centroid_lng": -71.048928,
+      "radius_m": 217.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 14,
+        "retail": 31,
+        "office": 1
+      },
+      "road_name": "A Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0486617,
+                42.3501189
+              ],
+              [
+                -71.0485424,
+                42.3502733
+              ],
+              [
+                -71.0485233,
+                42.3502979
+              ],
+              [
+                -71.0484666,
+                42.3503684
+              ]
+            ]
+          },
+          "properties": {
+            "name": "A Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 46,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Flour",
+        "Dunkin'",
+        "Lucky's Lounge",
+        "The Smoke Shop BBQ",
+        "Pastoral",
+        "Bluebikes",
+        "Bon Me",
+        "Au Bon Pain",
+        "Trillium Brewing",
+        "Bartaco"
+      ]
+    },
+    {
+      "poi_count": 34,
+      "centroid_lat": 42.35219,
+      "centroid_lng": -71.056899,
+      "radius_m": 199.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 17,
+        "food_drink": 14,
+        "finance": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "T-Mobile",
+        "The Corner Pub",
+        "Al's South Street Cafe",
+        "Dunkin'",
+        "Bluebikes",
+        "Starbucks",
+        "Susan's Deli of Course",
+        "Pita",
+        "Figaro's",
+        "Gracenote Coffee Roasters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.351101,
+      "centroid_lng": -71.045293,
+      "radius_m": 148.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 5,
+        "retail": 21
+      },
+      "road_name": "Autumn Lane",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0467355,
+                42.3512785
+              ],
+              [
+                -71.0466475,
+                42.3512428
+              ],
+              [
+                -71.0466072,
+                42.3512252
+              ],
+              [
+                -71.0464195,
+                42.3511432
+              ],
+              [
+                -71.0462318,
+                42.3510612
+              ],
+              [
+                -71.0461991,
+                42.3510469
+              ],
+              [
+                -71.0461002,
+                42.3510034
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Autumn Lane",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Shake Shack",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.353207,
+      "centroid_lng": -71.045016,
+      "radius_m": 206.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 15,
+        "food_drink": 9
+      },
+      "road_name": "Stillings Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0467355,
+                42.3512785
+              ],
+              [
+                -71.0466019,
+                42.3514429
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Stillings Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0477941,
+                42.3499375
+              ],
+              [
+                -71.0477601,
+                42.3499659
+              ],
+              [
+                -71.0477382,
+                42.3499893
+              ],
+              [
+                -71.0477231,
+                42.3500065
+              ],
+              [
+                -71.0477139,
+                42.350017
+              ],
+              [
+                -71.0474286,
+                42.350383
+              ],
+              [
+                -71.0473984,
+                42.3504217
+              ],
+              [
+                -71.0473708,
+                42.3504571
+              ],
+              [
+                -71.0472981,
+                42.3505504
+              ],
+              [
+                -71.0467636,
+                42.3512422
+              ],
+              [
+                -71.0467355,
+                42.3512785
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Stillings Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Bluebikes",
+        "Empire",
+        "Babboo Pizzeria",
+        "Committee",
+        "Honeygrow",
+        "Sorelle",
+        "Strega Waterfront",
+        "ReelHouse Oyster Bar",
+        "Warby Parker"
+      ]
+    },
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.349059,
+      "centroid_lng": -71.042332,
+      "radius_m": 197.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 12,
+        "food_drink": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Blue State Coffee",
+        "Rosa Mexicano",
+        "Morton's The Steakhouse",
+        "Eddie Merlot's",
+        "Tamo",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.357099,
+      "centroid_lng": -71.053652,
+      "radius_m": 144.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "finance": 1,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Vintage Lounge",
+        "Nix's Mate",
+        "Howl at the Moon",
+        "First Republic",
+        "Oliver Street Cafe",
+        "Boston News Cafe",
+        "Flame Cafe",
+        "Mr. Dooley's",
+        "Broadside Tavern",
+        "Lily's Bar Pizza Patio"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.3497,
+      "centroid_lng": -71.044729,
+      "radius_m": 48.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 16
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.351589,
+      "centroid_lng": -71.055103,
+      "radius_m": 160.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 11,
+        "retail": 1
+      },
+      "road_name": "Summer Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.051693,
+                42.3509443
+              ],
+              [
+                -71.0521068,
+                42.3511368
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Summer Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 13,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0511393,
+                42.3506743
+              ],
+              [
+                -71.0512222,
+                42.3507147
+              ],
+              [
+                -71.051261,
+                42.3507336
+              ],
+              [
+                -71.0512935,
+                42.3507495
+              ],
+              [
+                -71.051693,
+                42.3509443
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Summer Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 13,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Fort Point Post Office",
+        "Dunkin'",
+        "McDonald's",
+        "Au Bon Pain",
+        "Melting Sun",
+        "McDonald's",
+        "Tavern In The Square",
+        "Pick n\u2019 Bite",
+        "Carvel",
+        "Auntie Anne's"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.354925,
+      "centroid_lng": -71.055943,
+      "radius_m": 214.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 3,
+        "food_drink": 5,
+        "retail": 2,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bank of America",
+        "Clover Food Lab",
+        "Santander",
+        "Sip Caf\u00e9",
+        "Unknown",
+        "Congress Dental",
+        "First Republic Bank",
+        "Ego Convenience",
+        "Grana",
+        "B/SPOKE"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.353395,
+      "centroid_lng": -71.047763,
+      "radius_m": 131.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "office": 1,
+        "finance": 1,
+        "retail": 3,
+        "entertainment": 1
+      },
+      "road_name": "Thomson Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0472563,
+                42.3514967
+              ],
+              [
+                -71.0469386,
+                42.3519113
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Thomson Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 11,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0482475,
+                42.3502284
+              ],
+              [
+                -71.0481871,
+                42.3503067
+              ],
+              [
+                -71.0479603,
+                42.3505897
+              ],
+              [
+                -71.0478477,
+                42.3507297
+              ],
+              [
+                -71.0472563,
+                42.3514967
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Thomson Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 11,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Barking Crab",
+        "Outlook Kitchen",
+        "Lookout Rooftop & Bar",
+        "Scorpion Bar",
+        "Equinox",
+        "Leader Bank",
+        "Starbucks",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356552,
+      "centroid_lng": -71.050997,
+      "radius_m": 178.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Meritage and Rowes Wharf Sea Grille",
+        "Bluebikes",
+        "Panera Bread",
+        "James Hook & Co.",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Starbucks",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.346284,
+      "centroid_lng": -71.043272,
+      "radius_m": 103.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "entertainment": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Birch Bar",
+        "Sauciety",
+        "M.J. O'Connor's",
+        "Starbucks",
+        "Laugh Boston",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348783,
+      "centroid_lng": -71.0449,
+      "radius_m": 143.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": "Calvin Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0472563,
+                42.3514967
+              ],
+              [
+                -71.0471963,
+                42.3514715
+              ],
+              [
+                -71.0469659,
+                42.351375
+              ],
+              [
+                -71.0467355,
+                42.3512785
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Calvin Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.349785,
+      "centroid_lng": -71.057444,
+      "radius_m": 102.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "La Colombe Coffee Roasters",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Koala Health",
+        "South Street Diner"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.351705,
+      "centroid_lng": -71.042916,
+      "radius_m": 112.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Savr",
+        "Tatte Bakery & Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.352008,
+      "centroid_lng": -71.055572,
+      "radius_m": 174.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.051693,
+                42.3509443
+              ],
+              [
+                -71.0521068,
+                42.3511368
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.349391,
+      "centroid_lng": -71.048181,
+      "radius_m": 60.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0477174,
+                42.3491206
+              ],
+              [
+                -71.0480355,
+                42.3492623
+              ],
+              [
+                -71.0482084,
+                42.3493392
+              ],
+              [
+                -71.0482519,
+                42.3493566
+              ],
+              [
+                -71.0482957,
+                42.3493717
+              ],
+              [
+                -71.0483371,
+                42.3493839
+              ],
+              [
+                -71.0483789,
+                42.3493933
+              ],
+              [
+                -71.0484588,
+                42.3494072
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0484588,
+                42.3494072
+              ],
+              [
+                -71.0488934,
+                42.3496046
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0478613,
+                42.3499807
+              ],
+              [
+                -71.0477941,
+                42.3499375
+              ],
+              [
+                -71.0477107,
+                42.3498839
+              ],
+              [
+                -71.0475484,
+                42.3497796
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Row 34",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.349844,
+      "centroid_lng": -71.050808,
+      "radius_m": 58.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Sleeper Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0502998,
+                42.3507548
+              ],
+              [
+                -71.050208,
+                42.3508362
+              ],
+              [
+                -71.0498556,
+                42.3511367
+              ],
+              [
+                -71.0497722,
+                42.3512064
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sleeper Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250606042",
+            "debug_color": "#d1b222",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Mooo....",
+        "Lolita"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345162,
+      "centroid_lng": -71.051562,
+      "radius_m": 44.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Boston Lyric Opera"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.347276,
+      "centroid_lng": -71.050239,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sagarino's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.345737,
+      "centroid_lng": -71.046157,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thomas M Menino Convention & Exhibition Center"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 48,
+    "centroid_lat": 42.354935,
+    "centroid_lng": -71.054505,
+    "radius_m": 219.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 30,
+      "retail": 13,
+      "finance": 4,
+      "office": 1
+    },
+    "road_name": "Congress Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0513275,
+              42.3519629
+            ],
+            [
+              -71.0510203,
+              42.3518391
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Congress Street",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 48,
+          "geoid": "250250606042",
+          "debug_color": "#d1b222",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Biddy Early's",
+      "Dunkin'",
+      "Nebo Cucina & Enoteca",
+      "Denise Hajjar",
+      "Sorelle",
+      "Unknown",
+      "Haute Coiffure Salon",
+      "Wheelhouse",
+      "Unknown",
+      "Intelligentsia"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3519552,
+      "lng": -71.0513083,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519474,
+      "lng": -71.0512891,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519397,
+      "lng": -71.0512699,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519319,
+      "lng": -71.0512507,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519242,
+      "lng": -71.0512315,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519165,
+      "lng": -71.0512123,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3519087,
+      "lng": -71.0511931,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.351901,
+      "lng": -71.0511739,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518933,
+      "lng": -71.0511547,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518855,
+      "lng": -71.0511355,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518778,
+      "lng": -71.0511163,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518701,
+      "lng": -71.0510971,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518623,
+      "lng": -71.0510779,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518546,
+      "lng": -71.0510587,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3518468,
+      "lng": -71.0510395,
+      "heading": 118.6,
+      "corridor_idx": 0,
+      "road_name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3501478,
+      "lng": -71.0486393,
+      "heading": 29.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3501768,
+      "lng": -71.048617,
+      "heading": 29.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502058,
+      "lng": -71.0485946,
+      "heading": 29.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502347,
+      "lng": -71.0485722,
+      "heading": 29.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502636,
+      "lng": -71.0485499,
+      "heading": 29.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502764,
+      "lng": -71.04854,
+      "heading": 29.8,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.350281,
+      "lng": -71.0485364,
+      "heading": 29.8,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502856,
+      "lng": -71.0485329,
+      "heading": 29.8,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502902,
+      "lng": -71.0485293,
+      "heading": 29.8,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502948,
+      "lng": -71.0485257,
+      "heading": 29.8,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3503023,
+      "lng": -71.0485198,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3503155,
+      "lng": -71.0485091,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3503287,
+      "lng": -71.0484985,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.350342,
+      "lng": -71.0484879,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3503552,
+      "lng": -71.0484772,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3512571,
+      "lng": -71.0466827,
+      "heading": 118.8,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3512393,
+      "lng": -71.0466394,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3512287,
+      "lng": -71.0466153,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3511924,
+      "lng": -71.0465321,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3511432,
+      "lng": -71.0464195,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.351094,
+      "lng": -71.0463069,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510583,
+      "lng": -71.0462253,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510498,
+      "lng": -71.0462056,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510295,
+      "lng": -71.0461595,
+      "heading": 120.8,
+      "corridor_idx": 3,
+      "road_name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3513114,
+      "lng": -71.0467088,
+      "heading": 31.0,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3513443,
+      "lng": -71.0466821,
+      "heading": 31.0,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3513771,
+      "lng": -71.0466553,
+      "heading": 31.0,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.35141,
+      "lng": -71.0466286,
+      "heading": 31.0,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3499893,
+      "lng": -71.0477382,
+      "heading": 33.0,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.350017,
+      "lng": -71.0477139,
+      "heading": 29.9,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3504217,
+      "lng": -71.0473984,
+      "heading": 30.0,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3505504,
+      "lng": -71.0472981,
+      "heading": 29.7,
+      "corridor_idx": 4,
+      "road_name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510085,
+      "lng": -71.0518309,
+      "heading": 302.2,
+      "corridor_idx": 8,
+      "road_name": "Summer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3510726,
+      "lng": -71.0519689,
+      "heading": 302.2,
+      "corridor_idx": 8,
+      "road_name": "Summer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.350721,
+      "lng": -71.0512351,
+      "heading": 303.4,
+      "corridor_idx": 8,
+      "road_name": "Summer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3507442,
+      "lng": -71.0512827,
+      "heading": 303.5,
+      "corridor_idx": 8,
+      "road_name": "Summer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.351704,
+      "lng": -71.0470974,
+      "heading": 29.5,
+      "corridor_idx": 10,
+      "road_name": "Thomson Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505897,
+      "lng": -71.0479603,
+      "heading": 30.7,
+      "corridor_idx": 10,
+      "road_name": "Thomson Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3514715,
+      "lng": -71.0471963,
+      "heading": 119.5,
+      "corridor_idx": 13,
+      "road_name": "Calvin Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.351375,
+      "lng": -71.0469659,
+      "heading": 119.5,
+      "corridor_idx": 13,
+      "road_name": "Calvin Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510085,
+      "lng": -71.0518309,
+      "heading": 302.2,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3510726,
+      "lng": -71.0519689,
+      "heading": 302.2,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3493641,
+      "lng": -71.0482738,
+      "heading": 295.0,
+      "corridor_idx": 17,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3495059,
+      "lng": -71.0486761,
+      "heading": 301.6,
+      "corridor_idx": 17,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3508362,
+      "lng": -71.050208,
+      "heading": 40.9,
+      "corridor_idx": 18,
+      "road_name": "Sleeper Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3511367,
+      "lng": -71.0498556,
+      "heading": 41.5,
+      "corridor_idx": 18,
+      "road_name": "Sleeper Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Congress Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "A Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Autumn Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Stillings Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Summer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Thomson Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Calvin Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Sleeper Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:15Z"
+}

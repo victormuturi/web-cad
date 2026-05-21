@@ -1,0 +1,507 @@
+{
+  "geoid": "250250803001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.328688973763995,
+    "lng": -71.07692717132674
+  },
+  "income": 0,
+  "total_pois": 221,
+  "commercial_pois": 59,
+  "commercial_ratio": 0.267,
+  "poi_composition": {
+    "civic": 25,
+    "recreation": 103,
+    "retail": 18,
+    "other": 31,
+    "office": 26,
+    "food_drink": 11,
+    "services": 3,
+    "transit": 3,
+    "finance": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.328787,
+      "centroid_lng": -71.084226,
+      "radius_m": 217.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.334722,
+      "centroid_lng": -71.080031,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Washington St. at Lenox St.",
+        "restoration resources",
+        "Jim Rice Field at Ramsey Park",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.331846,
+      "centroid_lng": -71.070363,
+      "radius_m": 107.8,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 2,
+        "office": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Sunoco",
+        "Southampton Street Shelter",
+        "Unknown",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.329363,
+      "centroid_lng": -71.076529,
+      "radius_m": 33.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": "Dubois Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0762492,
+                42.3287379
+              ],
+              [
+                -71.0767299,
+                42.3290695
+              ],
+              [
+                -71.0768102,
+                42.3291217
+              ],
+              [
+                -71.0769258,
+                42.3291797
+              ],
+              [
+                -71.0770892,
+                42.3292347
+              ],
+              [
+                -71.0772834,
+                42.3292749
+              ],
+              [
+                -71.0774007,
+                42.329289
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dubois Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250803001",
+            "debug_color": "#847adb",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.075625,
+                42.32835
+              ],
+              [
+                -71.0758449,
+                42.3284496
+              ],
+              [
+                -71.0759663,
+                42.3285292
+              ],
+              [
+                -71.0762492,
+                42.3287379
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dubois Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250803001",
+            "debug_color": "#847adb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.324936,
+      "centroid_lng": -71.07621,
+      "radius_m": 92.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "WAITT House",
+        "Madhouse Cafe",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.327155,
+      "centroid_lng": -71.068816,
+      "radius_m": 110.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Liberty Diner",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.335369,
+      "centroid_lng": -71.075401,
+      "radius_m": 72.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blunch",
+        "Unknown",
+        "Teriyaki and Sushi Express"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.330679,
+      "centroid_lng": -71.083492,
+      "radius_m": 57.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Daily Table",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.325924,
+      "centroid_lng": -71.069653,
+      "radius_m": 31.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331177,
+      "centroid_lng": -71.080126,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Goodwill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.332127,
+      "centroid_lng": -71.073512,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330263,
+      "centroid_lng": -71.086127,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roxbury Post Office"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333255,
+      "centroid_lng": -71.082322,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tropical Foods"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327008,
+      "centroid_lng": -71.079086,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323712,
+      "centroid_lng": -71.073344,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 17,
+    "centroid_lat": 42.328787,
+    "centroid_lng": -71.084226,
+    "radius_m": 217.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 9,
+      "food_drink": 5,
+      "finance": 1,
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Blue Bikes",
+      "Dudley Cafe",
+      "Dunkin'",
+      "Yummy Yummy Chinese Food",
+      "Arizona BBQ House of Pizza",
+      "Regal Fried Chicken",
+      "Pedal and Park",
+      "Ethiopian Market",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3290799,
+      "lng": -71.076746,
+      "heading": 311.3,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3291449,
+      "lng": -71.0768564,
+      "heading": 304.2,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3292127,
+      "lng": -71.0770238,
+      "heading": 294.5,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3292669,
+      "lng": -71.0772446,
+      "heading": 285.6,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3284098,
+      "lng": -71.0757569,
+      "heading": 301.5,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3284655,
+      "lng": -71.0758692,
+      "heading": 311.6,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3285133,
+      "lng": -71.075942,
+      "heading": 311.6,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3286127,
+      "lng": -71.0760795,
+      "heading": 314.9,
+      "corridor_idx": 3,
+      "road_name": "Dubois Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dubois Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:58Z"
+}

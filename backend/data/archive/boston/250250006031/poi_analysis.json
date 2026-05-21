@@ -1,0 +1,1349 @@
+{
+  "geoid": "250250006031",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.347601431350476,
+    "lng": -71.1449263727073
+  },
+  "income": 0,
+  "total_pois": 303,
+  "commercial_pois": 83,
+  "commercial_ratio": 0.274,
+  "poi_composition": {
+    "other": 78,
+    "civic": 21,
+    "finance": 4,
+    "food_drink": 28,
+    "retail": 23,
+    "services": 18,
+    "recreation": 121,
+    "office": 10
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.349002,
+      "centroid_lng": -71.153319,
+      "radius_m": 203.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 11,
+        "retail": 5,
+        "services": 1
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1501746,
+                42.3486636
+              ],
+              [
+                -71.1501802,
+                42.348686
+              ],
+              [
+                -71.1501858,
+                42.3487071
+              ],
+              [
+                -71.150195,
+                42.3487292
+              ],
+              [
+                -71.1502076,
+                42.3487521
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 21,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Dunkin'",
+        "Jim's Deli & Restaurant",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Europe Today Furniture",
+        "Gentle Dental",
+        "Tina's Hair Salon",
+        "Cafe Mirror",
+        "Corrib Pub"
+      ]
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.343636,
+      "centroid_lng": -71.142592,
+      "radius_m": 190.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 6,
+        "retail": 4
+      },
+      "road_name": "Jette Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.142769,
+                42.346678
+              ],
+              [
+                -71.1430777,
+                42.346256
+              ],
+              [
+                -71.143353,
+                42.345826
+              ],
+              [
+                -71.143413,
+                42.345758
+              ],
+              [
+                -71.1434692,
+                42.3457135
+              ],
+              [
+                -71.14351,
+                42.34568
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Jette Court",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1442932,
+                42.3462582
+              ],
+              [
+                -71.144327,
+                42.346332
+              ],
+              [
+                -71.1443352,
+                42.3463689
+              ],
+              [
+                -71.1443335,
+                42.34638
+              ],
+              [
+                -71.1443256,
+                42.3464303
+              ],
+              [
+                -71.144198,
+                42.3466656
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Jette Court",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.144198,
+                42.3466656
+              ],
+              [
+                -71.144034,
+                42.346942
+              ],
+              [
+                -71.1439876,
+                42.3470141
+              ],
+              [
+                -71.1439145,
+                42.3470495
+              ],
+              [
+                -71.1438661,
+                42.3470531
+              ],
+              [
+                -71.1437909,
+                42.3470428
+              ],
+              [
+                -71.1437248,
+                42.3470242
+              ],
+              [
+                -71.1429766,
+                42.3467532
+              ],
+              [
+                -71.142769,
+                42.346678
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Jette Court",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bamboo",
+        "Tasca",
+        "Arandia & Meola Dental Group",
+        "Babushka Deli",
+        "Brighton Dry Cleaners",
+        "La Fonda St",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341222,
+      "centroid_lng": -71.146431,
+      "radius_m": 113.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "office": 1,
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Health First Pharmacy",
+        "Beacon Hill Athletic Club",
+        "Divers Laundry",
+        "Andalus Cafe and Pizza",
+        "Vaisakhi Indian Kitchen",
+        "Chansky's Super Market",
+        "Dolce Vita Caf\u00e8",
+        "Primos Barber Shop",
+        "Brighton Pharmacy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348108,
+      "centroid_lng": -71.137732,
+      "radius_m": 161.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Lee's 2 Market",
+        "All-Brite Laundromat",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Central Pharmacy",
+        "Charlie's Pizza & Cafe",
+        "NakSan BBQ",
+        "Allston Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.348317,
+      "centroid_lng": -71.140318,
+      "radius_m": 187.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.144198,
+                42.3466656
+              ],
+              [
+                -71.144034,
+                42.346942
+              ],
+              [
+                -71.1439876,
+                42.3470141
+              ],
+              [
+                -71.1439145,
+                42.3470495
+              ],
+              [
+                -71.1438661,
+                42.3470531
+              ],
+              [
+                -71.1437909,
+                42.3470428
+              ],
+              [
+                -71.1437248,
+                42.3470242
+              ],
+              [
+                -71.1429766,
+                42.3467532
+              ],
+              [
+                -71.142769,
+                42.346678
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.142769,
+                42.346678
+              ],
+              [
+                -71.1430777,
+                42.346256
+              ],
+              [
+                -71.143353,
+                42.345826
+              ],
+              [
+                -71.143413,
+                42.345758
+              ],
+              [
+                -71.1434692,
+                42.3457135
+              ],
+              [
+                -71.14351,
+                42.34568
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348923,
+      "centroid_lng": -71.150556,
+      "radius_m": 89.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1501746,
+                42.3486636
+              ],
+              [
+                -71.1501802,
+                42.348686
+              ],
+              [
+                -71.1501858,
+                42.3487071
+              ],
+              [
+                -71.150195,
+                42.3487292
+              ],
+              [
+                -71.1502076,
+                42.3487521
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.352417,
+      "centroid_lng": -71.140512,
+      "radius_m": 129.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown",
+        "Soft Touch Dentistry",
+        "Merwin Animal Clinic"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.350981,
+      "centroid_lng": -71.138457,
+      "radius_m": 101.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": "Nevins Hill Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1444743,
+                42.3473701
+              ],
+              [
+                -71.14449,
+                42.3473568
+              ],
+              [
+                -71.1445106,
+                42.3473477
+              ],
+              [
+                -71.1445274,
+                42.3473439
+              ],
+              [
+                -71.1445579,
+                42.3473458
+              ],
+              [
+                -71.1445797,
+                42.3473532
+              ],
+              [
+                -71.1445973,
+                42.3473653
+              ],
+              [
+                -71.1446093,
+                42.347382
+              ],
+              [
+                -71.144613,
+                42.3474008
+              ],
+              [
+                -71.1446079,
+                42.3474193
+              ],
+              [
+                -71.1445947,
+                42.3474356
+              ],
+              [
+                -71.1445749,
+                42.3474476
+              ],
+              [
+                -71.1445507,
+                42.3474539
+              ],
+              [
+                -71.1445251,
+                42.3474538
+              ],
+              [
+                -71.1445009,
+                42.3474474
+              ],
+              [
+                -71.1444823,
+                42.3474363
+              ],
+              [
+                -71.1444693,
+                42.3474214
+              ],
+              [
+                -71.1444634,
+                42.3474042
+              ],
+              [
+                -71.1444651,
+                42.3473865
+              ],
+              [
+                -71.1444743,
+                42.3473701
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Nevins Hill Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1451036,
+                42.3466754
+              ],
+              [
+                -71.1451205,
+                42.3467094
+              ],
+              [
+                -71.1451124,
+                42.3467778
+              ],
+              [
+                -71.1450708,
+                42.3468244
+              ],
+              [
+                -71.144631,
+                42.3471614
+              ],
+              [
+                -71.1445693,
+                42.3472139
+              ],
+              [
+                -71.1445357,
+                42.3472545
+              ],
+              [
+                -71.1445223,
+                42.3472942
+              ],
+              [
+                -71.1445274,
+                42.3473439
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Nevins Hill Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1445269,
+                42.3461163
+              ],
+              [
+                -71.144628,
+                42.3461624
+              ],
+              [
+                -71.1450365,
+                42.3465916
+              ],
+              [
+                -71.145091,
+                42.3466499
+              ],
+              [
+                -71.1451036,
+                42.3466754
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Nevins Hill Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250006031",
+            "debug_color": "#9b6d27",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342806,
+      "centroid_lng": -71.140376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whole Foods Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 21,
+    "centroid_lat": 42.349002,
+    "centroid_lng": -71.153319,
+    "radius_m": 203.1,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "finance": 4,
+      "food_drink": 11,
+      "retail": 5,
+      "services": 1
+    },
+    "road_name": "Washington Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1501746,
+              42.3486636
+            ],
+            [
+              -71.1501802,
+              42.348686
+            ],
+            [
+              -71.1501858,
+              42.3487071
+            ],
+            [
+              -71.150195,
+              42.3487292
+            ],
+            [
+              -71.1502076,
+              42.3487521
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Washington Street",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 21,
+          "geoid": "250250006031",
+          "debug_color": "#9b6d27",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bank of America",
+      "Dunkin'",
+      "Jim's Deli & Restaurant",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Europe Today Furniture",
+      "Gentle Dental",
+      "Tina's Hair Salon",
+      "Cafe Mirror",
+      "Corrib Pub"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.348667,
+      "lng": -71.1501755,
+      "heading": 349.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486705,
+      "lng": -71.1501763,
+      "heading": 349.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486739,
+      "lng": -71.1501772,
+      "heading": 349.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486774,
+      "lng": -71.150178,
+      "heading": 349.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486808,
+      "lng": -71.1501789,
+      "heading": 349.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486843,
+      "lng": -71.1501798,
+      "heading": 349.5,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486876,
+      "lng": -71.1501806,
+      "heading": 348.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486909,
+      "lng": -71.1501815,
+      "heading": 348.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486941,
+      "lng": -71.1501824,
+      "heading": 348.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486974,
+      "lng": -71.1501832,
+      "heading": 348.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487006,
+      "lng": -71.1501841,
+      "heading": 348.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487039,
+      "lng": -71.1501849,
+      "heading": 348.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487071,
+      "lng": -71.1501858,
+      "heading": 342.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487105,
+      "lng": -71.1501872,
+      "heading": 342.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487139,
+      "lng": -71.1501886,
+      "heading": 342.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487173,
+      "lng": -71.15019,
+      "heading": 342.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487207,
+      "lng": -71.1501915,
+      "heading": 342.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487241,
+      "lng": -71.1501929,
+      "heading": 342.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487275,
+      "lng": -71.1501943,
+      "heading": 342.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.348731,
+      "lng": -71.150196,
+      "heading": 337.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487345,
+      "lng": -71.1501979,
+      "heading": 337.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.348738,
+      "lng": -71.1501998,
+      "heading": 337.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487415,
+      "lng": -71.1502018,
+      "heading": 337.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487451,
+      "lng": -71.1502037,
+      "heading": 337.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487486,
+      "lng": -71.1502057,
+      "heading": 337.9,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3463766,
+      "lng": -71.1429895,
+      "heading": 208.4,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3460717,
+      "lng": -71.1431957,
+      "heading": 205.3,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3458163,
+      "lng": -71.1433616,
+      "heading": 213.1,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3457677,
+      "lng": -71.1434044,
+      "heading": 213.1,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3457326,
+      "lng": -71.1434451,
+      "heading": 223.0,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3457039,
+      "lng": -71.1434809,
+      "heading": 222.0,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463109,
+      "lng": -71.1443173,
+      "heading": 341.3,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463478,
+      "lng": -71.1443305,
+      "heading": 350.7,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463705,
+      "lng": -71.144335,
+      "heading": 6.5,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463784,
+      "lng": -71.1443337,
+      "heading": 6.5,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3464087,
+      "lng": -71.144329,
+      "heading": 6.6,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3464975,
+      "lng": -71.1442891,
+      "heading": 21.8,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3469523,
+      "lng": -71.1440274,
+      "heading": 25.4,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3470242,
+      "lng": -71.1439667,
+      "heading": 56.8,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.347051,
+      "lng": -71.1438938,
+      "heading": 84.3,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3470472,
+      "lng": -71.1438231,
+      "heading": 100.5,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3470295,
+      "lng": -71.1437437,
+      "heading": 110.8,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3467919,
+      "lng": -71.1430835,
+      "heading": 116.1,
+      "corridor_idx": 1,
+      "road_name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3469853,
+      "lng": -71.1440062,
+      "heading": 25.4,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3470502,
+      "lng": -71.1439048,
+      "heading": 84.3,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3470449,
+      "lng": -71.1438059,
+      "heading": 100.5,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3469158,
+      "lng": -71.1434255,
+      "heading": 116.1,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.346256,
+      "lng": -71.1430777,
+      "heading": 205.3,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.345826,
+      "lng": -71.143353,
+      "heading": 213.1,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.345758,
+      "lng": -71.143413,
+      "heading": 223.0,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3457135,
+      "lng": -71.1434692,
+      "heading": 222.0,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3486748,
+      "lng": -71.1501774,
+      "heading": 349.5,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.348686,
+      "lng": -71.1501802,
+      "heading": 348.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486965,
+      "lng": -71.150183,
+      "heading": 348.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487071,
+      "lng": -71.1501858,
+      "heading": 342.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487181,
+      "lng": -71.1501904,
+      "heading": 342.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487292,
+      "lng": -71.150195,
+      "heading": 337.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487406,
+      "lng": -71.1502013,
+      "heading": 337.9,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3474274,
+      "lng": -71.1446013,
+      "heading": 30.9,
+      "corridor_idx": 8,
+      "road_name": "Nevins Hill Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3471614,
+      "lng": -71.144631,
+      "heading": 41.0,
+      "corridor_idx": 8,
+      "road_name": "Nevins Hill Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3465916,
+      "lng": -71.1450365,
+      "heading": 325.4,
+      "corridor_idx": 8,
+      "road_name": "Nevins Hill Way",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Jette Court",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Nevins Hill Way",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:51Z"
+}

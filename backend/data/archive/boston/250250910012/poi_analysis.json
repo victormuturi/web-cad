@@ -1,0 +1,1051 @@
+{
+  "geoid": "250250910012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.307810403509485,
+    "lng": -71.05521322633736
+  },
+  "income": 0,
+  "total_pois": 150,
+  "commercial_pois": 43,
+  "commercial_ratio": 0.287,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 10,
+    "retail": 18,
+    "other": 65,
+    "recreation": 31,
+    "food_drink": 14,
+    "services": 2,
+    "office": 9
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.312275,
+      "centroid_lng": -71.057629,
+      "radius_m": 119.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5,
+        "office": 3
+      },
+      "road_name": "Bay Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0575812,
+                42.3113482
+              ],
+              [
+                -71.0574816,
+                42.311335
+              ],
+              [
+                -71.0567229,
+                42.3111989
+              ],
+              [
+                -71.056667,
+                42.3111888
+              ],
+              [
+                -71.0566015,
+                42.3111769
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bay Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250910012",
+            "debug_color": "#0b94af",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0556062,
+                42.3109812
+              ],
+              [
+                -71.0559423,
+                42.3110579
+              ],
+              [
+                -71.0560135,
+                42.3110729
+              ],
+              [
+                -71.0560846,
+                42.3110867
+              ],
+              [
+                -71.0561608,
+                42.3111
+              ],
+              [
+                -71.0565341,
+                42.3111651
+              ],
+              [
+                -71.0566015,
+                42.3111769
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bay Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250910012",
+            "debug_color": "#0b94af",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "King Do",
+        "Unknown",
+        "Unknown",
+        "JJ's Irish Pub & Grill",
+        "Shanti",
+        "Blue Bikes",
+        "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+        "Yeanie's Burgers and Social",
+        "Harp + Bard Restaurant & Bar"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.308933,
+      "centroid_lng": -71.058005,
+      "radius_m": 139.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 2
+      },
+      "road_name": "Hoyt Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0580942,
+                42.3080714
+              ],
+              [
+                -71.0577628,
+                42.3080286
+              ],
+              [
+                -71.0572464,
+                42.3079618
+              ],
+              [
+                -71.057058,
+                42.307923
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hoyt Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250910012",
+            "debug_color": "#0b94af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "dbar",
+        "Burger King",
+        "Phu Cuong"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.301964,
+      "centroid_lng": -71.05987,
+      "radius_m": 70.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Domino's",
+        "D'Bennys Subs & More",
+        "Foodland Supermarket",
+        "Thai Oishi",
+        "7-Eleven"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31166,
+      "centroid_lng": -71.05384,
+      "radius_m": 14.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": "South Sydney Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0540916,
+                42.3106203
+              ],
+              [
+                -71.0539024,
+                42.3110707
+              ],
+              [
+                -71.0537141,
+                42.3115187
+              ],
+              [
+                -71.053706,
+                42.3115381
+              ],
+              [
+                -71.0536786,
+                42.3116032
+              ]
+            ]
+          },
+          "properties": {
+            "name": "South Sydney Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250910012",
+            "debug_color": "#0b94af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "McKenna's Cafe",
+        "The Daily",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.305532,
+      "centroid_lng": -71.058833,
+      "radius_m": 126.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0580942,
+                42.3080714
+              ],
+              [
+                -71.0577628,
+                42.3080286
+              ],
+              [
+                -71.0572464,
+                42.3079618
+              ],
+              [
+                -71.057058,
+                42.307923
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250910012",
+            "debug_color": "#0b94af",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blend",
+        "Ph\u1edf L\u00ea Restaurant",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.308602,
+      "centroid_lng": -71.052904,
+      "radius_m": 50.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.310131,
+      "centroid_lng": -71.048639,
+      "radius_m": 6.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303936,
+      "centroid_lng": -71.059066,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ph\u1edf H\u00f2a"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314737,
+      "centroid_lng": -71.056609,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ba Le"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.302821,
+      "centroid_lng": -71.053002,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Emmerson Animal Hospital"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314159,
+      "centroid_lng": -71.059621,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "US Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.312275,
+    "centroid_lng": -71.057629,
+    "radius_m": 119.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 5,
+      "office": 3
+    },
+    "road_name": "Bay Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0575812,
+              42.3113482
+            ],
+            [
+              -71.0574816,
+              42.311335
+            ],
+            [
+              -71.0567229,
+              42.3111989
+            ],
+            [
+              -71.056667,
+              42.3111888
+            ],
+            [
+              -71.0566015,
+              42.3111769
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Bay Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 12,
+          "geoid": "250250910012",
+          "debug_color": "#0b94af",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0556062,
+              42.3109812
+            ],
+            [
+              -71.0559423,
+              42.3110579
+            ],
+            [
+              -71.0560135,
+              42.3110729
+            ],
+            [
+              -71.0560846,
+              42.3110867
+            ],
+            [
+              -71.0561608,
+              42.3111
+            ],
+            [
+              -71.0565341,
+              42.3111651
+            ],
+            [
+              -71.0566015,
+              42.3111769
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Bay Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 12,
+          "geoid": "250250910012",
+          "debug_color": "#0b94af",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "King Do",
+      "Unknown",
+      "Unknown",
+      "JJ's Irish Pub & Grill",
+      "Shanti",
+      "Blue Bikes",
+      "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+      "Yeanie's Burgers and Social",
+      "Harp + Bard Restaurant & Bar"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3113447,
+      "lng": -71.0575546,
+      "heading": 100.2,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3113412,
+      "lng": -71.0575281,
+      "heading": 100.2,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3113376,
+      "lng": -71.0575015,
+      "heading": 100.2,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3113259,
+      "lng": -71.057431,
+      "heading": 103.6,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3112896,
+      "lng": -71.0572287,
+      "heading": 103.6,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3112533,
+      "lng": -71.0570264,
+      "heading": 103.6,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.311217,
+      "lng": -71.0568241,
+      "heading": 103.6,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111976,
+      "lng": -71.0567154,
+      "heading": 103.7,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111949,
+      "lng": -71.0567005,
+      "heading": 103.7,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111922,
+      "lng": -71.0566856,
+      "heading": 103.7,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111895,
+      "lng": -71.0566707,
+      "heading": 103.7,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111864,
+      "lng": -71.0566539,
+      "heading": 103.8,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111832,
+      "lng": -71.0566364,
+      "heading": 103.8,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111801,
+      "lng": -71.056619,
+      "heading": 103.8,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110119,
+      "lng": -71.0557406,
+      "heading": 287.2,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110426,
+      "lng": -71.0558751,
+      "heading": 287.2,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110609,
+      "lng": -71.0559565,
+      "heading": 285.9,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110669,
+      "lng": -71.055985,
+      "heading": 285.9,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110729,
+      "lng": -71.0560135,
+      "heading": 284.7,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110784,
+      "lng": -71.0560419,
+      "heading": 284.7,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110839,
+      "lng": -71.0560704,
+      "heading": 284.7,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110894,
+      "lng": -71.0560998,
+      "heading": 283.3,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3110947,
+      "lng": -71.0561303,
+      "heading": 283.3,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111,
+      "lng": -71.0561608,
+      "heading": 283.3,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.311126,
+      "lng": -71.0563101,
+      "heading": 283.3,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111521,
+      "lng": -71.0564594,
+      "heading": 283.3,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111675,
+      "lng": -71.0565476,
+      "heading": 283.3,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3111722,
+      "lng": -71.0565745,
+      "heading": 283.3,
+      "corridor_idx": 0,
+      "road_name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.308065,
+      "lng": -71.0580445,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080586,
+      "lng": -71.0579948,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080521,
+      "lng": -71.0579451,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080457,
+      "lng": -71.0578954,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080393,
+      "lng": -71.0578457,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080329,
+      "lng": -71.0577959,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080253,
+      "lng": -71.057737,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080152,
+      "lng": -71.0576595,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080052,
+      "lng": -71.0575821,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079952,
+      "lng": -71.0575046,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079852,
+      "lng": -71.0574271,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079752,
+      "lng": -71.0573497,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079651,
+      "lng": -71.0572722,
+      "heading": 99.9,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079579,
+      "lng": -71.0572276,
+      "heading": 105.6,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079521,
+      "lng": -71.0571993,
+      "heading": 105.6,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079463,
+      "lng": -71.057171,
+      "heading": 105.6,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079405,
+      "lng": -71.0571428,
+      "heading": 105.6,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079346,
+      "lng": -71.0571145,
+      "heading": 105.6,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3079288,
+      "lng": -71.0570863,
+      "heading": 105.6,
+      "corridor_idx": 1,
+      "road_name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3108455,
+      "lng": -71.053997,
+      "heading": 17.3,
+      "corridor_idx": 3,
+      "road_name": "South Sydney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3110707,
+      "lng": -71.0539024,
+      "heading": 17.3,
+      "corridor_idx": 3,
+      "road_name": "South Sydney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3112947,
+      "lng": -71.0538083,
+      "heading": 17.3,
+      "corridor_idx": 3,
+      "road_name": "South Sydney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3115187,
+      "lng": -71.0537141,
+      "heading": 17.2,
+      "corridor_idx": 3,
+      "road_name": "South Sydney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3115284,
+      "lng": -71.0537101,
+      "heading": 17.2,
+      "corridor_idx": 3,
+      "road_name": "South Sydney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3115381,
+      "lng": -71.053706,
+      "heading": 17.3,
+      "corridor_idx": 3,
+      "road_name": "South Sydney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3115707,
+      "lng": -71.0536923,
+      "heading": 17.3,
+      "corridor_idx": 3,
+      "road_name": "South Sydney Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3080554,
+      "lng": -71.0579699,
+      "heading": 99.9,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3080393,
+      "lng": -71.0578457,
+      "heading": 99.9,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3080202,
+      "lng": -71.0576983,
+      "heading": 99.9,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3079952,
+      "lng": -71.0575046,
+      "heading": 99.9,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3079702,
+      "lng": -71.057311,
+      "heading": 99.9,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3079521,
+      "lng": -71.0571993,
+      "heading": 105.6,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3079376,
+      "lng": -71.0571286,
+      "heading": 105.6,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Bay Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Hoyt Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "South Sydney Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:46Z"
+}

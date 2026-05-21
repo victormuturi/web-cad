@@ -1,0 +1,1157 @@
+{
+  "geoid": "250250921012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30150881027608,
+    "lng": -71.05775096892157
+  },
+  "income": 0,
+  "total_pois": 90,
+  "commercial_pois": 37,
+  "commercial_ratio": 0.411,
+  "poi_composition": {
+    "other": 19,
+    "transit": 1,
+    "civic": 10,
+    "recreation": 23,
+    "food_drink": 12,
+    "retail": 15,
+    "office": 8,
+    "services": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.299587,
+      "centroid_lng": -71.061084,
+      "radius_m": 186.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 6,
+        "office": 2
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0601679,
+                42.300258
+              ],
+              [
+                -71.0601458,
+                42.300334
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250921012",
+            "debug_color": "#7f7cc5",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blarney Stone",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "AKOKO - Coco Leaf Dorchester",
+        "Boston Gun & Rifle",
+        "McDonald's",
+        "Target",
+        "Just Book-ish",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.301794,
+      "centroid_lng": -71.059838,
+      "radius_m": 84.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 4
+      },
+      "road_name": "Adams Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.059048,
+                42.300344
+              ],
+              [
+                -71.0590979,
+                42.3004211
+              ],
+              [
+                -71.059226,
+                42.300619
+              ],
+              [
+                -71.0596359,
+                42.3012549
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adams Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250921012",
+            "debug_color": "#7f7cc5",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0590067,
+                42.3002843
+              ],
+              [
+                -71.059048,
+                42.300344
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adams Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250921012",
+            "debug_color": "#7f7cc5",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0581304,
+                42.2993206
+              ],
+              [
+                -71.0584269,
+                42.2995677
+              ],
+              [
+                -71.0584804,
+                42.2996122
+              ],
+              [
+                -71.0585285,
+                42.299655
+              ],
+              [
+                -71.0585723,
+                42.2996961
+              ],
+              [
+                -71.0586111,
+                42.299736
+              ],
+              [
+                -71.0586475,
+                42.2997764
+              ],
+              [
+                -71.0586806,
+                42.2998162
+              ],
+              [
+                -71.0587077,
+                42.2998515
+              ],
+              [
+                -71.0587872,
+                42.2999665
+              ],
+              [
+                -71.0588087,
+                42.2999976
+              ],
+              [
+                -71.0590067,
+                42.3002843
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adams Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250921012",
+            "debug_color": "#7f7cc5",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Homestead bakery & cafe",
+        "Domino's",
+        "D'Bennys Subs & More",
+        "Foodland Supermarket",
+        "Thai Oishi",
+        "7-Eleven"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.297386,
+      "centroid_lng": -71.061787,
+      "radius_m": 119.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": "Greenwood Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0595829,
+                42.2989377
+              ],
+              [
+                -71.0596027,
+                42.2989804
+              ],
+              [
+                -71.0597518,
+                42.2993009
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Greenwood Park",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250921012",
+            "debug_color": "#7f7cc5",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.308167,
+      "centroid_lng": -71.058287,
+      "radius_m": 51.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "dbar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.305532,
+      "centroid_lng": -71.058833,
+      "radius_m": 126.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": "Fenton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0584745,
+                42.3027791
+              ],
+              [
+                -71.0580722,
+                42.3029427
+              ],
+              [
+                -71.0576699,
+                42.3031062
+              ],
+              [
+                -71.0564077,
+                42.3036191
+              ],
+              [
+                -71.0563749,
+                42.3036298
+              ],
+              [
+                -71.0563458,
+                42.3036385
+              ],
+              [
+                -71.0563162,
+                42.3036456
+              ],
+              [
+                -71.0562859,
+                42.3036504
+              ],
+              [
+                -71.05625,
+                42.3036535
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fenton Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250921012",
+            "debug_color": "#7f7cc5",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blend",
+        "Ph\u1edf L\u00ea Restaurant",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.296294,
+      "centroid_lng": -71.051795,
+      "radius_m": 33.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303936,
+      "centroid_lng": -71.059066,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Duncan Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0588218,
+                42.3026446
+              ],
+              [
+                -71.0584745,
+                42.3027791
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Duncan Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250921012",
+            "debug_color": "#7f7cc5",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ph\u1edf H\u00f2a"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.302821,
+      "centroid_lng": -71.053002,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Emmerson Animal Hospital"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.299441,
+      "centroid_lng": -71.048944,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Expressway Toyota"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.299587,
+    "centroid_lng": -71.061084,
+    "radius_m": 186.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 6,
+      "office": 2
+    },
+    "road_name": "Dorchester Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0601679,
+              42.300258
+            ],
+            [
+              -71.0601458,
+              42.300334
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250921012",
+          "debug_color": "#7f7cc5",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blarney Stone",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "AKOKO - Coco Leaf Dorchester",
+      "Boston Gun & Rifle",
+      "McDonald's",
+      "Target",
+      "Just Book-ish",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3002605,
+      "lng": -71.0601672,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002629,
+      "lng": -71.0601665,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002654,
+      "lng": -71.0601658,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002678,
+      "lng": -71.060165,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002703,
+      "lng": -71.0601643,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002727,
+      "lng": -71.0601636,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002752,
+      "lng": -71.0601629,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002776,
+      "lng": -71.0601622,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002801,
+      "lng": -71.0601615,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002825,
+      "lng": -71.0601608,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.300285,
+      "lng": -71.0601601,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002874,
+      "lng": -71.0601593,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002899,
+      "lng": -71.0601586,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002923,
+      "lng": -71.0601579,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002948,
+      "lng": -71.0601572,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002972,
+      "lng": -71.0601565,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002997,
+      "lng": -71.0601558,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003021,
+      "lng": -71.0601551,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003046,
+      "lng": -71.0601544,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.300307,
+      "lng": -71.0601536,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003095,
+      "lng": -71.0601529,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003119,
+      "lng": -71.0601522,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003144,
+      "lng": -71.0601515,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003168,
+      "lng": -71.0601508,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003193,
+      "lng": -71.0601501,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003217,
+      "lng": -71.0601494,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003242,
+      "lng": -71.0601487,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003266,
+      "lng": -71.0601479,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003291,
+      "lng": -71.0601472,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003315,
+      "lng": -71.0601465,
+      "heading": 12.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003697,
+      "lng": -71.0590646,
+      "heading": 334.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003954,
+      "lng": -71.0590813,
+      "heading": 334.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3004211,
+      "lng": -71.0590979,
+      "heading": 334.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3004871,
+      "lng": -71.0591406,
+      "heading": 334.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.300553,
+      "lng": -71.0591833,
+      "heading": 334.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.300619,
+      "lng": -71.059226,
+      "heading": 334.5,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.300831,
+      "lng": -71.0593626,
+      "heading": 334.5,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010429,
+      "lng": -71.0594993,
+      "heading": 334.5,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002909,
+      "lng": -71.0590113,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002976,
+      "lng": -71.0590159,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003042,
+      "lng": -71.0590205,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003108,
+      "lng": -71.0590251,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003175,
+      "lng": -71.0590296,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003241,
+      "lng": -71.0590342,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003307,
+      "lng": -71.0590388,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3003374,
+      "lng": -71.0590434,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2995776,
+      "lng": -71.0584388,
+      "heading": 318.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2996312,
+      "lng": -71.0585018,
+      "heading": 320.3,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2996824,
+      "lng": -71.0585577,
+      "heading": 321.8,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997316,
+      "lng": -71.0586068,
+      "heading": 324.3,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2997808,
+      "lng": -71.0586512,
+      "heading": 328.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.299828,
+      "lng": -71.0586896,
+      "heading": 330.4,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2999154,
+      "lng": -71.0587519,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2999907,
+      "lng": -71.0588039,
+      "heading": 332.9,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2989448,
+      "lng": -71.0595862,
+      "heading": 341.1,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2989519,
+      "lng": -71.0595895,
+      "heading": 341.1,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2989591,
+      "lng": -71.0595928,
+      "heading": 341.1,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2989662,
+      "lng": -71.0595961,
+      "heading": 341.1,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2989733,
+      "lng": -71.0595994,
+      "heading": 341.1,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2989804,
+      "lng": -71.0596027,
+      "heading": 341.0,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2990338,
+      "lng": -71.0596276,
+      "heading": 341.0,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2990872,
+      "lng": -71.0596524,
+      "heading": 341.0,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2991406,
+      "lng": -71.0596772,
+      "heading": 341.0,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2991941,
+      "lng": -71.0597021,
+      "heading": 341.0,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2992475,
+      "lng": -71.0597269,
+      "heading": 341.0,
+      "corridor_idx": 2,
+      "road_name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3029245,
+      "lng": -71.0581169,
+      "heading": 61.2,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3030699,
+      "lng": -71.0577593,
+      "heading": 61.2,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3034481,
+      "lng": -71.0568284,
+      "heading": 61.2,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.303625,
+      "lng": -71.0563895,
+      "heading": 66.2,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3036337,
+      "lng": -71.056362,
+      "heading": 68.0,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3036409,
+      "lng": -71.0563359,
+      "heading": 72.0,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3036467,
+      "lng": -71.0563095,
+      "heading": 77.9,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3036507,
+      "lng": -71.0562819,
+      "heading": 83.3,
+      "corridor_idx": 4,
+      "road_name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3026782,
+      "lng": -71.058735,
+      "heading": 62.4,
+      "corridor_idx": 6,
+      "road_name": "Duncan Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3027119,
+      "lng": -71.0586482,
+      "heading": 62.4,
+      "corridor_idx": 6,
+      "road_name": "Duncan Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3027455,
+      "lng": -71.0585613,
+      "heading": 62.4,
+      "corridor_idx": 6,
+      "road_name": "Duncan Place",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Greenwood Park",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Fenton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Duncan Place",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:17Z"
+}

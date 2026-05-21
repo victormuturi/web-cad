@@ -1,0 +1,1345 @@
+{
+  "geoid": "250250005024",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33628640518879,
+    "lng": -71.16615437918455
+  },
+  "income": 0,
+  "total_pois": 121,
+  "commercial_pois": 27,
+  "commercial_ratio": 0.223,
+  "poi_composition": {
+    "office": 11,
+    "recreation": 38,
+    "civic": 8,
+    "other": 48,
+    "food_drink": 15,
+    "retail": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.333722,
+      "centroid_lng": -71.171437,
+      "radius_m": 134.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Carney Dining Room",
+        "Chocolate Bar",
+        "Bean Counter",
+        "CoRo Cafe and Market",
+        "Eagle's Nest"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.337858,
+      "centroid_lng": -71.167448,
+      "radius_m": 152.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "office": 1
+      },
+      "road_name": "Campanella Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.167192,
+                42.3388227
+              ],
+              [
+                -71.1672797,
+                42.3387885
+              ],
+              [
+                -71.1676695,
+                42.3386551
+              ],
+              [
+                -71.16809,
+                42.3385071
+              ],
+              [
+                -71.168522,
+                42.338355
+              ],
+              [
+                -71.168695,
+                42.338269
+              ],
+              [
+                -71.168799,
+                42.338187
+              ],
+              [
+                -71.168882,
+                42.338039
+              ],
+              [
+                -71.1689338,
+                42.3378838
+              ],
+              [
+                -71.1689347,
+                42.3378441
+              ],
+              [
+                -71.168931,
+                42.337814
+              ],
+              [
+                -71.168884,
+                42.33767
+              ],
+              [
+                -71.1688039,
+                42.3375579
+              ],
+              [
+                -71.1687473,
+                42.3375084
+              ],
+              [
+                -71.1686867,
+                42.3374601
+              ],
+              [
+                -71.168565,
+                42.337363
+              ],
+              [
+                -71.168498,
+                42.33728
+              ],
+              [
+                -71.1684636,
+                42.3371958
+              ],
+              [
+                -71.1684434,
+                42.3371464
+              ],
+              [
+                -71.1684218,
+                42.3370936
+              ],
+              [
+                -71.1683917,
+                42.337005
+              ],
+              [
+                -71.1683549,
+                42.3369008
+              ],
+              [
+                -71.1683128,
+                42.3367794
+              ],
+              [
+                -71.1681609,
+                42.3363419
+              ],
+              [
+                -71.1680963,
+                42.3361555
+              ],
+              [
+                -71.1680663,
+                42.3360844
+              ],
+              [
+                -71.1680613,
+                42.3360725
+              ],
+              [
+                -71.1680229,
+                42.3360102
+              ],
+              [
+                -71.1679732,
+                42.3359653
+              ],
+              [
+                -71.1678448,
+                42.335903
+              ],
+              [
+                -71.1677261,
+                42.3358834
+              ],
+              [
+                -71.1675271,
+                42.3359118
+              ],
+              [
+                -71.1671185,
+                42.336065
+              ],
+              [
+                -71.1667305,
+                42.3361858
+              ],
+              [
+                -71.1665271,
+                42.336233
+              ],
+              [
+                -71.1663614,
+                42.3362398
+              ],
+              [
+                -71.1662604,
+                42.3362218
+              ],
+              [
+                -71.1659185,
+                42.3361687
+              ],
+              [
+                -71.1657502,
+                42.3361065
+              ],
+              [
+                -71.1656473,
+                42.3360526
+              ],
+              [
+                -71.1654876,
+                42.335939
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Campanella Way",
+            "highway": "unclassified",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Corcoran Commons",
+        "Lower Live",
+        "The Loft at Addies",
+        "The Market",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.340117,
+      "centroid_lng": -71.166961,
+      "radius_m": 38.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4
+      },
+      "road_name": "Saint Thomas More Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1661346,
+                42.3400124
+              ],
+              [
+                -71.1661325,
+                42.339977
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Saint Thomas More Road",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1661325,
+                42.339977
+              ],
+              [
+                -71.1661275,
+                42.339916
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Saint Thomas More Road",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "White Mountain Creamery",
+        "Dunkin'",
+        "Crazy Dough's",
+        "El Pelon"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.336317,
+      "centroid_lng": -71.166812,
+      "radius_m": 135.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": "Perimeter Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1672946,
+                42.3343108
+              ],
+              [
+                -71.1673073,
+                42.3343489
+              ],
+              [
+                -71.1673363,
+                42.3343818
+              ],
+              [
+                -71.167377,
+                42.3344053
+              ],
+              [
+                -71.1674256,
+                42.334418
+              ],
+              [
+                -71.1674772,
+                42.3344184
+              ],
+              [
+                -71.1675263,
+                42.3344067
+              ],
+              [
+                -71.1675677,
+                42.3343839
+              ],
+              [
+                -71.1675971,
+                42.3343526
+              ],
+              [
+                -71.1676114,
+                42.3343159
+              ],
+              [
+                -71.167609,
+                42.3342778
+              ],
+              [
+                -71.1675903,
+                42.3342423
+              ],
+              [
+                -71.167556,
+                42.3342123
+              ],
+              [
+                -71.1675103,
+                42.3341923
+              ],
+              [
+                -71.1674583,
+                42.3341845
+              ],
+              [
+                -71.1674057,
+                42.3341899
+              ],
+              [
+                -71.1673584,
+                42.3342077
+              ],
+              [
+                -71.1673217,
+                42.3342361
+              ],
+              [
+                -71.1672996,
+                42.3342718
+              ],
+              [
+                -71.1672946,
+                42.3343108
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Perimeter Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1672996,
+                42.3342718
+              ],
+              [
+                -71.1670448,
+                42.3341721
+              ],
+              [
+                -71.1669731,
+                42.3341443
+              ],
+              [
+                -71.1669098,
+                42.334129
+              ],
+              [
+                -71.1668413,
+                42.3341239
+              ],
+              [
+                -71.1668105,
+                42.3341248
+              ],
+              [
+                -71.1661298,
+                42.3341449
+              ],
+              [
+                -71.1660767,
+                42.3341409
+              ],
+              [
+                -71.1660227,
+                42.334133
+              ],
+              [
+                -71.1657008,
+                42.3340464
+              ],
+              [
+                -71.1656337,
+                42.3340261
+              ],
+              [
+                -71.1655593,
+                42.3340083
+              ],
+              [
+                -71.1653371,
+                42.3339486
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Perimeter Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1653371,
+                42.3339486
+              ],
+              [
+                -71.1652537,
+                42.3338948
+              ],
+              [
+                -71.165223,
+                42.3338633
+              ],
+              [
+                -71.1651999,
+                42.3338219
+              ],
+              [
+                -71.1651696,
+                42.3337105
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Perimeter Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1648505,
+                42.3337453
+              ],
+              [
+                -71.1648601,
+                42.3337825
+              ],
+              [
+                -71.1648904,
+                42.3338205
+              ],
+              [
+                -71.1649352,
+                42.3338556
+              ],
+              [
+                -71.1650053,
+                42.3338841
+              ],
+              [
+                -71.1650769,
+                42.3339006
+              ],
+              [
+                -71.1652112,
+                42.3339287
+              ],
+              [
+                -71.1653371,
+                42.3339486
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Perimeter Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Hillside Cafe",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33554,
+      "centroid_lng": -71.17127,
+      "radius_m": 79.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Church in the 21st Century Center",
+        "Lyons Hall"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334206,
+      "centroid_lng": -71.168975,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1672946,
+                42.3343108
+              ],
+              [
+                -71.1673073,
+                42.3343489
+              ],
+              [
+                -71.1673363,
+                42.3343818
+              ],
+              [
+                -71.167377,
+                42.3344053
+              ],
+              [
+                -71.1674256,
+                42.334418
+              ],
+              [
+                -71.1674772,
+                42.3344184
+              ],
+              [
+                -71.1675263,
+                42.3344067
+              ],
+              [
+                -71.1675677,
+                42.3343839
+              ],
+              [
+                -71.1675971,
+                42.3343526
+              ],
+              [
+                -71.1676114,
+                42.3343159
+              ],
+              [
+                -71.167609,
+                42.3342778
+              ],
+              [
+                -71.1675903,
+                42.3342423
+              ],
+              [
+                -71.167556,
+                42.3342123
+              ],
+              [
+                -71.1675103,
+                42.3341923
+              ],
+              [
+                -71.1674583,
+                42.3341845
+              ],
+              [
+                -71.1674057,
+                42.3341899
+              ],
+              [
+                -71.1673584,
+                42.3342077
+              ],
+              [
+                -71.1673217,
+                42.3342361
+              ],
+              [
+                -71.1672996,
+                42.3342718
+              ],
+              [
+                -71.1672946,
+                42.3343108
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tully Cafe"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3389,
+      "centroid_lng": -71.173439,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334372,
+      "centroid_lng": -71.16346,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Edmond Roadway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1654876,
+                42.335939
+              ],
+              [
+                -71.1653215,
+                42.3358271
+              ],
+              [
+                -71.1652384,
+                42.3357711
+              ],
+              [
+                -71.1651964,
+                42.3357603
+              ],
+              [
+                -71.1651615,
+                42.3357513
+              ],
+              [
+                -71.1650559,
+                42.335732
+              ],
+              [
+                -71.1639203,
+                42.335424
+              ],
+              [
+                -71.1632427,
+                42.3352477
+              ],
+              [
+                -71.1631554,
+                42.3352374
+              ],
+              [
+                -71.1630724,
+                42.3352367
+              ],
+              [
+                -71.1630215,
+                42.3352451
+              ],
+              [
+                -71.1629469,
+                42.3352693
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Edmond Roadway",
+            "highway": "unclassified",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250005024",
+            "debug_color": "#ab199e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Fish Field"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337081,
+      "centroid_lng": -71.165681,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33162,
+      "centroid_lng": -71.162931,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3305,
+      "centroid_lng": -71.171214,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342594,
+      "centroid_lng": -71.170521,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.333722,
+    "centroid_lng": -71.171437,
+    "radius_m": 134.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Carney Dining Room",
+      "Chocolate Bar",
+      "Bean Counter",
+      "CoRo Cafe and Market",
+      "Eagle's Nest"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3386551,
+      "lng": -71.1676695,
+      "heading": 244.5,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338355,
+      "lng": -71.168522,
+      "heading": 236.1,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338187,
+      "lng": -71.168799,
+      "heading": 202.5,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3378838,
+      "lng": -71.1689338,
+      "heading": 181.0,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.337814,
+      "lng": -71.168931,
+      "heading": 166.4,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3375579,
+      "lng": -71.1688039,
+      "heading": 139.8,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3374601,
+      "lng": -71.1686867,
+      "heading": 137.2,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.33728,
+      "lng": -71.168498,
+      "heading": 163.2,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3371464,
+      "lng": -71.1684434,
+      "heading": 163.2,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.337005,
+      "lng": -71.1683917,
+      "heading": 165.4,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3367794,
+      "lng": -71.1683128,
+      "heading": 165.6,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3361555,
+      "lng": -71.1680963,
+      "heading": 162.7,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3360725,
+      "lng": -71.1680613,
+      "heading": 155.5,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3359653,
+      "lng": -71.1679732,
+      "heading": 123.3,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3358834,
+      "lng": -71.1677261,
+      "heading": 79.1,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.336065,
+      "lng": -71.1671185,
+      "heading": 67.2,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.336233,
+      "lng": -71.1665271,
+      "heading": 86.8,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3362218,
+      "lng": -71.1662604,
+      "heading": 101.9,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3361065,
+      "lng": -71.1657502,
+      "heading": 125.3,
+      "corridor_idx": 1,
+      "road_name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.340008,
+      "lng": -71.1661343,
+      "heading": 177.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3400035,
+      "lng": -71.1661341,
+      "heading": 177.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399991,
+      "lng": -71.1661338,
+      "heading": 177.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399947,
+      "lng": -71.1661336,
+      "heading": 177.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399903,
+      "lng": -71.1661333,
+      "heading": 177.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399858,
+      "lng": -71.166133,
+      "heading": 177.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399814,
+      "lng": -71.1661328,
+      "heading": 177.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399694,
+      "lng": -71.1661319,
+      "heading": 176.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399618,
+      "lng": -71.1661313,
+      "heading": 176.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399541,
+      "lng": -71.1661306,
+      "heading": 176.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399465,
+      "lng": -71.16613,
+      "heading": 176.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399389,
+      "lng": -71.1661294,
+      "heading": 176.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399312,
+      "lng": -71.1661287,
+      "heading": 176.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3399236,
+      "lng": -71.1661281,
+      "heading": 176.5,
+      "corridor_idx": 2,
+      "road_name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3344183,
+      "lng": -71.1674643,
+      "heading": 270.6,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3342969,
+      "lng": -71.1676102,
+      "heading": 177.3,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3341858,
+      "lng": -71.1674452,
+      "heading": 82.1,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.334129,
+      "lng": -71.1669098,
+      "heading": 95.8,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3341449,
+      "lng": -71.1661298,
+      "heading": 95.8,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3340464,
+      "lng": -71.1657008,
+      "heading": 112.3,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3338948,
+      "lng": -71.1652537,
+      "heading": 144.2,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3338633,
+      "lng": -71.165223,
+      "heading": 157.6,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3338219,
+      "lng": -71.1651999,
+      "heading": 168.6,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.333811,
+      "lng": -71.1648828,
+      "heading": 329.5,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3338698,
+      "lng": -71.1649703,
+      "heading": 298.8,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3339076,
+      "lng": -71.1651105,
+      "heading": 285.8,
+      "corridor_idx": 3,
+      "road_name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3344155,
+      "lng": -71.1674159,
+      "heading": 289.5,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3343651,
+      "lng": -71.1675853,
+      "heading": 214.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3342303,
+      "lng": -71.1675766,
+      "heading": 139.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3341935,
+      "lng": -71.1673962,
+      "heading": 63.0,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3357689,
+      "lng": -71.16523,
+      "heading": 109.2,
+      "corridor_idx": 7,
+      "road_name": "Edmond Roadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3357436,
+      "lng": -71.1651193,
+      "heading": 103.9,
+      "corridor_idx": 7,
+      "road_name": "Edmond Roadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3353182,
+      "lng": -71.1635137,
+      "heading": 109.4,
+      "corridor_idx": 7,
+      "road_name": "Edmond Roadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3352368,
+      "lng": -71.163089,
+      "heading": 90.7,
+      "corridor_idx": 7,
+      "road_name": "Edmond Roadway",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Campanella Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Saint Thomas More Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Perimeter Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Edmond Roadway",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:41Z"
+}

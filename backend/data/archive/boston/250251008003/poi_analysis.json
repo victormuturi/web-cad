@@ -1,0 +1,414 @@
+{
+  "geoid": "250251008003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28381550134562,
+    "lng": -71.05803897074324
+  },
+  "income": 0,
+  "total_pois": 106,
+  "commercial_pois": 34,
+  "commercial_ratio": 0.321,
+  "poi_composition": {
+    "civic": 6,
+    "food_drink": 9,
+    "retail": 20,
+    "other": 43,
+    "recreation": 22,
+    "finance": 2,
+    "transit": 1,
+    "office": 3
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.282606,
+      "centroid_lng": -71.055714,
+      "radius_m": 92.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 4,
+        "finance": 2
+      },
+      "road_name": "Kenmare Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.056862,
+                42.2832252
+              ],
+              [
+                -71.0568439,
+                42.2831858
+              ],
+              [
+                -71.0566436,
+                42.2827511
+              ],
+              [
+                -71.0565681,
+                42.2825869
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kenmare Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 10,
+            "geoid": "250251008003",
+            "debug_color": "#899d69",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.056862,
+                42.2832252
+              ],
+              [
+                -71.057012,
+                42.283575
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kenmare Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 10,
+            "geoid": "250251008003",
+            "debug_color": "#899d69",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Landmark Public House",
+        "Greenhills Irish Bakery",
+        "Bluebikes",
+        "Eire Pub",
+        "Unknown",
+        "Unknown",
+        "Diamond Nails Spa",
+        "Lucy's American Tavern",
+        "McDonald's",
+        "Rockland Trust"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.285591,
+      "centroid_lng": -71.064391,
+      "radius_m": 128.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Grill",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Flat Black",
+        "Dunkin'",
+        "Unknown",
+        "Tedeschi Food Shops"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.2835,
+      "centroid_lng": -71.064902,
+      "radius_m": 70.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tavolo",
+        "Unknown",
+        "Ashmont Cycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "The Local Hand"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.278364,
+      "centroid_lng": -71.052739,
+      "radius_m": 58.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283888,
+      "centroid_lng": -71.049972,
+      "radius_m": 17.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289046,
+      "centroid_lng": -71.063473,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286014,
+      "centroid_lng": -71.054527,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288188,
+      "centroid_lng": -71.05506,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Deli"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278186,
+      "centroid_lng": -71.063453,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Peter Greene Field"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.282606,
+    "centroid_lng": -71.055714,
+    "radius_m": 92.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 4,
+      "finance": 2
+    },
+    "road_name": "Kenmare Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.056862,
+              42.2832252
+            ],
+            [
+              -71.0568439,
+              42.2831858
+            ],
+            [
+              -71.0566436,
+              42.2827511
+            ],
+            [
+              -71.0565681,
+              42.2825869
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Kenmare Road",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 10,
+          "geoid": "250251008003",
+          "debug_color": "#899d69",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.056862,
+              42.2832252
+            ],
+            [
+              -71.057012,
+              42.283575
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Kenmare Road",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 10,
+          "geoid": "250251008003",
+          "debug_color": "#899d69",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Landmark Public House",
+      "Greenhills Irish Bakery",
+      "Bluebikes",
+      "Eire Pub",
+      "Unknown",
+      "Unknown",
+      "Diamond Nails Spa",
+      "Lucy's American Tavern",
+      "McDonald's",
+      "Rockland Trust"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2832016,
+      "lng": -71.0568511,
+      "heading": 161.2,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2830989,
+      "lng": -71.0568038,
+      "heading": 161.2,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.282838,
+      "lng": -71.0566837,
+      "heading": 161.2,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2826854,
+      "lng": -71.0566134,
+      "heading": 161.2,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2832952,
+      "lng": -71.056892,
+      "heading": 342.4,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2833651,
+      "lng": -71.056922,
+      "heading": 342.4,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2834351,
+      "lng": -71.056952,
+      "heading": 342.4,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.283505,
+      "lng": -71.056982,
+      "heading": 342.4,
+      "corridor_idx": 0,
+      "road_name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Kenmare Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:26Z"
+}

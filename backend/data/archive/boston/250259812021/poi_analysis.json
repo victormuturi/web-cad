@@ -1,0 +1,551 @@
+{
+  "geoid": "250259812021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33971119537009,
+    "lng": -71.03327053932477
+  },
+  "income": 0,
+  "total_pois": 87,
+  "commercial_pois": 26,
+  "commercial_ratio": 0.299,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 5,
+    "other": 17,
+    "food_drink": 14,
+    "retail": 6,
+    "recreation": 37,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344475,
+      "centroid_lng": -71.029044,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "The Farmacy Cafe",
+        "Fare Well Restaurant",
+        "The Farmacy Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "East First Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0310628,
+                42.3382263
+              ],
+              [
+                -71.031362,
+                42.3382209
+              ],
+              [
+                -71.0322354,
+                42.3382049
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East First Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250259812021",
+            "debug_color": "#6bcca9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0322354,
+                42.3382049
+              ],
+              [
+                -71.0333315,
+                42.3381845
+              ],
+              [
+                -71.0334222,
+                42.3381828
+              ],
+              [
+                -71.0338095,
+                42.3381753
+              ],
+              [
+                -71.0353615,
+                42.3381468
+              ],
+              [
+                -71.0354965,
+                42.3381443
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East First Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250259812021",
+            "debug_color": "#6bcca9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0272488,
+                42.3382871
+              ],
+              [
+                -71.0273529,
+                42.3382855
+              ],
+              [
+                -71.0274602,
+                42.3382838
+              ],
+              [
+                -71.0277817,
+                42.3382788
+              ],
+              [
+                -71.028332,
+                42.3382703
+              ],
+              [
+                -71.0288206,
+                42.3382633
+              ],
+              [
+                -71.0293155,
+                42.3382565
+              ],
+              [
+                -71.0294377,
+                42.3382548
+              ],
+              [
+                -71.0300065,
+                42.3382451
+              ],
+              [
+                -71.0301082,
+                42.3382439
+              ],
+              [
+                -71.0310628,
+                42.3382263
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East First Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250259812021",
+            "debug_color": "#6bcca9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.34468,
+      "centroid_lng": -71.032283,
+      "radius_m": 142.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Chickadee",
+        "CycleWash"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Summer Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0354965,
+                42.3381443
+              ],
+              [
+                -71.0354989,
+                42.3382379
+              ],
+              [
+                -71.0355242,
+                42.339219
+              ],
+              [
+                -71.0355413,
+                42.339882
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Summer Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250259812021",
+            "debug_color": "#6bcca9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345416,
+      "centroid_lng": -71.037216,
+      "radius_m": 2.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Pete's Dockside"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337611,
+      "centroid_lng": -71.024533,
+      "radius_m": 46.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337921,
+      "centroid_lng": -71.042283,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33778,
+      "centroid_lng": -71.027431,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0262752,
+                42.3383044
+              ],
+              [
+                -71.0272488,
+                42.3382871
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250259812021",
+            "debug_color": "#6bcca9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0272488,
+                42.3382871
+              ],
+              [
+                -71.0273529,
+                42.3382855
+              ],
+              [
+                -71.0274602,
+                42.3382838
+              ],
+              [
+                -71.0277817,
+                42.3382788
+              ],
+              [
+                -71.028332,
+                42.3382703
+              ],
+              [
+                -71.0288206,
+                42.3382633
+              ],
+              [
+                -71.0293155,
+                42.3382565
+              ],
+              [
+                -71.0294377,
+                42.3382548
+              ],
+              [
+                -71.0300065,
+                42.3382451
+              ],
+              [
+                -71.0301082,
+                42.3382439
+              ],
+              [
+                -71.0310628,
+                42.3382263
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250259812021",
+            "debug_color": "#6bcca9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Galley Diner"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.335326,
+    "centroid_lng": -71.036005,
+    "radius_m": 84.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 4
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Stop & Shop",
+      "Annie's Bakery and Cafe",
+      "Starbucks",
+      "Roza Lyons",
+      "Petula\u2019s"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3382227,
+      "lng": -71.0312623,
+      "heading": 268.6,
+      "corridor_idx": 2,
+      "road_name": "East First Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3382156,
+      "lng": -71.0316531,
+      "heading": 268.6,
+      "corridor_idx": 2,
+      "road_name": "East First Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3381834,
+      "lng": -71.033392,
+      "heading": 268.5,
+      "corridor_idx": 2,
+      "road_name": "East First Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3381658,
+      "lng": -71.0343268,
+      "heading": 268.6,
+      "corridor_idx": 2,
+      "road_name": "East First Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.338276,
+      "lng": -71.0279651,
+      "heading": 268.8,
+      "corridor_idx": 2,
+      "road_name": "East First Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3382554,
+      "lng": -71.029397,
+      "heading": 268.9,
+      "corridor_idx": 2,
+      "road_name": "East First Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "East First Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Summer Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:20Z"
+}

@@ -1,0 +1,3081 @@
+{
+  "geoid": "250250008062",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.36623751009038,
+    "lng": -71.12625883329702
+  },
+  "income": 0,
+  "total_pois": 420,
+  "commercial_pois": 186,
+  "commercial_ratio": 0.443,
+  "poi_composition": {
+    "civic": 7,
+    "recreation": 78,
+    "other": 148,
+    "food_drink": 24,
+    "retail": 111,
+    "finance": 2,
+    "transit": 1,
+    "services": 6,
+    "entertainment": 2,
+    "office": 41
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 44,
+      "centroid_lat": 42.371812,
+      "centroid_lng": -71.121337,
+      "radius_m": 210.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 18,
+        "retail": 24,
+        "services": 2
+      },
+      "road_name": "North Harvard Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1237858,
+                42.3682632
+              ],
+              [
+                -71.1237619,
+                42.3682916
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Harvard Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 44,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Grafton Street Pub & Grill",
+        "Bluebikes - Harvard Kennedy School at Bennett St / Eliot St",
+        "Regattabar",
+        "Noir",
+        "Charlie's Kitchen",
+        "IHOP",
+        "Shays Pub and Wine Bar",
+        "Unknown",
+        "The Harvard Shop",
+        "Benedetto"
+      ]
+    },
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.363534,
+      "centroid_lng": -71.129578,
+      "radius_m": 221.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 22,
+        "food_drink": 5,
+        "services": 2,
+        "office": 2
+      },
+      "road_name": "Ivy Lane",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1297538,
+                42.3639232
+              ],
+              [
+                -71.1293004,
+                42.3636743
+              ],
+              [
+                -71.1292692,
+                42.3636538
+              ],
+              [
+                -71.1292371,
+                42.3636322
+              ],
+              [
+                -71.1292077,
+                42.3636103
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ivy Lane",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 31,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1303864,
+                42.3643044
+              ],
+              [
+                -71.1303105,
+                42.3642493
+              ],
+              [
+                -71.1302673,
+                42.3642146
+              ],
+              [
+                -71.1298688,
+                42.3639863
+              ],
+              [
+                -71.1297538,
+                42.3639232
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ivy Lane",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 31,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - 175 North Harvard St",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Sofra",
+        "Trader Joe's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.366284,
+      "centroid_lng": -71.123043,
+      "radius_m": 116.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 12,
+        "office": 4
+      },
+      "road_name": "Western Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1223601,
+                42.3638206
+              ],
+              [
+                -71.1228958,
+                42.3637762
+              ],
+              [
+                -71.1230032,
+                42.3637675
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Western Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1222698,
+                42.3638281
+              ],
+              [
+                -71.1223601,
+                42.3638206
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Western Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1205487,
+                42.3639658
+              ],
+              [
+                -71.1207359,
+                42.3639507
+              ],
+              [
+                -71.1212741,
+                42.3639072
+              ],
+              [
+                -71.1221863,
+                42.3638347
+              ],
+              [
+                -71.1222698,
+                42.3638281
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Western Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.37033,
+      "centroid_lng": -71.128625,
+      "radius_m": 184.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 13
+      },
+      "road_name": "Soldiers Field Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1312219,
+                42.3673797
+              ],
+              [
+                -71.1311111,
+                42.3675194
+              ],
+              [
+                -71.1310069,
+                42.3676602
+              ],
+              [
+                -71.1309125,
+                42.3677926
+              ],
+              [
+                -71.1308185,
+                42.3679375
+              ],
+              [
+                -71.1307304,
+                42.3680851
+              ],
+              [
+                -71.1306433,
+                42.3682455
+              ],
+              [
+                -71.1305708,
+                42.3683864
+              ],
+              [
+                -71.1305061,
+                42.3685324
+              ],
+              [
+                -71.1304423,
+                42.3686843
+              ],
+              [
+                -71.130388,
+                42.3688357
+              ],
+              [
+                -71.1303378,
+                42.3689922
+              ],
+              [
+                -71.1302938,
+                42.3691498
+              ],
+              [
+                -71.1302606,
+                42.3693016
+              ],
+              [
+                -71.13023,
+                42.3694633
+              ],
+              [
+                -71.1302081,
+                42.3696279
+              ],
+              [
+                -71.1301911,
+                42.3698003
+              ],
+              [
+                -71.1301832,
+                42.3699718
+              ],
+              [
+                -71.130135,
+                42.3711429
+              ],
+              [
+                -71.1301262,
+                42.3714662
+              ],
+              [
+                -71.1301257,
+                42.3714866
+              ],
+              [
+                -71.1301236,
+                42.371517
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Soldiers Field Road",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 13,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Berylson Family Field Hockey Field",
+        "Cumnock Field II",
+        "Cumnock Field V",
+        "Roberto A. Mignone Field",
+        "Cumnock Field IV",
+        "Cumnock Field III",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.368458,
+      "centroid_lng": -71.127622,
+      "radius_m": 206.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 6
+      },
+      "road_name": "South Campus Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1303864,
+                42.3643044
+              ],
+              [
+                -71.1303645,
+                42.3643324
+              ],
+              [
+                -71.1303427,
+                42.3643639
+              ],
+              [
+                -71.1302919,
+                42.3644506
+              ],
+              [
+                -71.1301279,
+                42.3647328
+              ],
+              [
+                -71.130073,
+                42.3648268
+              ],
+              [
+                -71.1299623,
+                42.3650185
+              ],
+              [
+                -71.129941,
+                42.3650373
+              ],
+              [
+                -71.1299135,
+                42.3650523
+              ],
+              [
+                -71.1298864,
+                42.3650596
+              ],
+              [
+                -71.1298539,
+                42.3650619
+              ],
+              [
+                -71.1298077,
+                42.3650569
+              ],
+              [
+                -71.1297529,
+                42.3650407
+              ],
+              [
+                -71.1294336,
+                42.364938
+              ],
+              [
+                -71.1293485,
+                42.3649042
+              ],
+              [
+                -71.1292644,
+                42.3648633
+              ],
+              [
+                -71.1287748,
+                42.3645996
+              ],
+              [
+                -71.1283901,
+                42.3644002
+              ],
+              [
+                -71.1283603,
+                42.3643799
+              ],
+              [
+                -71.1282588,
+                42.3643087
+              ]
+            ]
+          },
+          "properties": {
+            "name": "South Campus Drive",
+            "highway": "unclassified",
+            "dominant_category": "office",
+            "poi_count": 10,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "O'Donnell Baseball Field",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.369312,
+      "centroid_lng": -71.129618,
+      "radius_m": 165.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 8
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1312219,
+                42.3673797
+              ],
+              [
+                -71.1311111,
+                42.3675194
+              ],
+              [
+                -71.1310069,
+                42.3676602
+              ],
+              [
+                -71.1309125,
+                42.3677926
+              ],
+              [
+                -71.1308185,
+                42.3679375
+              ],
+              [
+                -71.1307304,
+                42.3680851
+              ],
+              [
+                -71.1306433,
+                42.3682455
+              ],
+              [
+                -71.1305708,
+                42.3683864
+              ],
+              [
+                -71.1305061,
+                42.3685324
+              ],
+              [
+                -71.1304423,
+                42.3686843
+              ],
+              [
+                -71.130388,
+                42.3688357
+              ],
+              [
+                -71.1303378,
+                42.3689922
+              ],
+              [
+                -71.1302938,
+                42.3691498
+              ],
+              [
+                -71.1302606,
+                42.3693016
+              ],
+              [
+                -71.13023,
+                42.3694633
+              ],
+              [
+                -71.1302081,
+                42.3696279
+              ],
+              [
+                -71.1301911,
+                42.3698003
+              ],
+              [
+                -71.1301832,
+                42.3699718
+              ],
+              [
+                -71.130135,
+                42.3711429
+              ],
+              [
+                -71.1301262,
+                42.3714662
+              ],
+              [
+                -71.1301257,
+                42.3714866
+              ],
+              [
+                -71.1301236,
+                42.371517
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Jordan Field",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.363795,
+      "centroid_lng": -71.124622,
+      "radius_m": 138.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "office": 1
+      },
+      "road_name": "Academic Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1276188,
+                42.3633865
+              ],
+              [
+                -71.1276235,
+                42.3634326
+              ],
+              [
+                -71.1276273,
+                42.3634702
+              ],
+              [
+                -71.1276612,
+                42.3636719
+              ],
+              [
+                -71.1276971,
+                42.3637885
+              ],
+              [
+                -71.1277318,
+                42.363866
+              ],
+              [
+                -71.1277825,
+                42.363946
+              ],
+              [
+                -71.127833,
+                42.3640047
+              ],
+              [
+                -71.1278916,
+                42.3640706
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Academic Way",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Innovation Lab - 125 Western Ave. at Batten Way",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.370195,
+      "centroid_lng": -71.118822,
+      "radius_m": 110.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "MDC Bikeway Rack",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Winthrop House Mail Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.360693,
+      "centroid_lng": -71.127668,
+      "radius_m": 104.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1276188,
+                42.3633865
+              ],
+              [
+                -71.1279696,
+                42.3633568
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1279696,
+                42.3633568
+              ],
+              [
+                -71.1284495,
+                42.3633141
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1284495,
+                42.3633141
+              ],
+              [
+                -71.1286718,
+                42.3632943
+              ],
+              [
+                -71.1287682,
+                42.3632857
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes - Honan Library Dock",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.363423,
+      "centroid_lng": -71.121409,
+      "radius_m": 74.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": "Kresge Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1202042,
+                42.3639936
+              ],
+              [
+                -71.1202124,
+                42.3640477
+              ],
+              [
+                -71.1202156,
+                42.3640686
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kresge Way",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.36748,
+      "centroid_lng": -71.123384,
+      "radius_m": 159.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1244931,
+                42.3675313
+              ],
+              [
+                -71.123869,
+                42.3681696
+              ],
+              [
+                -71.1238423,
+                42.3681987
+              ],
+              [
+                -71.1238148,
+                42.3682295
+              ],
+              [
+                -71.1237858,
+                42.3682632
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1237858,
+                42.3682632
+              ],
+              [
+                -71.1237619,
+                42.3682916
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1257746,
+                42.3662208
+              ],
+              [
+                -71.1256031,
+                42.3663962
+              ],
+              [
+                -71.1252626,
+                42.3667443
+              ],
+              [
+                -71.124998,
+                42.367015
+              ],
+              [
+                -71.1245923,
+                42.3674299
+              ],
+              [
+                -71.1244931,
+                42.3675313
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.3634,
+      "centroid_lng": -71.133899,
+      "radius_m": 104.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1322129,
+                42.3632685
+              ],
+              [
+                -71.132262,
+                42.3632789
+              ],
+              [
+                -71.1323027,
+                42.3632876
+              ],
+              [
+                -71.1324601,
+                42.3633183
+              ],
+              [
+                -71.1326496,
+                42.3633472
+              ],
+              [
+                -71.1328536,
+                42.3633717
+              ],
+              [
+                -71.1329027,
+                42.3633771
+              ],
+              [
+                -71.1330272,
+                42.3633899
+              ],
+              [
+                -71.1331559,
+                42.3633998
+              ],
+              [
+                -71.1332719,
+                42.3634051
+              ],
+              [
+                -71.1333989,
+                42.3634097
+              ],
+              [
+                -71.1336078,
+                42.3634122
+              ],
+              [
+                -71.1337827,
+                42.3634052
+              ],
+              [
+                -71.1339206,
+                42.3633939
+              ],
+              [
+                -71.134042,
+                42.3633795
+              ],
+              [
+                -71.1344342,
+                42.363329
+              ],
+              [
+                -71.1347264,
+                42.3632841
+              ],
+              [
+                -71.1349065,
+                42.363257
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1310457,
+                42.3630954
+              ],
+              [
+                -71.1311091,
+                42.3630908
+              ],
+              [
+                -71.1311689,
+                42.3630877
+              ],
+              [
+                -71.1312346,
+                42.3630854
+              ],
+              [
+                -71.1313032,
+                42.3630863
+              ],
+              [
+                -71.1313698,
+                42.3630903
+              ],
+              [
+                -71.1314327,
+                42.3630975
+              ],
+              [
+                -71.1314983,
+                42.3631083
+              ],
+              [
+                -71.1315403,
+                42.3631169
+              ],
+              [
+                -71.1315971,
+                42.3631286
+              ],
+              [
+                -71.1317561,
+                42.3631641
+              ],
+              [
+                -71.1320685,
+                42.3632364
+              ],
+              [
+                -71.1320893,
+                42.363241
+              ],
+              [
+                -71.1321997,
+                42.3632656
+              ],
+              [
+                -71.1322129,
+                42.3632685
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Westen Ave at Everett St",
+        "Unknown",
+        "Unknown",
+        "Joseph M. Smith Community Health Center",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.365011,
+      "centroid_lng": -71.118582,
+      "radius_m": 76.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1189073,
+                42.3640984
+              ],
+              [
+                -71.119549,
+                42.3640466
+              ],
+              [
+                -71.1199423,
+                42.3640148
+              ],
+              [
+                -71.1200058,
+                42.3640097
+              ],
+              [
+                -71.1201044,
+                42.3640017
+              ],
+              [
+                -71.1202042,
+                42.3639936
+              ],
+              [
+                -71.1202648,
+                42.3639887
+              ],
+              [
+                -71.1202998,
+                42.3639859
+              ],
+              [
+                -71.1203111,
+                42.363985
+              ],
+              [
+                -71.1204328,
+                42.3639752
+              ],
+              [
+                -71.1205487,
+                42.3639658
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1202042,
+                42.3639936
+              ],
+              [
+                -71.1202124,
+                42.3640477
+              ],
+              [
+                -71.1202156,
+                42.3640686
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Harvard University Housing - 111 Western Ave. at Soldiers Field Park",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.366644,
+      "centroid_lng": -71.120437,
+      "radius_m": 102.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1202042,
+                42.3639936
+              ],
+              [
+                -71.1202124,
+                42.3640477
+              ],
+              [
+                -71.1202156,
+                42.3640686
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1189073,
+                42.3640984
+              ],
+              [
+                -71.119549,
+                42.3640466
+              ],
+              [
+                -71.1199423,
+                42.3640148
+              ],
+              [
+                -71.1200058,
+                42.3640097
+              ],
+              [
+                -71.1201044,
+                42.3640017
+              ],
+              [
+                -71.1202042,
+                42.3639936
+              ],
+              [
+                -71.1202648,
+                42.3639887
+              ],
+              [
+                -71.1202998,
+                42.3639859
+              ],
+              [
+                -71.1203111,
+                42.363985
+              ],
+              [
+                -71.1204328,
+                42.3639752
+              ],
+              [
+                -71.1205487,
+                42.3639658
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.364318,
+      "centroid_lng": -71.131626,
+      "radius_m": 78.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1310457,
+                42.3630954
+              ],
+              [
+                -71.1310476,
+                42.3631216
+              ],
+              [
+                -71.1310483,
+                42.36315
+              ],
+              [
+                -71.1310392,
+                42.3631968
+              ],
+              [
+                -71.1310345,
+                42.3632095
+              ],
+              [
+                -71.1310253,
+                42.3632346
+              ],
+              [
+                -71.1310133,
+                42.3632582
+              ],
+              [
+                -71.1304619,
+                42.3641869
+              ],
+              [
+                -71.1304484,
+                42.3642133
+              ],
+              [
+                -71.1304206,
+                42.364254
+              ],
+              [
+                -71.1303864,
+                42.3643044
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "unclassified",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1310457,
+                42.3630954
+              ],
+              [
+                -71.1311091,
+                42.3630908
+              ],
+              [
+                -71.1311689,
+                42.3630877
+              ],
+              [
+                -71.1312346,
+                42.3630854
+              ],
+              [
+                -71.1313032,
+                42.3630863
+              ],
+              [
+                -71.1313698,
+                42.3630903
+              ],
+              [
+                -71.1314327,
+                42.3630975
+              ],
+              [
+                -71.1314983,
+                42.3631083
+              ],
+              [
+                -71.1315403,
+                42.3631169
+              ],
+              [
+                -71.1315971,
+                42.3631286
+              ],
+              [
+                -71.1317561,
+                42.3631641
+              ],
+              [
+                -71.1320685,
+                42.3632364
+              ],
+              [
+                -71.1320893,
+                42.363241
+              ],
+              [
+                -71.1321997,
+                42.3632656
+              ],
+              [
+                -71.1322129,
+                42.3632685
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "unclassified",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1303864,
+                42.3643044
+              ],
+              [
+                -71.1303105,
+                42.3642493
+              ],
+              [
+                -71.1302673,
+                42.3642146
+              ],
+              [
+                -71.1298688,
+                42.3639863
+              ],
+              [
+                -71.1297538,
+                42.3639232
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "unclassified",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Willie O'Ree Community Street Hockey Rink",
+        "Unknown",
+        "Major General Casey Amphitheater"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.368425,
+      "centroid_lng": -71.1236,
+      "radius_m": 127.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1237858,
+                42.3682632
+              ],
+              [
+                -71.1237619,
+                42.3682916
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1244931,
+                42.3675313
+              ],
+              [
+                -71.123869,
+                42.3681696
+              ],
+              [
+                -71.1238423,
+                42.3681987
+              ],
+              [
+                -71.1238148,
+                42.3682295
+              ],
+              [
+                -71.1237858,
+                42.3682632
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1257746,
+                42.3662208
+              ],
+              [
+                -71.1256031,
+                42.3663962
+              ],
+              [
+                -71.1252626,
+                42.3667443
+              ],
+              [
+                -71.124998,
+                42.367015
+              ],
+              [
+                -71.1245923,
+                42.3674299
+              ],
+              [
+                -71.1244931,
+                42.3675313
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes - Harvard Stadium"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.36614,
+      "centroid_lng": -71.130654,
+      "radius_m": 84.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1303864,
+                42.3643044
+              ],
+              [
+                -71.1303645,
+                42.3643324
+              ],
+              [
+                -71.1303427,
+                42.3643639
+              ],
+              [
+                -71.1302919,
+                42.3644506
+              ],
+              [
+                -71.1301279,
+                42.3647328
+              ],
+              [
+                -71.130073,
+                42.3648268
+              ],
+              [
+                -71.1299623,
+                42.3650185
+              ],
+              [
+                -71.129941,
+                42.3650373
+              ],
+              [
+                -71.1299135,
+                42.3650523
+              ],
+              [
+                -71.1298864,
+                42.3650596
+              ],
+              [
+                -71.1298539,
+                42.3650619
+              ],
+              [
+                -71.1298077,
+                42.3650569
+              ],
+              [
+                -71.1297529,
+                42.3650407
+              ],
+              [
+                -71.1294336,
+                42.364938
+              ],
+              [
+                -71.1293485,
+                42.3649042
+              ],
+              [
+                -71.1292644,
+                42.3648633
+              ],
+              [
+                -71.1287748,
+                42.3645996
+              ],
+              [
+                -71.1283901,
+                42.3644002
+              ],
+              [
+                -71.1283603,
+                42.3643799
+              ],
+              [
+                -71.1282588,
+                42.3643087
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1303864,
+                42.3643044
+              ],
+              [
+                -71.1303105,
+                42.3642493
+              ],
+              [
+                -71.1302673,
+                42.3642146
+              ],
+              [
+                -71.1298688,
+                42.3639863
+              ],
+              [
+                -71.1297538,
+                42.3639232
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Soldiers Field",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.361686,
+      "centroid_lng": -71.130717,
+      "radius_m": 7.4,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Rockland Trust"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.362507,
+      "centroid_lng": -71.127245,
+      "radius_m": 27.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1276188,
+                42.3633865
+              ],
+              [
+                -71.1279696,
+                42.3633568
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1279696,
+                42.3633568
+              ],
+              [
+                -71.1284495,
+                42.3633141
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1276188,
+                42.3633865
+              ],
+              [
+                -71.1276235,
+                42.3634326
+              ],
+              [
+                -71.1276273,
+                42.3634702
+              ],
+              [
+                -71.1276612,
+                42.3636719
+              ],
+              [
+                -71.1276971,
+                42.3637885
+              ],
+              [
+                -71.1277318,
+                42.363866
+              ],
+              [
+                -71.1277825,
+                42.363946
+              ],
+              [
+                -71.127833,
+                42.3640047
+              ],
+              [
+                -71.1278916,
+                42.3640706
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.366147,
+      "centroid_lng": -71.134929,
+      "radius_m": 56.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes",
+        "Herter Park Amphitheater"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.372281,
+      "centroid_lng": -71.123321,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Henrietta's Table"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.365386,
+      "centroid_lng": -71.125574,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1282588,
+                42.3643087
+              ],
+              [
+                -71.1282188,
+                42.3643382
+              ],
+              [
+                -71.1281251,
+                42.3644071
+              ],
+              [
+                -71.1274607,
+                42.3648963
+              ],
+              [
+                -71.1266396,
+                42.3655006
+              ],
+              [
+                -71.1264919,
+                42.3656108
+              ],
+              [
+                -71.1264116,
+                42.3656706
+              ],
+              [
+                -71.1263316,
+                42.3657315
+              ],
+              [
+                -71.1262535,
+                42.3657933
+              ],
+              [
+                -71.1261748,
+                42.365858
+              ],
+              [
+                -71.1261006,
+                42.3659198
+              ],
+              [
+                -71.1260286,
+                42.3659819
+              ],
+              [
+                -71.1259692,
+                42.3660362
+              ],
+              [
+                -71.1259106,
+                42.3660901
+              ],
+              [
+                -71.1258447,
+                42.3661528
+              ],
+              [
+                -71.1257746,
+                42.3662208
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1257746,
+                42.3662208
+              ],
+              [
+                -71.1256031,
+                42.3663962
+              ],
+              [
+                -71.1252626,
+                42.3667443
+              ],
+              [
+                -71.124998,
+                42.367015
+              ],
+              [
+                -71.1245923,
+                42.3674299
+              ],
+              [
+                -71.1244931,
+                42.3675313
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250008062",
+            "debug_color": "#176f16",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ohiri Field"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 44,
+    "centroid_lat": 42.371812,
+    "centroid_lng": -71.121337,
+    "radius_m": 210.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 18,
+      "retail": 24,
+      "services": 2
+    },
+    "road_name": "North Harvard Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1237858,
+              42.3682632
+            ],
+            [
+              -71.1237619,
+              42.3682916
+            ]
+          ]
+        },
+        "properties": {
+          "name": "North Harvard Street",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 44,
+          "geoid": "250250008062",
+          "debug_color": "#176f16",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Grafton Street Pub & Grill",
+      "Bluebikes - Harvard Kennedy School at Bennett St / Eliot St",
+      "Regattabar",
+      "Noir",
+      "Charlie's Kitchen",
+      "IHOP",
+      "Shays Pub and Wine Bar",
+      "Unknown",
+      "The Harvard Shop",
+      "Benedetto"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3682643,
+      "lng": -71.1237848,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682655,
+      "lng": -71.1237839,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682666,
+      "lng": -71.1237829,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682677,
+      "lng": -71.123782,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682689,
+      "lng": -71.123781,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.36827,
+      "lng": -71.1237801,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682712,
+      "lng": -71.1237791,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682723,
+      "lng": -71.1237782,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682734,
+      "lng": -71.1237772,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682746,
+      "lng": -71.1237762,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682757,
+      "lng": -71.1237753,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682768,
+      "lng": -71.1237743,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368278,
+      "lng": -71.1237734,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682791,
+      "lng": -71.1237724,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682802,
+      "lng": -71.1237715,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682814,
+      "lng": -71.1237705,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682825,
+      "lng": -71.1237695,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682836,
+      "lng": -71.1237686,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682848,
+      "lng": -71.1237676,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682859,
+      "lng": -71.1237667,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682871,
+      "lng": -71.1237657,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682882,
+      "lng": -71.1237648,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682893,
+      "lng": -71.1237638,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682905,
+      "lng": -71.1237629,
+      "heading": 31.9,
+      "corridor_idx": 0,
+      "road_name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3638126,
+      "lng": -71.1295523,
+      "heading": 126.6,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.363702,
+      "lng": -71.1293508,
+      "heading": 126.6,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3636675,
+      "lng": -71.12929,
+      "heading": 131.6,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3636584,
+      "lng": -71.1292761,
+      "heading": 131.6,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.363649,
+      "lng": -71.1292621,
+      "heading": 132.3,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3636394,
+      "lng": -71.1292478,
+      "heading": 132.3,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3636298,
+      "lng": -71.1292338,
+      "heading": 135.2,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.36362,
+      "lng": -71.1292208,
+      "heading": 135.2,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3642799,
+      "lng": -71.1303527,
+      "heading": 134.5,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3642554,
+      "lng": -71.1303189,
+      "heading": 134.5,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3642377,
+      "lng": -71.1302961,
+      "heading": 137.4,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3642223,
+      "lng": -71.1302769,
+      "heading": 137.4,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3641639,
+      "lng": -71.1301787,
+      "heading": 127.8,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3640624,
+      "lng": -71.1300016,
+      "heading": 127.8,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3639793,
+      "lng": -71.129856,
+      "heading": 126.6,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3639512,
+      "lng": -71.1298049,
+      "heading": 126.6,
+      "corridor_idx": 1,
+      "road_name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3637984,
+      "lng": -71.1226279,
+      "heading": 263.6,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3637762,
+      "lng": -71.1228958,
+      "heading": 263.7,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3637718,
+      "lng": -71.1229495,
+      "heading": 263.7,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3638262,
+      "lng": -71.1222924,
+      "heading": 263.6,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3638244,
+      "lng": -71.122315,
+      "heading": 263.6,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3638225,
+      "lng": -71.1223375,
+      "heading": 263.6,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3639507,
+      "lng": -71.1207359,
+      "heading": 263.8,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3639072,
+      "lng": -71.1212741,
+      "heading": 263.9,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3638347,
+      "lng": -71.1221863,
+      "heading": 263.9,
+      "corridor_idx": 2,
+      "road_name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367743,
+      "lng": -71.1309479,
+      "heading": 27.8,
+      "corridor_idx": 3,
+      "road_name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3681252,
+      "lng": -71.1307086,
+      "heading": 21.9,
+      "corridor_idx": 3,
+      "road_name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3685141,
+      "lng": -71.1305142,
+      "heading": 18.1,
+      "corridor_idx": 3,
+      "road_name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3689139,
+      "lng": -71.1303629,
+      "heading": 13.3,
+      "corridor_idx": 3,
+      "road_name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3693218,
+      "lng": -71.1302568,
+      "heading": 8.0,
+      "corridor_idx": 3,
+      "road_name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3697572,
+      "lng": -71.1301954,
+      "heading": 4.2,
+      "corridor_idx": 3,
+      "road_name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3712641,
+      "lng": -71.1301317,
+      "heading": 1.2,
+      "corridor_idx": 3,
+      "road_name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3644976,
+      "lng": -71.1302646,
+      "heading": 23.2,
+      "corridor_idx": 4,
+      "road_name": "South Campus Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3650248,
+      "lng": -71.1299552,
+      "heading": 39.9,
+      "corridor_idx": 4,
+      "road_name": "South Campus Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3650607,
+      "lng": -71.1298702,
+      "heading": 84.5,
+      "corridor_idx": 4,
+      "road_name": "South Campus Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3649722,
+      "lng": -71.12954,
+      "heading": 113.5,
+      "corridor_idx": 4,
+      "road_name": "South Campus Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3646435,
+      "lng": -71.1288564,
+      "heading": 126.1,
+      "corridor_idx": 4,
+      "road_name": "South Campus Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.367865,
+      "lng": -71.1308655,
+      "heading": 25.6,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3683864,
+      "lng": -71.1305708,
+      "heading": 18.1,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3689139,
+      "lng": -71.1303629,
+      "heading": 13.3,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3694633,
+      "lng": -71.13023,
+      "heading": 5.6,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3705573,
+      "lng": -71.1301591,
+      "heading": 1.7,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3634552,
+      "lng": -71.1276258,
+      "heading": 355.7,
+      "corridor_idx": 6,
+      "road_name": "Academic Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3636952,
+      "lng": -71.1276684,
+      "heading": 347.2,
+      "corridor_idx": 6,
+      "road_name": "Academic Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3638505,
+      "lng": -71.1277249,
+      "heading": 341.7,
+      "corridor_idx": 6,
+      "road_name": "Academic Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3639695,
+      "lng": -71.1278027,
+      "heading": 327.6,
+      "corridor_idx": 6,
+      "road_name": "Academic Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3633716,
+      "lng": -71.1277942,
+      "heading": 263.5,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3633354,
+      "lng": -71.1282096,
+      "heading": 263.1,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3632943,
+      "lng": -71.1286718,
+      "heading": 263.1,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3640207,
+      "lng": -71.1202083,
+      "heading": 353.6,
+      "corridor_idx": 9,
+      "road_name": "Kresge Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3640477,
+      "lng": -71.1202124,
+      "heading": 353.5,
+      "corridor_idx": 9,
+      "road_name": "Kresge Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3640582,
+      "lng": -71.120214,
+      "heading": 353.5,
+      "corridor_idx": 9,
+      "road_name": "Kresge Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681987,
+      "lng": -71.1238423,
+      "heading": 33.4,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682774,
+      "lng": -71.1237738,
+      "heading": 31.9,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3668797,
+      "lng": -71.1251303,
+      "heading": 35.8,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3634025,
+      "lng": -71.1332139,
+      "heading": 273.5,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3631083,
+      "lng": -71.1314983,
+      "heading": 285.5,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3639936,
+      "lng": -71.1202042,
+      "heading": 263.8,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3640477,
+      "lng": -71.1202124,
+      "heading": 353.5,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3640477,
+      "lng": -71.1202124,
+      "heading": 353.5,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3639936,
+      "lng": -71.1202042,
+      "heading": 263.8,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3632346,
+      "lng": -71.1310253,
+      "heading": 20.6,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3631083,
+      "lng": -71.1314983,
+      "heading": 285.5,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3682774,
+      "lng": -71.1237738,
+      "heading": 31.9,
+      "corridor_idx": 15,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681987,
+      "lng": -71.1238423,
+      "heading": 33.4,
+      "corridor_idx": 15,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3650607,
+      "lng": -71.1298702,
+      "heading": 84.5,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3642146,
+      "lng": -71.1302673,
+      "heading": 127.8,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3633716,
+      "lng": -71.1277942,
+      "heading": 263.5,
+      "corridor_idx": 18,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3633354,
+      "lng": -71.1282096,
+      "heading": 263.1,
+      "corridor_idx": 18,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3657624,
+      "lng": -71.1262926,
+      "heading": 43.0,
+      "corridor_idx": 21,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3668797,
+      "lng": -71.1251303,
+      "heading": 35.8,
+      "corridor_idx": 21,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "North Harvard Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Ivy Lane",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Western Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Soldiers Field Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "South Campus Drive",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Academic Way",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Kresge Way",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:17Z"
+}

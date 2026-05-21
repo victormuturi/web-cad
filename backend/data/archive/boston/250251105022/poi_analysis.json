@@ -1,0 +1,648 @@
+{
+  "geoid": "250251105022",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28186325536914,
+    "lng": -71.13092613097628
+  },
+  "income": 0,
+  "total_pois": 241,
+  "commercial_pois": 58,
+  "commercial_ratio": 0.241,
+  "poi_composition": {
+    "civic": 11,
+    "other": 9,
+    "services": 3,
+    "retail": 35,
+    "finance": 3,
+    "food_drink": 11,
+    "recreation": 163,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 23,
+      "centroid_lat": 42.286301,
+      "centroid_lng": -71.12886,
+      "radius_m": 241.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 17,
+        "food_drink": 5
+      },
+      "road_name": "Rosemere Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1278484,
+                42.2849374
+              ],
+              [
+                -71.1278451,
+                42.2849943
+              ],
+              [
+                -71.127821,
+                42.2853179
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rosemere Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 23,
+            "geoid": "250251105022",
+            "debug_color": "#d007d2",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Roslindale Post Office",
+        "Rozzie Bound Co-op",
+        "Napper Tandy",
+        "Shanti",
+        "Chilacates",
+        "Mi Finca Mexican Food & Pizzeria",
+        "sweeties",
+        "Village Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.286592,
+      "centroid_lng": -71.130171,
+      "radius_m": 104.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 4,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": "Kittredge Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1294514,
+                42.284453
+              ],
+              [
+                -71.129502,
+                42.2844425
+              ],
+              [
+                -71.1297505,
+                42.2844041
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kittredge Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250251105022",
+            "debug_color": "#d007d2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Fornax",
+        "Unknown",
+        "Unknown",
+        "Blue Star",
+        "Sophia\u2019s Grotto",
+        "Midnight Morning",
+        "Tremont Credit Union",
+        "Sullivan\u2019s Pharmacy & Medical Supply",
+        "the Square Root",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.286876,
+      "centroid_lng": -71.136731,
+      "radius_m": 71.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Busted Knuckle Bicycle Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277945,
+      "centroid_lng": -71.137023,
+      "radius_m": 129.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bani",
+        "Pleasant Cafe",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.288084,
+      "centroid_lng": -71.126654,
+      "radius_m": 24.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Target"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283466,
+      "centroid_lng": -71.131076,
+      "radius_m": 4.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": "Atherton Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.13095,
+                42.283148
+              ],
+              [
+                -71.1309105,
+                42.2831843
+              ],
+              [
+                -71.1302236,
+                42.2838129
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Atherton Avenue",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251105022",
+            "debug_color": "#d007d2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281524,
+      "centroid_lng": -71.133356,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Otis Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.132459,
+                42.2813103
+              ],
+              [
+                -71.131912,
+                42.281798
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Otis Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251105022",
+            "debug_color": "#d007d2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.283859,
+      "centroid_lng": -71.128576,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Poplar Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.128823,
+                42.285331
+              ],
+              [
+                -71.1287461,
+                42.2850944
+              ],
+              [
+                -71.1287283,
+                42.2850396
+              ],
+              [
+                -71.1287151,
+                42.2849759
+              ],
+              [
+                -71.1286823,
+                42.2848576
+              ],
+              [
+                -71.1286698,
+                42.2848124
+              ],
+              [
+                -71.1285645,
+                42.284433
+              ],
+              [
+                -71.1285015,
+                42.2842117
+              ],
+              [
+                -71.128499,
+                42.284203
+              ],
+              [
+                -71.1284809,
+                42.2841495
+              ],
+              [
+                -71.1283198,
+                42.2836736
+              ],
+              [
+                -71.12828,
+                42.283556
+              ],
+              [
+                -71.1282632,
+                42.2835028
+              ],
+              [
+                -71.128124,
+                42.283062
+              ],
+              [
+                -71.1281216,
+                42.2830568
+              ],
+              [
+                -71.128046,
+                42.28289
+              ],
+              [
+                -71.1279705,
+                42.2827266
+              ],
+              [
+                -71.127942,
+                42.282665
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Poplar Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251105022",
+            "debug_color": "#d007d2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Same Day Flower Delivery Boston MA"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.287565,
+      "centroid_lng": -71.134782,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 23,
+    "centroid_lat": 42.286301,
+    "centroid_lng": -71.12886,
+    "radius_m": 241.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 17,
+      "food_drink": 5
+    },
+    "road_name": "Rosemere Court",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1278484,
+              42.2849374
+            ],
+            [
+              -71.1278451,
+              42.2849943
+            ],
+            [
+              -71.127821,
+              42.2853179
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Rosemere Court",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 23,
+          "geoid": "250251105022",
+          "debug_color": "#d007d2",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Roslindale Post Office",
+      "Rozzie Bound Co-op",
+      "Napper Tandy",
+      "Shanti",
+      "Chilacates",
+      "Mi Finca Mexican Food & Pizzeria",
+      "sweeties",
+      "Village Market",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2849462,
+      "lng": -71.1278479,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2849549,
+      "lng": -71.1278474,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2849637,
+      "lng": -71.1278469,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2849724,
+      "lng": -71.1278464,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2849812,
+      "lng": -71.1278459,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2849899,
+      "lng": -71.1278454,
+      "heading": 2.5,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2850192,
+      "lng": -71.1278432,
+      "heading": 3.2,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.285069,
+      "lng": -71.1278395,
+      "heading": 3.2,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2851188,
+      "lng": -71.1278358,
+      "heading": 3.2,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2851685,
+      "lng": -71.1278321,
+      "heading": 3.2,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2852183,
+      "lng": -71.1278284,
+      "heading": 3.2,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2852681,
+      "lng": -71.1278247,
+      "heading": 3.2,
+      "corridor_idx": 0,
+      "road_name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2844507,
+      "lng": -71.1294626,
+      "heading": 254.3,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2844483,
+      "lng": -71.1294739,
+      "heading": 254.3,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.284446,
+      "lng": -71.1294851,
+      "heading": 254.3,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2844437,
+      "lng": -71.1294964,
+      "heading": 254.3,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2844382,
+      "lng": -71.1295296,
+      "heading": 258.2,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2844297,
+      "lng": -71.1295848,
+      "heading": 258.2,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2844212,
+      "lng": -71.1296401,
+      "heading": 258.2,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2844126,
+      "lng": -71.1296953,
+      "heading": 258.2,
+      "corridor_idx": 1,
+      "road_name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Rosemere Court",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Kittredge Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Atherton Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Otis Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Poplar Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:56Z"
+}

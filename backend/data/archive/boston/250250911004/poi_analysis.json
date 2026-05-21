@@ -1,0 +1,934 @@
+{
+  "geoid": "250250911004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.314441825700094,
+    "lng": -71.05834135919994
+  },
+  "income": 0,
+  "total_pois": 122,
+  "commercial_pois": 52,
+  "commercial_ratio": 0.426,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 18,
+    "retail": 27,
+    "recreation": 29,
+    "other": 21,
+    "food_drink": 16,
+    "services": 4,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.312275,
+      "centroid_lng": -71.057629,
+      "radius_m": 119.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5,
+        "office": 3
+      },
+      "road_name": "Treadway Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.058025,
+                42.312863
+              ],
+              [
+                -71.0580497,
+                42.3129311
+              ],
+              [
+                -71.05807,
+                42.312987
+              ],
+              [
+                -71.058119,
+                42.313204
+              ],
+              [
+                -71.0582221,
+                42.3136022
+              ],
+              [
+                -71.0582889,
+                42.3138286
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Treadway Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250911004",
+            "debug_color": "#02f656",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "King Do",
+        "Unknown",
+        "Unknown",
+        "JJ's Irish Pub & Grill",
+        "Shanti",
+        "Blue Bikes",
+        "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+        "Yeanie's Burgers and Social",
+        "Harp + Bard Restaurant & Bar"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.318991,
+      "centroid_lng": -71.056722,
+      "radius_m": 179.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.056755,
+                42.314923
+              ],
+              [
+                -71.0567139,
+                42.3151741
+              ],
+              [
+                -71.0567008,
+                42.3152614
+              ],
+              [
+                -71.0566932,
+                42.3153431
+              ],
+              [
+                -71.0566837,
+                42.3154244
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250911004",
+            "debug_color": "#02f656",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "T&T Hair Salon",
+        "Cappy's Convenience",
+        "Unknown",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "Blue Bikes",
+        "The Banshee"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.308933,
+      "centroid_lng": -71.058005,
+      "radius_m": 139.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "dbar",
+        "Burger King",
+        "Phu Cuong"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.32131,
+      "centroid_lng": -71.056677,
+      "radius_m": 28.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Sugar Bowl",
+        "Speedway",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31166,
+      "centroid_lng": -71.05384,
+      "radius_m": 14.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McKenna's Cafe",
+        "The Daily",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.31735,
+      "centroid_lng": -71.064737,
+      "radius_m": 58.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Uphams Corner - Ramsey St at Dudley St",
+        "Comfort Kitchen"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315021,
+      "centroid_lng": -71.063124,
+      "radius_m": 96.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alves Market",
+        "St. Mary's Center for Women and Children"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.314436,
+      "centroid_lng": -71.059966,
+      "radius_m": 41.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Delicias Del Caribe",
+        "US Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.318321,
+      "centroid_lng": -71.050797,
+      "radius_m": 12.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market Pharmacy",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318651,
+      "centroid_lng": -71.061098,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coleen's Flower Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320882,
+      "centroid_lng": -71.060928,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320121,
+      "centroid_lng": -71.053318,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314737,
+      "centroid_lng": -71.056609,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0568245,
+                42.314659
+              ],
+              [
+                -71.0568032,
+                42.3147401
+              ],
+              [
+                -71.056755,
+                42.314923
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250911004",
+            "debug_color": "#02f656",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.056873,
+                42.314438
+              ],
+              [
+                -71.0568388,
+                42.314594
+              ],
+              [
+                -71.0568245,
+                42.314659
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250911004",
+            "debug_color": "#02f656",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.056755,
+                42.314923
+              ],
+              [
+                -71.0567139,
+                42.3151741
+              ],
+              [
+                -71.0567008,
+                42.3152614
+              ],
+              [
+                -71.0566932,
+                42.3153431
+              ],
+              [
+                -71.0566837,
+                42.3154244
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250911004",
+            "debug_color": "#02f656",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ba Le"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.309059,
+      "centroid_lng": -71.052869,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.312275,
+    "centroid_lng": -71.057629,
+    "radius_m": 119.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 5,
+      "office": 3
+    },
+    "road_name": "Treadway Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.058025,
+              42.312863
+            ],
+            [
+              -71.0580497,
+              42.3129311
+            ],
+            [
+              -71.05807,
+              42.312987
+            ],
+            [
+              -71.058119,
+              42.313204
+            ],
+            [
+              -71.0582221,
+              42.3136022
+            ],
+            [
+              -71.0582889,
+              42.3138286
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Treadway Road",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 12,
+          "geoid": "250250911004",
+          "debug_color": "#02f656",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "King Do",
+      "Unknown",
+      "Unknown",
+      "JJ's Irish Pub & Grill",
+      "Shanti",
+      "Blue Bikes",
+      "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+      "Yeanie's Burgers and Social",
+      "Harp + Bard Restaurant & Bar"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3128772,
+      "lng": -71.0580301,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3128914,
+      "lng": -71.0580353,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3129056,
+      "lng": -71.0580404,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3129197,
+      "lng": -71.0580456,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3129334,
+      "lng": -71.0580505,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3129451,
+      "lng": -71.0580548,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3129567,
+      "lng": -71.058059,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3129684,
+      "lng": -71.0580632,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.31298,
+      "lng": -71.0580675,
+      "heading": 345.0,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3130051,
+      "lng": -71.0580741,
+      "heading": 350.5,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3130503,
+      "lng": -71.0580843,
+      "heading": 350.5,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3130955,
+      "lng": -71.0580945,
+      "heading": 350.5,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3131407,
+      "lng": -71.0581047,
+      "heading": 350.5,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3131859,
+      "lng": -71.0581149,
+      "heading": 350.5,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3132538,
+      "lng": -71.0581319,
+      "heading": 349.2,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3133367,
+      "lng": -71.0581534,
+      "heading": 349.2,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3134197,
+      "lng": -71.0581748,
+      "heading": 349.2,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3135026,
+      "lng": -71.0581963,
+      "heading": 349.2,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3135856,
+      "lng": -71.0582178,
+      "heading": 349.2,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3136399,
+      "lng": -71.0582332,
+      "heading": 347.7,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3136871,
+      "lng": -71.0582471,
+      "heading": 347.7,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3137343,
+      "lng": -71.0582611,
+      "heading": 347.7,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3137814,
+      "lng": -71.058275,
+      "heading": 347.7,
+      "corridor_idx": 0,
+      "road_name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3149687,
+      "lng": -71.0567475,
+      "heading": 6.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3150143,
+      "lng": -71.0567401,
+      "heading": 6.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.31506,
+      "lng": -71.0567326,
+      "heading": 6.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3151056,
+      "lng": -71.0567251,
+      "heading": 6.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3151513,
+      "lng": -71.0567176,
+      "heading": 6.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.315182,
+      "lng": -71.0567127,
+      "heading": 6.3,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3151979,
+      "lng": -71.0567103,
+      "heading": 6.3,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3152138,
+      "lng": -71.0567079,
+      "heading": 6.3,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3152297,
+      "lng": -71.0567056,
+      "heading": 6.3,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3152455,
+      "lng": -71.0567032,
+      "heading": 6.3,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3152614,
+      "lng": -71.0567008,
+      "heading": 3.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3152763,
+      "lng": -71.0566994,
+      "heading": 3.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3152911,
+      "lng": -71.056698,
+      "heading": 3.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.315306,
+      "lng": -71.0566967,
+      "heading": 3.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3153208,
+      "lng": -71.0566953,
+      "heading": 3.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3153357,
+      "lng": -71.0566939,
+      "heading": 3.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3153505,
+      "lng": -71.0566923,
+      "heading": 4.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3153653,
+      "lng": -71.0566906,
+      "heading": 4.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3153801,
+      "lng": -71.0566889,
+      "heading": 4.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3153948,
+      "lng": -71.0566872,
+      "heading": 4.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3154096,
+      "lng": -71.0566854,
+      "heading": 4.9,
+      "corridor_idx": 1,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3147401,
+      "lng": -71.0568032,
+      "heading": 11.0,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.314594,
+      "lng": -71.0568388,
+      "heading": 9.2,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Treadway Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:51Z"
+}

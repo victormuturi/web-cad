@@ -1,0 +1,561 @@
+{
+  "geoid": "250251302001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29022041502325,
+    "lng": -71.14913748097557
+  },
+  "income": 0,
+  "total_pois": 336,
+  "commercial_pois": 28,
+  "commercial_ratio": 0.083,
+  "poi_composition": {
+    "other": 14,
+    "civic": 4,
+    "recreation": 290,
+    "services": 5,
+    "retail": 7,
+    "food_drink": 10,
+    "office": 5,
+    "finance": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.285844,
+      "centroid_lng": -71.154775,
+      "radius_m": 130.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 6,
+        "office": 1,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "The Real Deal",
+        "Sugar Baking Co.",
+        "Recreo Coffee & Roasterie",
+        "Planet Fitness",
+        "Phu-Ket Thai Restaurant",
+        "Comella's Restaurants West Roxbury",
+        "Bread Thyme",
+        "Boston Ale House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.287299,
+      "centroid_lng": -71.15112,
+      "radius_m": 149.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 4,
+        "food_drink": 2
+      },
+      "road_name": "Esther Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.148751,
+                42.287883
+              ],
+              [
+                -71.148739,
+                42.287971
+              ],
+              [
+                -71.148704,
+                42.288185
+              ],
+              [
+                -71.148577,
+                42.2886802
+              ],
+              [
+                -71.148567,
+                42.288743
+              ],
+              [
+                -71.148504,
+                42.288999
+              ],
+              [
+                -71.148449,
+                42.289124
+              ],
+              [
+                -71.148402,
+                42.289194
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Esther Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251302001",
+            "debug_color": "#a6c3fe",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.148402,
+                42.289194
+              ],
+              [
+                -71.1483746,
+                42.2892282
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Esther Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251302001",
+            "debug_color": "#a6c3fe",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Speedway",
+        "Adis Bike World",
+        "Sharon Korean Kitchen",
+        "Roche Bros.",
+        "Speedway",
+        "Himalayan Bistro",
+        "Nails Maxx Company",
+        "Zoots Dry Cleaning"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.294846,
+      "centroid_lng": -71.153871,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shell",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.286417,
+      "centroid_lng": -71.144929,
+      "radius_m": 12.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Exodus Bagels",
+        "Exodus Bagels"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286274,
+      "centroid_lng": -71.148302,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "West Roxbury Parkway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1479369,
+                42.287033
+              ],
+              [
+                -71.1478961,
+                42.2870088
+              ],
+              [
+                -71.1478808,
+                42.2869971
+              ],
+              [
+                -71.1478608,
+                42.2869788
+              ],
+              [
+                -71.1478366,
+                42.286954
+              ],
+              [
+                -71.1478286,
+                42.2869448
+              ],
+              [
+                -71.1478163,
+                42.2869307
+              ],
+              [
+                -71.1477968,
+                42.2869044
+              ],
+              [
+                -71.1477837,
+                42.2868836
+              ],
+              [
+                -71.1477706,
+                42.2868576
+              ],
+              [
+                -71.147761,
+                42.2868344
+              ],
+              [
+                -71.1477534,
+                42.2868107
+              ],
+              [
+                -71.1477467,
+                42.2867825
+              ],
+              [
+                -71.1477436,
+                42.2867622
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251302001",
+            "debug_color": "#a6c3fe",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1477436,
+                42.2867622
+              ],
+              [
+                -71.1477363,
+                42.2867818
+              ],
+              [
+                -71.1477247,
+                42.2868102
+              ],
+              [
+                -71.1477136,
+                42.2868308
+              ],
+              [
+                -71.147701,
+                42.2868615
+              ],
+              [
+                -71.1476803,
+                42.2869106
+              ],
+              [
+                -71.1476631,
+                42.2869449
+              ],
+              [
+                -71.1476489,
+                42.2869689
+              ],
+              [
+                -71.1476333,
+                42.2869873
+              ],
+              [
+                -71.1476145,
+                42.287003
+              ],
+              [
+                -71.1475947,
+                42.287015
+              ],
+              [
+                -71.1475702,
+                42.287027
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251302001",
+            "debug_color": "#a6c3fe",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1475184,
+                42.2878927
+              ],
+              [
+                -71.147547,
+                42.287866
+              ],
+              [
+                -71.1475949,
+                42.2878199
+              ],
+              [
+                -71.1476431,
+                42.2877581
+              ],
+              [
+                -71.1476703,
+                42.2877143
+              ],
+              [
+                -71.1477058,
+                42.2876734
+              ],
+              [
+                -71.1477347,
+                42.2876522
+              ],
+              [
+                -71.1477681,
+                42.2876336
+              ],
+              [
+                -71.1478045,
+                42.2876189
+              ],
+              [
+                -71.1478579,
+                42.2876026
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251302001",
+            "debug_color": "#a6c3fe",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1474332,
+                42.2875085
+              ],
+              [
+                -71.1474481,
+                42.2875298
+              ],
+              [
+                -71.147466,
+                42.2875634
+              ],
+              [
+                -71.1474822,
+                42.2876021
+              ],
+              [
+                -71.1474945,
+                42.2876376
+              ],
+              [
+                -71.1475037,
+                42.2876711
+              ],
+              [
+                -71.1475054,
+                42.2876801
+              ],
+              [
+                -71.1475125,
+                42.2877175
+              ],
+              [
+                -71.1475191,
+                42.2877634
+              ],
+              [
+                -71.1475216,
+                42.2877996
+              ],
+              [
+                -71.1475231,
+                42.2878336
+              ],
+              [
+                -71.1475229,
+                42.2878634
+              ],
+              [
+                -71.1475184,
+                42.2878927
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Roxbury Parkway",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251302001",
+            "debug_color": "#a6c3fe",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "B&G Dental"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.285844,
+    "centroid_lng": -71.154775,
+    "radius_m": 130.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 3,
+      "food_drink": 6,
+      "office": 1,
+      "finance": 1,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "The Real Deal",
+      "Sugar Baking Co.",
+      "Recreo Coffee & Roasterie",
+      "Planet Fitness",
+      "Phu-Ket Thai Restaurant",
+      "Comella's Restaurants West Roxbury",
+      "Bread Thyme",
+      "Boston Ale House"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2881315,
+      "lng": -71.1487128,
+      "heading": 6.9,
+      "corridor_idx": 1,
+      "road_name": "Esther Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2887116,
+      "lng": -71.148572,
+      "heading": 6.7,
+      "corridor_idx": 1,
+      "road_name": "Esther Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2890302,
+      "lng": -71.1484903,
+      "heading": 18.0,
+      "corridor_idx": 1,
+      "road_name": "Esther Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2892025,
+      "lng": -71.1483951,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "Esther Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2892111,
+      "lng": -71.1483883,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "Esther Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2892196,
+      "lng": -71.1483815,
+      "heading": 30.7,
+      "corridor_idx": 1,
+      "road_name": "Esther Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Esther Road",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "West Roxbury Parkway",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:36Z"
+}

@@ -1,0 +1,654 @@
+{
+  "geoid": "250250510003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.3842071942531,
+    "lng": -71.01893980033438
+  },
+  "income": 0,
+  "total_pois": 161,
+  "commercial_pois": 39,
+  "commercial_ratio": 0.242,
+  "poi_composition": {
+    "other": 52,
+    "office": 18,
+    "food_drink": 5,
+    "finance": 3,
+    "retail": 11,
+    "services": 2,
+    "transit": 1,
+    "recreation": 65,
+    "civic": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.383163,
+      "centroid_lng": -71.01265,
+      "radius_m": 184.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 8,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.38032,
+      "centroid_lng": -71.024306,
+      "radius_m": 224.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": "Chaucer Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0211941,
+                42.3830489
+              ],
+              [
+                -71.0210719,
+                42.3830932
+              ],
+              [
+                -71.0210618,
+                42.3830969
+              ],
+              [
+                -71.0200823,
+                42.3834524
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Chaucer Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250510003",
+            "debug_color": "#e5a766",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "The UPS Store",
+        "Neptune Convenience",
+        "Unknown",
+        "First Priorities Credit Union"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.387208,
+      "centroid_lng": -71.026787,
+      "radius_m": 73.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Micro Pantry: Jordan Boys and Girls Club / Highland Park",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.386241,
+      "centroid_lng": -71.010037,
+      "radius_m": 89.2,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "food_drink": 1,
+        "finance": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Burger King",
+        "Rockland Trust",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.384898,
+      "centroid_lng": -71.010838,
+      "radius_m": 109.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Selma's Kitchen",
+        "Bluebikes",
+        "Royal's Roast Beef"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.385028,
+      "centroid_lng": -71.015616,
+      "radius_m": 135.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 1
+      },
+      "road_name": "Byron Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0166321,
+                42.3839736
+              ],
+              [
+                -71.0166917,
+                42.3840123
+              ],
+              [
+                -71.0167103,
+                42.3840207
+              ],
+              [
+                -71.0167607,
+                42.3840434
+              ],
+              [
+                -71.0168222,
+                42.3840647
+              ],
+              [
+                -71.0169117,
+                42.3840889
+              ],
+              [
+                -71.0199776,
+                42.384774
+              ],
+              [
+                -71.0200432,
+                42.3847886
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Byron Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250510003",
+            "debug_color": "#e5a766",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Planet Fitness",
+        "Richdale's",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.382605,
+      "centroid_lng": -71.018773,
+      "radius_m": 49.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0197847,
+                42.3835616
+              ],
+              [
+                -71.0192702,
+                42.3837503
+              ],
+              [
+                -71.0191822,
+                42.3837826
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250510003",
+            "debug_color": "#e5a766",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0200823,
+                42.3834524
+              ],
+              [
+                -71.0197847,
+                42.3835616
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250510003",
+            "debug_color": "#e5a766",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Carlo's Market",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.379905,
+      "centroid_lng": -71.026552,
+      "radius_m": 12.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Frio Rico",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.388527,
+      "centroid_lng": -71.023577,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.383568,
+      "centroid_lng": -71.016131,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.38739,
+      "centroid_lng": -71.015691,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.383163,
+    "centroid_lng": -71.01265,
+    "radius_m": 184.4,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 8,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3830559,
+      "lng": -71.0211748,
+      "heading": 63.9,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830629,
+      "lng": -71.0211555,
+      "heading": 63.9,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830699,
+      "lng": -71.0211362,
+      "heading": 63.9,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830769,
+      "lng": -71.0211169,
+      "heading": 63.9,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830839,
+      "lng": -71.0210976,
+      "heading": 63.9,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830909,
+      "lng": -71.0210783,
+      "heading": 63.9,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830936,
+      "lng": -71.0210708,
+      "heading": 63.6,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830942,
+      "lng": -71.0210692,
+      "heading": 63.6,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830948,
+      "lng": -71.0210676,
+      "heading": 63.6,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830953,
+      "lng": -71.0210661,
+      "heading": 63.6,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830959,
+      "lng": -71.0210645,
+      "heading": 63.6,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3830965,
+      "lng": -71.0210629,
+      "heading": 63.6,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3831156,
+      "lng": -71.0210102,
+      "heading": 63.8,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3831717,
+      "lng": -71.0208556,
+      "heading": 63.8,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3832279,
+      "lng": -71.0207009,
+      "heading": 63.8,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.383284,
+      "lng": -71.0205463,
+      "heading": 63.8,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3833401,
+      "lng": -71.0203916,
+      "heading": 63.8,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3833963,
+      "lng": -71.020237,
+      "heading": 63.8,
+      "corridor_idx": 1,
+      "road_name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3840037,
+      "lng": -71.0166785,
+      "heading": 311.3,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.384017,
+      "lng": -71.016702,
+      "heading": 301.4,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3840283,
+      "lng": -71.0167271,
+      "heading": 301.4,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3840458,
+      "lng": -71.0167675,
+      "heading": 295.1,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3840623,
+      "lng": -71.0168154,
+      "heading": 295.1,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3840808,
+      "lng": -71.0168819,
+      "heading": 290.1,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3843934,
+      "lng": -71.0182743,
+      "heading": 286.8,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3847772,
+      "lng": -71.0199922,
+      "heading": 286.8,
+      "corridor_idx": 5,
+      "road_name": "Byron Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3836874,
+      "lng": -71.0194417,
+      "heading": 63.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3837611,
+      "lng": -71.0192409,
+      "heading": 63.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3834888,
+      "lng": -71.0199831,
+      "heading": 63.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3835252,
+      "lng": -71.0198839,
+      "heading": 63.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Chaucer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Byron Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:46Z"
+}

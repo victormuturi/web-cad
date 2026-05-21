@@ -1,0 +1,542 @@
+{
+  "geoid": "250250004021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34202295958899,
+    "lng": -71.15663429137457
+  },
+  "income": 0,
+  "total_pois": 206,
+  "commercial_pois": 45,
+  "commercial_ratio": 0.218,
+  "poi_composition": {
+    "services": 4,
+    "transit": 1,
+    "civic": 13,
+    "other": 56,
+    "finance": 3,
+    "food_drink": 13,
+    "retail": 10,
+    "office": 15,
+    "recreation": 91
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.341536,
+      "centroid_lng": -71.153147,
+      "radius_m": 186.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 3,
+        "food_drink": 7,
+        "services": 1
+      },
+      "road_name": "Hatherly Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.155977,
+                42.3433
+              ],
+              [
+                -71.1559279,
+                42.343284
+              ],
+              [
+                -71.1539863,
+                42.3426684
+              ],
+              [
+                -71.1539537,
+                42.3426566
+              ],
+              [
+                -71.153849,
+                42.342605
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hatherly Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 13,
+            "geoid": "250250004021",
+            "debug_color": "#0b8daa",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "2 Life Communities",
+        "Cumberland Farms",
+        "Fuel America",
+        "Huntington Market",
+        "Blue Bikes",
+        "Cumberland Farms",
+        "In House Cafe",
+        "Moogys",
+        "Gyro City",
+        "Achilito's Taqueria"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.348349,
+      "centroid_lng": -71.15784,
+      "radius_m": 227.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 3,
+        "finance": 1,
+        "food_drink": 2,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "Unknown",
+        "Domino's",
+        "Chipotle",
+        "Allston-Brighton Food Pantry",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.336667,
+      "centroid_lng": -71.151566,
+      "radius_m": 77.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "7-Eleven",
+        "Ccc's Cleveland Circle Convenience",
+        "Agoro's Pizza Bar & Grill Brighton",
+        "Bank of America",
+        "Fin's Sushi & Grill",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348119,
+      "centroid_lng": -71.153667,
+      "radius_m": 110.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 1,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bank of America",
+        "Tina's Hair Salon",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344557,
+      "centroid_lng": -71.161283,
+      "radius_m": 138.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cafe 129",
+        "Eddie Pellagrini Diamond",
+        "Unknown",
+        "Boston College Softball Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348161,
+      "centroid_lng": -71.160018,
+      "radius_m": 66.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34505,
+      "centroid_lng": -71.159842,
+      "radius_m": 15.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 13,
+    "centroid_lat": 42.341536,
+    "centroid_lng": -71.153147,
+    "radius_m": 186.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "office": 2,
+      "retail": 3,
+      "food_drink": 7,
+      "services": 1
+    },
+    "road_name": "Hatherly Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.155977,
+              42.3433
+            ],
+            [
+              -71.1559279,
+              42.343284
+            ],
+            [
+              -71.1539863,
+              42.3426684
+            ],
+            [
+              -71.1539537,
+              42.3426566
+            ],
+            [
+              -71.153849,
+              42.342605
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hatherly Road",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 13,
+          "geoid": "250250004021",
+          "debug_color": "#0b8daa",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "2 Life Communities",
+      "Cumberland Farms",
+      "Fuel America",
+      "Huntington Market",
+      "Blue Bikes",
+      "Cumberland Farms",
+      "In House Cafe",
+      "Moogys",
+      "Gyro City",
+      "Achilito's Taqueria"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3432979,
+      "lng": -71.1559705,
+      "heading": 113.8,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3432957,
+      "lng": -71.1559639,
+      "heading": 113.8,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3432936,
+      "lng": -71.1559574,
+      "heading": 113.8,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3432915,
+      "lng": -71.1559508,
+      "heading": 113.8,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3432893,
+      "lng": -71.1559443,
+      "heading": 113.8,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3432872,
+      "lng": -71.1559377,
+      "heading": 113.8,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3432851,
+      "lng": -71.1559312,
+      "heading": 113.8,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.343243,
+      "lng": -71.1557985,
+      "heading": 113.2,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3431609,
+      "lng": -71.1555396,
+      "heading": 113.2,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3430788,
+      "lng": -71.1552807,
+      "heading": 113.2,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3429967,
+      "lng": -71.1550218,
+      "heading": 113.2,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3429146,
+      "lng": -71.1547629,
+      "heading": 113.2,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3428326,
+      "lng": -71.1545041,
+      "heading": 113.2,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3427505,
+      "lng": -71.1542452,
+      "heading": 113.2,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426684,
+      "lng": -71.1539863,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426668,
+      "lng": -71.153982,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426653,
+      "lng": -71.1539776,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426637,
+      "lng": -71.1539733,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426621,
+      "lng": -71.1539689,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426605,
+      "lng": -71.1539646,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.342659,
+      "lng": -71.1539602,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426574,
+      "lng": -71.1539559,
+      "heading": 116.1,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426532,
+      "lng": -71.1539467,
+      "heading": 123.7,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426463,
+      "lng": -71.1539328,
+      "heading": 123.7,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426394,
+      "lng": -71.1539188,
+      "heading": 123.7,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426325,
+      "lng": -71.1539048,
+      "heading": 123.7,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426256,
+      "lng": -71.1538909,
+      "heading": 123.7,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426188,
+      "lng": -71.1538769,
+      "heading": 123.7,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3426119,
+      "lng": -71.153863,
+      "heading": 123.7,
+      "corridor_idx": 0,
+      "road_name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hatherly Road",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:37Z"
+}

@@ -1,0 +1,1522 @@
+{
+  "geoid": "250250606021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.344130453480574,
+    "lng": -71.04611074636324
+  },
+  "income": 0,
+  "total_pois": 285,
+  "commercial_pois": 157,
+  "commercial_ratio": 0.551,
+  "poi_composition": {
+    "other": 51,
+    "transit": 3,
+    "food_drink": 48,
+    "retail": 102,
+    "civic": 2,
+    "entertainment": 2,
+    "recreation": 72,
+    "finance": 2,
+    "office": 3
+  },
+  "dominant_usage": "retail",
+  "commercial_corridors": [
+    {
+      "poi_count": 40,
+      "centroid_lat": 42.350164,
+      "centroid_lng": -71.048866,
+      "radius_m": 190.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 11,
+        "retail": 28,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Lucky's Lounge",
+        "The Smoke Shop BBQ",
+        "Row 34",
+        "Pastoral",
+        "Mooo....",
+        "Bartaco",
+        "Dig",
+        "Asurion Phone & Tech Repair",
+        "City Tap",
+        "Pink Taco"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 29,
+      "centroid_lat": 42.350389,
+      "centroid_lng": -71.044942,
+      "radius_m": 118.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 26,
+        "food_drink": 3
+      },
+      "road_name": "Summer Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0454314,
+                42.3479343
+              ],
+              [
+                -71.0453339,
+                42.3478825
+              ],
+              [
+                -71.0447571,
+                42.3475763
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Summer Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 29,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0447571,
+                42.3475763
+              ],
+              [
+                -71.0444395,
+                42.3474079
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Summer Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 29,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Chipotle",
+        "Y\u014dKi Express",
+        "Madras Dosa Company",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.348218,
+      "centroid_lng": -71.04029,
+      "radius_m": 149.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6
+      },
+      "road_name": "D Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0422701,
+                42.3462643
+              ],
+              [
+                -71.0422995,
+                42.3462378
+              ],
+              [
+                -71.0423543,
+                42.3461889
+              ],
+              [
+                -71.0425977,
+                42.3459672
+              ]
+            ]
+          },
+          "properties": {
+            "name": "D Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0425584,
+                42.3458599
+              ],
+              [
+                -71.0422677,
+                42.3461073
+              ],
+              [
+                -71.0422429,
+                42.3461287
+              ],
+              [
+                -71.0422139,
+                42.3461522
+              ],
+              [
+                -71.0421822,
+                42.3461768
+              ],
+              [
+                -71.0421481,
+                42.3462013
+              ]
+            ]
+          },
+          "properties": {
+            "name": "D Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0425977,
+                42.3459672
+              ],
+              [
+                -71.0429275,
+                42.3456672
+              ],
+              [
+                -71.0429527,
+                42.3456459
+              ],
+              [
+                -71.0430342,
+                42.3455753
+              ]
+            ]
+          },
+          "properties": {
+            "name": "D Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 12,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "LTK: The Legal Test Kitchen",
+        "Seaport Social",
+        "Capiz Bar & Lounge",
+        "Morton's The Steakhouse",
+        "Larry J's",
+        "Eddie Merlot's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.349671,
+      "centroid_lng": -71.04334,
+      "radius_m": 173.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0447571,
+                42.3475763
+              ],
+              [
+                -71.0444395,
+                42.3474079
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 12,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0444395,
+                42.3474079
+              ],
+              [
+                -71.0440285,
+                42.34719
+              ],
+              [
+                -71.0440101,
+                42.3471802
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 12,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0454314,
+                42.3479343
+              ],
+              [
+                -71.0453339,
+                42.3478825
+              ],
+              [
+                -71.0447571,
+                42.3475763
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 12,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Blue State Coffee",
+        "Rosa Mexicano",
+        "Tamo",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Van Leeuwen Ice Cream"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.339229,
+      "centroid_lng": -71.051236,
+      "radius_m": 102.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 5,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "W Broadway at D St",
+        "Unknown",
+        "Unknown",
+        "Broadway's Pastry & Coffee Shop",
+        "Lulu Green",
+        "Pizzeria 260",
+        "Croke",
+        "TD Bank",
+        "Burger King"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.34101,
+      "centroid_lng": -71.053807,
+      "radius_m": 185.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "finance": 1,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": "C Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0501482,
+                42.3417019
+              ],
+              [
+                -71.0500781,
+                42.3417622
+              ],
+              [
+                -71.049511,
+                42.3422503
+              ],
+              [
+                -71.0494573,
+                42.3422973
+              ],
+              [
+                -71.0494234,
+                42.3423269
+              ],
+              [
+                -71.0493973,
+                42.3423498
+              ],
+              [
+                -71.0493462,
+                42.3423945
+              ]
+            ]
+          },
+          "properties": {
+            "name": "C Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 10,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Rondo's Submarine Sandwiches",
+        "City of Boston Credit Union",
+        "J&J Mini-Mart",
+        "Unknown",
+        "Unknown",
+        "Bar Volpe",
+        "Olga's Kafe",
+        "Lenox Sophia",
+        "True Fitness",
+        "Amrheins"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.345935,
+      "centroid_lng": -71.043376,
+      "radius_m": 156.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "entertainment": 1,
+        "retail": 3
+      },
+      "road_name": "Fargo Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0430342,
+                42.3455753
+              ],
+              [
+                -71.0429472,
+                42.3455258
+              ],
+              [
+                -71.0429171,
+                42.3455079
+              ],
+              [
+                -71.0428868,
+                42.3454898
+              ],
+              [
+                -71.0428367,
+                42.3454585
+              ],
+              [
+                -71.0424192,
+                42.3451884
+              ],
+              [
+                -71.0423864,
+                42.3451677
+              ],
+              [
+                -71.0415043,
+                42.3445933
+              ],
+              [
+                -71.0414383,
+                42.3445493
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fargo Street",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Birch Bar",
+        "Sauciety",
+        "M.J. O'Connor's",
+        "Starbucks",
+        "Laugh Boston",
+        "Jimmy John's",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337438,
+      "centroid_lng": -71.048731,
+      "radius_m": 94.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Loco Taqueria & Oyster Bar",
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348783,
+      "centroid_lng": -71.0449,
+      "radius_m": 143.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0454314,
+                42.3479343
+              ],
+              [
+                -71.0453339,
+                42.3478825
+              ],
+              [
+                -71.0447571,
+                42.3475763
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0447571,
+                42.3475763
+              ],
+              [
+                -71.0444395,
+                42.3474079
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0444395,
+                42.3474079
+              ],
+              [
+                -71.0440285,
+                42.34719
+              ],
+              [
+                -71.0440101,
+                42.3471802
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344476,
+      "centroid_lng": -71.052288,
+      "radius_m": 149.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "entertainment": 1
+      },
+      "road_name": "Louis Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0481523,
+                42.3440418
+              ],
+              [
+                -71.0489028,
+                42.344526
+              ],
+              [
+                -71.0493848,
+                42.3448376
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Louis Street",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Boston Lyric Opera"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.349744,
+      "centroid_lng": -71.044043,
+      "radius_m": 146.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0454314,
+                42.3479343
+              ],
+              [
+                -71.0453339,
+                42.3478825
+              ],
+              [
+                -71.0447571,
+                42.3475763
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0447571,
+                42.3475763
+              ],
+              [
+                -71.0444395,
+                42.3474079
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0444395,
+                42.3474079
+              ],
+              [
+                -71.0440285,
+                42.34719
+              ],
+              [
+                -71.0440101,
+                42.3471802
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Savr",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.344402,
+      "centroid_lng": -71.044097,
+      "radius_m": 4.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": "Bullock Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0446701,
+                42.3440885
+              ],
+              [
+                -71.0445483,
+                42.3440149
+              ],
+              [
+                -71.0438961,
+                42.3435991
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bullock Street",
+            "highway": "unclassified",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345416,
+      "centroid_lng": -71.037216,
+      "radius_m": 2.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Pete's Dockside"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.347276,
+      "centroid_lng": -71.050239,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sagarino's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33805,
+      "centroid_lng": -71.049813,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338229,
+      "centroid_lng": -71.044885,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.349412,
+      "centroid_lng": -71.044553,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0454314,
+                42.3479343
+              ],
+              [
+                -71.0453339,
+                42.3478825
+              ],
+              [
+                -71.0447571,
+                42.3475763
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250606021",
+            "debug_color": "#cca400",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.345737,
+      "centroid_lng": -71.046157,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thomas M Menino Convention & Exhibition Center"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 40,
+    "centroid_lat": 42.350164,
+    "centroid_lng": -71.048866,
+    "radius_m": 190.1,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 11,
+      "retail": 28,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Lucky's Lounge",
+      "The Smoke Shop BBQ",
+      "Row 34",
+      "Pastoral",
+      "Mooo....",
+      "Bartaco",
+      "Dig",
+      "Asurion Phone & Tech Repair",
+      "City Tap",
+      "Pink Taco"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3479239,
+      "lng": -71.0454119,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3479136,
+      "lng": -71.0453924,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3479032,
+      "lng": -71.0453729,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3478929,
+      "lng": -71.0453534,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3478825,
+      "lng": -71.0453339,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3478213,
+      "lng": -71.0452185,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.34776,
+      "lng": -71.0451032,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3476988,
+      "lng": -71.0449878,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3476375,
+      "lng": -71.0448725,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3475595,
+      "lng": -71.0447253,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3475426,
+      "lng": -71.0446936,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3475258,
+      "lng": -71.0446618,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3475089,
+      "lng": -71.0446301,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474921,
+      "lng": -71.0445983,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474753,
+      "lng": -71.0445665,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474584,
+      "lng": -71.0445348,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474416,
+      "lng": -71.044503,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474247,
+      "lng": -71.0444713,
+      "heading": 125.7,
+      "corridor_idx": 1,
+      "road_name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3462378,
+      "lng": -71.0422995,
+      "heading": 219.6,
+      "corridor_idx": 2,
+      "road_name": "D Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3461889,
+      "lng": -71.0423543,
+      "heading": 219.1,
+      "corridor_idx": 2,
+      "road_name": "D Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3461216,
+      "lng": -71.0422512,
+      "heading": 40.6,
+      "corridor_idx": 2,
+      "road_name": "D Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3461604,
+      "lng": -71.0422033,
+      "heading": 43.6,
+      "corridor_idx": 2,
+      "road_name": "D Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3456672,
+      "lng": -71.0429275,
+      "heading": 221.2,
+      "corridor_idx": 2,
+      "road_name": "D Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3456459,
+      "lng": -71.0429527,
+      "heading": 220.5,
+      "corridor_idx": 2,
+      "road_name": "D Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3475202,
+      "lng": -71.0446512,
+      "heading": 125.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.347464,
+      "lng": -71.0445454,
+      "heading": 125.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3472626,
+      "lng": -71.0441655,
+      "heading": 125.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3471867,
+      "lng": -71.0440224,
+      "heading": 125.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3478998,
+      "lng": -71.0453664,
+      "heading": 125.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3477804,
+      "lng": -71.0451416,
+      "heading": 125.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3417536,
+      "lng": -71.0500881,
+      "heading": 40.7,
+      "corridor_idx": 5,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3421108,
+      "lng": -71.049673,
+      "heading": 40.7,
+      "corridor_idx": 5,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3422772,
+      "lng": -71.0494803,
+      "heading": 40.2,
+      "corridor_idx": 5,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.34231,
+      "lng": -71.0494428,
+      "heading": 40.2,
+      "corridor_idx": 5,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3423334,
+      "lng": -71.0494159,
+      "heading": 40.1,
+      "corridor_idx": 5,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3423562,
+      "lng": -71.04939,
+      "heading": 40.2,
+      "corridor_idx": 5,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3455232,
+      "lng": -71.0429429,
+      "heading": 128.8,
+      "corridor_idx": 6,
+      "road_name": "Fargo Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3455027,
+      "lng": -71.0429084,
+      "heading": 128.9,
+      "corridor_idx": 6,
+      "road_name": "Fargo Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3454764,
+      "lng": -71.0428653,
+      "heading": 130.2,
+      "corridor_idx": 6,
+      "road_name": "Fargo Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3453042,
+      "lng": -71.0425981,
+      "heading": 131.2,
+      "corridor_idx": 6,
+      "road_name": "Fargo Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3451736,
+      "lng": -71.0423958,
+      "heading": 130.5,
+      "corridor_idx": 6,
+      "road_name": "Fargo Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446754,
+      "lng": -71.0416303,
+      "heading": 131.4,
+      "corridor_idx": 6,
+      "road_name": "Fargo Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3478825,
+      "lng": -71.0453339,
+      "heading": 125.7,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474921,
+      "lng": -71.0445983,
+      "heading": 125.7,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.34719,
+      "lng": -71.0440285,
+      "heading": 125.8,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3442839,
+      "lng": -71.0485275,
+      "heading": 311.1,
+      "corridor_idx": 9,
+      "road_name": "Louis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.344526,
+      "lng": -71.0489028,
+      "heading": 311.2,
+      "corridor_idx": 9,
+      "road_name": "Louis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3446818,
+      "lng": -71.0491438,
+      "heading": 311.2,
+      "corridor_idx": 9,
+      "road_name": "Louis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3478825,
+      "lng": -71.0453339,
+      "heading": 125.7,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474921,
+      "lng": -71.0445983,
+      "heading": 125.7,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.34719,
+      "lng": -71.0440285,
+      "heading": 125.8,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3440394,
+      "lng": -71.0445889,
+      "heading": 129.3,
+      "corridor_idx": 12,
+      "road_name": "Bullock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3438763,
+      "lng": -71.0443309,
+      "heading": 130.8,
+      "corridor_idx": 12,
+      "road_name": "Bullock Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3478998,
+      "lng": -71.0453664,
+      "heading": 125.7,
+      "corridor_idx": 17,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3477804,
+      "lng": -71.0451416,
+      "heading": 125.7,
+      "corridor_idx": 17,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Summer Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "D Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Fargo Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Louis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Bullock Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:11Z"
+}

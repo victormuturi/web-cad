@@ -1,0 +1,474 @@
+{
+  "geoid": "250251007004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.284725415715975,
+    "lng": -71.05344354001225
+  },
+  "income": 0,
+  "total_pois": 114,
+  "commercial_pois": 34,
+  "commercial_ratio": 0.298,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 8,
+    "services": 3,
+    "food_drink": 7,
+    "retail": 12,
+    "other": 52,
+    "recreation": 18,
+    "office": 10,
+    "finance": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.282606,
+      "centroid_lng": -71.055714,
+      "radius_m": 92.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 4,
+        "finance": 2
+      },
+      "road_name": "Adams Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0559395,
+                42.2828978
+              ],
+              [
+                -71.0559385,
+                42.2828633
+              ],
+              [
+                -71.05593,
+                42.2828311
+              ],
+              [
+                -71.0559171,
+                42.2827819
+              ],
+              [
+                -71.0558973,
+                42.2827605
+              ],
+              [
+                -71.0557628,
+                42.2826412
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adams Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 10,
+            "geoid": "250251007004",
+            "debug_color": "#222a43",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Landmark Public House",
+        "Greenhills Irish Bakery",
+        "Bluebikes",
+        "Eire Pub",
+        "Unknown",
+        "Unknown",
+        "Diamond Nails Spa",
+        "Lucy's American Tavern",
+        "McDonald's",
+        "Rockland Trust"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.287753,
+      "centroid_lng": -71.045468,
+      "radius_m": 118.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McGonagles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.283911,
+      "centroid_lng": -71.046712,
+      "radius_m": 155.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Gulf",
+        "CVS Pharmacy",
+        "Speedway",
+        "Staples",
+        "Papa Gino's",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.278364,
+      "centroid_lng": -71.052739,
+      "radius_m": 58.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.2915,
+      "centroid_lng": -71.056295,
+      "radius_m": 1.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.288331,
+      "centroid_lng": -71.046745,
+      "radius_m": 19.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Tedeschi Food Shops"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283888,
+      "centroid_lng": -71.049972,
+      "radius_m": 17.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286014,
+      "centroid_lng": -71.054527,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Delmont Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.054776,
+                42.286007
+              ],
+              [
+                -71.0547032,
+                42.285998
+              ],
+              [
+                -71.054453,
+                42.285967
+              ],
+              [
+                -71.054173,
+                42.285957
+              ],
+              [
+                -71.053921,
+                42.285969
+              ],
+              [
+                -71.053742,
+                42.285989
+              ],
+              [
+                -71.053378,
+                42.286079
+              ],
+              [
+                -71.052886,
+                42.286207
+              ],
+              [
+                -71.0528652,
+                42.2862124
+              ],
+              [
+                -71.0523969,
+                42.2863339
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Delmont Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251007004",
+            "debug_color": "#222a43",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280806,
+      "centroid_lng": -71.047635,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288188,
+      "centroid_lng": -71.05506,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Deli"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.282606,
+    "centroid_lng": -71.055714,
+    "radius_m": 92.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 4,
+      "finance": 2
+    },
+    "road_name": "Adams Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0559395,
+              42.2828978
+            ],
+            [
+              -71.0559385,
+              42.2828633
+            ],
+            [
+              -71.05593,
+              42.2828311
+            ],
+            [
+              -71.0559171,
+              42.2827819
+            ],
+            [
+              -71.0558973,
+              42.2827605
+            ],
+            [
+              -71.0557628,
+              42.2826412
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Adams Street",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 10,
+          "geoid": "250251007004",
+          "debug_color": "#222a43",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Landmark Public House",
+      "Greenhills Irish Bakery",
+      "Bluebikes",
+      "Eire Pub",
+      "Unknown",
+      "Unknown",
+      "Diamond Nails Spa",
+      "Lucy's American Tavern",
+      "McDonald's",
+      "Rockland Trust"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2828821,
+      "lng": -71.055939,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2828664,
+      "lng": -71.0559386,
+      "heading": 178.8,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2828516,
+      "lng": -71.0559354,
+      "heading": 168.9,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.282837,
+      "lng": -71.0559315,
+      "heading": 168.9,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2828177,
+      "lng": -71.0559265,
+      "heading": 169.0,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2827953,
+      "lng": -71.0559206,
+      "heading": 169.0,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.282778,
+      "lng": -71.0559135,
+      "heading": 145.6,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2827683,
+      "lng": -71.0559045,
+      "heading": 145.6,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2827497,
+      "lng": -71.0558851,
+      "heading": 140.2,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2826954,
+      "lng": -71.0558239,
+      "heading": 140.2,
+      "corridor_idx": 0,
+      "road_name": "Adams Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Adams Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Delmont Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:22Z"
+}

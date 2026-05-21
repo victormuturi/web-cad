@@ -1,0 +1,363 @@
+{
+  "geoid": "250250903001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31101251973806,
+    "lng": -71.07441140053267
+  },
+  "income": 0,
+  "total_pois": 70,
+  "commercial_pois": 21,
+  "commercial_ratio": 0.3,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 20,
+    "retail": 7,
+    "food_drink": 3,
+    "recreation": 21,
+    "other": 7,
+    "services": 2,
+    "entertainment": 1,
+    "office": 8
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.308579,
+      "centroid_lng": -71.081493,
+      "radius_m": 133.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 2,
+        "services": 1,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "New York Fried Chicken",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Stop & Shop",
+        "William E. Reed Auditorium",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.310227,
+      "centroid_lng": -71.075717,
+      "radius_m": 82.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Coleus Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.076105,
+                42.310018
+              ],
+              [
+                -71.075949,
+                42.310171
+              ],
+              [
+                -71.075623,
+                42.310495
+              ],
+              [
+                -71.075286,
+                42.3108
+              ],
+              [
+                -71.0751542,
+                42.3109132
+              ],
+              [
+                -71.075109,
+                42.310952
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Coleus Park",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250903001",
+            "debug_color": "#d57e87",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.309923,
+      "centroid_lng": -71.082793,
+      "radius_m": 24.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food For The Soul",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317502,
+      "centroid_lng": -71.075828,
+      "radius_m": 9.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.311769,
+      "centroid_lng": -71.080989,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Carmelo Bakery & Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305263,
+      "centroid_lng": -71.080062,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sage Family Dental"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.310303,
+      "centroid_lng": -71.073501,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31464,
+      "centroid_lng": -71.079822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.308579,
+    "centroid_lng": -71.081493,
+    "radius_m": 133.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5,
+      "food_drink": 2,
+      "services": 1,
+      "entertainment": 1,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "New York Fried Chicken",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Stop & Shop",
+      "William E. Reed Auditorium",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.310069,
+      "lng": -71.076053,
+      "heading": 37.0,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.31012,
+      "lng": -71.076001,
+      "heading": 37.0,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.310171,
+      "lng": -71.075949,
+      "heading": 36.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.310279,
+      "lng": -71.0758403,
+      "heading": 36.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.310387,
+      "lng": -71.0757317,
+      "heading": 36.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.310495,
+      "lng": -71.075623,
+      "heading": 39.3,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3105967,
+      "lng": -71.0755107,
+      "heading": 39.3,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3106983,
+      "lng": -71.0753983,
+      "heading": 39.3,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3108,
+      "lng": -71.075286,
+      "heading": 40.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3108377,
+      "lng": -71.0752421,
+      "heading": 40.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3108755,
+      "lng": -71.0751981,
+      "heading": 40.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3109132,
+      "lng": -71.0751542,
+      "heading": 40.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3109261,
+      "lng": -71.0751391,
+      "heading": 40.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3109391,
+      "lng": -71.0751241,
+      "heading": 40.7,
+      "corridor_idx": 1,
+      "road_name": "Coleus Park",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Coleus Park",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:37Z"
+}

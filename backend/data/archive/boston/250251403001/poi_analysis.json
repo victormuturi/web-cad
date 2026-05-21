@@ -1,0 +1,313 @@
+{
+  "geoid": "250251403001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.25676673835727,
+    "lng": -71.11858338775652
+  },
+  "income": 0,
+  "total_pois": 58,
+  "commercial_pois": 10,
+  "commercial_ratio": 0.172,
+  "poi_composition": {
+    "other": 22,
+    "transit": 2,
+    "civic": 11,
+    "services": 1,
+    "recreation": 13,
+    "food_drink": 7,
+    "retail": 1,
+    "office": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.256103,
+      "centroid_lng": -71.124259,
+      "radius_m": 80.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hyde Park Post Office",
+        "Talk and Wok Cafe",
+        "Ron\u2019s Gourmet Ice Cream and 20th Century Bowling Lanes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.252955,
+      "centroid_lng": -71.124787,
+      "radius_m": 26.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Only One Jamaican Restaurant III",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.254211,
+      "centroid_lng": -71.119558,
+      "radius_m": 57.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Second New Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1193572,
+                42.2539839
+              ],
+              [
+                -71.1193619,
+                42.254012
+              ],
+              [
+                -71.1193731,
+                42.2540343
+              ],
+              [
+                -71.1197139,
+                42.2544429
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Second New Way",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250251403001",
+            "debug_color": "#df10f5",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Fairmount Grille"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.252218,
+      "centroid_lng": -71.118193,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Fairmount Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1191141,
+                42.253654
+              ],
+              [
+                -71.1189011,
+                42.2538698
+              ],
+              [
+                -71.1188603,
+                42.2539038
+              ],
+              [
+                -71.1187885,
+                42.2539308
+              ],
+              [
+                -71.1188099,
+                42.2539384
+              ],
+              [
+                -71.1187992,
+                42.2539472
+              ],
+              [
+                -71.1187834,
+                42.2539653
+              ],
+              [
+                -71.1187704,
+                42.253983
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fairmount Court",
+            "highway": "unclassified",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251403001",
+            "debug_color": "#df10f5",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cappy's Pizzeria"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.257831,
+      "centroid_lng": -71.123209,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.256302,
+      "centroid_lng": -71.126915,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.256103,
+    "centroid_lng": -71.124259,
+    "radius_m": 80.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "services": 1,
+      "food_drink": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Hyde Park Post Office",
+      "Talk and Wok Cafe",
+      "Ron\u2019s Gourmet Ice Cream and 20th Century Bowling Lanes"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2539959,
+      "lng": -71.1193592,
+      "heading": 352.9,
+      "corridor_idx": 2,
+      "road_name": "Second New Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.254008,
+      "lng": -71.1193612,
+      "heading": 352.9,
+      "corridor_idx": 2,
+      "road_name": "Second New Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2540184,
+      "lng": -71.1193651,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Second New Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2540279,
+      "lng": -71.1193699,
+      "heading": 339.6,
+      "corridor_idx": 2,
+      "road_name": "Second New Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2540927,
+      "lng": -71.1194218,
+      "heading": 328.3,
+      "corridor_idx": 2,
+      "road_name": "Second New Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2542678,
+      "lng": -71.1195678,
+      "heading": 328.3,
+      "corridor_idx": 2,
+      "road_name": "Second New Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2538953,
+      "lng": -71.1188705,
+      "heading": 41.6,
+      "corridor_idx": 3,
+      "road_name": "Fairmount Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2539346,
+      "lng": -71.1187992,
+      "heading": 295.6,
+      "corridor_idx": 3,
+      "road_name": "Fairmount Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2539517,
+      "lng": -71.1187953,
+      "heading": 32.9,
+      "corridor_idx": 3,
+      "road_name": "Fairmount Court",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Second New Way",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Fairmount Court",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:00Z"
+}

@@ -1,0 +1,845 @@
+{
+  "geoid": "250251202011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.3047647294731,
+    "lng": -71.11298547657293
+  },
+  "income": 0,
+  "total_pois": 423,
+  "commercial_pois": 143,
+  "commercial_ratio": 0.338,
+  "poi_composition": {
+    "transit": 3,
+    "civic": 17,
+    "other": 159,
+    "recreation": 101,
+    "services": 11,
+    "retail": 73,
+    "food_drink": 31,
+    "entertainment": 1,
+    "office": 22,
+    "finance": 5
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 34,
+      "centroid_lat": 42.310854,
+      "centroid_lng": -71.114839,
+      "radius_m": 124.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 3,
+        "food_drink": 13,
+        "entertainment": 1,
+        "office": 1,
+        "finance": 2,
+        "retail": 14
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Atlantic Dental Partners.",
+        "Vee Vee",
+        "Caff\u00e8 Nero",
+        "JP Seafood Cafe",
+        "The Footlight Club",
+        "The Real Deal",
+        "Jamaica Hill Realty",
+        "CVS Pharmacy",
+        "Citizens Bank",
+        "Galway House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 30,
+      "centroid_lat": 42.308054,
+      "centroid_lng": -71.115281,
+      "radius_m": 232.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 21,
+        "food_drink": 4,
+        "office": 5
+      },
+      "road_name": "McBride Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1148735,
+                42.3059101
+              ],
+              [
+                -71.1147795,
+                42.3059299
+              ],
+              [
+                -71.1147701,
+                42.3059308
+              ],
+              [
+                -71.1146713,
+                42.3059398
+              ],
+              [
+                -71.1142611,
+                42.3059567
+              ],
+              [
+                -71.113271,
+                42.306005
+              ],
+              [
+                -71.112711,
+                42.306043
+              ],
+              [
+                -71.112102,
+                42.30608
+              ],
+              [
+                -71.111598,
+                42.306111
+              ],
+              [
+                -71.111386,
+                42.306126
+              ]
+            ]
+          },
+          "properties": {
+            "name": "McBride Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 30,
+            "geoid": "250251202011",
+            "debug_color": "#edf7ba",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ferris Wheels Bike Shop",
+        "Papercuts Bookshop",
+        "Unknown",
+        "Unknown",
+        "Miss Laura's Beauty Culture",
+        "Monumental Market",
+        "Viza Cafe",
+        "Fiore's Bakery",
+        "Unknown",
+        "Blue Bikes"
+      ]
+    },
+    {
+      "poi_count": 22,
+      "centroid_lat": 42.300358,
+      "centroid_lng": -71.113428,
+      "radius_m": 169.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "finance": 2,
+        "services": 1,
+        "retail": 12
+      },
+      "road_name": "Saint Mark Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1144485,
+                42.3023192
+              ],
+              [
+                -71.1143495,
+                42.3023189
+              ],
+              [
+                -71.1137592,
+                42.3023264
+              ],
+              [
+                -71.1136694,
+                42.3023482
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Saint Mark Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 22,
+            "geoid": "250251202011",
+            "debug_color": "#edf7ba",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Eugene O'Neills",
+        "Brassica Kitchen + Cafe",
+        "Forest Hills Check Cashing",
+        "Forest Hills Dental",
+        "Forest Hills Diner",
+        "Forest Hills Pizza",
+        "Tikki Masala",
+        "Unknown",
+        "J.J. Foley's Fireside Tavern",
+        "We Are Hair"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.305888,
+      "centroid_lng": -71.108347,
+      "radius_m": 152.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "services": 3,
+        "retail": 3,
+        "office": 6,
+        "finance": 1
+      },
+      "road_name": "Boynton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.111386,
+                42.306126
+              ],
+              [
+                -71.1113808,
+                42.306072
+              ],
+              [
+                -71.111346,
+                42.305712
+              ],
+              [
+                -71.111326,
+                42.305513
+              ],
+              [
+                -71.1113237,
+                42.3054834
+              ],
+              [
+                -71.1113259,
+                42.3054637
+              ],
+              [
+                -71.1113282,
+                42.3054526
+              ],
+              [
+                -71.1113338,
+                42.3054443
+              ],
+              [
+                -71.1113445,
+                42.3054342
+              ],
+              [
+                -71.1113626,
+                42.3054228
+              ],
+              [
+                -71.1113834,
+                42.3054111
+              ],
+              [
+                -71.1114155,
+                42.3054074
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Boynton Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 16,
+            "geoid": "250251202011",
+            "debug_color": "#edf7ba",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "JP Kitchen",
+        "Pure Dental",
+        "Third Cliff Bakery",
+        "Planet Fitness",
+        "The Cooperative Bank",
+        "Burritos Pizzeria",
+        "Unknown",
+        "Bluebikes",
+        "Midway Cafe",
+        "JP Car Wash"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.30494,
+      "centroid_lng": -71.114362,
+      "radius_m": 174.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Rosemary Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.112734,
+                42.304132
+              ],
+              [
+                -71.1127602,
+                42.3041616
+              ],
+              [
+                -71.11278,
+                42.304184
+              ],
+              [
+                -71.112859,
+                42.304213
+              ],
+              [
+                -71.113089,
+                42.304225
+              ],
+              [
+                -71.114377,
+                42.3042359
+              ],
+              [
+                -71.1145985,
+                42.3042409
+              ],
+              [
+                -71.114701,
+                42.3042451
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rosemary Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 13,
+            "geoid": "250251202011",
+            "debug_color": "#edf7ba",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Botanica San Miguel",
+        "Italian Pizza and Subs",
+        "JKC Deluxe Cleaners",
+        "Jeanie Johnston Pub & Grill",
+        "Maria's Hair Fashion & Day Spa",
+        "Nails 2000",
+        "Professional Barber Shop",
+        "Prophecy of the Beauty",
+        "Elleyo Handmade Jewelry Artisan Goods",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.308207,
+      "centroid_lng": -71.108139,
+      "radius_m": 114.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Ethos",
+        "Justice Resource Institute",
+        "Putnam Investments Community Children's Center",
+        "Thom Boston Metro Early Intervention",
+        "English High Basketball Courts",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.310237,
+      "centroid_lng": -71.107471,
+      "radius_m": 82.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Green Street T Stop",
+        "Unknown",
+        "Bottom Line",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.302981,
+      "centroid_lng": -71.111828,
+      "radius_m": 105.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 2
+      },
+      "road_name": "Spalding Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.114703,
+                42.303636
+              ],
+              [
+                -71.1146003,
+                42.3036338
+              ],
+              [
+                -71.114181,
+                42.303625
+              ],
+              [
+                -71.1138914,
+                42.3036199
+              ],
+              [
+                -71.11361,
+                42.303615
+              ],
+              [
+                -71.113268,
+                42.303618
+              ],
+              [
+                -71.113172,
+                42.303629
+              ],
+              [
+                -71.1131232,
+                42.3036468
+              ],
+              [
+                -71.113087,
+                42.30366
+              ],
+              [
+                -71.112862,
+                42.303771
+              ],
+              [
+                -71.11276,
+                42.30383
+              ],
+              [
+                -71.112723,
+                42.303898
+              ],
+              [
+                -71.112716,
+                42.304085
+              ],
+              [
+                -71.112734,
+                42.304132
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Spalding Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251202011",
+            "debug_color": "#edf7ba",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Instrumental Yoga",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.308443,
+      "centroid_lng": -71.105401,
+      "radius_m": 131.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Stan Hatoff's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.298193,
+      "centroid_lng": -71.114311,
+      "radius_m": 82.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Achilito's Taqueria",
+        "Unknown",
+        "METROVET Veterinary Clinic"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.306937,
+      "centroid_lng": -71.120729,
+      "radius_m": 63.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.301331,
+      "centroid_lng": -71.119101,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305149,
+      "centroid_lng": -71.110274,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Hall Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1121216,
+                42.3048243
+              ],
+              [
+                -71.112064,
+                42.3048519
+              ],
+              [
+                -71.111969,
+                42.304964
+              ],
+              [
+                -71.1118799,
+                42.305066
+              ],
+              [
+                -71.1118661,
+                42.3051051
+              ],
+              [
+                -71.1118663,
+                42.3053648
+              ],
+              [
+                -71.1118663,
+                42.3054027
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hall Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251202011",
+            "debug_color": "#edf7ba",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.309613,
+      "centroid_lng": -71.116381,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Pondside Dental Associates"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 34,
+    "centroid_lat": 42.310854,
+    "centroid_lng": -71.114839,
+    "radius_m": 124.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 3,
+      "food_drink": 13,
+      "entertainment": 1,
+      "office": 1,
+      "finance": 2,
+      "retail": 14
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Atlantic Dental Partners.",
+      "Vee Vee",
+      "Caff\u00e8 Nero",
+      "JP Seafood Cafe",
+      "The Footlight Club",
+      "The Real Deal",
+      "Jamaica Hill Realty",
+      "CVS Pharmacy",
+      "Citizens Bank",
+      "Galway House"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.30593,
+      "lng": -71.1147783,
+      "heading": 82.6,
+      "corridor_idx": 1,
+      "road_name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3059331,
+      "lng": -71.1147454,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3059461,
+      "lng": -71.1145175,
+      "heading": 86.8,
+      "corridor_idx": 1,
+      "road_name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3059808,
+      "lng": -71.113766,
+      "heading": 86.2,
+      "corridor_idx": 1,
+      "road_name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3060288,
+      "lng": -71.112921,
+      "heading": 84.8,
+      "corridor_idx": 1,
+      "road_name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3060708,
+      "lng": -71.1122542,
+      "heading": 85.3,
+      "corridor_idx": 1,
+      "road_name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3061071,
+      "lng": -71.111661,
+      "heading": 85.2,
+      "corridor_idx": 1,
+      "road_name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3023191,
+      "lng": -71.114399,
+      "heading": 90.2,
+      "corridor_idx": 2,
+      "road_name": "Saint Mark Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3023189,
+      "lng": -71.1143495,
+      "heading": 89.0,
+      "corridor_idx": 2,
+      "road_name": "Saint Mark Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3023227,
+      "lng": -71.1140544,
+      "heading": 89.0,
+      "corridor_idx": 2,
+      "road_name": "Saint Mark Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3023264,
+      "lng": -71.1137592,
+      "heading": 71.8,
+      "corridor_idx": 2,
+      "road_name": "Saint Mark Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3023373,
+      "lng": -71.1137143,
+      "heading": 71.8,
+      "corridor_idx": 2,
+      "road_name": "Saint Mark Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3056722,
+      "lng": -71.111342,
+      "heading": 175.7,
+      "corridor_idx": 3,
+      "road_name": "Boynton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3054755,
+      "lng": -71.1113246,
+      "heading": 184.7,
+      "corridor_idx": 3,
+      "road_name": "Boynton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3054476,
+      "lng": -71.1113316,
+      "heading": 206.5,
+      "corridor_idx": 3,
+      "road_name": "Boynton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3054251,
+      "lng": -71.111359,
+      "heading": 229.6,
+      "corridor_idx": 3,
+      "road_name": "Boynton Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "McBride Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Saint Mark Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Boynton Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Rosemary Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Spalding Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Hall Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:10Z"
+}

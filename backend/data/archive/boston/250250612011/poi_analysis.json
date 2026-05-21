@@ -1,0 +1,1422 @@
+{
+  "geoid": "250250612011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33260760546415,
+    "lng": -71.057650304699
+  },
+  "income": 0,
+  "total_pois": 117,
+  "commercial_pois": 57,
+  "commercial_ratio": 0.487,
+  "poi_composition": {
+    "civic": 8,
+    "other": 14,
+    "food_drink": 12,
+    "retail": 19,
+    "finance": 1,
+    "recreation": 38,
+    "services": 2,
+    "office": 23
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.329279,
+      "centroid_lng": -71.05672,
+      "radius_m": 120.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6,
+        "office": 3
+      },
+      "road_name": "Preble Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0569716,
+                42.329498
+              ],
+              [
+                -71.0567947,
+                42.3294727
+              ],
+              [
+                -71.05676,
+                42.3294677
+              ],
+              [
+                -71.0563041,
+                42.3294023
+              ],
+              [
+                -71.0562037,
+                42.3293866
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Preble Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 15,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0562037,
+                42.3293866
+              ],
+              [
+                -71.0559239,
+                42.3293428
+              ],
+              [
+                -71.0556885,
+                42.3293091
+              ],
+              [
+                -71.0552535,
+                42.3292576
+              ],
+              [
+                -71.0551804,
+                42.3292509
+              ],
+              [
+                -71.0550166,
+                42.329243
+              ],
+              [
+                -71.0547309,
+                42.3292326
+              ],
+              [
+                -71.0544367,
+                42.3292306
+              ],
+              [
+                -71.0543432,
+                42.3292331
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Preble Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 15,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Baltic European Delicatessen",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe Polonia",
+        "Small Victories",
+        "Andrew Square House Of Pizza",
+        "Unknown",
+        "Unknown",
+        "Armani Barber Shop"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.328222,
+      "centroid_lng": -71.050745,
+      "radius_m": 157.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 9
+      },
+      "road_name": "Liberty Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0534877,
+                42.3288276
+              ],
+              [
+                -71.0534853,
+                42.3291742
+              ],
+              [
+                -71.053488,
+                42.3292589
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Liberty Place",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.327743,
+      "centroid_lng": -71.060928,
+      "radius_m": 172.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "finance": 1
+      },
+      "road_name": "Frontage Road Northbound",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0607923,
+                42.3306487
+              ],
+              [
+                -71.0614294,
+                42.3310814
+              ],
+              [
+                -71.0615171,
+                42.3311448
+              ],
+              [
+                -71.0615933,
+                42.3312057
+              ],
+              [
+                -71.0616473,
+                42.3312568
+              ],
+              [
+                -71.0616883,
+                42.3313014
+              ],
+              [
+                -71.0618033,
+                42.3314388
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Frontage Road Northbound",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Best Buy",
+        "T-Mobile",
+        "Santander",
+        "Marshalls",
+        "TJ Maxx"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334957,
+      "centroid_lng": -71.056207,
+      "radius_m": 94.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0570314,
+                42.3337231
+              ],
+              [
+                -71.0570331,
+                42.3338759
+              ],
+              [
+                -71.0570423,
+                42.3347177
+              ],
+              [
+                -71.0570473,
+                42.3349137
+              ],
+              [
+                -71.0570498,
+                42.3350851
+              ],
+              [
+                -71.0570526,
+                42.3352626
+              ],
+              [
+                -71.0570609,
+                42.3356311
+              ],
+              [
+                -71.0570628,
+                42.3358021
+              ],
+              [
+                -71.0570686,
+                42.3360996
+              ],
+              [
+                -71.0570712,
+                42.3362765
+              ],
+              [
+                -71.0570824,
+                42.3368139
+              ],
+              [
+                -71.0570884,
+                42.3370781
+              ],
+              [
+                -71.0570956,
+                42.337386
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0570144,
+                42.3328323
+              ],
+              [
+                -71.0570147,
+                42.3328455
+              ],
+              [
+                -71.0570152,
+                42.3328732
+              ],
+              [
+                -71.057026,
+                42.3334433
+              ],
+              [
+                -71.0570314,
+                42.3337231
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Speedway",
+        "Cannonball Cafe",
+        "Unknown",
+        "Speedway",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.338526,
+      "centroid_lng": -71.053502,
+      "radius_m": 26.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.330399,
+      "centroid_lng": -71.056961,
+      "radius_m": 35.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": "Humboldt Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0571744,
+                42.3308085
+              ],
+              [
+                -71.057134,
+                42.3308126
+              ],
+              [
+                -71.0570635,
+                42.3308133
+              ],
+              [
+                -71.0569761,
+                42.3308141
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Humboldt Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0575943,
+                42.3308006
+              ],
+              [
+                -71.0575179,
+                42.3307992
+              ],
+              [
+                -71.0571744,
+                42.3308085
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Humboldt Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tedeschi food shops",
+        "Bluebikes",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337285,
+      "centroid_lng": -71.056233,
+      "radius_m": 81.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": "Milhender Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0569989,
+                42.3375983
+              ],
+              [
+                -71.0570758,
+                42.3376228
+              ],
+              [
+                -71.0570913,
+                42.3376271
+              ],
+              [
+                -71.0571063,
+                42.3376299
+              ],
+              [
+                -71.0571208,
+                42.3376315
+              ],
+              [
+                -71.0571389,
+                42.337633
+              ],
+              [
+                -71.057166,
+                42.3376338
+              ],
+              [
+                -71.0571946,
+                42.3376344
+              ],
+              [
+                -71.0572267,
+                42.3376342
+              ],
+              [
+                -71.0572737,
+                42.337634
+              ],
+              [
+                -71.0580459,
+                42.3376298
+              ],
+              [
+                -71.0581158,
+                42.3376312
+              ],
+              [
+                -71.0581802,
+                42.337636
+              ],
+              [
+                -71.0582543,
+                42.3376434
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Milhender Place",
+            "highway": "unclassified",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250612011",
+            "debug_color": "#a0443e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "PKL Boston",
+        "Shy Bird",
+        "Castle Island",
+        "B/SPOKE"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328962,
+      "centroid_lng": -71.063068,
+      "radius_m": 93.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Target",
+        "Unknown",
+        "The Home Depot"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327216,
+      "centroid_lng": -71.063985,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Navy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331021,
+      "centroid_lng": -71.06382,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boston Animal Hospital"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.329667,
+      "centroid_lng": -71.049734,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337095,
+      "centroid_lng": -71.051444,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.329279,
+    "centroid_lng": -71.05672,
+    "radius_m": 120.5,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 6,
+      "retail": 6,
+      "office": 3
+    },
+    "road_name": "Preble Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0569716,
+              42.329498
+            ],
+            [
+              -71.0567947,
+              42.3294727
+            ],
+            [
+              -71.05676,
+              42.3294677
+            ],
+            [
+              -71.0563041,
+              42.3294023
+            ],
+            [
+              -71.0562037,
+              42.3293866
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Preble Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 15,
+          "geoid": "250250612011",
+          "debug_color": "#a0443e",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0562037,
+              42.3293866
+            ],
+            [
+              -71.0559239,
+              42.3293428
+            ],
+            [
+              -71.0556885,
+              42.3293091
+            ],
+            [
+              -71.0552535,
+              42.3292576
+            ],
+            [
+              -71.0551804,
+              42.3292509
+            ],
+            [
+              -71.0550166,
+              42.329243
+            ],
+            [
+              -71.0547309,
+              42.3292326
+            ],
+            [
+              -71.0544367,
+              42.3292306
+            ],
+            [
+              -71.0543432,
+              42.3292331
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Preble Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 15,
+          "geoid": "250250612011",
+          "debug_color": "#a0443e",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Baltic European Delicatessen",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Cafe Polonia",
+      "Small Victories",
+      "Andrew Square House Of Pizza",
+      "Unknown",
+      "Unknown",
+      "Armani Barber Shop"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3294908,
+      "lng": -71.0569211,
+      "heading": 100.9,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294835,
+      "lng": -71.0568705,
+      "heading": 100.9,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294763,
+      "lng": -71.05682,
+      "heading": 100.9,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.329472,
+      "lng": -71.0567897,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294706,
+      "lng": -71.0567798,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294691,
+      "lng": -71.0567699,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294677,
+      "lng": -71.05676,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.329449,
+      "lng": -71.0566297,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294303,
+      "lng": -71.0564995,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294116,
+      "lng": -71.0563692,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3294001,
+      "lng": -71.0562898,
+      "heading": 101.9,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3293956,
+      "lng": -71.0562611,
+      "heading": 101.9,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3293911,
+      "lng": -71.0562324,
+      "heading": 101.9,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3293616,
+      "lng": -71.0560438,
+      "heading": 102.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.329338,
+      "lng": -71.0558903,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3293187,
+      "lng": -71.0557558,
+      "heading": 101.0,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292944,
+      "lng": -71.0555642,
+      "heading": 99.1,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.329265,
+      "lng": -71.0553156,
+      "heading": 99.1,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292547,
+      "lng": -71.0552222,
+      "heading": 97.1,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292509,
+      "lng": -71.0551804,
+      "heading": 93.7,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292464,
+      "lng": -71.0550868,
+      "heading": 93.7,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292415,
+      "lng": -71.0549758,
+      "heading": 92.8,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292356,
+      "lng": -71.0548125,
+      "heading": 92.8,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.329232,
+      "lng": -71.0546468,
+      "heading": 90.5,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292309,
+      "lng": -71.0544787,
+      "heading": 90.5,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3292317,
+      "lng": -71.0543966,
+      "heading": 87.9,
+      "corridor_idx": 0,
+      "road_name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3288684,
+      "lng": -71.0534874,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3289092,
+      "lng": -71.0534871,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3289499,
+      "lng": -71.0534869,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3289907,
+      "lng": -71.0534866,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3290315,
+      "lng": -71.0534863,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3290723,
+      "lng": -71.053486,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.329113,
+      "lng": -71.0534857,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3291538,
+      "lng": -71.0534854,
+      "heading": 0.3,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3291792,
+      "lng": -71.0534855,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3291891,
+      "lng": -71.0534858,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3291991,
+      "lng": -71.0534861,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3292091,
+      "lng": -71.0534864,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.329219,
+      "lng": -71.0534867,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.329229,
+      "lng": -71.053487,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.329239,
+      "lng": -71.0534874,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3292489,
+      "lng": -71.0534877,
+      "heading": 358.6,
+      "corridor_idx": 1,
+      "road_name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3309083,
+      "lng": -71.0611746,
+      "heading": 312.6,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3310941,
+      "lng": -71.0614469,
+      "heading": 314.4,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3311321,
+      "lng": -71.0614996,
+      "heading": 314.4,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3311692,
+      "lng": -71.0615476,
+      "heading": 317.2,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3312057,
+      "lng": -71.0615933,
+      "heading": 322.0,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3312364,
+      "lng": -71.0616257,
+      "heading": 322.0,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3312657,
+      "lng": -71.0616555,
+      "heading": 325.8,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3312925,
+      "lng": -71.0616801,
+      "heading": 325.8,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3313564,
+      "lng": -71.0617343,
+      "heading": 328.3,
+      "corridor_idx": 2,
+      "road_name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347961,
+      "lng": -71.0570443,
+      "heading": 358.9,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3352271,
+      "lng": -71.057052,
+      "heading": 359.3,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3358616,
+      "lng": -71.057064,
+      "heading": 359.2,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3365989,
+      "lng": -71.0570779,
+      "heading": 359.1,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3328429,
+      "lng": -71.0570146,
+      "heading": 359.0,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3328621,
+      "lng": -71.057015,
+      "heading": 359.2,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3331012,
+      "lng": -71.0570195,
+      "heading": 359.2,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3334993,
+      "lng": -71.0570271,
+      "heading": 359.2,
+      "corridor_idx": 3,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3308116,
+      "lng": -71.0571441,
+      "heading": 82.2,
+      "corridor_idx": 5,
+      "road_name": "Humboldt Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.330813,
+      "lng": -71.0570987,
+      "heading": 89.2,
+      "corridor_idx": 5,
+      "road_name": "Humboldt Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3308135,
+      "lng": -71.0570417,
+      "heading": 89.3,
+      "corridor_idx": 5,
+      "road_name": "Humboldt Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3307999,
+      "lng": -71.0575561,
+      "heading": 91.4,
+      "corridor_idx": 5,
+      "road_name": "Humboldt Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3307992,
+      "lng": -71.0575179,
+      "heading": 87.9,
+      "corridor_idx": 5,
+      "road_name": "Humboldt Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3308039,
+      "lng": -71.0573462,
+      "heading": 87.9,
+      "corridor_idx": 5,
+      "road_name": "Humboldt Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3376255,
+      "lng": -71.0570855,
+      "heading": 290.6,
+      "corridor_idx": 6,
+      "road_name": "Milhender Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376303,
+      "lng": -71.0571099,
+      "heading": 278.5,
+      "corridor_idx": 6,
+      "road_name": "Milhender Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376328,
+      "lng": -71.0571366,
+      "heading": 276.4,
+      "corridor_idx": 6,
+      "road_name": "Milhender Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376341,
+      "lng": -71.0571803,
+      "heading": 271.6,
+      "corridor_idx": 6,
+      "road_name": "Milhender Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376342,
+      "lng": -71.0572326,
+      "heading": 269.7,
+      "corridor_idx": 6,
+      "road_name": "Milhender Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3376309,
+      "lng": -71.0578528,
+      "heading": 269.6,
+      "corridor_idx": 6,
+      "road_name": "Milhender Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.337633,
+      "lng": -71.0581399,
+      "heading": 275.8,
+      "corridor_idx": 6,
+      "road_name": "Milhender Place",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Preble Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Liberty Place",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Frontage Road Northbound",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Humboldt Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Milhender Place",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:22Z"
+}

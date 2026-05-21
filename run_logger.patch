@@ -1,0 +1,18 @@
+--- backend/analysis_modules/sam_retail_streets.py
++++ backend/analysis_modules/sam_retail_streets.py
+@@ -176,6 +176,7 @@
+                             segments.append([{"lat": c[1], "lng": c[0]} for c in line])
+                 all_paths[poi_id] = segments
++            print(f"DEBUG: POIS: {len(pois)} PATH_SEGS: {sum(len(p) for p in all_paths.values())}")
+             yield self._event("paths_ready", f"{sum(len(p) for p in all_paths.values())} path segments")
+ 
+@@ -188,6 +189,7 @@
+                 poi_id = poi.get("id") or poi.get("place_id") or f"{round(poi.get('lat',0),5)}_{round(poi.get('lng',0),5)}"
+                 poi_name = poi.get("name") or poi_id
+                 poi_type = poi.get("type", "custom")
+                 
+                 paths = all_paths.get(poi_id, [])
+                 sample_pts = self._sample_points_on_paths(paths, sample_m)
++                print(f"DEBUG: POI {poi_id} generated {len(sample_pts)} sample pts from {len(paths)} paths")
+                 # We want left AND right for retail analysis
+                 for pt in sample_pts:

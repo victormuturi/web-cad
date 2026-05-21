@@ -1,0 +1,1563 @@
+{
+  "geoid": "250250008041",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.356613657035844,
+    "lng": -71.134927346158
+  },
+  "income": 0,
+  "total_pois": 597,
+  "commercial_pois": 258,
+  "commercial_ratio": 0.432,
+  "poi_composition": {
+    "civic": 27,
+    "food_drink": 115,
+    "other": 189,
+    "office": 21,
+    "finance": 8,
+    "services": 19,
+    "retail": 94,
+    "recreation": 122,
+    "entertainment": 1,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 51,
+      "centroid_lat": 42.353383,
+      "centroid_lng": -71.132835,
+      "radius_m": 194.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 31,
+        "retail": 16,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": "Wilton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1332721,
+                42.3553174
+              ],
+              [
+                -71.1333263,
+                42.3553904
+              ],
+              [
+                -71.1335242,
+                42.3556016
+              ],
+              [
+                -71.1336868,
+                42.3557751
+              ],
+              [
+                -71.1338247,
+                42.3559222
+              ],
+              [
+                -71.1339595,
+                42.356066
+              ],
+              [
+                -71.1340098,
+                42.3561196
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wilton Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 51,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Thai Place",
+        "The Silhouette Lounge",
+        "Fish Market",
+        "Dunkin'",
+        "Mala Kung Fu",
+        "Da Long Yi Hot Pot",
+        "OneZo Tapioca",
+        "Myung Dong 1st Ave",
+        "Kaju Tofu House",
+        "kimchipapi kitchen"
+      ]
+    },
+    {
+      "poi_count": 45,
+      "centroid_lat": 42.351313,
+      "centroid_lng": -71.131594,
+      "radius_m": 136.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 24,
+        "retail": 17,
+        "finance": 1,
+        "office": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's",
+        "The Avenue",
+        "Seoul Soulongtang",
+        "Pavement Coffeehouse",
+        "Five Guys",
+        "7-Eleven",
+        "Korean Garden",
+        "Hanmaru",
+        "Sweet Kingdom",
+        "Garlic and Lemon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 37,
+      "centroid_lat": 42.353615,
+      "centroid_lng": -71.137563,
+      "radius_m": 179.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 16,
+        "retail": 15,
+        "office": 2,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": "Cambridge Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1366803,
+                42.3538705
+              ],
+              [
+                -71.136509,
+                42.353944
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 37,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.136509,
+                42.353944
+              ],
+              [
+                -71.13649,
+                42.3539522
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 37,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Dunkin'",
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Lone Star Taco Bar"
+      ]
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.35276,
+      "centroid_lng": -71.130068,
+      "radius_m": 130.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 19,
+        "retail": 5,
+        "services": 1,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Punjab Palace",
+        "Bonchon Chicken",
+        "Carlo's Cucina Italiana",
+        "Banh Mi K",
+        "Yi Soon Bakery",
+        "Olitoki",
+        "Blue Asia Cafe",
+        "Speedway",
+        "Mala Restaurant",
+        "Pizza Days"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.355293,
+      "centroid_lng": -71.133496,
+      "radius_m": 141.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 8,
+        "office": 3
+      },
+      "road_name": "Wilton Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1343308,
+                42.3556526
+              ],
+              [
+                -71.1341602,
+                42.3557512
+              ],
+              [
+                -71.1338704,
+                42.3558989
+              ],
+              [
+                -71.1338247,
+                42.3559222
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wilton Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "LuLu's Allston",
+        "Buried Treasures",
+        "Ten Seconds Yunnan Rice Noodle",
+        "Asia Wok",
+        "O'Brien's Pub",
+        "MG Hair Artistic",
+        "Nelum Beauty Salon",
+        "Sunday Market",
+        "9 Thai Express",
+        "MABWorks"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.360476,
+      "centroid_lng": -71.137858,
+      "radius_m": 143.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4,
+        "services": 2,
+        "retail": 4,
+        "food_drink": 1
+      },
+      "road_name": "Old Everett Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1376928,
+                42.3575759
+              ],
+              [
+                -71.1376719,
+                42.3576252
+              ],
+              [
+                -71.1375034,
+                42.3580216
+              ],
+              [
+                -71.1374418,
+                42.3581768
+              ],
+              [
+                -71.1373828,
+                42.3583215
+              ],
+              [
+                -71.1372705,
+                42.3585935
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Old Everett Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Boston Fencing Club",
+        "Osco Pharmacy",
+        "Bluebikes - Brighton Mills - 370 Western Ave",
+        "Unknown",
+        "Unknown",
+        "Boston Boxing and Fitness",
+        "Jump on In!",
+        "Blackbird Doughnuts Brighton",
+        "CrossFit",
+        "Star Market Pharmacy"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.362643,
+      "centroid_lng": -71.131023,
+      "radius_m": 167.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Sofra",
+        "Unknown",
+        "Unknown",
+        "Rockland Trust",
+        "Dunkin'",
+        "Nouria",
+        "Nouria",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356827,
+      "centroid_lng": -71.142905,
+      "radius_m": 186.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kohi Coffee company",
+        "Mainely Burgers",
+        "German Performance",
+        "Kohi coffee",
+        "Rail Stop Restaurant and Bar",
+        "The Bagel Table",
+        "Unknown",
+        "American Flatbread",
+        "New Balance"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.362938,
+      "centroid_lng": -71.135653,
+      "radius_m": 105.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eastern Bank",
+        "Bank of America",
+        "Unknown",
+        "Westen Ave at Everett St",
+        "Unknown",
+        "Unknown",
+        "McDonald's",
+        "Spring Shabu-Shabu Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.362494,
+      "centroid_lng": -71.13944,
+      "radius_m": 115.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Big Daddy's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "H.W. Foote Benjamin Moore"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.356975,
+      "centroid_lng": -71.132775,
+      "radius_m": 102.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": "Eric Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.134552,
+                42.357171
+              ],
+              [
+                -71.1345366,
+                42.3572389
+              ],
+              [
+                -71.1345349,
+                42.3572466
+              ],
+              [
+                -71.1343665,
+                42.3579906
+              ],
+              [
+                -71.134356,
+                42.358037
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eric Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Maytag Self-Serve Laundromat",
+        "Red City Fitness",
+        "Vivant Vintage",
+        "Hobson's Bar & Kitchen",
+        "Neighborhood Market"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.350981,
+      "centroid_lng": -71.138457,
+      "radius_m": 101.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.352362,
+      "centroid_lng": -71.140815,
+      "radius_m": 104.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": "North Beacon Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1389913,
+                42.3537868
+              ],
+              [
+                -71.1390599,
+                42.3537952
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Beacon Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown",
+        "Soft Touch Dentistry"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.358392,
+      "centroid_lng": -71.126285,
+      "radius_m": 18.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shell",
+        "Dunkin'",
+        "Joe's Kwik Marts"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.359967,
+      "centroid_lng": -71.128924,
+      "radius_m": 98.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coolidge Market",
+        "Unknown",
+        "Bluebikes - Honan Library Dock"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.360788,
+      "centroid_lng": -71.127461,
+      "radius_m": 65.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.354792,
+      "centroid_lng": -71.140644,
+      "radius_m": 122.1,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 1
+      },
+      "road_name": "Everett Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1385969,
+                42.3553075
+              ],
+              [
+                -71.1385772,
+                42.3555714
+              ],
+              [
+                -71.1385747,
+                42.3556039
+              ],
+              [
+                -71.1385697,
+                42.3556532
+              ],
+              [
+                -71.1385647,
+                42.3556856
+              ],
+              [
+                -71.1385526,
+                42.3557545
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Everett Street",
+            "highway": "tertiary",
+            "dominant_category": "services",
+            "poi_count": 3,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Polestar Boston",
+        "Stop & Shop",
+        "Boston Volvo Cars"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.362881,
+      "centroid_lng": -71.137894,
+      "radius_m": 29.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Ariana Restaurant",
+        "Shield System Car Wash"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.349621,
+      "centroid_lng": -71.133348,
+      "radius_m": 7.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hopewell Bar + Kitchen",
+        "Commonwealth Laundry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355603,
+      "centroid_lng": -71.130534,
+      "radius_m": 19.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1300499,
+                42.3566319
+              ],
+              [
+                -71.1315819,
+                42.356056
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Mentor Adult Day Health Joyful Living Center",
+        "Garage Boston"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359779,
+      "centroid_lng": -71.132888,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Van Mini Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.357678,
+      "centroid_lng": -71.128558,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1281498,
+                42.3573521
+              ],
+              [
+                -71.1300499,
+                42.3566319
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1298032,
+                42.3566398
+              ],
+              [
+                -71.1289545,
+                42.3569433
+              ],
+              [
+                -71.128715,
+                42.3570281
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Lincoln St at Empire St Dock"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.356422,
+      "centroid_lng": -71.137956,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Blaine Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1383793,
+                42.3555836
+              ],
+              [
+                -71.1379519,
+                42.3554989
+              ],
+              [
+                -71.137608,
+                42.3564594
+              ],
+              [
+                -71.1375916,
+                42.3565049
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blaine Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1383793,
+                42.3555836
+              ],
+              [
+                -71.138394,
+                42.3555847
+              ],
+              [
+                -71.1384058,
+                42.3555848
+              ],
+              [
+                -71.1384174,
+                42.355583
+              ],
+              [
+                -71.1384289,
+                42.3555799
+              ],
+              [
+                -71.1384419,
+                42.355576
+              ],
+              [
+                -71.1384549,
+                42.3555737
+              ],
+              [
+                -71.1384645,
+                42.3555723
+              ],
+              [
+                -71.1384867,
+                42.355572
+              ],
+              [
+                -71.1385772,
+                42.3555714
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blaine Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250008041",
+            "debug_color": "#752aac",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 51,
+    "centroid_lat": 42.353383,
+    "centroid_lng": -71.132835,
+    "radius_m": 194.0,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 31,
+      "retail": 16,
+      "finance": 1,
+      "services": 3
+    },
+    "road_name": "Wilton Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1332721,
+              42.3553174
+            ],
+            [
+              -71.1333263,
+              42.3553904
+            ],
+            [
+              -71.1335242,
+              42.3556016
+            ],
+            [
+              -71.1336868,
+              42.3557751
+            ],
+            [
+              -71.1338247,
+              42.3559222
+            ],
+            [
+              -71.1339595,
+              42.356066
+            ],
+            [
+              -71.1340098,
+              42.3561196
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Wilton Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 51,
+          "geoid": "250250008041",
+          "debug_color": "#752aac",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Thai Place",
+      "The Silhouette Lounge",
+      "Fish Market",
+      "Dunkin'",
+      "Mala Kung Fu",
+      "Da Long Yi Hot Pot",
+      "OneZo Tapioca",
+      "Myung Dong 1st Ave",
+      "Kaju Tofu House",
+      "kimchipapi kitchen"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3553383,
+      "lng": -71.1332876,
+      "heading": 331.2,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3553591,
+      "lng": -71.1333031,
+      "heading": 331.2,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35538,
+      "lng": -71.1333186,
+      "heading": 331.2,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3554206,
+      "lng": -71.1333546,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3554809,
+      "lng": -71.1334111,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3555413,
+      "lng": -71.1334677,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3556016,
+      "lng": -71.1335242,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3556512,
+      "lng": -71.1335707,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3557007,
+      "lng": -71.1336171,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3557503,
+      "lng": -71.1336636,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3557961,
+      "lng": -71.1337065,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3558381,
+      "lng": -71.1337459,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3558802,
+      "lng": -71.1337853,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3559222,
+      "lng": -71.1338247,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3559633,
+      "lng": -71.1338632,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560044,
+      "lng": -71.1339017,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560455,
+      "lng": -71.1339402,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560737,
+      "lng": -71.1339667,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.356089,
+      "lng": -71.1339811,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3561043,
+      "lng": -71.1339954,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3538797,
+      "lng": -71.1366589,
+      "heading": 59.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3538889,
+      "lng": -71.1366375,
+      "heading": 59.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3538981,
+      "lng": -71.1366161,
+      "heading": 59.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539072,
+      "lng": -71.1365947,
+      "heading": 59.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539164,
+      "lng": -71.1365732,
+      "heading": 59.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539256,
+      "lng": -71.1365518,
+      "heading": 59.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539348,
+      "lng": -71.1365304,
+      "heading": 59.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353945,
+      "lng": -71.1365066,
+      "heading": 59.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353946,
+      "lng": -71.1365043,
+      "heading": 59.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539471,
+      "lng": -71.1365019,
+      "heading": 59.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539481,
+      "lng": -71.1364995,
+      "heading": 59.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539491,
+      "lng": -71.1364971,
+      "heading": 59.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539502,
+      "lng": -71.1364947,
+      "heading": 59.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3539512,
+      "lng": -71.1364924,
+      "heading": 59.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3556896,
+      "lng": -71.1342668,
+      "heading": 52.0,
+      "corridor_idx": 4,
+      "road_name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3557265,
+      "lng": -71.1342028,
+      "heading": 52.0,
+      "corridor_idx": 4,
+      "road_name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3557697,
+      "lng": -71.134124,
+      "heading": 55.4,
+      "corridor_idx": 4,
+      "road_name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.355825,
+      "lng": -71.1340153,
+      "heading": 55.4,
+      "corridor_idx": 4,
+      "road_name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3558804,
+      "lng": -71.1339066,
+      "heading": 55.4,
+      "corridor_idx": 4,
+      "road_name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3559047,
+      "lng": -71.133859,
+      "heading": 55.4,
+      "corridor_idx": 4,
+      "road_name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3559135,
+      "lng": -71.1338418,
+      "heading": 55.4,
+      "corridor_idx": 4,
+      "road_name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3576252,
+      "lng": -71.1376719,
+      "heading": 17.4,
+      "corridor_idx": 5,
+      "road_name": "Old Everett Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3580216,
+      "lng": -71.1375034,
+      "heading": 16.3,
+      "corridor_idx": 5,
+      "road_name": "Old Everett Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3581768,
+      "lng": -71.1374418,
+      "heading": 16.8,
+      "corridor_idx": 5,
+      "road_name": "Old Everett Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3583215,
+      "lng": -71.1373828,
+      "heading": 17.0,
+      "corridor_idx": 5,
+      "road_name": "Old Everett Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3572415,
+      "lng": -71.134536,
+      "heading": 9.3,
+      "corridor_idx": 10,
+      "road_name": "Eric Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3577426,
+      "lng": -71.1344226,
+      "heading": 9.5,
+      "corridor_idx": 10,
+      "road_name": "Eric Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3537896,
+      "lng": -71.1390142,
+      "heading": 279.4,
+      "corridor_idx": 12,
+      "road_name": "North Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3537924,
+      "lng": -71.139037,
+      "heading": 279.4,
+      "corridor_idx": 12,
+      "road_name": "North Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3555931,
+      "lng": -71.1385755,
+      "heading": 3.3,
+      "corridor_idx": 16,
+      "road_name": "Everett Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.355664,
+      "lng": -71.138568,
+      "heading": 6.5,
+      "corridor_idx": 16,
+      "road_name": "Everett Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3564399,
+      "lng": -71.1305606,
+      "heading": 243.0,
+      "corridor_idx": 19,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.356248,
+      "lng": -71.1310712,
+      "heading": 243.0,
+      "corridor_idx": 19,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.356992,
+      "lng": -71.1290999,
+      "heading": 242.8,
+      "corridor_idx": 21,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3569433,
+      "lng": -71.1289545,
+      "heading": 64.4,
+      "corridor_idx": 21,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3559791,
+      "lng": -71.13778,
+      "heading": 14.8,
+      "corridor_idx": 22,
+      "road_name": "Blaine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3555779,
+      "lng": -71.1384354,
+      "heading": 247.9,
+      "corridor_idx": 22,
+      "road_name": "Blaine Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Wilton Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Wilton Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Old Everett Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Eric Road",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "North Beacon Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Everett Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Blaine Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:09Z"
+}

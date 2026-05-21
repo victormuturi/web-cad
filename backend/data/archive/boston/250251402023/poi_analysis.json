@@ -1,0 +1,199 @@
+{
+  "geoid": "250251402023",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.25471399016121,
+    "lng": -71.11397869409704
+  },
+  "income": 0,
+  "total_pois": 37,
+  "commercial_pois": 4,
+  "commercial_ratio": 0.108,
+  "poi_composition": {
+    "civic": 7,
+    "transit": 2,
+    "recreation": 9,
+    "other": 15,
+    "retail": 1,
+    "food_drink": 2,
+    "office": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.254211,
+      "centroid_lng": -71.119558,
+      "radius_m": 57.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Fairmount Grille"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.252218,
+      "centroid_lng": -71.118193,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Fairmount Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1181578,
+                42.2524564
+              ],
+              [
+                -71.1182493,
+                42.2525444
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fairmount Avenue",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251402023",
+            "debug_color": "#d2d418",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1182493,
+                42.2525444
+              ],
+              [
+                -71.1183161,
+                42.2526079
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fairmount Avenue",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251402023",
+            "debug_color": "#d2d418",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cappy's Pizzeria"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.26148,
+      "centroid_lng": -71.110785,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Planet Fitness"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 2,
+    "centroid_lat": 42.254211,
+    "centroid_lng": -71.119558,
+    "radius_m": 57.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Fairmount Grille"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2524784,
+      "lng": -71.1181807,
+      "heading": 322.4,
+      "corridor_idx": 1,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2525004,
+      "lng": -71.1182036,
+      "heading": 322.4,
+      "corridor_idx": 1,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2525224,
+      "lng": -71.1182264,
+      "heading": 322.4,
+      "corridor_idx": 1,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2525603,
+      "lng": -71.118266,
+      "heading": 322.1,
+      "corridor_idx": 1,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2525761,
+      "lng": -71.1182827,
+      "heading": 322.1,
+      "corridor_idx": 1,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.252592,
+      "lng": -71.1182994,
+      "heading": 322.1,
+      "corridor_idx": 1,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Fairmount Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:00Z"
+}

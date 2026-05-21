@@ -1,0 +1,569 @@
+{
+  "geoid": "250250911001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31761780450291,
+    "lng": -71.05412693705787
+  },
+  "income": 0,
+  "total_pois": 137,
+  "commercial_pois": 55,
+  "commercial_ratio": 0.401,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 13,
+    "retail": 23,
+    "recreation": 27,
+    "other": 41,
+    "food_drink": 15,
+    "services": 4,
+    "finance": 2,
+    "office": 11
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.312275,
+      "centroid_lng": -71.057629,
+      "radius_m": 119.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "King Do",
+        "Unknown",
+        "Unknown",
+        "JJ's Irish Pub & Grill",
+        "Shanti",
+        "Blue Bikes",
+        "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+        "Yeanie's Burgers and Social",
+        "Harp + Bard Restaurant & Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.318991,
+      "centroid_lng": -71.056722,
+      "radius_m": 179.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": "Grant Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0551882,
+                42.3189222
+              ],
+              [
+                -71.0554074,
+                42.3181493
+              ],
+              [
+                -71.0556266,
+                42.3173764
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Grant Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250911001",
+            "debug_color": "#9fb047",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "T&T Hair Salon",
+        "Cappy's Convenience",
+        "Unknown",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "Blue Bikes",
+        "The Banshee"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.321806,
+      "centroid_lng": -71.056727,
+      "radius_m": 164.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Euromart",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.32377,
+      "centroid_lng": -71.050534,
+      "radius_m": 85.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31999,
+      "centroid_lng": -71.051346,
+      "radius_m": 162.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - JFK / UMASS Station",
+        "Santander",
+        "Blue Bikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31166,
+      "centroid_lng": -71.05384,
+      "radius_m": 14.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McKenna's Cafe",
+        "The Daily",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.314436,
+      "centroid_lng": -71.059966,
+      "radius_m": 41.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Delicias Del Caribe",
+        "US Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.3216,
+      "centroid_lng": -71.060952,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "224 Boston Street Neighborhood"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.318321,
+      "centroid_lng": -71.050797,
+      "radius_m": 12.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market Pharmacy",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.319697,
+      "centroid_lng": -71.045154,
+      "radius_m": 68.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Clubs of Dorchester: Walter Denney Youth Center",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318651,
+      "centroid_lng": -71.061098,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coleen's Flower Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315805,
+      "centroid_lng": -71.062628,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alves Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324044,
+      "centroid_lng": -71.057023,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Triangle Point Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.322078,
+      "centroid_lng": -71.047344,
+      "radius_m": 50.0,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tremont Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314737,
+      "centroid_lng": -71.056609,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ba Le"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315162,
+      "centroid_lng": -71.045501,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.312275,
+    "centroid_lng": -71.057629,
+    "radius_m": 119.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 5,
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "King Do",
+      "Unknown",
+      "Unknown",
+      "JJ's Irish Pub & Grill",
+      "Shanti",
+      "Blue Bikes",
+      "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+      "Yeanie's Burgers and Social",
+      "Harp + Bard Restaurant & Bar"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3188486,
+      "lng": -71.0552091,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.318775,
+      "lng": -71.05523,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3187014,
+      "lng": -71.0552508,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3186278,
+      "lng": -71.0552717,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185542,
+      "lng": -71.0552926,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3184805,
+      "lng": -71.0553135,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3184069,
+      "lng": -71.0553343,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3183333,
+      "lng": -71.0553552,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3182597,
+      "lng": -71.0553761,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3181861,
+      "lng": -71.055397,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3181125,
+      "lng": -71.0554178,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3180389,
+      "lng": -71.0554387,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179653,
+      "lng": -71.0554596,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3178917,
+      "lng": -71.0554805,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3178181,
+      "lng": -71.0555013,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3177444,
+      "lng": -71.0555222,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3176708,
+      "lng": -71.0555431,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3175972,
+      "lng": -71.055564,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3175236,
+      "lng": -71.0555848,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.31745,
+      "lng": -71.0556057,
+      "heading": 191.8,
+      "corridor_idx": 1,
+      "road_name": "Grant Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Grant Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:46Z"
+}

@@ -1,0 +1,755 @@
+{
+  "geoid": "250250403002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.377109215516576,
+    "lng": -71.06238043609507
+  },
+  "income": 0,
+  "total_pois": 231,
+  "commercial_pois": 73,
+  "commercial_ratio": 0.316,
+  "poi_composition": {
+    "civic": 12,
+    "food_drink": 16,
+    "other": 68,
+    "retail": 24,
+    "recreation": 77,
+    "services": 8,
+    "office": 22,
+    "finance": 3,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.375779,
+      "centroid_lng": -71.06509,
+      "radius_m": 240.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 6,
+        "food_drink": 4,
+        "office": 5,
+        "finance": 2
+      },
+      "road_name": "Cordis Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0630975,
+                42.3747077
+              ],
+              [
+                -71.0630641,
+                42.374768
+              ],
+              [
+                -71.0628119,
+                42.3753571
+              ],
+              [
+                -71.0626329,
+                42.3757564
+              ],
+              [
+                -71.0624833,
+                42.3761032
+              ],
+              [
+                -71.0624572,
+                42.3761636
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cordis Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250403002",
+            "debug_color": "#4ba260",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Charlestown - Main St at Austin St",
+        "Whole Foods Market",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Charlestown Ace",
+        "Zume's Coffee House",
+        "Citizens Bank",
+        "Warren Tavern",
+        "Tuttles Dry Cleaners",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.371626,
+      "centroid_lng": -71.061512,
+      "radius_m": 139.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Emmi Bakery and Cafe",
+        "Blackmoor",
+        "Legal Oysteria",
+        "Emack & Bolio's",
+        "Shell",
+        "Bluebikes - Warren St at Chelsea St",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.381289,
+      "centroid_lng": -71.059814,
+      "radius_m": 114.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Medford St at Charlestown BCYF",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.373826,
+      "centroid_lng": -71.062715,
+      "radius_m": 33.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Figs",
+        "Tangierino",
+        "Sullivan's Pub",
+        "element"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.377185,
+      "centroid_lng": -71.056313,
+      "radius_m": 90.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Hayes Square - Vine St at Moulton St",
+        "John F. Kennedy Center",
+        "The Brewer's Fork",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.379285,
+      "centroid_lng": -71.071289,
+      "radius_m": 148.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - 420 Rutherford Ave",
+        "Unknown",
+        "Santander",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.371522,
+      "centroid_lng": -71.058616,
+      "radius_m": 77.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.379398,
+      "centroid_lng": -71.068404,
+      "radius_m": 48.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Edwards Playground - Main St at Eden St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.37364,
+      "centroid_lng": -71.069799,
+      "radius_m": 15.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.374159,
+      "centroid_lng": -71.055577,
+      "radius_m": 60.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Charlestown Navy Yard",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379205,
+      "centroid_lng": -71.062917,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bunker Hill Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.37573,
+      "centroid_lng": -71.053461,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374893,
+      "centroid_lng": -71.067061,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ninety Nine Restaurant & Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382058,
+      "centroid_lng": -71.067884,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.377162,
+      "centroid_lng": -71.071338,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379581,
+      "centroid_lng": -71.057269,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379292,
+      "centroid_lng": -71.053474,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 24,
+    "centroid_lat": 42.375779,
+    "centroid_lng": -71.06509,
+    "radius_m": 240.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "services": 6,
+      "food_drink": 4,
+      "office": 5,
+      "finance": 2
+    },
+    "road_name": "Cordis Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0630975,
+              42.3747077
+            ],
+            [
+              -71.0630641,
+              42.374768
+            ],
+            [
+              -71.0628119,
+              42.3753571
+            ],
+            [
+              -71.0626329,
+              42.3757564
+            ],
+            [
+              -71.0624833,
+              42.3761032
+            ],
+            [
+              -71.0624572,
+              42.3761636
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Cordis Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 24,
+          "geoid": "250250403002",
+          "debug_color": "#4ba260",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Charlestown - Main St at Austin St",
+      "Whole Foods Market",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Charlestown Ace",
+      "Zume's Coffee House",
+      "Citizens Bank",
+      "Warren Tavern",
+      "Tuttles Dry Cleaners",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3747166,
+      "lng": -71.0630926,
+      "heading": 22.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3747254,
+      "lng": -71.0630877,
+      "heading": 22.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3747343,
+      "lng": -71.0630828,
+      "heading": 22.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3747432,
+      "lng": -71.0630779,
+      "heading": 22.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.374752,
+      "lng": -71.0630729,
+      "heading": 22.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3747609,
+      "lng": -71.063068,
+      "heading": 22.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3747853,
+      "lng": -71.0630567,
+      "heading": 17.6,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.374872,
+      "lng": -71.0630196,
+      "heading": 17.6,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3749586,
+      "lng": -71.0629825,
+      "heading": 17.6,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3750452,
+      "lng": -71.0629454,
+      "heading": 17.6,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3751319,
+      "lng": -71.0629083,
+      "heading": 17.6,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3752185,
+      "lng": -71.0628712,
+      "heading": 17.6,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3753051,
+      "lng": -71.0628342,
+      "heading": 17.6,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3753806,
+      "lng": -71.0628014,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3754393,
+      "lng": -71.062775,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.375498,
+      "lng": -71.0627487,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3755568,
+      "lng": -71.0627224,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3756155,
+      "lng": -71.0626961,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3756742,
+      "lng": -71.0626698,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3757329,
+      "lng": -71.0626434,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.375787,
+      "lng": -71.0626197,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.375838,
+      "lng": -71.0625977,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.375889,
+      "lng": -71.0625757,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.37594,
+      "lng": -71.0625537,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.375991,
+      "lng": -71.0625317,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.376042,
+      "lng": -71.0625097,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.376093,
+      "lng": -71.0624877,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3761103,
+      "lng": -71.0624802,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3761192,
+      "lng": -71.0624764,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3761281,
+      "lng": -71.0624726,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.376137,
+      "lng": -71.0624687,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3761458,
+      "lng": -71.0624649,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3761547,
+      "lng": -71.062461,
+      "heading": 17.7,
+      "corridor_idx": 0,
+      "road_name": "Cordis Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Cordis Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:10Z"
+}

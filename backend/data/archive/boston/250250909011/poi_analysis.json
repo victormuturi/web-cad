@@ -1,0 +1,1343 @@
+{
+  "geoid": "250250909011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32107896132455,
+    "lng": -71.04501265269712
+  },
+  "income": 0,
+  "total_pois": 134,
+  "commercial_pois": 37,
+  "commercial_ratio": 0.276,
+  "poi_composition": {
+    "civic": 6,
+    "other": 68,
+    "retail": 5,
+    "finance": 2,
+    "recreation": 23,
+    "food_drink": 1,
+    "services": 1,
+    "office": 28
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.324788,
+      "centroid_lng": -71.050879,
+      "radius_m": 181.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 11
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0495219,
+                42.3204292
+              ],
+              [
+                -71.0495606,
+                42.3204483
+              ],
+              [
+                -71.0495931,
+                42.3204662
+              ],
+              [
+                -71.0496249,
+                42.3204871
+              ],
+              [
+                -71.0496494,
+                42.3205057
+              ],
+              [
+                -71.0496735,
+                42.3205267
+              ],
+              [
+                -71.0496939,
+                42.3205485
+              ],
+              [
+                -71.0497488,
+                42.3206218
+              ],
+              [
+                -71.050201,
+                42.3212248
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary_link",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.315386,
+      "centroid_lng": -71.043157,
+      "radius_m": 181.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 8
+      },
+      "road_name": "Harbor Point Boulevard",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0410495,
+                42.3197671
+              ],
+              [
+                -71.0421257,
+                42.319477
+              ],
+              [
+                -71.0432183,
+                42.3191824
+              ],
+              [
+                -71.0443574,
+                42.3188754
+              ],
+              [
+                -71.0445491,
+                42.3188237
+              ],
+              [
+                -71.0446335,
+                42.3187947
+              ],
+              [
+                -71.0446701,
+                42.3187699
+              ],
+              [
+                -71.0446917,
+                42.3187468
+              ],
+              [
+                -71.0447187,
+                42.3186988
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Harbor Point Boulevard",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Monan Park",
+        "Unknown",
+        "Cotter Field",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.319165,
+      "centroid_lng": -71.041977,
+      "radius_m": 68.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "office": 2
+      },
+      "road_name": "North Point Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0408891,
+                42.3194315
+              ],
+              [
+                -71.0409426,
+                42.3195435
+              ],
+              [
+                -71.0409972,
+                42.3196577
+              ],
+              [
+                -71.0410495,
+                42.3197671
+              ],
+              [
+                -71.0412133,
+                42.3201107
+              ],
+              [
+                -71.0413742,
+                42.3204468
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Point Drive",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0441033,
+                42.3209625
+              ],
+              [
+                -71.0440099,
+                42.3207803
+              ],
+              [
+                -71.0439633,
+                42.3206854
+              ],
+              [
+                -71.0435549,
+                42.3198527
+              ],
+              [
+                -71.0433726,
+                42.3194896
+              ],
+              [
+                -71.0432183,
+                42.3191824
+              ],
+              [
+                -71.0430439,
+                42.3188546
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Point Drive",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0413742,
+                42.3204468
+              ],
+              [
+                -71.0414555,
+                42.32063
+              ],
+              [
+                -71.0414834,
+                42.3206752
+              ],
+              [
+                -71.0415023,
+                42.3206949
+              ],
+              [
+                -71.041525,
+                42.32071
+              ],
+              [
+                -71.0415697,
+                42.3207342
+              ],
+              [
+                -71.0427861,
+                42.3212063
+              ],
+              [
+                -71.0428496,
+                42.3212271
+              ],
+              [
+                -71.0429113,
+                42.3212395
+              ],
+              [
+                -71.0429807,
+                42.3212438
+              ],
+              [
+                -71.0430503,
+                42.3212378
+              ],
+              [
+                -71.0431182,
+                42.3212271
+              ],
+              [
+                -71.0441033,
+                42.3209625
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Point Drive",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Harbor Point Market",
+        "Fiskies",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31999,
+      "centroid_lng": -71.051346,
+      "radius_m": 162.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0495219,
+                42.3204292
+              ],
+              [
+                -71.0495606,
+                42.3204483
+              ],
+              [
+                -71.0495931,
+                42.3204662
+              ],
+              [
+                -71.0496249,
+                42.3204871
+              ],
+              [
+                -71.0496494,
+                42.3205057
+              ],
+              [
+                -71.0496735,
+                42.3205267
+              ],
+              [
+                -71.0496939,
+                42.3205485
+              ],
+              [
+                -71.0497488,
+                42.3206218
+              ],
+              [
+                -71.050201,
+                42.3212248
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary_link",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0488935,
+                42.320211
+              ],
+              [
+                -71.0495219,
+                42.3204292
+              ],
+              [
+                -71.0498522,
+                42.320549
+              ],
+              [
+                -71.049889,
+                42.3205616
+              ],
+              [
+                -71.0500122,
+                42.320607
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary_link",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0489519,
+                42.3201194
+              ],
+              [
+                -71.0488622,
+                42.3200887
+              ],
+              [
+                -71.0482316,
+                42.3198733
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary_link",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - JFK / UMASS Station",
+        "Santander",
+        "Blue Bikes"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.318321,
+      "centroid_lng": -71.050797,
+      "radius_m": 12.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market Pharmacy",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.319697,
+      "centroid_lng": -71.045154,
+      "radius_m": 68.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Harbor Crest Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0446397,
+                42.3194259
+              ],
+              [
+                -71.0451871,
+                42.3192727
+              ],
+              [
+                -71.0453053,
+                42.3192699
+              ],
+              [
+                -71.0454051,
+                42.3192891
+              ],
+              [
+                -71.0454853,
+                42.3193236
+              ],
+              [
+                -71.045548,
+                42.3193793
+              ],
+              [
+                -71.0457836,
+                42.3198743
+              ],
+              [
+                -71.0457863,
+                42.3199291
+              ],
+              [
+                -71.045764,
+                42.3199766
+              ],
+              [
+                -71.0457175,
+                42.3200142
+              ],
+              [
+                -71.0450181,
+                42.320206
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Harbor Crest Court",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250909011",
+            "debug_color": "#34d2f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Boys & Girls Clubs of Dorchester: Walter Denney Youth Center",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315249,
+      "centroid_lng": -71.040505,
+      "radius_m": 93.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315255,
+      "centroid_lng": -71.045193,
+      "radius_m": 27.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.322078,
+      "centroid_lng": -71.047344,
+      "radius_m": 50.0,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tremont Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325812,
+      "centroid_lng": -71.049341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323021,
+      "centroid_lng": -71.050285,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.324788,
+    "centroid_lng": -71.050879,
+    "radius_m": 181.2,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 11
+    },
+    "road_name": null,
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0495219,
+              42.3204292
+            ],
+            [
+              -71.0495606,
+              42.3204483
+            ],
+            [
+              -71.0495931,
+              42.3204662
+            ],
+            [
+              -71.0496249,
+              42.3204871
+            ],
+            [
+              -71.0496494,
+              42.3205057
+            ],
+            [
+              -71.0496735,
+              42.3205267
+            ],
+            [
+              -71.0496939,
+              42.3205485
+            ],
+            [
+              -71.0497488,
+              42.3206218
+            ],
+            [
+              -71.050201,
+              42.3212248
+            ]
+          ]
+        },
+        "properties": {
+          "name": null,
+          "highway": "tertiary_link",
+          "dominant_category": "office",
+          "poi_count": 11,
+          "geoid": "250250909011",
+          "debug_color": "#34d2f6",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3204341,
+      "lng": -71.0495319,
+      "heading": 303.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204391,
+      "lng": -71.0495419,
+      "heading": 303.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.320444,
+      "lng": -71.0495519,
+      "heading": 303.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204489,
+      "lng": -71.0495616,
+      "heading": 306.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204535,
+      "lng": -71.04957,
+      "heading": 306.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204581,
+      "lng": -71.0495784,
+      "heading": 306.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204627,
+      "lng": -71.0495868,
+      "heading": 306.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204675,
+      "lng": -71.0495952,
+      "heading": 311.6,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204729,
+      "lng": -71.0496034,
+      "heading": 311.6,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204783,
+      "lng": -71.0496116,
+      "heading": 311.6,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204837,
+      "lng": -71.0496198,
+      "heading": 311.6,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204889,
+      "lng": -71.0496273,
+      "heading": 315.8,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204937,
+      "lng": -71.0496336,
+      "heading": 315.8,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204985,
+      "lng": -71.0496399,
+      "heading": 315.8,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205033,
+      "lng": -71.0496462,
+      "heading": 315.8,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205084,
+      "lng": -71.0496525,
+      "heading": 319.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205138,
+      "lng": -71.0496587,
+      "heading": 319.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205192,
+      "lng": -71.0496649,
+      "heading": 319.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205247,
+      "lng": -71.0496712,
+      "heading": 319.7,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205302,
+      "lng": -71.0496768,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205358,
+      "lng": -71.0496821,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205415,
+      "lng": -71.0496873,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205471,
+      "lng": -71.0496926,
+      "heading": 325.3,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205627,
+      "lng": -71.0497045,
+      "heading": 331.0,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3205816,
+      "lng": -71.0497187,
+      "heading": 331.0,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3206005,
+      "lng": -71.0497329,
+      "heading": 331.0,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3206194,
+      "lng": -71.049747,
+      "heading": 331.0,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.320758,
+      "lng": -71.0498509,
+      "heading": 331.0,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3209136,
+      "lng": -71.0499676,
+      "heading": 331.0,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3210692,
+      "lng": -71.0500843,
+      "heading": 331.0,
+      "corridor_idx": 0,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3196662,
+      "lng": -71.0414238,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3195653,
+      "lng": -71.0417982,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3194642,
+      "lng": -71.0421732,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3193617,
+      "lng": -71.0425532,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3192593,
+      "lng": -71.0429333,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3191557,
+      "lng": -71.0433174,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3190489,
+      "lng": -71.0437136,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3189421,
+      "lng": -71.0441098,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3188687,
+      "lng": -71.0443824,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3188507,
+      "lng": -71.0444491,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3188327,
+      "lng": -71.0445158,
+      "heading": 250.0,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3188187,
+      "lng": -71.0445638,
+      "heading": 245.1,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3188086,
+      "lng": -71.0445931,
+      "heading": 245.1,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187985,
+      "lng": -71.0446225,
+      "heading": 245.1,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187893,
+      "lng": -71.0446415,
+      "heading": 227.5,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187807,
+      "lng": -71.0446542,
+      "heading": 227.5,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187721,
+      "lng": -71.0446669,
+      "heading": 227.5,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187639,
+      "lng": -71.0446757,
+      "heading": 214.7,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187558,
+      "lng": -71.0446832,
+      "heading": 214.7,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187478,
+      "lng": -71.0446908,
+      "heading": 214.7,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187322,
+      "lng": -71.0446999,
+      "heading": 202.6,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3187155,
+      "lng": -71.0447093,
+      "heading": 202.6,
+      "corridor_idx": 1,
+      "road_name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3195721,
+      "lng": -71.0409562,
+      "heading": 340.5,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3197124,
+      "lng": -71.0410234,
+      "heading": 340.5,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3200248,
+      "lng": -71.0411723,
+      "heading": 340.6,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3207328,
+      "lng": -71.0439866,
+      "heading": 160.0,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3198527,
+      "lng": -71.0435549,
+      "heading": 159.6,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.319336,
+      "lng": -71.0432955,
+      "heading": 159.6,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3206949,
+      "lng": -71.0415023,
+      "heading": 312.0,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3212063,
+      "lng": -71.0427861,
+      "heading": 293.9,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3212438,
+      "lng": -71.0429807,
+      "heading": 263.3,
+      "corridor_idx": 2,
+      "road_name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3204801,
+      "lng": -71.0496143,
+      "heading": 311.6,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.320534,
+      "lng": -71.0496803,
+      "heading": 325.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3204691,
+      "lng": -71.049632,
+      "heading": 296.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3205574,
+      "lng": -71.0498767,
+      "heading": 294.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3200989,
+      "lng": -71.0488921,
+      "heading": 114.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3200169,
+      "lng": -71.048652,
+      "heading": 114.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3192708,
+      "lng": -71.0452659,
+      "heading": 268.2,
+      "corridor_idx": 5,
+      "road_name": "Harbor Crest Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3193006,
+      "lng": -71.0454318,
+      "heading": 300.2,
+      "corridor_idx": 5,
+      "road_name": "Harbor Crest Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3193793,
+      "lng": -71.045548,
+      "heading": 340.6,
+      "corridor_idx": 5,
+      "road_name": "Harbor Crest Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3199108,
+      "lng": -71.0457854,
+      "heading": 357.9,
+      "corridor_idx": 5,
+      "road_name": "Harbor Crest Court",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3199891,
+      "lng": -71.0457485,
+      "heading": 42.4,
+      "corridor_idx": 5,
+      "road_name": "Harbor Crest Court",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Harbor Point Boulevard",
+      "dominant_category": "office"
+    },
+    {
+      "name": "North Point Drive",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Harbor Crest Court",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:43Z"
+}

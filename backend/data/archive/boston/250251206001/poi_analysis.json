@@ -1,0 +1,750 @@
+{
+  "geoid": "250251206001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32052963687507,
+    "lng": -71.10788320210239
+  },
+  "income": 0,
+  "total_pois": 235,
+  "commercial_pois": 87,
+  "commercial_ratio": 0.37,
+  "poi_composition": {
+    "recreation": 77,
+    "civic": 19,
+    "other": 52,
+    "services": 9,
+    "food_drink": 22,
+    "retail": 44,
+    "office": 10,
+    "finance": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.321752,
+      "centroid_lng": -71.110035,
+      "radius_m": 188.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 3,
+        "retail": 11
+      },
+      "road_name": "Cranston Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1095455,
+                42.3212054
+              ],
+              [
+                -71.1093331,
+                42.3214033
+              ],
+              [
+                -71.1089236,
+                42.3217611
+              ],
+              [
+                -71.1088813,
+                42.321798
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cranston Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250251206001",
+            "debug_color": "#07f6ef",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.107135,
+                42.3205813
+              ],
+              [
+                -71.1075218,
+                42.320288
+              ],
+              [
+                -71.1075396,
+                42.3202774
+              ],
+              [
+                -71.10756,
+                42.3202704
+              ],
+              [
+                -71.1075869,
+                42.3202721
+              ],
+              [
+                -71.1076062,
+                42.3202795
+              ],
+              [
+                -71.1078785,
+                42.3204303
+              ],
+              [
+                -71.1079572,
+                42.3204709
+              ],
+              [
+                -71.1085745,
+                42.3207561
+              ],
+              [
+                -71.1095455,
+                42.3212054
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cranston Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250251206001",
+            "debug_color": "#07f6ef",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Mike and Patty's",
+        "El Esquina Del Sabor",
+        "Jamaica Plain Laundry Centre",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.319311,
+      "centroid_lng": -71.111805,
+      "radius_m": 189.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "food_drink": 4,
+        "retail": 11,
+        "finance": 1
+      },
+      "road_name": "Rock Hill Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1100322,
+                42.3204744
+              ],
+              [
+                -71.1100004,
+                42.3205136
+              ],
+              [
+                -71.1097738,
+                42.3207926
+              ],
+              [
+                -71.1090502,
+                42.3204759
+              ],
+              [
+                -71.1092687,
+                42.3201915
+              ],
+              [
+                -71.1092978,
+                42.3201536
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rock Hill Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250251206001",
+            "debug_color": "#07f6ef",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Zesto's Pizza and Grille",
+        "Voices of Liberation",
+        "PS Nails & Spa",
+        "Ideal Cafe & Pizza",
+        "Junior\u2019s iCuts",
+        "Life Alive",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.3145,
+      "centroid_lng": -71.104163,
+      "radius_m": 147.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Haven",
+        "Ula Cafe",
+        "Sam Adams Boston Brewery",
+        "Bikes Not Bombs - Hub and Bike Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Jamaica Plain Skatepark"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.323451,
+      "centroid_lng": -71.103879,
+      "radius_m": 179.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria",
+        "Unknown",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.316894,
+      "centroid_lng": -71.104923,
+      "radius_m": 117.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "City Feed and Supply",
+        "Unknown",
+        "Bluebikes - Stony Brook T Stop",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.317462,
+      "centroid_lng": -71.113805,
+      "radius_m": 139.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Rockland Trust",
+        "Rogerson House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317085,
+      "centroid_lng": -71.102951,
+      "radius_m": 77.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Chilacates",
+        "Community Servings"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322549,
+      "centroid_lng": -71.106691,
+      "radius_m": 12.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Havanna",
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.325487,
+      "centroid_lng": -71.113239,
+      "radius_m": 89.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315552,
+      "centroid_lng": -71.11431,
+      "radius_m": 32.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Gibbs Gas Station",
+        "JP Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320329,
+      "centroid_lng": -71.098558,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Horizons for Homless Children"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.321204,
+      "centroid_lng": -71.116371,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.321752,
+    "centroid_lng": -71.110035,
+    "radius_m": 188.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 11,
+      "services": 3,
+      "retail": 11
+    },
+    "road_name": "Cranston Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1095455,
+              42.3212054
+            ],
+            [
+              -71.1093331,
+              42.3214033
+            ],
+            [
+              -71.1089236,
+              42.3217611
+            ],
+            [
+              -71.1088813,
+              42.321798
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Cranston Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250251206001",
+          "debug_color": "#07f6ef",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.107135,
+              42.3205813
+            ],
+            [
+              -71.1075218,
+              42.320288
+            ],
+            [
+              -71.1075396,
+              42.3202774
+            ],
+            [
+              -71.10756,
+              42.3202704
+            ],
+            [
+              -71.1075869,
+              42.3202721
+            ],
+            [
+              -71.1076062,
+              42.3202795
+            ],
+            [
+              -71.1078785,
+              42.3204303
+            ],
+            [
+              -71.1079572,
+              42.3204709
+            ],
+            [
+              -71.1085745,
+              42.3207561
+            ],
+            [
+              -71.1095455,
+              42.3212054
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Cranston Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250251206001",
+          "debug_color": "#07f6ef",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Across The Border",
+      "Brendan Behan Pub",
+      "Top Mix Bar & Kitchen JP",
+      "Ethiopian Cafe",
+      "Blue Nilea",
+      "Mike and Patty's",
+      "El Esquina Del Sabor",
+      "Jamaica Plain Laundry Centre",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3213043,
+      "lng": -71.1094393,
+      "heading": 38.4,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3214033,
+      "lng": -71.1093331,
+      "heading": 40.2,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3215822,
+      "lng": -71.1091283,
+      "heading": 40.2,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3217611,
+      "lng": -71.1089236,
+      "heading": 40.3,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3217796,
+      "lng": -71.1089024,
+      "heading": 40.3,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3202827,
+      "lng": -71.1075307,
+      "heading": 231.2,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3202704,
+      "lng": -71.10756,
+      "heading": 274.9,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3202758,
+      "lng": -71.1075966,
+      "heading": 297.4,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3204303,
+      "lng": -71.1078785,
+      "heading": 304.9,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3206135,
+      "lng": -71.1082659,
+      "heading": 302.0,
+      "corridor_idx": 0,
+      "road_name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3204962,
+      "lng": -71.1100145,
+      "heading": 31.0,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3205446,
+      "lng": -71.1099752,
+      "heading": 31.0,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3206996,
+      "lng": -71.1098493,
+      "heading": 31.0,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3207222,
+      "lng": -71.109613,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3205463,
+      "lng": -71.109211,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3203811,
+      "lng": -71.109123,
+      "heading": 209.6,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3202231,
+      "lng": -71.1092444,
+      "heading": 209.6,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3201747,
+      "lng": -71.1092816,
+      "heading": 209.6,
+      "corridor_idx": 1,
+      "road_name": "Rock Hill Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Cranston Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Rock Hill Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:26Z"
+}

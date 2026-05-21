@@ -1,0 +1,274 @@
+{
+  "geoid": "250250601014",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.332414159098704,
+    "lng": -71.02900531462113
+  },
+  "income": 0,
+  "total_pois": 96,
+  "commercial_pois": 24,
+  "commercial_ratio": 0.25,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 5,
+    "other": 41,
+    "retail": 8,
+    "food_drink": 9,
+    "recreation": 24,
+    "office": 7
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.335502,
+      "centroid_lng": -71.035884,
+      "radius_m": 109.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Village Pizza & Grill",
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.337273,
+      "centroid_lng": -71.023904,
+      "radius_m": 108.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Sal's On The Lagoon",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.3294,
+      "centroid_lng": -71.035358,
+      "radius_m": 182.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333279,
+      "centroid_lng": -71.022785,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333108,
+      "centroid_lng": -71.027318,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "P Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.027064,
+                42.3325965
+              ],
+              [
+                -71.0270115,
+                42.3324354
+              ]
+            ]
+          },
+          "properties": {
+            "name": "P Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250601014",
+            "debug_color": "#64f088",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Local 149"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33778,
+      "centroid_lng": -71.027431,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Galley Diner"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.335502,
+    "centroid_lng": -71.035884,
+    "radius_m": 109.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 5,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Village Pizza & Grill",
+      "Stop & Shop",
+      "Annie's Bakery and Cafe",
+      "Starbucks",
+      "Roza Lyons",
+      "Petula\u2019s"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3325643,
+      "lng": -71.0270535,
+      "heading": 166.5,
+      "corridor_idx": 5,
+      "road_name": "P Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3325321,
+      "lng": -71.027043,
+      "heading": 166.5,
+      "corridor_idx": 5,
+      "road_name": "P Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3324998,
+      "lng": -71.0270325,
+      "heading": 166.5,
+      "corridor_idx": 5,
+      "road_name": "P Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3324676,
+      "lng": -71.027022,
+      "heading": 166.5,
+      "corridor_idx": 5,
+      "road_name": "P Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "P Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:58Z"
+}

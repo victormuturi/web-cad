@@ -1,0 +1,76 @@
+{
+  "geoid": "250251011013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28812374554222,
+    "lng": -71.0965212336009
+  },
+  "income": 0,
+  "total_pois": 23,
+  "commercial_pois": 3,
+  "commercial_ratio": 0.13,
+  "poi_composition": {
+    "other": 4,
+    "transit": 1,
+    "civic": 5,
+    "recreation": 10,
+    "office": 2,
+    "retail": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.292119,
+      "centroid_lng": -71.101747,
+      "radius_m": 80.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288002,
+      "centroid_lng": -71.101284,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 2,
+    "centroid_lat": 42.292119,
+    "centroid_lng": -71.101747,
+    "radius_m": 80.2,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [],
+  "analysed_at": "2026-05-08T03:52:35Z"
+}

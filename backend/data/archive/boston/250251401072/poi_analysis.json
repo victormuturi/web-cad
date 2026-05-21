@@ -1,0 +1,334 @@
+{
+  "geoid": "250251401072",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.25369231332701,
+    "lng": -71.1304185820151
+  },
+  "income": 0,
+  "total_pois": 60,
+  "commercial_pois": 21,
+  "commercial_ratio": 0.35,
+  "poi_composition": {
+    "other": 12,
+    "civic": 9,
+    "services": 2,
+    "recreation": 17,
+    "food_drink": 6,
+    "retail": 1,
+    "office": 12,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.256103,
+      "centroid_lng": -71.124259,
+      "radius_m": 80.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hyde Park Post Office",
+        "Talk and Wok Cafe",
+        "Ron\u2019s Gourmet Ice Cream and 20th Century Bowling Lanes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.252571,
+      "centroid_lng": -71.125215,
+      "radius_m": 110.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Only One Jamaican Restaurant III",
+        "McDonald's",
+        "Shaw's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.256355,
+      "centroid_lng": -71.133947,
+      "radius_m": 89.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Beaver Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.13273,
+                42.253974
+              ],
+              [
+                -71.1326873,
+                42.2540221
+              ],
+              [
+                -71.132136,
+                42.254643
+              ],
+              [
+                -71.131554,
+                42.255302
+              ],
+              [
+                -71.1313895,
+                42.2554574
+              ],
+              [
+                -71.1313751,
+                42.2554745
+              ],
+              [
+                -71.1313405,
+                42.2555154
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Beaver Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250251401072",
+            "debug_color": "#db998b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.254727,
+      "centroid_lng": -71.134285,
+      "radius_m": 14.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.249676,
+      "centroid_lng": -71.128757,
+      "radius_m": 92.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.248523,
+      "centroid_lng": -71.134577,
+      "radius_m": 67.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.249654,
+      "centroid_lng": -71.122584,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "BP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.246797,
+      "centroid_lng": -71.131012,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roundhead Brewing Company"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.257831,
+      "centroid_lng": -71.123209,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.256302,
+      "centroid_lng": -71.126915,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.249023,
+      "centroid_lng": -71.137228,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.256103,
+    "centroid_lng": -71.124259,
+    "radius_m": 80.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "services": 1,
+      "food_drink": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Hyde Park Post Office",
+      "Talk and Wok Cafe",
+      "Ron\u2019s Gourmet Ice Cream and 20th Century Bowling Lanes"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2540152,
+      "lng": -71.1326934,
+      "heading": 33.3,
+      "corridor_idx": 2,
+      "road_name": "Beaver Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2544656,
+      "lng": -71.1322935,
+      "heading": 33.3,
+      "corridor_idx": 2,
+      "road_name": "Beaver Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2550196,
+      "lng": -71.1318034,
+      "heading": 33.2,
+      "corridor_idx": 2,
+      "road_name": "Beaver Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2553686,
+      "lng": -71.1314835,
+      "heading": 38.1,
+      "corridor_idx": 2,
+      "road_name": "Beaver Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2554623,
+      "lng": -71.1313854,
+      "heading": 31.9,
+      "corridor_idx": 2,
+      "road_name": "Beaver Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2554803,
+      "lng": -71.1313702,
+      "heading": 32.1,
+      "corridor_idx": 2,
+      "road_name": "Beaver Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Beaver Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:57Z"
+}

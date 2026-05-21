@@ -1,0 +1,668 @@
+{
+  "geoid": "250250920002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.298512858525605,
+    "lng": -71.06740019825868
+  },
+  "income": 0,
+  "total_pois": 87,
+  "commercial_pois": 37,
+  "commercial_ratio": 0.425,
+  "poi_composition": {
+    "other": 6,
+    "civic": 17,
+    "recreation": 27,
+    "food_drink": 9,
+    "retail": 16,
+    "services": 2,
+    "office": 10
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.299587,
+      "centroid_lng": -71.061084,
+      "radius_m": 186.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 6,
+        "office": 2
+      },
+      "road_name": "Freeman Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0626581,
+                42.300002
+              ],
+              [
+                -71.0628037,
+                42.3002366
+              ],
+              [
+                -71.0628407,
+                42.3002961
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Freeman Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250920002",
+            "debug_color": "#5fa8b8",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blarney Stone",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "AKOKO - Coco Leaf Dorchester",
+        "Boston Gun & Rifle",
+        "McDonald's",
+        "Target",
+        "Just Book-ish",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.301794,
+      "centroid_lng": -71.059838,
+      "radius_m": 84.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Homestead bakery & cafe",
+        "Domino's",
+        "D'Bennys Subs & More",
+        "Foodland Supermarket",
+        "Thai Oishi",
+        "7-Eleven"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.295591,
+      "centroid_lng": -71.071993,
+      "radius_m": 64.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Healthworks Community Fitness",
+        "KFC",
+        "Lucy Stone Schoolyard Park",
+        "Daily Table"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.297386,
+      "centroid_lng": -71.061787,
+      "radius_m": 119.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0626581,
+                42.300002
+              ],
+              [
+                -71.0628037,
+                42.3002366
+              ],
+              [
+                -71.0628407,
+                42.3002961
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250920002",
+            "debug_color": "#5fa8b8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303772,
+      "centroid_lng": -71.070792,
+      "radius_m": 37.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.29935,
+      "centroid_lng": -71.076069,
+      "radius_m": 39.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.292193,
+      "centroid_lng": -71.071573,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Codman Square Post Office"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.292468,
+      "centroid_lng": -71.062278,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boston Hairnista"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304696,
+      "centroid_lng": -71.06838,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Food Co-op"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.299587,
+    "centroid_lng": -71.061084,
+    "radius_m": 186.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 6,
+      "office": 2
+    },
+    "road_name": "Freeman Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0626581,
+              42.300002
+            ],
+            [
+              -71.0628037,
+              42.3002366
+            ],
+            [
+              -71.0628407,
+              42.3002961
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Freeman Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250920002",
+          "debug_color": "#5fa8b8",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blarney Stone",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "AKOKO - Coco Leaf Dorchester",
+      "Boston Gun & Rifle",
+      "McDonald's",
+      "Target",
+      "Just Book-ish",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3000171,
+      "lng": -71.0626675,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3000323,
+      "lng": -71.0626769,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3000474,
+      "lng": -71.0626863,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3000625,
+      "lng": -71.0626957,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3000777,
+      "lng": -71.0627051,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3000928,
+      "lng": -71.0627145,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3001079,
+      "lng": -71.0627239,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3001231,
+      "lng": -71.0627332,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3001382,
+      "lng": -71.0627426,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3001534,
+      "lng": -71.062752,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3001685,
+      "lng": -71.0627614,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3001836,
+      "lng": -71.0627708,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3001988,
+      "lng": -71.0627802,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002139,
+      "lng": -71.0627896,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.300229,
+      "lng": -71.062799,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002385,
+      "lng": -71.0628049,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002424,
+      "lng": -71.0628073,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002462,
+      "lng": -71.0628097,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.30025,
+      "lng": -71.0628121,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002539,
+      "lng": -71.0628144,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002577,
+      "lng": -71.0628168,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002616,
+      "lng": -71.0628192,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002654,
+      "lng": -71.0628216,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002692,
+      "lng": -71.062824,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002731,
+      "lng": -71.0628264,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002769,
+      "lng": -71.0628288,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002807,
+      "lng": -71.0628312,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002846,
+      "lng": -71.0628335,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002884,
+      "lng": -71.0628359,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3002923,
+      "lng": -71.0628383,
+      "heading": 335.3,
+      "corridor_idx": 0,
+      "road_name": "Freeman Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3000411,
+      "lng": -71.0626824,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3000802,
+      "lng": -71.0627066,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3001193,
+      "lng": -71.0627309,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3001584,
+      "lng": -71.0627552,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3001975,
+      "lng": -71.0627794,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3002366,
+      "lng": -71.0628037,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3002465,
+      "lng": -71.0628099,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3002564,
+      "lng": -71.062816,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3002664,
+      "lng": -71.0628222,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3002763,
+      "lng": -71.0628284,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3002862,
+      "lng": -71.0628345,
+      "heading": 335.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Freeman Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:12Z"
+}

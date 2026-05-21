@@ -1,0 +1,893 @@
+{
+  "geoid": "250250902003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.308234628788476,
+    "lng": -71.07947322146887
+  },
+  "income": 0,
+  "total_pois": 81,
+  "commercial_pois": 24,
+  "commercial_ratio": 0.296,
+  "poi_composition": {
+    "transit": 3,
+    "civic": 19,
+    "other": 12,
+    "retail": 8,
+    "food_drink": 6,
+    "recreation": 23,
+    "services": 2,
+    "entertainment": 1,
+    "office": 7
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.308554,
+      "centroid_lng": -71.08168,
+      "radius_m": 156.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 3,
+        "services": 1,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": "Normandy Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.081283,
+                42.308242
+              ],
+              [
+                -71.0812318,
+                42.3082957
+              ],
+              [
+                -71.0810785,
+                42.3084566
+              ],
+              [
+                -71.0808823,
+                42.3086643
+              ],
+              [
+                -71.0807832,
+                42.3087562
+              ],
+              [
+                -71.0806293,
+                42.3089095
+              ],
+              [
+                -71.080268,
+                42.309258
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Normandy Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250902003",
+            "debug_color": "#ca186b",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "New York Fried Chicken",
+        "Don Teque\u00f1o y Do\u00f1a Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Stop & Shop",
+        "William E. Reed Auditorium"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.310227,
+      "centroid_lng": -71.075717,
+      "radius_m": 82.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.309923,
+      "centroid_lng": -71.082793,
+      "radius_m": 24.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": "Blue Hill Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.082514,
+                42.309661
+              ],
+              [
+                -71.082668,
+                42.309535
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blue Hill Avenue",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250902003",
+            "debug_color": "#ca186b",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.082514,
+                42.309661
+              ],
+              [
+                -71.0825008,
+                42.3096763
+              ],
+              [
+                -71.0824802,
+                42.3097004
+              ],
+              [
+                -71.082383,
+                42.309814
+              ],
+              [
+                -71.0821862,
+                42.3100484
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blue Hill Avenue",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250902003",
+            "debug_color": "#ca186b",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0826512,
+                42.3093394
+              ],
+              [
+                -71.082514,
+                42.309661
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blue Hill Avenue",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250902003",
+            "debug_color": "#ca186b",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0828749,
+                42.3088879
+              ],
+              [
+                -71.0827848,
+                42.3090726
+              ],
+              [
+                -71.082743,
+                42.3091572
+              ],
+              [
+                -71.0827263,
+                42.309191
+              ],
+              [
+                -71.0826512,
+                42.3093394
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blue Hill Avenue",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250902003",
+            "debug_color": "#ca186b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Food For The Soul",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303327,
+      "centroid_lng": -71.085209,
+      "radius_m": 25.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Stash's Pizza"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.311769,
+      "centroid_lng": -71.080989,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Carmelo Bakery & Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305263,
+      "centroid_lng": -71.080062,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sage Family Dental"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.30521,
+      "centroid_lng": -71.087484,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.310303,
+      "centroid_lng": -71.073501,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303177,
+      "centroid_lng": -71.079615,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31464,
+      "centroid_lng": -71.079822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.308554,
+    "centroid_lng": -71.08168,
+    "radius_m": 156.4,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5,
+      "food_drink": 3,
+      "services": 1,
+      "entertainment": 1,
+      "office": 1
+    },
+    "road_name": "Normandy Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.081283,
+              42.308242
+            ],
+            [
+              -71.0812318,
+              42.3082957
+            ],
+            [
+              -71.0810785,
+              42.3084566
+            ],
+            [
+              -71.0808823,
+              42.3086643
+            ],
+            [
+              -71.0807832,
+              42.3087562
+            ],
+            [
+              -71.0806293,
+              42.3089095
+            ],
+            [
+              -71.080268,
+              42.309258
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Normandy Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250902003",
+          "debug_color": "#ca186b",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "New York Fried Chicken",
+      "Don Teque\u00f1o y Do\u00f1a Arepa",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Stop & Shop",
+      "William E. Reed Auditorium"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3082489,
+      "lng": -71.0812765,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3082557,
+      "lng": -71.0812699,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3082626,
+      "lng": -71.0812634,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3082694,
+      "lng": -71.0812569,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3082763,
+      "lng": -71.0812503,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3082831,
+      "lng": -71.0812438,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.30829,
+      "lng": -71.0812372,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3082991,
+      "lng": -71.0812285,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3083197,
+      "lng": -71.081209,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3083402,
+      "lng": -71.0811894,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3083607,
+      "lng": -71.0811698,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3083813,
+      "lng": -71.0811503,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3084018,
+      "lng": -71.0811307,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3084224,
+      "lng": -71.0811111,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3084429,
+      "lng": -71.0810915,
+      "heading": 35.2,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3084654,
+      "lng": -71.0810702,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.308492,
+      "lng": -71.0810451,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3085185,
+      "lng": -71.0810201,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.308545,
+      "lng": -71.080995,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3085715,
+      "lng": -71.08097,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.308598,
+      "lng": -71.0809449,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3086245,
+      "lng": -71.0809199,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.308651,
+      "lng": -71.0808948,
+      "heading": 34.9,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3086702,
+      "lng": -71.080876,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3086819,
+      "lng": -71.0808633,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3086936,
+      "lng": -71.0808507,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3087054,
+      "lng": -71.080838,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3087171,
+      "lng": -71.0808254,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3087288,
+      "lng": -71.0808127,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3087406,
+      "lng": -71.0808001,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3087523,
+      "lng": -71.0807874,
+      "heading": 38.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3087692,
+      "lng": -71.0807701,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3087888,
+      "lng": -71.0807505,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3088084,
+      "lng": -71.0807308,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.308828,
+      "lng": -71.0807112,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3088475,
+      "lng": -71.0806915,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3088671,
+      "lng": -71.0806719,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3088867,
+      "lng": -71.0806522,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3089062,
+      "lng": -71.0806326,
+      "heading": 36.6,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3089466,
+      "lng": -71.0805909,
+      "heading": 37.5,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3089911,
+      "lng": -71.0805447,
+      "heading": 37.5,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3090356,
+      "lng": -71.0804986,
+      "heading": 37.5,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.30908,
+      "lng": -71.0804525,
+      "heading": 37.5,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3091245,
+      "lng": -71.0804064,
+      "heading": 37.5,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.309169,
+      "lng": -71.0803602,
+      "heading": 37.5,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3092135,
+      "lng": -71.0803141,
+      "heading": 37.5,
+      "corridor_idx": 0,
+      "road_name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.309619,
+      "lng": -71.0825653,
+      "heading": 222.1,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.309577,
+      "lng": -71.0826167,
+      "heading": 222.1,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3096843,
+      "lng": -71.0824939,
+      "heading": 32.3,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3097761,
+      "lng": -71.0824154,
+      "heading": 32.3,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3094466,
+      "lng": -71.0826055,
+      "heading": 17.5,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3095538,
+      "lng": -71.0825597,
+      "heading": 17.5,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3091008,
+      "lng": -71.0827709,
+      "heading": 20.1,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3091797,
+      "lng": -71.0827319,
+      "heading": 20.1,
+      "corridor_idx": 2,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Normandy Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Blue Hill Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:35Z"
+}

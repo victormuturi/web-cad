@@ -1,0 +1,822 @@
+{
+  "geoid": "250250910013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30752743072038,
+    "lng": -71.04794617623709
+  },
+  "income": 0,
+  "total_pois": 87,
+  "commercial_pois": 9,
+  "commercial_ratio": 0.103,
+  "poi_composition": {
+    "civic": 3,
+    "other": 60,
+    "recreation": 15,
+    "food_drink": 1,
+    "retail": 2,
+    "services": 1,
+    "office": 5
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31166,
+      "centroid_lng": -71.05384,
+      "radius_m": 14.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McKenna's Cafe",
+        "The Daily",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.308602,
+      "centroid_lng": -71.052904,
+      "radius_m": 50.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Springdale Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0523845,
+                42.3093128
+              ],
+              [
+                -71.0520487,
+                42.3092018
+              ],
+              [
+                -71.0519303,
+                42.309166
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Springdale Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250910013",
+            "debug_color": "#7f0353",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0519303,
+                42.309166
+              ],
+              [
+                -71.0519377,
+                42.3091402
+              ],
+              [
+                -71.0519425,
+                42.3091022
+              ],
+              [
+                -71.051877,
+                42.3090143
+              ],
+              [
+                -71.051854,
+                42.3089834
+              ],
+              [
+                -71.0516606,
+                42.3086921
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Springdale Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250910013",
+            "debug_color": "#7f0353",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0516606,
+                42.3086921
+              ],
+              [
+                -71.0516428,
+                42.3086761
+              ],
+              [
+                -71.0516004,
+                42.308638
+              ],
+              [
+                -71.0515477,
+                42.3086214
+              ],
+              [
+                -71.0514937,
+                42.3086193
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Springdale Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250910013",
+            "debug_color": "#7f0353",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.310131,
+      "centroid_lng": -71.048639,
+      "radius_m": 6.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Grampian Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.047427,
+                42.31102
+              ],
+              [
+                -71.0474094,
+                42.3109009
+              ],
+              [
+                -71.0474045,
+                42.31085
+              ],
+              [
+                -71.0474033,
+                42.3107923
+              ],
+              [
+                -71.0474086,
+                42.310733
+              ],
+              [
+                -71.0474214,
+                42.3106688
+              ],
+              [
+                -71.0474354,
+                42.3106117
+              ],
+              [
+                -71.0474582,
+                42.3105496
+              ],
+              [
+                -71.0474811,
+                42.3104954
+              ],
+              [
+                -71.0475048,
+                42.3104476
+              ],
+              [
+                -71.0475396,
+                42.3104003
+              ],
+              [
+                -71.0475709,
+                42.3103671
+              ],
+              [
+                -71.0476091,
+                42.3103328
+              ],
+              [
+                -71.0476561,
+                42.3103014
+              ],
+              [
+                -71.0477093,
+                42.3102753
+              ],
+              [
+                -71.0487098,
+                42.3098549
+              ],
+              [
+                -71.0495463,
+                42.3095034
+              ],
+              [
+                -71.0496263,
+                42.3094744
+              ],
+              [
+                -71.0496913,
+                42.3094552
+              ],
+              [
+                -71.049754,
+                42.3094417
+              ],
+              [
+                -71.0498203,
+                42.3094305
+              ],
+              [
+                -71.049888,
+                42.309421
+              ],
+              [
+                -71.0499526,
+                42.3094152
+              ],
+              [
+                -71.0499939,
+                42.3094139
+              ],
+              [
+                -71.0500207,
+                42.3094131
+              ],
+              [
+                -71.0500893,
+                42.3094152
+              ],
+              [
+                -71.0501554,
+                42.309421
+              ],
+              [
+                -71.0502205,
+                42.3094291
+              ],
+              [
+                -71.0502848,
+                42.3094396
+              ],
+              [
+                -71.0503308,
+                42.3094486
+              ],
+              [
+                -71.0503931,
+                42.309449
+              ],
+              [
+                -71.0504283,
+                42.3094439
+              ],
+              [
+                -71.0504595,
+                42.3094337
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Grampian Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250910013",
+            "debug_color": "#7f0353",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.302821,
+      "centroid_lng": -71.053002,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Emmerson Animal Hospital"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.31166,
+    "centroid_lng": -71.05384,
+    "radius_m": 14.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 1,
+      "retail": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "McKenna's Cafe",
+      "The Daily",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3092943,
+      "lng": -71.0523285,
+      "heading": 114.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092758,
+      "lng": -71.0522726,
+      "heading": 114.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092573,
+      "lng": -71.0522166,
+      "heading": 114.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092388,
+      "lng": -71.0521606,
+      "heading": 114.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092203,
+      "lng": -71.0521047,
+      "heading": 114.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092018,
+      "lng": -71.0520487,
+      "heading": 112.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091958,
+      "lng": -71.052029,
+      "heading": 112.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091899,
+      "lng": -71.0520092,
+      "heading": 112.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091839,
+      "lng": -71.0519895,
+      "heading": 112.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091779,
+      "lng": -71.0519698,
+      "heading": 112.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.309172,
+      "lng": -71.05195,
+      "heading": 112.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091552,
+      "lng": -71.0519334,
+      "heading": 192.0,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091445,
+      "lng": -71.0519365,
+      "heading": 192.0,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091307,
+      "lng": -71.0519389,
+      "heading": 185.3,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091149,
+      "lng": -71.0519409,
+      "heading": 185.3,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3090949,
+      "lng": -71.051937,
+      "heading": 151.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3090582,
+      "lng": -71.0519097,
+      "heading": 151.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3090216,
+      "lng": -71.0518825,
+      "heading": 151.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.309004,
+      "lng": -71.0518693,
+      "heading": 151.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3089911,
+      "lng": -71.0518598,
+      "heading": 151.2,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3089348,
+      "lng": -71.0518218,
+      "heading": 153.8,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3088135,
+      "lng": -71.0517412,
+      "heading": 153.8,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086868,
+      "lng": -71.0516547,
+      "heading": 140.6,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086814,
+      "lng": -71.0516487,
+      "heading": 140.6,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086761,
+      "lng": -71.0516428,
+      "heading": 140.5,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086634,
+      "lng": -71.0516287,
+      "heading": 140.5,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086507,
+      "lng": -71.0516145,
+      "heading": 140.5,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.308638,
+      "lng": -71.0516004,
+      "heading": 113.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086325,
+      "lng": -71.0515828,
+      "heading": 113.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086269,
+      "lng": -71.0515653,
+      "heading": 113.1,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086214,
+      "lng": -71.0515477,
+      "heading": 93.0,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3086207,
+      "lng": -71.0515297,
+      "heading": 93.0,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.30862,
+      "lng": -71.0515117,
+      "heading": 93.0,
+      "corridor_idx": 1,
+      "road_name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.310881,
+      "lng": -71.0474075,
+      "heading": 175.9,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3108048,
+      "lng": -71.0474036,
+      "heading": 179.1,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3107218,
+      "lng": -71.0474108,
+      "heading": 188.4,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3106365,
+      "lng": -71.0474293,
+      "heading": 190.3,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3105523,
+      "lng": -71.0474572,
+      "heading": 195.2,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3104788,
+      "lng": -71.0474893,
+      "heading": 200.1,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3104126,
+      "lng": -71.0475305,
+      "heading": 208.5,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3103626,
+      "lng": -71.0475759,
+      "heading": 219.5,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3103164,
+      "lng": -71.0476336,
+      "heading": 227.9,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3102776,
+      "lng": -71.0477047,
+      "heading": 236.4,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3097479,
+      "lng": -71.0489644,
+      "heading": 240.4,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094832,
+      "lng": -71.049602,
+      "heading": 243.9,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.309454,
+      "lng": -71.0496968,
+      "heading": 253.8,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094363,
+      "lng": -71.0497857,
+      "heading": 257.1,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094222,
+      "lng": -71.0498792,
+      "heading": 259.3,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094149,
+      "lng": -71.0499634,
+      "heading": 267.6,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094134,
+      "lng": -71.0500114,
+      "heading": 267.7,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094155,
+      "lng": -71.0500922,
+      "heading": 276.8,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094245,
+      "lng": -71.0501837,
+      "heading": 279.6,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094378,
+      "lng": -71.0502736,
+      "heading": 282.5,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094487,
+      "lng": -71.0503443,
+      "heading": 270.5,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3094459,
+      "lng": -71.0504145,
+      "heading": 258.9,
+      "corridor_idx": 2,
+      "road_name": "Grampian Way",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Springdale Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Grampian Way",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:45Z"
+}

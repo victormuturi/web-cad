@@ -1,0 +1,1246 @@
+{
+  "geoid": "250250511012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.39085897897574,
+    "lng": -71.00898394294902
+  },
+  "income": 0,
+  "total_pois": 158,
+  "commercial_pois": 55,
+  "commercial_ratio": 0.348,
+  "poi_composition": {
+    "civic": 5,
+    "other": 55,
+    "food_drink": 17,
+    "retail": 18,
+    "finance": 3,
+    "services": 5,
+    "recreation": 42,
+    "office": 12,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 23,
+      "centroid_lat": 42.386782,
+      "centroid_lng": -71.006623,
+      "radius_m": 258.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 14,
+        "food_drink": 6,
+        "services": 1,
+        "office": 2
+      },
+      "road_name": "Whitby Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0073984,
+                42.3873354
+              ],
+              [
+                -71.0074327,
+                42.3873926
+              ],
+              [
+                -71.0075572,
+                42.3875999
+              ],
+              [
+                -71.007584,
+                42.3876369
+              ],
+              [
+                -71.0076124,
+                42.387669
+              ],
+              [
+                -71.0076442,
+                42.3876957
+              ],
+              [
+                -71.008401,
+                42.388286
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Whitby Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 23,
+            "geoid": "250250511012",
+            "debug_color": "#0cd08e",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Beauty Nails",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Angela's Cafe",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.386001,
+      "centroid_lng": -71.008705,
+      "radius_m": 121.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 7,
+        "finance": 3,
+        "services": 2
+      },
+      "road_name": "Ashley Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.006506,
+                42.388159
+              ],
+              [
+                -71.006616,
+                42.3881712
+              ],
+              [
+                -71.0075462,
+                42.3882833
+              ],
+              [
+                -71.0076248,
+                42.3882939
+              ],
+              [
+                -71.0079771,
+                42.3883599
+              ],
+              [
+                -71.008314,
+                42.38843
+              ],
+              [
+                -71.008687,
+                42.388515
+              ],
+              [
+                -71.009077,
+                42.388625
+              ],
+              [
+                -71.009483,
+                42.388766
+              ],
+              [
+                -71.009877,
+                42.388927
+              ],
+              [
+                -71.0101804,
+                42.3890942
+              ],
+              [
+                -71.0106847,
+                42.3893622
+              ],
+              [
+                -71.0112019,
+                42.3896238
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ashley Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 14,
+            "geoid": "250250511012",
+            "debug_color": "#0cd08e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Burger King",
+        "Dunkin'",
+        "Rockland Trust",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Subway",
+        "Unknown",
+        "Oxygin"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.388404,
+      "centroid_lng": -71.01069,
+      "radius_m": 75.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0106847,
+                42.3893622
+              ],
+              [
+                -71.0108191,
+                42.3893074
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250511012",
+            "debug_color": "#0cd08e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.006506,
+                42.388159
+              ],
+              [
+                -71.006616,
+                42.3881712
+              ],
+              [
+                -71.0075462,
+                42.3882833
+              ],
+              [
+                -71.0076248,
+                42.3882939
+              ],
+              [
+                -71.0079771,
+                42.3883599
+              ],
+              [
+                -71.008314,
+                42.38843
+              ],
+              [
+                -71.008687,
+                42.388515
+              ],
+              [
+                -71.009077,
+                42.388625
+              ],
+              [
+                -71.009483,
+                42.388766
+              ],
+              [
+                -71.009877,
+                42.388927
+              ],
+              [
+                -71.0101804,
+                42.3890942
+              ],
+              [
+                -71.0106847,
+                42.3893622
+              ],
+              [
+                -71.0112019,
+                42.3896238
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250511012",
+            "debug_color": "#0cd08e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0103447,
+                42.390612
+              ],
+              [
+                -71.010125,
+                42.390507
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250511012",
+            "debug_color": "#0cd08e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.384898,
+      "centroid_lng": -71.010838,
+      "radius_m": 109.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Selma's Kitchen",
+        "Bluebikes",
+        "Royal's Roast Beef"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.396159,
+      "centroid_lng": -71.008923,
+      "radius_m": 18.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "Shell",
+        "Joe's Kwik Marts"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.391678,
+      "centroid_lng": -71.013474,
+      "radius_m": 44.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Avis"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.38739,
+      "centroid_lng": -71.015691,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.387036,
+      "centroid_lng": -71.010172,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.388463,
+      "centroid_lng": -71.003879,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.390591,
+      "centroid_lng": -71.005172,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Don Orione Home"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.393264,
+      "centroid_lng": -71.010744,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Vallar Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0104231,
+                42.3929121
+              ],
+              [
+                -71.010541,
+                42.3929605
+              ],
+              [
+                -71.0106263,
+                42.3929666
+              ],
+              [
+                -71.0107077,
+                42.3929436
+              ],
+              [
+                -71.010742,
+                42.3928859
+              ],
+              [
+                -71.0107462,
+                42.3928148
+              ],
+              [
+                -71.0107107,
+                42.3927672
+              ],
+              [
+                -71.010654,
+                42.3927424
+              ],
+              [
+                -71.0106168,
+                42.3927369
+              ],
+              [
+                -71.0105694,
+                42.3927397
+              ],
+              [
+                -71.0104444,
+                42.3927694
+              ],
+              [
+                -71.0102356,
+                42.3928271
+              ],
+              [
+                -71.0104231,
+                42.3929121
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Vallar Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250511012",
+            "debug_color": "#0cd08e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.385557,
+      "centroid_lng": -71.014289,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 23,
+    "centroid_lat": 42.386782,
+    "centroid_lng": -71.006623,
+    "radius_m": 258.5,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 14,
+      "food_drink": 6,
+      "services": 1,
+      "office": 2
+    },
+    "road_name": "Whitby Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0073984,
+              42.3873354
+            ],
+            [
+              -71.0074327,
+              42.3873926
+            ],
+            [
+              -71.0075572,
+              42.3875999
+            ],
+            [
+              -71.007584,
+              42.3876369
+            ],
+            [
+              -71.0076124,
+              42.387669
+            ],
+            [
+              -71.0076442,
+              42.3876957
+            ],
+            [
+              -71.008401,
+              42.388286
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Whitby Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 23,
+          "geoid": "250250511012",
+          "debug_color": "#0cd08e",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Beauty Nails",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Bluebikes",
+      "Unknown",
+      "Angela's Cafe",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3873434,
+      "lng": -71.0074032,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3873514,
+      "lng": -71.007408,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3873593,
+      "lng": -71.0074128,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3873673,
+      "lng": -71.0074175,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3873753,
+      "lng": -71.0074223,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3873833,
+      "lng": -71.0074271,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3873913,
+      "lng": -71.0074319,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3874167,
+      "lng": -71.0074472,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3874456,
+      "lng": -71.0074645,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3874746,
+      "lng": -71.0074819,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3875035,
+      "lng": -71.0074993,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3875324,
+      "lng": -71.0075167,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3875613,
+      "lng": -71.007534,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3875903,
+      "lng": -71.0075514,
+      "heading": 336.1,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876033,
+      "lng": -71.0075597,
+      "heading": 331.9,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876085,
+      "lng": -71.0075634,
+      "heading": 331.9,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876137,
+      "lng": -71.0075672,
+      "heading": 331.9,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876188,
+      "lng": -71.0075709,
+      "heading": 331.9,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.387624,
+      "lng": -71.0075747,
+      "heading": 331.9,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876292,
+      "lng": -71.0075784,
+      "heading": 331.9,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876343,
+      "lng": -71.0075821,
+      "heading": 331.9,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876391,
+      "lng": -71.007586,
+      "heading": 326.8,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876436,
+      "lng": -71.0075899,
+      "heading": 326.8,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876481,
+      "lng": -71.0075939,
+      "heading": 326.8,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876526,
+      "lng": -71.0075979,
+      "heading": 326.8,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876571,
+      "lng": -71.0076018,
+      "heading": 326.8,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876615,
+      "lng": -71.0076058,
+      "heading": 326.8,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.387666,
+      "lng": -71.0076098,
+      "heading": 326.8,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876702,
+      "lng": -71.0076139,
+      "heading": 318.7,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.387674,
+      "lng": -71.0076183,
+      "heading": 318.7,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876777,
+      "lng": -71.0076228,
+      "heading": 318.7,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876814,
+      "lng": -71.0076272,
+      "heading": 318.7,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876851,
+      "lng": -71.0076316,
+      "heading": 318.7,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876889,
+      "lng": -71.0076361,
+      "heading": 318.7,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3876926,
+      "lng": -71.0076405,
+      "heading": 318.7,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3877094,
+      "lng": -71.0076618,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3877918,
+      "lng": -71.0077674,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3878742,
+      "lng": -71.007873,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3879565,
+      "lng": -71.0079786,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3880389,
+      "lng": -71.0080842,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3881213,
+      "lng": -71.0081898,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3882036,
+      "lng": -71.0082954,
+      "heading": 316.6,
+      "corridor_idx": 0,
+      "road_name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3881646,
+      "lng": -71.0065568,
+      "heading": 278.5,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3881703,
+      "lng": -71.0066075,
+      "heading": 278.5,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3882143,
+      "lng": -71.0069738,
+      "heading": 279.3,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3882661,
+      "lng": -71.0074031,
+      "heading": 279.3,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3882866,
+      "lng": -71.0075704,
+      "heading": 280.3,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3882915,
+      "lng": -71.0076067,
+      "heading": 280.3,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3883091,
+      "lng": -71.0077061,
+      "heading": 284.2,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3883396,
+      "lng": -71.0078687,
+      "heading": 284.2,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3883707,
+      "lng": -71.0080289,
+      "heading": 285.7,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.388403,
+      "lng": -71.0081844,
+      "heading": 285.7,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3884365,
+      "lng": -71.0083427,
+      "heading": 287.1,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3884758,
+      "lng": -71.0085148,
+      "heading": 287.1,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.388515,
+      "lng": -71.008687,
+      "heading": 290.9,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3885658,
+      "lng": -71.008867,
+      "heading": 290.9,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3886165,
+      "lng": -71.009047,
+      "heading": 290.9,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3886792,
+      "lng": -71.0092332,
+      "heading": 295.2,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3887443,
+      "lng": -71.0094205,
+      "heading": 295.2,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3888155,
+      "lng": -71.0096042,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3888898,
+      "lng": -71.0097861,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3889656,
+      "lng": -71.009947,
+      "heading": 306.7,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3890428,
+      "lng": -71.010087,
+      "heading": 306.7,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3891354,
+      "lng": -71.010258,
+      "heading": 305.7,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3892591,
+      "lng": -71.0104907,
+      "heading": 305.7,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3893823,
+      "lng": -71.0107245,
+      "heading": 304.4,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3895031,
+      "lng": -71.0109632,
+      "heading": 304.4,
+      "corridor_idx": 1,
+      "road_name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3893439,
+      "lng": -71.0107295,
+      "heading": 241.1,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3893257,
+      "lng": -71.0107743,
+      "heading": 241.1,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3883599,
+      "lng": -71.0079771,
+      "heading": 285.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.388766,
+      "lng": -71.009483,
+      "heading": 299.0,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.390577,
+      "lng": -71.0102715,
+      "heading": 122.9,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.390542,
+      "lng": -71.0101982,
+      "heading": 122.9,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3928859,
+      "lng": -71.010742,
+      "heading": 182.5,
+      "corridor_idx": 10,
+      "road_name": "Vallar Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3927369,
+      "lng": -71.0106168,
+      "heading": 85.4,
+      "corridor_idx": 10,
+      "road_name": "Vallar Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Whitby Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Ashley Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Vallar Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:49Z"
+}

@@ -1,0 +1,711 @@
+{
+  "geoid": "250251402011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.24173040789994,
+    "lng": -71.12767599773741
+  },
+  "income": 0,
+  "total_pois": 77,
+  "commercial_pois": 32,
+  "commercial_ratio": 0.416,
+  "poi_composition": {
+    "civic": 6,
+    "retail": 5,
+    "other": 15,
+    "food_drink": 2,
+    "services": 4,
+    "recreation": 22,
+    "transit": 2,
+    "entertainment": 1,
+    "office": 19,
+    "finance": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.244531,
+      "centroid_lng": -71.126343,
+      "radius_m": 84.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 14
+      },
+      "road_name": "Truman Parkway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.126398,
+                42.2432297
+              ],
+              [
+                -71.1264038,
+                42.2429191
+              ],
+              [
+                -71.1264044,
+                42.2428888
+              ],
+              [
+                -71.1264073,
+                42.242733
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Truman Parkway",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 15,
+            "geoid": "250251402011",
+            "debug_color": "#b96567",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.126238,
+                42.2422288
+              ],
+              [
+                -71.1262416,
+                42.2423486
+              ],
+              [
+                -71.1262448,
+                42.2424598
+              ],
+              [
+                -71.1262451,
+                42.2425364
+              ],
+              [
+                -71.1262456,
+                42.2425672
+              ],
+              [
+                -71.1262458,
+                42.2427076
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Truman Parkway",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 15,
+            "geoid": "250251402011",
+            "debug_color": "#b96567",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.24209,
+      "centroid_lng": -71.12715,
+      "radius_m": 115.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "entertainment": 1,
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": "Wakefield Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1262458,
+                42.2427076
+              ],
+              [
+                -71.1263294,
+                42.2427204
+              ],
+              [
+                -71.1264073,
+                42.242733
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wakefield Avenue",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250251402011",
+            "debug_color": "#b96567",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Francis D. Martini Memorial Shell",
+        "Walgreens",
+        "Rockland Trust",
+        "Stop & Shop"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.239261,
+      "centroid_lng": -71.134936,
+      "radius_m": 62.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.237203,
+      "centroid_lng": -71.131782,
+      "radius_m": 81.8,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1317394,
+                42.2375479
+              ],
+              [
+                -71.1318784,
+                42.2375257
+              ],
+              [
+                -71.1320105,
+                42.2375209
+              ],
+              [
+                -71.1321767,
+                42.2375609
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250251402011",
+            "debug_color": "#b96567",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1318911,
+                42.2372312
+              ],
+              [
+                -71.1318532,
+                42.2372119
+              ],
+              [
+                -71.1318159,
+                42.2371965
+              ],
+              [
+                -71.1317745,
+                42.2371827
+              ],
+              [
+                -71.1317321,
+                42.2371708
+              ],
+              [
+                -71.1315465,
+                42.2371193
+              ],
+              [
+                -71.1309381,
+                42.2369618
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250251402011",
+            "debug_color": "#b96567",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1318911,
+                42.2372312
+              ],
+              [
+                -71.1318356,
+                42.2373452
+              ],
+              [
+                -71.1317875,
+                42.2374441
+              ],
+              [
+                -71.1317394,
+                42.2375479
+              ],
+              [
+                -71.1317168,
+                42.2375964
+              ],
+              [
+                -71.1313416,
+                42.238412
+              ],
+              [
+                -71.1311396,
+                42.2388407
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250251402011",
+            "debug_color": "#b96567",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Readville Post Office",
+        "Roger's Services",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.23639,
+      "centroid_lng": -71.127677,
+      "radius_m": 9.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": "Riley Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1288361,
+                42.2363517
+              ],
+              [
+                -71.1288004,
+                42.236422
+              ],
+              [
+                -71.1287029,
+                42.2366142
+              ],
+              [
+                -71.1286659,
+                42.2366888
+              ],
+              [
+                -71.1286334,
+                42.2367595
+              ],
+              [
+                -71.1285056,
+                42.2370399
+              ],
+              [
+                -71.1284822,
+                42.2370832
+              ],
+              [
+                -71.1284534,
+                42.2371259
+              ],
+              [
+                -71.1284212,
+                42.2371634
+              ],
+              [
+                -71.1283828,
+                42.2372018
+              ],
+              [
+                -71.1283385,
+                42.2372406
+              ],
+              [
+                -71.1282919,
+                42.2372794
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Riley Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251402011",
+            "debug_color": "#b96567",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Mobil",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.246797,
+      "centroid_lng": -71.131012,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roundhead Brewing Company"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.244531,
+    "centroid_lng": -71.126343,
+    "radius_m": 84.9,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 1,
+      "office": 14
+    },
+    "road_name": "Truman Parkway",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.126398,
+              42.2432297
+            ],
+            [
+              -71.1264038,
+              42.2429191
+            ],
+            [
+              -71.1264044,
+              42.2428888
+            ],
+            [
+              -71.1264073,
+              42.242733
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Truman Parkway",
+          "highway": "secondary",
+          "dominant_category": "office",
+          "poi_count": 15,
+          "geoid": "250251402011",
+          "debug_color": "#b96567",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.126238,
+              42.2422288
+            ],
+            [
+              -71.1262416,
+              42.2423486
+            ],
+            [
+              -71.1262448,
+              42.2424598
+            ],
+            [
+              -71.1262451,
+              42.2425364
+            ],
+            [
+              -71.1262456,
+              42.2425672
+            ],
+            [
+              -71.1262458,
+              42.2427076
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Truman Parkway",
+          "highway": "secondary",
+          "dominant_category": "office",
+          "poi_count": 15,
+          "geoid": "250251402011",
+          "debug_color": "#b96567",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2430966,
+      "lng": -71.1264005,
+      "heading": 180.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2429635,
+      "lng": -71.126403,
+      "heading": 180.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2429104,
+      "lng": -71.126404,
+      "heading": 180.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2428975,
+      "lng": -71.1264042,
+      "heading": 180.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2428665,
+      "lng": -71.1264048,
+      "heading": 180.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2427998,
+      "lng": -71.1264061,
+      "heading": 180.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2423144,
+      "lng": -71.1262406,
+      "heading": 358.7,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2423963,
+      "lng": -71.126243,
+      "heading": 358.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2424707,
+      "lng": -71.1262448,
+      "heading": 359.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2425255,
+      "lng": -71.1262451,
+      "heading": 359.8,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.242554,
+      "lng": -71.1262454,
+      "heading": 359.3,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2426073,
+      "lng": -71.1262457,
+      "heading": 359.9,
+      "corridor_idx": 0,
+      "road_name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2427127,
+      "lng": -71.1262792,
+      "heading": 281.7,
+      "corridor_idx": 1,
+      "road_name": "Wakefield Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2427178,
+      "lng": -71.1263127,
+      "heading": 281.7,
+      "corridor_idx": 1,
+      "road_name": "Wakefield Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2427229,
+      "lng": -71.126345,
+      "heading": 282.3,
+      "corridor_idx": 1,
+      "road_name": "Wakefield Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.242728,
+      "lng": -71.1263761,
+      "heading": 282.3,
+      "corridor_idx": 1,
+      "road_name": "Wakefield Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2375233,
+      "lng": -71.1319445,
+      "heading": 267.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2371827,
+      "lng": -71.1317745,
+      "heading": 110.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2375479,
+      "lng": -71.1317394,
+      "heading": 19.0,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Truman Parkway",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Wakefield Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Riley Road",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:57Z"
+}

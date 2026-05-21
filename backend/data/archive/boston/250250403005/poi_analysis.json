@@ -1,0 +1,735 @@
+{
+  "geoid": "250250403005",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.37911310182069,
+    "lng": -71.06670012548646
+  },
+  "income": 0,
+  "total_pois": 211,
+  "commercial_pois": 74,
+  "commercial_ratio": 0.351,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 13,
+    "other": 65,
+    "retail": 30,
+    "food_drink": 10,
+    "services": 7,
+    "office": 23,
+    "finance": 3,
+    "entertainment": 1,
+    "recreation": 57
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.375779,
+      "centroid_lng": -71.06509,
+      "radius_m": 240.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 6,
+        "food_drink": 4,
+        "office": 5,
+        "finance": 2
+      },
+      "road_name": "Bartlett Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0644706,
+                42.3785271
+              ],
+              [
+                -71.0645255,
+                42.3785527
+              ],
+              [
+                -71.0651936,
+                42.3788647
+              ],
+              [
+                -71.0652329,
+                42.3788831
+              ],
+              [
+                -71.0653101,
+                42.3789095
+              ],
+              [
+                -71.0666174,
+                42.379351
+              ],
+              [
+                -71.06665,
+                42.379362
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bartlett Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250403005",
+            "debug_color": "#7c9865",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Charlestown - Main St at Austin St",
+        "Whole Foods Market",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Charlestown Ace",
+        "Zume's Coffee House",
+        "Citizens Bank",
+        "Warren Tavern",
+        "Tuttles Dry Cleaners",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.37999,
+      "centroid_lng": -71.072418,
+      "radius_m": 145.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Hood Park",
+        "Landry's Bicycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes - 420 Rutherford Ave",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.381289,
+      "centroid_lng": -71.059814,
+      "radius_m": 114.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Medford St at Charlestown BCYF",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.373826,
+      "centroid_lng": -71.062715,
+      "radius_m": 33.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Figs",
+        "Tangierino",
+        "Sullivan's Pub",
+        "element"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.376338,
+      "centroid_lng": -71.073191,
+      "radius_m": 22.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.379398,
+      "centroid_lng": -71.068404,
+      "radius_m": 48.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Edwards Playground - Main St at Eden St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.381836,
+      "centroid_lng": -71.073741,
+      "radius_m": 4.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.377268,
+      "centroid_lng": -71.071671,
+      "radius_m": 89.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.37364,
+      "centroid_lng": -71.069799,
+      "radius_m": 15.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379205,
+      "centroid_lng": -71.062917,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bunker Hill Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.380905,
+      "centroid_lng": -71.070655,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Main St at Baldwin St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.383797,
+      "centroid_lng": -71.073949,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382925,
+      "centroid_lng": -71.07118,
+      "radius_m": 50.0,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Charlestown Working Theater"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374893,
+      "centroid_lng": -71.067061,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ninety Nine Restaurant & Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382058,
+      "centroid_lng": -71.067884,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379581,
+      "centroid_lng": -71.057269,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 24,
+    "centroid_lat": 42.375779,
+    "centroid_lng": -71.06509,
+    "radius_m": 240.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "services": 6,
+      "food_drink": 4,
+      "office": 5,
+      "finance": 2
+    },
+    "road_name": "Bartlett Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0644706,
+              42.3785271
+            ],
+            [
+              -71.0645255,
+              42.3785527
+            ],
+            [
+              -71.0651936,
+              42.3788647
+            ],
+            [
+              -71.0652329,
+              42.3788831
+            ],
+            [
+              -71.0653101,
+              42.3789095
+            ],
+            [
+              -71.0666174,
+              42.379351
+            ],
+            [
+              -71.06665,
+              42.379362
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Bartlett Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 24,
+          "geoid": "250250403005",
+          "debug_color": "#7c9865",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Charlestown - Main St at Austin St",
+      "Whole Foods Market",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Charlestown Ace",
+      "Zume's Coffee House",
+      "Citizens Bank",
+      "Warren Tavern",
+      "Tuttles Dry Cleaners",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3785318,
+      "lng": -71.0644806,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3785364,
+      "lng": -71.0644906,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3785411,
+      "lng": -71.0645005,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3785457,
+      "lng": -71.0645105,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3785504,
+      "lng": -71.0645205,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3785811,
+      "lng": -71.0645862,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3786378,
+      "lng": -71.0647077,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3786945,
+      "lng": -71.0648292,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3787512,
+      "lng": -71.0649507,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378808,
+      "lng": -71.0650721,
+      "heading": 302.3,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788647,
+      "lng": -71.0651936,
+      "heading": 302.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378868,
+      "lng": -71.0652007,
+      "heading": 302.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788714,
+      "lng": -71.0652079,
+      "heading": 302.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788747,
+      "lng": -71.065215,
+      "heading": 302.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788781,
+      "lng": -71.0652222,
+      "heading": 302.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788814,
+      "lng": -71.0652293,
+      "heading": 302.4,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788855,
+      "lng": -71.0652399,
+      "heading": 294.8,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788903,
+      "lng": -71.065254,
+      "heading": 294.8,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788951,
+      "lng": -71.065268,
+      "heading": 294.8,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788999,
+      "lng": -71.065282,
+      "heading": 294.8,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789047,
+      "lng": -71.0652961,
+      "heading": 294.8,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789095,
+      "lng": -71.0653101,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789898,
+      "lng": -71.0655478,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.37907,
+      "lng": -71.0657855,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3791503,
+      "lng": -71.0660232,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792306,
+      "lng": -71.0662609,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793109,
+      "lng": -71.0664986,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379352,
+      "lng": -71.0666204,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379354,
+      "lng": -71.0666263,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379356,
+      "lng": -71.0666322,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379358,
+      "lng": -71.0666381,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.37936,
+      "lng": -71.0666441,
+      "heading": 294.6,
+      "corridor_idx": 0,
+      "road_name": "Bartlett Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Bartlett Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:14Z"
+}

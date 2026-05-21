@@ -1,0 +1,2048 @@
+{
+  "geoid": "250250406001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.38365180750226,
+    "lng": -71.07010919215189
+  },
+  "income": 0,
+  "total_pois": 125,
+  "commercial_pois": 47,
+  "commercial_ratio": 0.376,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 5,
+    "other": 32,
+    "retail": 26,
+    "food_drink": 7,
+    "services": 1,
+    "office": 11,
+    "entertainment": 1,
+    "finance": 1,
+    "recreation": 39
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.37999,
+      "centroid_lng": -71.072418,
+      "radius_m": 145.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "finance": 1
+      },
+      "road_name": "Hood Park Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0732914,
+                42.3798245
+              ],
+              [
+                -71.0732063,
+                42.3798797
+              ],
+              [
+                -71.0728929,
+                42.380083
+              ],
+              [
+                -71.0727665,
+                42.380165
+              ],
+              [
+                -71.0724289,
+                42.380384
+              ],
+              [
+                -71.0721481,
+                42.3805661
+              ],
+              [
+                -71.0719427,
+                42.3806994
+              ],
+              [
+                -71.0718719,
+                42.3807453
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hood Park Drive",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0732914,
+                42.3798245
+              ],
+              [
+                -71.0733767,
+                42.3797656
+              ],
+              [
+                -71.0737994,
+                42.3794756
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hood Park Drive",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Hood Park",
+        "Landry's Bicycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes - 420 Rutherford Ave",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.384975,
+      "centroid_lng": -71.07673,
+      "radius_m": 160.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 2
+      },
+      "road_name": "Maffa Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0766896,
+                42.3855522
+              ],
+              [
+                -71.076573,
+                42.3855051
+              ],
+              [
+                -71.0764982,
+                42.3854689
+              ],
+              [
+                -71.0764226,
+                42.3854246
+              ],
+              [
+                -71.0761332,
+                42.3852173
+              ],
+              [
+                -71.0761184,
+                42.3852067
+              ],
+              [
+                -71.0760564,
+                42.3851623
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0771689,
+                42.385738
+              ],
+              [
+                -71.0766896,
+                42.3855522
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0760564,
+                42.3851623
+              ],
+              [
+                -71.0759693,
+                42.3851069
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0759693,
+                42.3851069
+              ],
+              [
+                -71.075452,
+                42.3847996
+              ],
+              [
+                -71.0752593,
+                42.384678
+              ],
+              [
+                -71.0751865,
+                42.3846317
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0751865,
+                42.3846317
+              ],
+              [
+                -71.0750929,
+                42.3845531
+              ],
+              [
+                -71.0750334,
+                42.3845121
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0750334,
+                42.3845121
+              ],
+              [
+                -71.0749024,
+                42.3844015
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0749024,
+                42.3844015
+              ],
+              [
+                -71.0747793,
+                42.3843053
+              ],
+              [
+                -71.0746837,
+                42.3842343
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0746837,
+                42.3842343
+              ],
+              [
+                -71.0746633,
+                42.3842191
+              ],
+              [
+                -71.0745447,
+                42.3841468
+              ],
+              [
+                -71.0744779,
+                42.3841119
+              ],
+              [
+                -71.074439,
+                42.3840916
+              ],
+              [
+                -71.0744339,
+                42.3840897
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maffa Way",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Mount Vernon Restaurant & Pub",
+        "Doughnut & Doughnuts",
+        "Bluebikes - Sullivan Square",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.386209,
+      "centroid_lng": -71.071518,
+      "radius_m": 92.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": "Alford Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0726354,
+                42.3854539
+              ],
+              [
+                -71.0725622,
+                42.3858782
+              ],
+              [
+                -71.0723926,
+                42.386861
+              ],
+              [
+                -71.0723872,
+                42.3869062
+              ],
+              [
+                -71.072374,
+                42.387016
+              ],
+              [
+                -71.0723278,
+                42.3873084
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0726698,
+                42.3870704
+              ],
+              [
+                -71.0727585,
+                42.3869301
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0727585,
+                42.3869301
+              ],
+              [
+                -71.0727774,
+                42.3869001
+              ],
+              [
+                -71.072787,
+                42.386885
+              ],
+              [
+                -71.073015,
+                42.3864463
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0723278,
+                42.3873084
+              ],
+              [
+                -71.0722637,
+                42.3874647
+              ],
+              [
+                -71.0722191,
+                42.3875643
+              ],
+              [
+                -71.0721759,
+                42.3876451
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.072404,
+                42.387513
+              ],
+              [
+                -71.0725,
+                42.387339
+              ],
+              [
+                -71.072582,
+                42.3872093
+              ],
+              [
+                -71.0726698,
+                42.3870704
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.073015,
+                42.3864463
+              ],
+              [
+                -71.0730549,
+                42.3863694
+              ],
+              [
+                -71.0731139,
+                42.3862557
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0727629,
+                42.3848291
+              ],
+              [
+                -71.0727163,
+                42.3850442
+              ],
+              [
+                -71.0726861,
+                42.38518
+              ],
+              [
+                -71.0726779,
+                42.3852158
+              ],
+              [
+                -71.0726354,
+                42.3854539
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0723034,
+                42.3877049
+              ],
+              [
+                -71.072347,
+                42.3876301
+              ],
+              [
+                -71.0723768,
+                42.3875735
+              ],
+              [
+                -71.072404,
+                42.387513
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alford Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.379398,
+      "centroid_lng": -71.068404,
+      "radius_m": 48.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Edwards Playground - Main St at Eden St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.381836,
+      "centroid_lng": -71.073741,
+      "radius_m": 4.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": "Supertest Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0728685,
+                42.3824269
+              ],
+              [
+                -71.0729458,
+                42.3824073
+              ],
+              [
+                -71.0730739,
+                42.3823759
+              ],
+              [
+                -71.073774,
+                42.381941
+              ],
+              [
+                -71.0738448,
+                42.3818953
+              ],
+              [
+                -71.074439,
+                42.3815061
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Supertest Street",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.386101,
+      "centroid_lng": -71.078409,
+      "radius_m": 5.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Broadway St at Mt Pleasant St - Somerville",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.383671,
+      "centroid_lng": -71.074175,
+      "radius_m": 23.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Cambridge Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0743847,
+                42.3839105
+              ],
+              [
+                -71.0739772,
+                42.3839709
+              ],
+              [
+                -71.0739132,
+                42.3839834
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0744712,
+                42.3839066
+              ],
+              [
+                -71.0743847,
+                42.3839105
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0743096,
+                42.3840436
+              ],
+              [
+                -71.0744439,
+                42.3839417
+              ],
+              [
+                -71.0744712,
+                42.3839066
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0744712,
+                42.3839066
+              ],
+              [
+                -71.0744814,
+                42.3839023
+              ],
+              [
+                -71.0747572,
+                42.383802
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0739656,
+                42.3844828
+              ],
+              [
+                -71.0740429,
+                42.3843707
+              ],
+              [
+                -71.074195,
+                42.3841501
+              ],
+              [
+                -71.074244,
+                42.3840967
+              ],
+              [
+                -71.0743096,
+                42.3840436
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0747572,
+                42.383802
+              ],
+              [
+                -71.0751564,
+                42.3836568
+              ],
+              [
+                -71.0751942,
+                42.3836456
+              ],
+              [
+                -71.0752489,
+                42.383626
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0753958,
+                42.3835702
+              ],
+              [
+                -71.0752489,
+                42.383626
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Pixlcat Coffee & Butter Mochi"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.377586,
+      "centroid_lng": -71.071338,
+      "radius_m": 47.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Rutherford Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0701548,
+                42.3779869
+              ],
+              [
+                -71.0701128,
+                42.3779156
+              ],
+              [
+                -71.0700776,
+                42.3778558
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rutherford Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0710652,
+                42.3794221
+              ],
+              [
+                -71.0704608,
+                42.3784111
+              ],
+              [
+                -71.070321,
+                42.3782104
+              ],
+              [
+                -71.0701548,
+                42.3779869
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rutherford Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0700776,
+                42.3778558
+              ],
+              [
+                -71.0695693,
+                42.3770404
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rutherford Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0693773,
+                42.377157
+              ],
+              [
+                -71.0699035,
+                42.3780731
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rutherford Avenue",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382173,
+      "centroid_lng": -71.079366,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tavern At the End of the World"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379205,
+      "centroid_lng": -71.062917,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bunker Hill Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.387211,
+      "centroid_lng": -71.074963,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Dorrance Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0761439,
+                42.3856979
+              ],
+              [
+                -71.0760778,
+                42.385759
+              ],
+              [
+                -71.07562,
+                42.386289
+              ],
+              [
+                -71.075614,
+                42.386295
+              ],
+              [
+                -71.0752602,
+                42.3867265
+              ],
+              [
+                -71.0748825,
+                42.3871873
+              ],
+              [
+                -71.0748538,
+                42.3872222
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorrance Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Peruvian Taste"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.380905,
+      "centroid_lng": -71.070655,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Sullivan Square Underpass",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0707612,
+                42.3793658
+              ],
+              [
+                -71.0719032,
+                42.3812856
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sullivan Square Underpass",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0719964,
+                42.381252
+              ],
+              [
+                -71.0715134,
+                42.3804406
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sullivan Square Underpass",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0715134,
+                42.3804406
+              ],
+              [
+                -71.0707983,
+                42.3792393
+              ],
+              [
+                -71.0707395,
+                42.3791333
+              ],
+              [
+                -71.0706821,
+                42.3790287
+              ],
+              [
+                -71.0706243,
+                42.3789236
+              ],
+              [
+                -71.0703845,
+                42.3784799
+              ],
+              [
+                -71.0703508,
+                42.378416
+              ],
+              [
+                -71.0703187,
+                42.3783522
+              ],
+              [
+                -71.0702595,
+                42.3782235
+              ],
+              [
+                -71.0701548,
+                42.3779869
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sullivan Square Underpass",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Main St at Baldwin St"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382925,
+      "centroid_lng": -71.07118,
+      "radius_m": 50.0,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1
+      },
+      "road_name": "Charles Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0717808,
+                42.3827058
+              ],
+              [
+                -71.071683,
+                42.3827095
+              ],
+              [
+                -71.0704935,
+                42.382755
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Charles Street",
+            "highway": "residential",
+            "dominant_category": "entertainment",
+            "poi_count": 1,
+            "geoid": "250250406001",
+            "debug_color": "#8acf7c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Charlestown Working Theater"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382058,
+      "centroid_lng": -71.067884,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.37999,
+    "centroid_lng": -71.072418,
+    "radius_m": 145.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 10,
+      "finance": 1
+    },
+    "road_name": "Hood Park Drive",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0732914,
+              42.3798245
+            ],
+            [
+              -71.0732063,
+              42.3798797
+            ],
+            [
+              -71.0728929,
+              42.380083
+            ],
+            [
+              -71.0727665,
+              42.380165
+            ],
+            [
+              -71.0724289,
+              42.380384
+            ],
+            [
+              -71.0721481,
+              42.3805661
+            ],
+            [
+              -71.0719427,
+              42.3806994
+            ],
+            [
+              -71.0718719,
+              42.3807453
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hood Park Drive",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250406001",
+          "debug_color": "#8acf7c",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0732914,
+              42.3798245
+            ],
+            [
+              -71.0733767,
+              42.3797656
+            ],
+            [
+              -71.0737994,
+              42.3794756
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hood Park Drive",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250406001",
+          "debug_color": "#8acf7c",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes - Hood Park",
+      "Landry's Bicycles",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Bluebikes - 420 Rutherford Ave",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3798567,
+      "lng": -71.0732418,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3799136,
+      "lng": -71.0731541,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3800322,
+      "lng": -71.0729712,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3801103,
+      "lng": -71.0728508,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3801582,
+      "lng": -71.072777,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3802745,
+      "lng": -71.0725977,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3803992,
+      "lng": -71.0724055,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3805054,
+      "lng": -71.0722417,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3805994,
+      "lng": -71.0720968,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3806772,
+      "lng": -71.0719769,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3807185,
+      "lng": -71.0719132,
+      "heading": 48.7,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3798147,
+      "lng": -71.0733056,
+      "heading": 226.9,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3798049,
+      "lng": -71.0733198,
+      "heading": 226.9,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379795,
+      "lng": -71.073334,
+      "heading": 226.9,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3797852,
+      "lng": -71.0733483,
+      "heading": 226.9,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3797754,
+      "lng": -71.0733625,
+      "heading": 226.9,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3797656,
+      "lng": -71.0733767,
+      "heading": 227.1,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3797173,
+      "lng": -71.0734471,
+      "heading": 227.1,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3796689,
+      "lng": -71.0735176,
+      "heading": 227.1,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3796206,
+      "lng": -71.073588,
+      "heading": 227.1,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3795723,
+      "lng": -71.0736585,
+      "heading": 227.1,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3795239,
+      "lng": -71.073729,
+      "heading": 227.1,
+      "corridor_idx": 0,
+      "road_name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3854246,
+      "lng": -71.0764226,
+      "heading": 134.1,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3856451,
+      "lng": -71.0769293,
+      "heading": 117.7,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3851346,
+      "lng": -71.0760128,
+      "heading": 130.7,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3847388,
+      "lng": -71.0753557,
+      "heading": 130.5,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3845531,
+      "lng": -71.0750929,
+      "heading": 133.0,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3844568,
+      "lng": -71.0749679,
+      "heading": 138.8,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3843053,
+      "lng": -71.0747793,
+      "heading": 135.2,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3841294,
+      "lng": -71.0745113,
+      "heading": 125.3,
+      "corridor_idx": 1,
+      "road_name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3868836,
+      "lng": -71.0723899,
+      "heading": 5.0,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3870002,
+      "lng": -71.0727141,
+      "heading": 205.0,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3868925,
+      "lng": -71.0727822,
+      "heading": 205.2,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3875145,
+      "lng": -71.0722414,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3872741,
+      "lng": -71.072541,
+      "heading": 205.0,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3863694,
+      "lng": -71.0730549,
+      "heading": 201.0,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.38518,
+      "lng": -71.0726861,
+      "heading": 9.6,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3876018,
+      "lng": -71.0723619,
+      "heading": 201.2,
+      "corridor_idx": 3,
+      "road_name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3824129,
+      "lng": -71.0729237,
+      "heading": 251.1,
+      "corridor_idx": 5,
+      "road_name": "Supertest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3823938,
+      "lng": -71.0730007,
+      "heading": 251.6,
+      "corridor_idx": 5,
+      "road_name": "Supertest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3823138,
+      "lng": -71.0731739,
+      "heading": 229.9,
+      "corridor_idx": 5,
+      "road_name": "Supertest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3820031,
+      "lng": -71.073674,
+      "heading": 229.9,
+      "corridor_idx": 5,
+      "road_name": "Supertest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3819149,
+      "lng": -71.0738145,
+      "heading": 228.9,
+      "corridor_idx": 5,
+      "road_name": "Supertest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3817841,
+      "lng": -71.0740146,
+      "heading": 228.4,
+      "corridor_idx": 5,
+      "road_name": "Supertest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3839709,
+      "lng": -71.0739772,
+      "heading": 75.2,
+      "corridor_idx": 7,
+      "road_name": "Cambridge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3839086,
+      "lng": -71.074428,
+      "heading": 86.5,
+      "corridor_idx": 7,
+      "road_name": "Cambridge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3839417,
+      "lng": -71.0744439,
+      "heading": 209.9,
+      "corridor_idx": 7,
+      "road_name": "Cambridge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3839023,
+      "lng": -71.0744814,
+      "heading": 243.8,
+      "corridor_idx": 7,
+      "road_name": "Cambridge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3779156,
+      "lng": -71.0701128,
+      "heading": 156.5,
+      "corridor_idx": 8,
+      "road_name": "Rutherford Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3783107,
+      "lng": -71.0703909,
+      "heading": 152.8,
+      "corridor_idx": 8,
+      "road_name": "Rutherford Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3774481,
+      "lng": -71.0698235,
+      "heading": 155.3,
+      "corridor_idx": 8,
+      "road_name": "Rutherford Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3776151,
+      "lng": -71.0696404,
+      "heading": 337.0,
+      "corridor_idx": 8,
+      "road_name": "Rutherford Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.386289,
+      "lng": -71.07562,
+      "heading": 36.5,
+      "corridor_idx": 11,
+      "road_name": "Dorrance Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3867265,
+      "lng": -71.0752602,
+      "heading": 31.2,
+      "corridor_idx": 11,
+      "road_name": "Dorrance Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3803257,
+      "lng": -71.0713322,
+      "heading": 336.3,
+      "corridor_idx": 12,
+      "road_name": "Sullivan Square Underpass",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3808463,
+      "lng": -71.0717549,
+      "heading": 156.3,
+      "corridor_idx": 12,
+      "road_name": "Sullivan Square Underpass",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3827083,
+      "lng": -71.0717156,
+      "heading": 87.1,
+      "corridor_idx": 13,
+      "road_name": "Charles Street",
+      "dominant_category": "entertainment"
+    },
+    {
+      "lat": 42.3827247,
+      "lng": -71.0712865,
+      "heading": 87.0,
+      "corridor_idx": 13,
+      "road_name": "Charles Street",
+      "dominant_category": "entertainment"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hood Park Drive",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Maffa Way",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Alford Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Supertest Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Cambridge Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Rutherford Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Dorrance Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Sullivan Square Underpass",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Charles Street",
+      "dominant_category": "entertainment"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:19Z"
+}

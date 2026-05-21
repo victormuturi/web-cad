@@ -1,0 +1,404 @@
+{
+  "geoid": "250251205003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32176069872599,
+    "lng": -71.10351722936498
+  },
+  "income": 0,
+  "total_pois": 219,
+  "commercial_pois": 85,
+  "commercial_ratio": 0.388,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 16,
+    "services": 8,
+    "retail": 39,
+    "food_drink": 20,
+    "other": 42,
+    "recreation": 74,
+    "office": 17,
+    "finance": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.321752,
+      "centroid_lng": -71.110035,
+      "radius_m": 188.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 3,
+        "retail": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Mike and Patty's",
+        "El Esquina Del Sabor",
+        "Jamaica Plain Laundry Centre",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.31954,
+      "centroid_lng": -71.111647,
+      "radius_m": 161.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "food_drink": 4,
+        "retail": 8,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Zesto's Pizza and Grille",
+        "Voices of Liberation",
+        "PS Nails & Spa",
+        "Ideal Cafe & Pizza",
+        "Junior\u2019s iCuts",
+        "Life Alive",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.319525,
+      "centroid_lng": -71.097503,
+      "radius_m": 124.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Massachusetts Rehabilitation Commission (MRC) Roxbury",
+        "Horizons for Homless Children",
+        "Mary Eliza Mahoney House Family Shelter",
+        "Dimock Women's Residential Program",
+        "Nathaniel Hakim Askia Academy",
+        "Dimock Community Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.323451,
+      "centroid_lng": -71.103879,
+      "radius_m": 179.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": "Buckley Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1036255,
+                42.322401
+              ],
+              [
+                -71.103172,
+                42.3224398
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Buckley Avenue",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250251205003",
+            "debug_color": "#b1fb68",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria",
+        "Unknown",
+        "Stop & Shop"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.316894,
+      "centroid_lng": -71.104923,
+      "radius_m": 117.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "City Feed and Supply",
+        "Unknown",
+        "Bluebikes - Stony Brook T Stop",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.315155,
+      "centroid_lng": -71.10361,
+      "radius_m": 143.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ula Cafe",
+        "Chilacates",
+        "Bikes Not Bombs - Hub and Bike Shop",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.316451,
+      "centroid_lng": -71.097714,
+      "radius_m": 113.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Egleston Square at Columbus Ave",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328518,
+      "centroid_lng": -71.102622,
+      "radius_m": 67.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322549,
+      "centroid_lng": -71.106691,
+      "radius_m": 12.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Havanna",
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317766,
+      "centroid_lng": -71.102732,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Community Servings"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327906,
+      "centroid_lng": -71.100679,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.321752,
+    "centroid_lng": -71.110035,
+    "radius_m": 188.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 11,
+      "services": 3,
+      "retail": 11
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Across The Border",
+      "Brendan Behan Pub",
+      "Top Mix Bar & Kitchen JP",
+      "Ethiopian Cafe",
+      "Blue Nilea",
+      "Mike and Patty's",
+      "El Esquina Del Sabor",
+      "Jamaica Plain Laundry Centre",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "Buckley Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:26Z"
+}

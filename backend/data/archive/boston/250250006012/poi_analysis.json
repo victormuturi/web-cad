@@ -1,0 +1,1391 @@
+{
+  "geoid": "250250006012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34883728435875,
+    "lng": -71.1513732785443
+  },
+  "income": 0,
+  "total_pois": 218,
+  "commercial_pois": 64,
+  "commercial_ratio": 0.294,
+  "poi_composition": {
+    "services": 8,
+    "other": 27,
+    "transit": 1,
+    "civic": 18,
+    "finance": 6,
+    "food_drink": 23,
+    "retail": 12,
+    "recreation": 108,
+    "office": 15
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.349051,
+      "centroid_lng": -71.153593,
+      "radius_m": 206.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 14,
+        "retail": 6,
+        "services": 1
+      },
+      "road_name": "Chestnut Hill Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1534648,
+                42.3488579
+              ],
+              [
+                -71.1534472,
+                42.3489821
+              ],
+              [
+                -71.1534424,
+                42.3490091
+              ],
+              [
+                -71.1534289,
+                42.349109
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Chestnut Hill Avenue",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1537256,
+                42.3484481
+              ],
+              [
+                -71.1535896,
+                42.3486395
+              ],
+              [
+                -71.1535313,
+                42.3487244
+              ],
+              [
+                -71.1535152,
+                42.3487486
+              ],
+              [
+                -71.1535001,
+                42.3487728
+              ],
+              [
+                -71.1534892,
+                42.3487934
+              ],
+              [
+                -71.1534781,
+                42.3488157
+              ],
+              [
+                -71.1534729,
+                42.3488284
+              ],
+              [
+                -71.1534691,
+                42.3488419
+              ],
+              [
+                -71.1534648,
+                42.3488579
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Chestnut Hill Avenue",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Daniel's Bakery",
+        "Little Pizza King",
+        "Dunkin'",
+        "Jim's Deli & Restaurant",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Europe Today Furniture",
+        "Gentle Dental",
+        "Tina's Hair Salon"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.348563,
+      "centroid_lng": -71.157492,
+      "radius_m": 198.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 3,
+        "office": 5
+      },
+      "road_name": "Market Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1534289,
+                42.349109
+              ],
+              [
+                -71.1534136,
+                42.3492151
+              ],
+              [
+                -71.1534103,
+                42.349242
+              ],
+              [
+                -71.1533721,
+                42.349446
+              ],
+              [
+                -71.1533652,
+                42.3494665
+              ],
+              [
+                -71.1533578,
+                42.3494873
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 14,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1533578,
+                42.3494873
+              ],
+              [
+                -71.1533193,
+                42.3495489
+              ],
+              [
+                -71.1532769,
+                42.3496122
+              ],
+              [
+                -71.1532251,
+                42.349681
+              ],
+              [
+                -71.1531526,
+                42.3497774
+              ],
+              [
+                -71.1531308,
+                42.3498063
+              ],
+              [
+                -71.1530588,
+                42.349902
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Market Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 14,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Domino's",
+        "Chase",
+        "Subway",
+        "Chipotle",
+        "Allston-Brighton Food Pantry",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348923,
+      "centroid_lng": -71.150556,
+      "radius_m": 89.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4
+      },
+      "road_name": "Cambridge Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.150676,
+                42.3489591
+              ],
+              [
+                -71.1505482,
+                42.3489616
+              ],
+              [
+                -71.1504224,
+                42.3489655
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1504428,
+                42.3490628
+              ],
+              [
+                -71.1506412,
+                42.3490601
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1504224,
+                42.3489655
+              ],
+              [
+                -71.1502982,
+                42.3489777
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1503219,
+                42.3490711
+              ],
+              [
+                -71.1503823,
+                42.3490662
+              ],
+              [
+                -71.1504428,
+                42.3490628
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1506412,
+                42.3490601
+              ],
+              [
+                -71.1508635,
+                42.3490613
+              ],
+              [
+                -71.150953,
+                42.3490499
+              ],
+              [
+                -71.1510001,
+                42.3490441
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1510328,
+                42.3489754
+              ],
+              [
+                -71.1509171,
+                42.3489674
+              ],
+              [
+                -71.1508857,
+                42.3489659
+              ],
+              [
+                -71.150676,
+                42.3489591
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1510001,
+                42.3490441
+              ],
+              [
+                -71.1512005,
+                42.3490068
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1512005,
+                42.3490068
+              ],
+              [
+                -71.151117,
+                42.348989
+              ],
+              [
+                -71.1510328,
+                42.3489754
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cambridge Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 6,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.34238,
+      "centroid_lng": -71.153491,
+      "radius_m": 65.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1,
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cumberland Farms",
+        "Cumberland Farms",
+        "In House Cafe",
+        "2Life Communities Brighton Campus"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355212,
+      "centroid_lng": -71.150315,
+      "radius_m": 54.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "7-Eleven",
+        "CVS Pharmacy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Shepard Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1513868,
+                42.3463272
+              ],
+              [
+                -71.1510566,
+                42.3462137
+              ],
+              [
+                -71.15101,
+                42.346197
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Shepard Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250006012",
+            "debug_color": "#bdd157",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.353041,
+      "centroid_lng": -71.152715,
+      "radius_m": 15.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.345059,
+      "centroid_lng": -71.159656,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.355328,
+      "centroid_lng": -71.152709,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.349051,
+    "centroid_lng": -71.153593,
+    "radius_m": 206.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "finance": 4,
+      "food_drink": 14,
+      "retail": 6,
+      "services": 1
+    },
+    "road_name": "Chestnut Hill Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1534648,
+              42.3488579
+            ],
+            [
+              -71.1534472,
+              42.3489821
+            ],
+            [
+              -71.1534424,
+              42.3490091
+            ],
+            [
+              -71.1534289,
+              42.349109
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Chestnut Hill Avenue",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250006012",
+          "debug_color": "#bdd157",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1537256,
+              42.3484481
+            ],
+            [
+              -71.1535896,
+              42.3486395
+            ],
+            [
+              -71.1535313,
+              42.3487244
+            ],
+            [
+              -71.1535152,
+              42.3487486
+            ],
+            [
+              -71.1535001,
+              42.3487728
+            ],
+            [
+              -71.1534892,
+              42.3487934
+            ],
+            [
+              -71.1534781,
+              42.3488157
+            ],
+            [
+              -71.1534729,
+              42.3488284
+            ],
+            [
+              -71.1534691,
+              42.3488419
+            ],
+            [
+              -71.1534648,
+              42.3488579
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Chestnut Hill Avenue",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250006012",
+          "debug_color": "#bdd157",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bank of America",
+      "Daniel's Bakery",
+      "Little Pizza King",
+      "Dunkin'",
+      "Jim's Deli & Restaurant",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Europe Today Furniture",
+      "Gentle Dental",
+      "Tina's Hair Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3488765,
+      "lng": -71.1534622,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488952,
+      "lng": -71.1534595,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489138,
+      "lng": -71.1534569,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489324,
+      "lng": -71.1534542,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.348951,
+      "lng": -71.1534516,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489697,
+      "lng": -71.153449,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489834,
+      "lng": -71.153447,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489875,
+      "lng": -71.1534462,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489916,
+      "lng": -71.1534455,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489956,
+      "lng": -71.1534448,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489997,
+      "lng": -71.1534441,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490037,
+      "lng": -71.1534434,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490078,
+      "lng": -71.1534426,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490191,
+      "lng": -71.153441,
+      "heading": 5.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490341,
+      "lng": -71.153439,
+      "heading": 5.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490491,
+      "lng": -71.153437,
+      "heading": 5.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349064,
+      "lng": -71.153435,
+      "heading": 5.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349079,
+      "lng": -71.1534329,
+      "heading": 5.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349094,
+      "lng": -71.1534309,
+      "heading": 5.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3485342,
+      "lng": -71.1536644,
+      "heading": 27.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486204,
+      "lng": -71.1536032,
+      "heading": 27.7,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3486692,
+      "lng": -71.1535692,
+      "heading": 26.9,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487074,
+      "lng": -71.153543,
+      "heading": 26.9,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487305,
+      "lng": -71.1535273,
+      "heading": 26.2,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487413,
+      "lng": -71.15352,
+      "heading": 26.2,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487522,
+      "lng": -71.1535129,
+      "heading": 24.8,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487631,
+      "lng": -71.1535061,
+      "heading": 24.8,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487738,
+      "lng": -71.1534996,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487831,
+      "lng": -71.1534946,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487924,
+      "lng": -71.1534897,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488023,
+      "lng": -71.1534848,
+      "heading": 20.2,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488124,
+      "lng": -71.1534798,
+      "heading": 20.2,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488195,
+      "lng": -71.1534765,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488252,
+      "lng": -71.1534742,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488311,
+      "lng": -71.1534721,
+      "heading": 11.8,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488372,
+      "lng": -71.1534704,
+      "heading": 11.8,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488435,
+      "lng": -71.1534687,
+      "heading": 11.2,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488507,
+      "lng": -71.1534667,
+      "heading": 11.2,
+      "corridor_idx": 0,
+      "road_name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491532,
+      "lng": -71.1534225,
+      "heading": 6.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3491974,
+      "lng": -71.1534161,
+      "heading": 6.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3492218,
+      "lng": -71.1534128,
+      "heading": 5.2,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.349233,
+      "lng": -71.1534114,
+      "heading": 5.2,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.349259,
+      "lng": -71.1534071,
+      "heading": 7.9,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.349344,
+      "lng": -71.1533912,
+      "heading": 7.9,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.349429,
+      "lng": -71.1533753,
+      "heading": 7.9,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3494528,
+      "lng": -71.1533698,
+      "heading": 14.0,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3494614,
+      "lng": -71.1533669,
+      "heading": 14.0,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.34947,
+      "lng": -71.153364,
+      "heading": 14.7,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3494786,
+      "lng": -71.1533609,
+      "heading": 14.7,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3495181,
+      "lng": -71.1533386,
+      "heading": 24.8,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3495489,
+      "lng": -71.1533193,
+      "heading": 26.3,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3495805,
+      "lng": -71.1532981,
+      "heading": 26.3,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3496122,
+      "lng": -71.1532769,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3496466,
+      "lng": -71.153251,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.349681,
+      "lng": -71.1532251,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3497292,
+      "lng": -71.1531888,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3497774,
+      "lng": -71.1531526,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3497919,
+      "lng": -71.1531417,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3498063,
+      "lng": -71.1531308,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3498541,
+      "lng": -71.1530948,
+      "heading": 29.1,
+      "corridor_idx": 1,
+      "road_name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3489616,
+      "lng": -71.1505482,
+      "heading": 87.6,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490615,
+      "lng": -71.150542,
+      "heading": 268.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489716,
+      "lng": -71.1503603,
+      "heading": 82.4,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490662,
+      "lng": -71.1503823,
+      "heading": 265.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490556,
+      "lng": -71.1509083,
+      "heading": 260.2,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489667,
+      "lng": -71.1509014,
+      "heading": 93.7,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490254,
+      "lng": -71.1511003,
+      "heading": 255.9,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.348989,
+      "lng": -71.151117,
+      "heading": 102.3,
+      "corridor_idx": 2,
+      "road_name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3462704,
+      "lng": -71.1512217,
+      "heading": 114.9,
+      "corridor_idx": 7,
+      "road_name": "Shepard Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3462137,
+      "lng": -71.1510566,
+      "heading": 115.9,
+      "corridor_idx": 7,
+      "road_name": "Shepard Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3462053,
+      "lng": -71.1510333,
+      "heading": 115.9,
+      "corridor_idx": 7,
+      "road_name": "Shepard Place",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Chestnut Hill Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Market Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Cambridge Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Shepard Place",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:51Z"
+}

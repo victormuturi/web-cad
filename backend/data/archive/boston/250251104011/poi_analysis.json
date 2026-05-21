@@ -1,0 +1,306 @@
+{
+  "geoid": "250251104011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28889392068985,
+    "lng": -71.12214701141559
+  },
+  "income": 0,
+  "total_pois": 276,
+  "commercial_pois": 57,
+  "commercial_ratio": 0.207,
+  "poi_composition": {
+    "civic": 11,
+    "other": 29,
+    "services": 3,
+    "retail": 37,
+    "food_drink": 10,
+    "finance": 2,
+    "recreation": 179,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 23,
+      "centroid_lat": 42.286301,
+      "centroid_lng": -71.12886,
+      "radius_m": 241.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 17,
+        "food_drink": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roslindale Post Office",
+        "Rozzie Bound Co-op",
+        "Napper Tandy",
+        "Shanti",
+        "Chilacates",
+        "Mi Finca Mexican Food & Pizzeria",
+        "sweeties",
+        "Village Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.286592,
+      "centroid_lng": -71.130171,
+      "radius_m": 104.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 4,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Fornax",
+        "Unknown",
+        "Unknown",
+        "Blue Star",
+        "Sophia\u2019s Grotto",
+        "Midnight Morning",
+        "Tremont Credit Union",
+        "Sullivan\u2019s Pharmacy & Medical Supply",
+        "the Square Root",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.288284,
+      "centroid_lng": -71.126149,
+      "radius_m": 134.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Target",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.292385,
+      "centroid_lng": -71.117549,
+      "radius_m": 25.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "262 Barbershop",
+        "J & G Market",
+        "Mang\u00fa Dominican Bistro",
+        "Green Laundromat"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.288162,
+      "centroid_lng": -71.123366,
+      "radius_m": 51.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Seeanar Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1220405,
+                42.2875734
+              ],
+              [
+                -71.1220202,
+                42.287646
+              ],
+              [
+                -71.1219563,
+                42.2877718
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Seeanar Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250251104011",
+            "debug_color": "#bacc2c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.285291,
+      "centroid_lng": -71.117451,
+      "radius_m": 1.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.291271,
+      "centroid_lng": -71.127561,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288637,
+      "centroid_lng": -71.118878,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Harrison Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.120082,
+                42.288314
+              ],
+              [
+                -71.120049,
+                42.288421
+              ],
+              [
+                -71.120015,
+                42.288643
+              ],
+              [
+                -71.119998,
+                42.288948
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Harrison Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251104011",
+            "debug_color": "#bacc2c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.283859,
+      "centroid_lng": -71.128576,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Same Day Flower Delivery Boston MA"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 23,
+    "centroid_lat": 42.286301,
+    "centroid_lng": -71.12886,
+    "radius_m": 241.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 17,
+      "food_drink": 5
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Roslindale Post Office",
+      "Rozzie Bound Co-op",
+      "Napper Tandy",
+      "Shanti",
+      "Chilacates",
+      "Mi Finca Mexican Food & Pizzeria",
+      "sweeties",
+      "Village Market",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "Seeanar Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Harrison Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:48Z"
+}

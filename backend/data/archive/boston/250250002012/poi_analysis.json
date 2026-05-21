@@ -1,0 +1,418 @@
+{
+  "geoid": "250250002012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35395747754937,
+    "lng": -71.16096953938674
+  },
+  "income": 0,
+  "total_pois": 150,
+  "commercial_pois": 80,
+  "commercial_ratio": 0.533,
+  "poi_composition": {
+    "services": 5,
+    "civic": 13,
+    "finance": 5,
+    "other": 24,
+    "retail": 16,
+    "recreation": 32,
+    "food_drink": 26,
+    "office": 28,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.350582,
+      "centroid_lng": -71.167242,
+      "radius_m": 204.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 12,
+        "retail": 6,
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "Bluebikes - Oak Square - 615 Washington St",
+        "Energize",
+        "Glasser Coffee Co",
+        "Ziggy's",
+        "Teresa Market",
+        "From Scratch",
+        "New Hong Kong",
+        "Brighton Nails",
+        "Flo Salon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.348563,
+      "centroid_lng": -71.157492,
+      "radius_m": 198.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 3,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Domino's",
+        "Chase",
+        "Subway",
+        "Chipotle",
+        "Allston-Brighton Food Pantry",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.349346,
+      "centroid_lng": -71.154267,
+      "radius_m": 129.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 4,
+        "finance": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Daniel's Bakery",
+        "Little Pizza King",
+        "Jim's Deli & Restaurant",
+        "Europe Today Furniture",
+        "Tina's Hair Salon",
+        "Rockland Trust",
+        "TD Bank",
+        "Santander",
+        "Beijing Taste",
+        "Vanity Fashion"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.360921,
+      "centroid_lng": -71.160199,
+      "radius_m": 135.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 9
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.358596,
+      "centroid_lng": -71.167621,
+      "radius_m": 76.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Daly Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": "Newcastle Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.162017,
+                42.354072
+              ],
+              [
+                -71.1619505,
+                42.3540601
+              ],
+              [
+                -71.160937,
+                42.353879
+              ],
+              [
+                -71.1591271,
+                42.3535656
+              ],
+              [
+                -71.1589986,
+                42.3535473
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Newcastle Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250002012",
+            "debug_color": "#f84423",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.35872,
+      "centroid_lng": -71.154577,
+      "radius_m": 19.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "California Closets",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34952,
+      "centroid_lng": -71.163635,
+      "radius_m": 65.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Papa John's",
+        "Thonglor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355924,
+      "centroid_lng": -71.161765,
+      "radius_m": 45.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Solodko Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.353041,
+      "centroid_lng": -71.152715,
+      "radius_m": 15.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.358631,
+      "centroid_lng": -71.157303,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "IHOP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.355328,
+      "centroid_lng": -71.152709,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352779,
+      "centroid_lng": -71.165749,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Crittenton Hastings House"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 21,
+    "centroid_lat": 42.350582,
+    "centroid_lng": -71.167242,
+    "radius_m": 204.2,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 12,
+      "retail": 6,
+      "services": 1,
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Dunkin'",
+      "Bluebikes - Oak Square - 615 Washington St",
+      "Energize",
+      "Glasser Coffee Co",
+      "Ziggy's",
+      "Teresa Market",
+      "From Scratch",
+      "New Hong Kong",
+      "Brighton Nails",
+      "Flo Salon"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3540625,
+      "lng": -71.1619638,
+      "heading": 103.6,
+      "corridor_idx": 6,
+      "road_name": "Newcastle Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3539514,
+      "lng": -71.1613424,
+      "heading": 103.6,
+      "corridor_idx": 6,
+      "road_name": "Newcastle Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3537536,
+      "lng": -71.160213,
+      "heading": 103.2,
+      "corridor_idx": 6,
+      "road_name": "Newcastle Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3535619,
+      "lng": -71.1591014,
+      "heading": 100.9,
+      "corridor_idx": 6,
+      "road_name": "Newcastle Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Newcastle Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:26Z"
+}

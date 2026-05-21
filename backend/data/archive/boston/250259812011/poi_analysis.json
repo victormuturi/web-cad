@@ -1,0 +1,814 @@
+{
+  "geoid": "250259812011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.331915345421336,
+    "lng": -71.02735375923551
+  },
+  "income": 0,
+  "total_pois": 85,
+  "commercial_pois": 19,
+  "commercial_ratio": 0.224,
+  "poi_composition": {
+    "civic": 5,
+    "other": 38,
+    "retail": 5,
+    "food_drink": 7,
+    "recreation": 23,
+    "office": 7
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.337273,
+      "centroid_lng": -71.023904,
+      "radius_m": 108.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": "East Broadway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0238105,
+                42.3359355
+              ],
+              [
+                -71.0238539,
+                42.3359409
+              ],
+              [
+                -71.0239074,
+                42.3359468
+              ],
+              [
+                -71.023956,
+                42.3359479
+              ],
+              [
+                -71.0240013,
+                42.3359439
+              ],
+              [
+                -71.0240406,
+                42.3359323
+              ],
+              [
+                -71.024078,
+                42.335916
+              ],
+              [
+                -71.0241169,
+                42.3358925
+              ],
+              [
+                -71.0241461,
+                42.3358709
+              ],
+              [
+                -71.0241774,
+                42.3358503
+              ],
+              [
+                -71.0242129,
+                42.3358361
+              ],
+              [
+                -71.0242481,
+                42.3358276
+              ],
+              [
+                -71.0242865,
+                42.3358197
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Broadway",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250259812011",
+            "debug_color": "#1a7586",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0242865,
+                42.3358197
+              ],
+              [
+                -71.024238,
+                42.3358135
+              ],
+              [
+                -71.0242056,
+                42.3358054
+              ],
+              [
+                -71.0241752,
+                42.3357927
+              ],
+              [
+                -71.0241438,
+                42.3357747
+              ],
+              [
+                -71.0240892,
+                42.3357357
+              ],
+              [
+                -71.0240513,
+                42.3357128
+              ],
+              [
+                -71.0240022,
+                42.3356961
+              ],
+              [
+                -71.0239524,
+                42.3356841
+              ],
+              [
+                -71.023906,
+                42.3356773
+              ],
+              [
+                -71.0238667,
+                42.3356741
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Broadway",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250259812011",
+            "debug_color": "#1a7586",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.025062,
+                42.335806
+              ],
+              [
+                -71.0249095,
+                42.3358087
+              ],
+              [
+                -71.0248766,
+                42.3358092
+              ],
+              [
+                -71.0242865,
+                42.3358197
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Broadway",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250259812011",
+            "debug_color": "#1a7586",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Sal's On The Lagoon",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.335148,
+      "centroid_lng": -71.034971,
+      "radius_m": 126.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Petula\u2019s",
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329494,
+      "centroid_lng": -71.034133,
+      "radius_m": 82.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333279,
+      "centroid_lng": -71.022785,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "William J. Day Boulevard",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0249647,
+                42.3329775
+              ],
+              [
+                -71.0248712,
+                42.3329952
+              ],
+              [
+                -71.0248293,
+                42.3330045
+              ],
+              [
+                -71.0248032,
+                42.3330089
+              ],
+              [
+                -71.0247861,
+                42.3330118
+              ],
+              [
+                -71.0241219,
+                42.3330862
+              ],
+              [
+                -71.0239852,
+                42.3331014
+              ],
+              [
+                -71.0239036,
+                42.333113
+              ],
+              [
+                -71.0238423,
+                42.3331245
+              ],
+              [
+                -71.02379,
+                42.3331375
+              ],
+              [
+                -71.0237397,
+                42.3331517
+              ],
+              [
+                -71.0236886,
+                42.3331686
+              ],
+              [
+                -71.0236369,
+                42.3331887
+              ],
+              [
+                -71.0235955,
+                42.3332072
+              ],
+              [
+                -71.0235484,
+                42.3332296
+              ],
+              [
+                -71.0235005,
+                42.3332553
+              ],
+              [
+                -71.0234517,
+                42.3332848
+              ],
+              [
+                -71.0234055,
+                42.3333133
+              ],
+              [
+                -71.0233605,
+                42.3333464
+              ],
+              [
+                -71.023321,
+                42.333382
+              ],
+              [
+                -71.0232844,
+                42.333419
+              ],
+              [
+                -71.0232516,
+                42.3334565
+              ],
+              [
+                -71.0232231,
+                42.3334947
+              ],
+              [
+                -71.0232057,
+                42.3335228
+              ],
+              [
+                -71.0231813,
+                42.3335614
+              ],
+              [
+                -71.0231615,
+                42.3336051
+              ],
+              [
+                -71.0231559,
+                42.3336257
+              ],
+              [
+                -71.0231502,
+                42.3336462
+              ],
+              [
+                -71.0231444,
+                42.3336764
+              ],
+              [
+                -71.0231415,
+                42.333706
+              ],
+              [
+                -71.0231432,
+                42.3337391
+              ],
+              [
+                -71.0231498,
+                42.3337704
+              ],
+              [
+                -71.0231603,
+                42.3338003
+              ],
+              [
+                -71.023178,
+                42.3338378
+              ],
+              [
+                -71.0232147,
+                42.3338917
+              ],
+              [
+                -71.0232508,
+                42.3339385
+              ],
+              [
+                -71.0234326,
+                42.3341735
+              ],
+              [
+                -71.0234647,
+                42.3342184
+              ],
+              [
+                -71.0234936,
+                42.3342594
+              ],
+              [
+                -71.023524,
+                42.3343055
+              ],
+              [
+                -71.0235528,
+                42.3343527
+              ],
+              [
+                -71.0235839,
+                42.3344079
+              ],
+              [
+                -71.0236135,
+                42.3344647
+              ],
+              [
+                -71.0236461,
+                42.3345282
+              ],
+              [
+                -71.0236931,
+                42.3346289
+              ],
+              [
+                -71.0237377,
+                42.3347353
+              ],
+              [
+                -71.0237762,
+                42.3348429
+              ],
+              [
+                -71.0238098,
+                42.3349545
+              ],
+              [
+                -71.0238319,
+                42.3350567
+              ],
+              [
+                -71.0238493,
+                42.3351649
+              ],
+              [
+                -71.0238622,
+                42.3352708
+              ],
+              [
+                -71.0238712,
+                42.3353831
+              ],
+              [
+                -71.023874,
+                42.3354533
+              ],
+              [
+                -71.0238739,
+                42.3355354
+              ],
+              [
+                -71.0238738,
+                42.3356047
+              ],
+              [
+                -71.0238667,
+                42.3356741
+              ]
+            ]
+          },
+          "properties": {
+            "name": "William J. Day Boulevard",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250259812011",
+            "debug_color": "#1a7586",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333108,
+      "centroid_lng": -71.027318,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Local 149"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33778,
+      "centroid_lng": -71.027431,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Galley Diner"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.337273,
+    "centroid_lng": -71.023904,
+    "radius_m": 108.9,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 1,
+      "office": 3
+    },
+    "road_name": "East Broadway",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0238105,
+              42.3359355
+            ],
+            [
+              -71.0238539,
+              42.3359409
+            ],
+            [
+              -71.0239074,
+              42.3359468
+            ],
+            [
+              -71.023956,
+              42.3359479
+            ],
+            [
+              -71.0240013,
+              42.3359439
+            ],
+            [
+              -71.0240406,
+              42.3359323
+            ],
+            [
+              -71.024078,
+              42.335916
+            ],
+            [
+              -71.0241169,
+              42.3358925
+            ],
+            [
+              -71.0241461,
+              42.3358709
+            ],
+            [
+              -71.0241774,
+              42.3358503
+            ],
+            [
+              -71.0242129,
+              42.3358361
+            ],
+            [
+              -71.0242481,
+              42.3358276
+            ],
+            [
+              -71.0242865,
+              42.3358197
+            ]
+          ]
+        },
+        "properties": {
+          "name": "East Broadway",
+          "highway": "secondary",
+          "dominant_category": "office",
+          "poi_count": 5,
+          "geoid": "250259812011",
+          "debug_color": "#1a7586",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0242865,
+              42.3358197
+            ],
+            [
+              -71.024238,
+              42.3358135
+            ],
+            [
+              -71.0242056,
+              42.3358054
+            ],
+            [
+              -71.0241752,
+              42.3357927
+            ],
+            [
+              -71.0241438,
+              42.3357747
+            ],
+            [
+              -71.0240892,
+              42.3357357
+            ],
+            [
+              -71.0240513,
+              42.3357128
+            ],
+            [
+              -71.0240022,
+              42.3356961
+            ],
+            [
+              -71.0239524,
+              42.3356841
+            ],
+            [
+              -71.023906,
+              42.3356773
+            ],
+            [
+              -71.0238667,
+              42.3356741
+            ]
+          ]
+        },
+        "properties": {
+          "name": "East Broadway",
+          "highway": "secondary",
+          "dominant_category": "office",
+          "poi_count": 5,
+          "geoid": "250259812011",
+          "debug_color": "#1a7586",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.025062,
+              42.335806
+            ],
+            [
+              -71.0249095,
+              42.3358087
+            ],
+            [
+              -71.0248766,
+              42.3358092
+            ],
+            [
+              -71.0242865,
+              42.3358197
+            ]
+          ]
+        },
+        "properties": {
+          "name": "East Broadway",
+          "highway": "secondary",
+          "dominant_category": "office",
+          "poi_count": 5,
+          "geoid": "250259812011",
+          "debug_color": "#1a7586",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes",
+      "Sal's On The Lagoon",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3359439,
+      "lng": -71.0240013,
+      "heading": 248.2,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3358709,
+      "lng": -71.0241461,
+      "heading": 228.3,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3357867,
+      "lng": -71.0241647,
+      "heading": 127.8,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3357017,
+      "lng": -71.0240186,
+      "heading": 114.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3358087,
+      "lng": -71.0249095,
+      "heading": 88.8,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3358092,
+      "lng": -71.0248766,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "East Broadway",
+      "dominant_category": "office"
+    },
+    {
+      "name": "William J. Day Boulevard",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:20Z"
+}

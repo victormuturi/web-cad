@@ -1,0 +1,225 @@
+{
+  "geoid": "250173736001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.3332175014267,
+    "lng": -71.16202764242426
+  },
+  "income": 0,
+  "total_pois": 122,
+  "commercial_pois": 23,
+  "commercial_ratio": 0.189,
+  "poi_composition": {
+    "recreation": 34,
+    "civic": 5,
+    "other": 60,
+    "food_drink": 10,
+    "retail": 3,
+    "office": 10
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334228,
+      "centroid_lng": -71.170516,
+      "radius_m": 126.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Lyons Hall",
+        "Carney Dining Room",
+        "Chocolate Bar",
+        "Bean Counter",
+        "Tully Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.337858,
+      "centroid_lng": -71.167448,
+      "radius_m": 152.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Corcoran Commons",
+        "Lower Live",
+        "The Loft at Addies",
+        "The Market",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.336317,
+      "centroid_lng": -71.166812,
+      "radius_m": 135.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hillside Cafe",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.334422,
+      "centroid_lng": -71.153253,
+      "radius_m": 37.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327087,
+      "centroid_lng": -71.164698,
+      "radius_m": 29.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334372,
+      "centroid_lng": -71.16346,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Beacon Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1644201,
+                42.3337849
+              ],
+              [
+                -71.1643446,
+                42.3337919
+              ],
+              [
+                -71.1633565,
+                42.3339019
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Beacon Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250173736001",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Fish Field"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337081,
+      "centroid_lng": -71.165681,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33162,
+      "centroid_lng": -71.162931,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.334228,
+    "centroid_lng": -71.170516,
+    "radius_m": 126.9,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 5
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Lyons Hall",
+      "Carney Dining Room",
+      "Chocolate Bar",
+      "Bean Counter",
+      "Tully Cafe"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "Beacon Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:23:47Z"
+}

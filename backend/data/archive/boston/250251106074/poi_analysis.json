@@ -1,0 +1,515 @@
+{
+  "geoid": "250251106074",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29415074627501,
+    "lng": -71.13279003487563
+  },
+  "income": 0,
+  "total_pois": 184,
+  "commercial_pois": 7,
+  "commercial_ratio": 0.038,
+  "poi_composition": {
+    "civic": 4,
+    "other": 30,
+    "food_drink": 2,
+    "retail": 2,
+    "finance": 1,
+    "recreation": 143,
+    "office": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.292168,
+      "centroid_lng": -71.132933,
+      "radius_m": 5.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": "Selwyn Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1331759,
+                42.2929659
+              ],
+              [
+                -71.1332713,
+                42.2928921
+              ],
+              [
+                -71.1332816,
+                42.2928841
+              ],
+              [
+                -71.133358,
+                42.292825
+              ],
+              [
+                -71.133517,
+                42.292675
+              ],
+              [
+                -71.133637,
+                42.2925603
+              ],
+              [
+                -71.133697,
+                42.292503
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Selwyn Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251106074",
+            "debug_color": "#469e70",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Little Free Library",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.291271,
+      "centroid_lng": -71.127561,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.293993,
+      "centroid_lng": -71.136803,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Centre Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1369411,
+                42.293643
+              ],
+              [
+                -71.1368092,
+                42.293747
+              ],
+              [
+                -71.136704,
+                42.29383
+              ],
+              [
+                -71.1366471,
+                42.2938752
+              ],
+              [
+                -71.136338,
+                42.294121
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251106074",
+            "debug_color": "#469e70",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.136338,
+                42.294121
+              ],
+              [
+                -71.13608,
+                42.294309
+              ],
+              [
+                -71.136075,
+                42.294313
+              ],
+              [
+                -71.136062,
+                42.2943226
+              ],
+              [
+                -71.1360218,
+                42.2943508
+              ],
+              [
+                -71.1359637,
+                42.294395
+              ],
+              [
+                -71.135877,
+                42.294459
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251106074",
+            "debug_color": "#469e70",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Yucatan Tacos"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.287417,
+      "centroid_lng": -71.12957,
+      "radius_m": 50.0,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Citizens Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.287565,
+      "centroid_lng": -71.134782,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.298264,
+      "centroid_lng": -71.130965,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Walter Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1300999,
+                42.2980105
+              ],
+              [
+                -71.1300561,
+                42.2979318
+              ],
+              [
+                -71.1300385,
+                42.2979002
+              ],
+              [
+                -71.1300237,
+                42.2978739
+              ],
+              [
+                -71.1298924,
+                42.2976383
+              ],
+              [
+                -71.1298503,
+                42.2975629
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Walter Street",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251106074",
+            "debug_color": "#469e70",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1298503,
+                42.2975629
+              ],
+              [
+                -71.1297973,
+                42.297479
+              ],
+              [
+                -71.1295364,
+                42.2969775
+              ],
+              [
+                -71.1294859,
+                42.2968804
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Walter Street",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251106074",
+            "debug_color": "#469e70",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Sophia Snow Place"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 2,
+    "centroid_lat": 42.292168,
+    "centroid_lng": -71.132933,
+    "radius_m": 5.5,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 1,
+      "retail": 1
+    },
+    "road_name": "Selwyn Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1331759,
+              42.2929659
+            ],
+            [
+              -71.1332713,
+              42.2928921
+            ],
+            [
+              -71.1332816,
+              42.2928841
+            ],
+            [
+              -71.133358,
+              42.292825
+            ],
+            [
+              -71.133517,
+              42.292675
+            ],
+            [
+              -71.133637,
+              42.2925603
+            ],
+            [
+              -71.133697,
+              42.292503
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Selwyn Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 2,
+          "geoid": "250251106074",
+          "debug_color": "#469e70",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Little Free Library",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2929256,
+      "lng": -71.1332279,
+      "heading": 223.7,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2928914,
+      "lng": -71.1332722,
+      "heading": 223.6,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.292887,
+      "lng": -71.1332779,
+      "heading": 223.6,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2928734,
+      "lng": -71.1332955,
+      "heading": 223.7,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2928411,
+      "lng": -71.1333372,
+      "heading": 223.7,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2927841,
+      "lng": -71.1334014,
+      "heading": 218.1,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2927023,
+      "lng": -71.1334881,
+      "heading": 218.1,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2926333,
+      "lng": -71.1335606,
+      "heading": 217.7,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2925707,
+      "lng": -71.1336261,
+      "heading": 217.7,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2925343,
+      "lng": -71.1336643,
+      "heading": 217.8,
+      "corridor_idx": 0,
+      "road_name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2937747,
+      "lng": -71.1367741,
+      "heading": 43.2,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2938601,
+      "lng": -71.1366661,
+      "heading": 43.0,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.294313,
+      "lng": -71.136075,
+      "heading": 45.0,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2943508,
+      "lng": -71.1360218,
+      "heading": 44.2,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Selwyn Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Walter Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:04Z"
+}

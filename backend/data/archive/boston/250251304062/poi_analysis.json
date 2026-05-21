@@ -1,0 +1,451 @@
+{
+  "geoid": "250251304062",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.2617617929932,
+    "lng": -71.15138171875535
+  },
+  "income": 0,
+  "total_pois": 16,
+  "commercial_pois": 7,
+  "commercial_ratio": 0.438,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 4,
+    "services": 1,
+    "other": 1,
+    "retail": 1,
+    "recreation": 3,
+    "office": 5
+  },
+  "dominant_usage": "office",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.261182,
+      "centroid_lng": -71.148955,
+      "radius_m": 108.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Cedarcrest Circle",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1501472,
+                42.261619
+              ],
+              [
+                -71.1501686,
+                42.26172
+              ],
+              [
+                -71.150113,
+                42.261836
+              ],
+              [
+                -71.149991,
+                42.261973
+              ],
+              [
+                -71.149677,
+                42.262205
+              ],
+              [
+                -71.14937,
+                42.262406
+              ],
+              [
+                -71.149099,
+                42.262574
+              ],
+              [
+                -71.148968,
+                42.262712
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cedarcrest Circle",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250251304062",
+            "debug_color": "#37e1a2",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.261339,
+      "centroid_lng": -71.156868,
+      "radius_m": 67.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": "Cheriton Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1556845,
+                42.2610177
+              ],
+              [
+                -71.155688,
+                42.2610366
+              ],
+              [
+                -71.1556888,
+                42.2610554
+              ],
+              [
+                -71.1556859,
+                42.2610732
+              ],
+              [
+                -71.1556805,
+                42.261093
+              ],
+              [
+                -71.1556726,
+                42.2611144
+              ],
+              [
+                -71.1556616,
+                42.2611367
+              ],
+              [
+                -71.155645,
+                42.2611635
+              ],
+              [
+                -71.1556237,
+                42.2611936
+              ],
+              [
+                -71.1556004,
+                42.2612225
+              ],
+              [
+                -71.1555682,
+                42.2612585
+              ],
+              [
+                -71.1554979,
+                42.2613312
+              ],
+              [
+                -71.1554538,
+                42.2613759
+              ],
+              [
+                -71.1554106,
+                42.2614227
+              ],
+              [
+                -71.1553574,
+                42.2614853
+              ],
+              [
+                -71.155321,
+                42.2615284
+              ],
+              [
+                -71.155285,
+                42.2615677
+              ],
+              [
+                -71.1550804,
+                42.2617795
+              ],
+              [
+                -71.1550578,
+                42.2617986
+              ],
+              [
+                -71.1550362,
+                42.2618144
+              ],
+              [
+                -71.155015,
+                42.261829
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cheriton Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251304062",
+            "debug_color": "#37e1a2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Greek International Food Market"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.260198,
+      "centroid_lng": -71.160631,
+      "radius_m": 75.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.261182,
+    "centroid_lng": -71.148955,
+    "radius_m": 108.8,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3
+    },
+    "road_name": "Cedarcrest Circle",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1501472,
+              42.261619
+            ],
+            [
+              -71.1501686,
+              42.26172
+            ],
+            [
+              -71.150113,
+              42.261836
+            ],
+            [
+              -71.149991,
+              42.261973
+            ],
+            [
+              -71.149677,
+              42.262205
+            ],
+            [
+              -71.14937,
+              42.262406
+            ],
+            [
+              -71.149099,
+              42.262574
+            ],
+            [
+              -71.148968,
+              42.262712
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Cedarcrest Circle",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 3,
+          "geoid": "250251304062",
+          "debug_color": "#37e1a2",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2616779,
+      "lng": -71.1501597,
+      "heading": 351.1,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2617393,
+      "lng": -71.1501593,
+      "heading": 19.5,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.261807,
+      "lng": -71.1501269,
+      "heading": 19.5,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2618817,
+      "lng": -71.1500723,
+      "heading": 33.4,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2619616,
+      "lng": -71.1500012,
+      "heading": 33.4,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.262089,
+      "lng": -71.149834,
+      "heading": 45.0,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2622218,
+      "lng": -71.1496514,
+      "heading": 48.5,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.262339,
+      "lng": -71.1494723,
+      "heading": 48.5,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.262448,
+      "lng": -71.1493023,
+      "heading": 50.0,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.262546,
+      "lng": -71.1491442,
+      "heading": 50.0,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2626315,
+      "lng": -71.1490444,
+      "heading": 35.1,
+      "corridor_idx": 0,
+      "road_name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2610643,
+      "lng": -71.1556873,
+      "heading": 6.9,
+      "corridor_idx": 1,
+      "road_name": "Cheriton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2611144,
+      "lng": -71.1556726,
+      "heading": 20.1,
+      "corridor_idx": 1,
+      "road_name": "Cheriton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2611785,
+      "lng": -71.1556344,
+      "heading": 27.6,
+      "corridor_idx": 1,
+      "road_name": "Cheriton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2612585,
+      "lng": -71.1555682,
+      "heading": 35.6,
+      "corridor_idx": 1,
+      "road_name": "Cheriton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2613993,
+      "lng": -71.1554322,
+      "heading": 34.3,
+      "corridor_idx": 1,
+      "road_name": "Cheriton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2615284,
+      "lng": -71.155321,
+      "heading": 34.1,
+      "corridor_idx": 1,
+      "road_name": "Cheriton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2617891,
+      "lng": -71.1550691,
+      "heading": 41.2,
+      "corridor_idx": 1,
+      "road_name": "Cheriton Road",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Cedarcrest Circle",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Cheriton Road",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:49Z"
+}

@@ -1,0 +1,827 @@
+{
+  "geoid": "250250007042",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.347831526100414,
+    "lng": -71.1333640253819
+  },
+  "income": 0,
+  "total_pois": 567,
+  "commercial_pois": 252,
+  "commercial_ratio": 0.444,
+  "poi_composition": {
+    "civic": 19,
+    "recreation": 99,
+    "food_drink": 124,
+    "other": 196,
+    "finance": 5,
+    "retail": 82,
+    "office": 18,
+    "services": 23,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 60,
+      "centroid_lat": 42.353197,
+      "centroid_lng": -71.1327,
+      "radius_m": 214.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 36,
+        "retail": 19,
+        "finance": 1,
+        "services": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thai Place",
+        "The Silhouette Lounge",
+        "Fish Market",
+        "Dunkin'",
+        "Mala Kung Fu",
+        "Da Long Yi Hot Pot",
+        "OneZo Tapioca",
+        "Myung Dong 1st Ave",
+        "Kaju Tofu House",
+        "kimchipapi kitchen"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 49,
+      "centroid_lat": 42.350553,
+      "centroid_lng": -71.13108,
+      "radius_m": 257.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 24,
+        "finance": 2,
+        "retail": 17,
+        "office": 2,
+        "services": 4
+      },
+      "road_name": "Redford Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.135042,
+                42.348165
+              ],
+              [
+                -71.1349815,
+                42.3481124
+              ],
+              [
+                -71.1347574,
+                42.3479172
+              ],
+              [
+                -71.1347287,
+                42.3478922
+              ],
+              [
+                -71.1340631,
+                42.3473262
+              ],
+              [
+                -71.1340225,
+                42.3472772
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Redford Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 49,
+            "geoid": "250250007042",
+            "debug_color": "#9c6c3d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Taco Bell",
+        "TD Bank",
+        "TJ Maxx",
+        "McDonald's",
+        "The Avenue",
+        "Seoul Soulongtang",
+        "Pavement Coffeehouse",
+        "Five Guys",
+        "7-Eleven",
+        "Hanmaru"
+      ]
+    },
+    {
+      "poi_count": 33,
+      "centroid_lat": 42.35355,
+      "centroid_lng": -71.137445,
+      "radius_m": 183.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 15,
+        "retail": 14,
+        "office": 1,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Dunkin'",
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Lone Star Taco Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.352644,
+      "centroid_lng": -71.130278,
+      "radius_m": 166.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 19,
+        "retail": 9,
+        "services": 1,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Punjab Palace",
+        "Bonchon Chicken",
+        "Carlo's Cucina Italiana",
+        "Banh Mi K",
+        "Yi Soon Bakery",
+        "Olitoki",
+        "Blue Asia Cafe",
+        "Speedway",
+        "Mala Restaurant",
+        "Pizza Days"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 19,
+      "centroid_lat": 42.345322,
+      "centroid_lng": -71.126862,
+      "radius_m": 197.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 8,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Soup Shack",
+        "The Butcherie",
+        "Israel Book Shop",
+        "Kao Jiu Restaurant",
+        "Kupel's Bakery",
+        "The Kosher Wok",
+        "Anna's Taqueria",
+        "The Daily Catch",
+        "True Value",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348859,
+      "centroid_lng": -71.13356,
+      "radius_m": 92.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 3,
+        "office": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.135042,
+                42.348165
+              ],
+              [
+                -71.1349815,
+                42.3481124
+              ],
+              [
+                -71.1347574,
+                42.3479172
+              ],
+              [
+                -71.1347287,
+                42.3478922
+              ],
+              [
+                -71.1340631,
+                42.3473262
+              ],
+              [
+                -71.1340225,
+                42.3472772
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250007042",
+            "debug_color": "#9c6c3d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Allston Green District - Commonwealth Ave & Griggs St",
+        "Starbucks",
+        "Hopewell Bar + Kitchen",
+        "Crunch Fitness",
+        "Mafei Hair Salon",
+        "Commonwealth Laundry",
+        "City Title Barber",
+        "Proof Pizzaria"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348108,
+      "centroid_lng": -71.137732,
+      "radius_m": 161.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.135042,
+                42.348165
+              ],
+              [
+                -71.1349815,
+                42.3481124
+              ],
+              [
+                -71.1347574,
+                42.3479172
+              ],
+              [
+                -71.1347287,
+                42.3478922
+              ],
+              [
+                -71.1340631,
+                42.3473262
+              ],
+              [
+                -71.1340225,
+                42.3472772
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 8,
+            "geoid": "250250007042",
+            "debug_color": "#9c6c3d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lee's 2 Market",
+        "All-Brite Laundromat",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Central Pharmacy",
+        "Charlie's Pizza & Cafe",
+        "NakSan BBQ",
+        "Allston Convenience Store"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.350397,
+      "centroid_lng": -71.126947,
+      "radius_m": 151.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3,
+        "office": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Clear Flour Bakery",
+        "Little Tao",
+        "Zaaki",
+        "CorePower Yoga",
+        "Clear Flour Coffee Bar",
+        "Herb Chambers Mini of Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.348317,
+      "centroid_lng": -71.140318,
+      "radius_m": 187.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.347138,
+      "centroid_lng": -71.12851,
+      "radius_m": 64.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - JFK Crossing at Harvard St. / Thorndike St.",
+        "Starbucks",
+        "Santander",
+        "Mirchi Nation-Indian Kitchen",
+        "Basil Rice"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.354826,
+      "centroid_lng": -71.133699,
+      "radius_m": 113.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ten Seconds Yunnan Rice Noodle",
+        "Asia Wok",
+        "9 Thai Express",
+        "Curio Coffee",
+        "The Draft"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.350981,
+      "centroid_lng": -71.138457,
+      "radius_m": 101.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.352432,
+      "centroid_lng": -71.140404,
+      "radius_m": 15.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.352062,
+      "centroid_lng": -71.125856,
+      "radius_m": 49.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "U-Mart",
+        "Tarboosh Pizza and Grill",
+        "Herb Chambers Toyota of Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.342369,
+      "centroid_lng": -71.133369,
+      "radius_m": 0.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.346282,
+      "centroid_lng": -71.131449,
+      "radius_m": 40.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.343013,
+      "centroid_lng": -71.140437,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.344536,
+      "centroid_lng": -71.141827,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mobil"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.34866,
+      "centroid_lng": -71.142486,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.341214,
+      "centroid_lng": -71.136639,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Driscoll School Field"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 60,
+    "centroid_lat": 42.353197,
+    "centroid_lng": -71.1327,
+    "radius_m": 214.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 36,
+      "retail": 19,
+      "finance": 1,
+      "services": 4
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Thai Place",
+      "The Silhouette Lounge",
+      "Fish Market",
+      "Dunkin'",
+      "Mala Kung Fu",
+      "Da Long Yi Hot Pot",
+      "OneZo Tapioca",
+      "Myung Dong 1st Ave",
+      "Kaju Tofu House",
+      "kimchipapi kitchen"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3481519,
+      "lng": -71.1350269,
+      "heading": 139.6,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3481387,
+      "lng": -71.1350117,
+      "heading": 139.6,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3481255,
+      "lng": -71.1349966,
+      "heading": 139.6,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3481124,
+      "lng": -71.1349815,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3480636,
+      "lng": -71.1349255,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3480148,
+      "lng": -71.1348694,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.347966,
+      "lng": -71.1348134,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3479172,
+      "lng": -71.1347574,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3479109,
+      "lng": -71.1347502,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3479047,
+      "lng": -71.134743,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3478984,
+      "lng": -71.1347359,
+      "heading": 139.7,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3478922,
+      "lng": -71.1347287,
+      "heading": 139.0,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3477507,
+      "lng": -71.1345623,
+      "heading": 139.0,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3476092,
+      "lng": -71.1343959,
+      "heading": 139.0,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3474677,
+      "lng": -71.1342295,
+      "heading": 139.0,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3473262,
+      "lng": -71.1340631,
+      "heading": 148.5,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.347314,
+      "lng": -71.134053,
+      "heading": 148.5,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3473017,
+      "lng": -71.1340428,
+      "heading": 148.5,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3472894,
+      "lng": -71.1340326,
+      "heading": 148.5,
+      "corridor_idx": 1,
+      "road_name": "Redford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3480636,
+      "lng": -71.1349255,
+      "heading": 139.7,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3479047,
+      "lng": -71.134743,
+      "heading": 139.7,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3474677,
+      "lng": -71.1342295,
+      "heading": 139.0,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3480636,
+      "lng": -71.1349255,
+      "heading": 139.7,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3479047,
+      "lng": -71.134743,
+      "heading": 139.7,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3474677,
+      "lng": -71.1342295,
+      "heading": 139.0,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Redford Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:02Z"
+}

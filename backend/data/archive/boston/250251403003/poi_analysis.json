@@ -1,0 +1,790 @@
+{
+  "geoid": "250251403003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.25234596097235,
+    "lng": -71.12476448076248
+  },
+  "income": 0,
+  "total_pois": 62,
+  "commercial_pois": 14,
+  "commercial_ratio": 0.226,
+  "poi_composition": {
+    "other": 19,
+    "civic": 11,
+    "transit": 2,
+    "services": 2,
+    "recreation": 16,
+    "food_drink": 7,
+    "retail": 2,
+    "office": 3
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.256103,
+      "centroid_lng": -71.124259,
+      "radius_m": 80.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": "Hyde Park Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1242473,
+                42.2551137
+              ],
+              [
+                -71.1242292,
+                42.2552161
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.124277,
+                42.2549029
+              ],
+              [
+                -71.1242473,
+                42.2551137
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1243079,
+                42.2544848
+              ],
+              [
+                -71.124318,
+                42.254653
+              ],
+              [
+                -71.1242837,
+                42.2548618
+              ],
+              [
+                -71.124277,
+                42.2549029
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.124377,
+                42.253967
+              ],
+              [
+                -71.124356,
+                42.254063
+              ],
+              [
+                -71.124335,
+                42.254182
+              ],
+              [
+                -71.124315,
+                42.254319
+              ],
+              [
+                -71.1243079,
+                42.2544848
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Hyde Park Post Office",
+        "Talk and Wok Cafe",
+        "Ron\u2019s Gourmet Ice Cream and 20th Century Bowling Lanes"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.252571,
+      "centroid_lng": -71.125215,
+      "radius_m": 110.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": "Factory Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1261622,
+                42.2532799
+              ],
+              [
+                -71.1260914,
+                42.2532448
+              ],
+              [
+                -71.1258708,
+                42.2531352
+              ],
+              [
+                -71.1255463,
+                42.252974
+              ],
+              [
+                -71.125208,
+                42.252806
+              ],
+              [
+                -71.1250524,
+                42.2527382
+              ],
+              [
+                -71.124974,
+                42.252704
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Factory Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Only One Jamaican Restaurant III",
+        "McDonald's",
+        "Shaw's"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.254211,
+      "centroid_lng": -71.119558,
+      "radius_m": 57.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Fairmount Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1189985,
+                42.2532445
+              ],
+              [
+                -71.1190345,
+                42.2532805
+              ],
+              [
+                -71.1191838,
+                42.2534133
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fairmount Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Fairmount Grille"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.249676,
+      "centroid_lng": -71.128757,
+      "radius_m": 92.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Dacy Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1279481,
+                42.2495671
+              ],
+              [
+                -71.1274826,
+                42.2494468
+              ],
+              [
+                -71.127061,
+                42.249345
+              ],
+              [
+                -71.1266863,
+                42.2492508
+              ],
+              [
+                -71.1266189,
+                42.2492339
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dacy Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.249654,
+      "centroid_lng": -71.122584,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "BP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.252218,
+      "centroid_lng": -71.118193,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1189985,
+                42.2532445
+              ],
+              [
+                -71.1190345,
+                42.2532805
+              ],
+              [
+                -71.1191838,
+                42.2534133
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251403003",
+            "debug_color": "#62ca5b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cappy's Pizzeria"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.257831,
+      "centroid_lng": -71.123209,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.256302,
+      "centroid_lng": -71.126915,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.256103,
+    "centroid_lng": -71.124259,
+    "radius_m": 80.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "services": 1,
+      "food_drink": 2
+    },
+    "road_name": "Hyde Park Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1242473,
+              42.2551137
+            ],
+            [
+              -71.1242292,
+              42.2552161
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251403003",
+          "debug_color": "#62ca5b",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.124277,
+              42.2549029
+            ],
+            [
+              -71.1242473,
+              42.2551137
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251403003",
+          "debug_color": "#62ca5b",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1243079,
+              42.2544848
+            ],
+            [
+              -71.124318,
+              42.254653
+            ],
+            [
+              -71.1242837,
+              42.2548618
+            ],
+            [
+              -71.124277,
+              42.2549029
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251403003",
+          "debug_color": "#62ca5b",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.124377,
+              42.253967
+            ],
+            [
+              -71.124356,
+              42.254063
+            ],
+            [
+              -71.124335,
+              42.254182
+            ],
+            [
+              -71.124315,
+              42.254319
+            ],
+            [
+              -71.1243079,
+              42.2544848
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251403003",
+          "debug_color": "#62ca5b",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Hyde Park Post Office",
+      "Talk and Wok Cafe",
+      "Ron\u2019s Gourmet Ice Cream and 20th Century Bowling Lanes"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2551478,
+      "lng": -71.1242413,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.255182,
+      "lng": -71.1242352,
+      "heading": 7.5,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2549732,
+      "lng": -71.1242671,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2550434,
+      "lng": -71.1242572,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.254653,
+      "lng": -71.124318,
+      "heading": 6.9,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2548618,
+      "lng": -71.1242837,
+      "heading": 6.9,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2541027,
+      "lng": -71.124349,
+      "heading": 7.4,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2542733,
+      "lng": -71.1243217,
+      "heading": 6.2,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2532565,
+      "lng": -71.126115,
+      "heading": 123.8,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2532083,
+      "lng": -71.1260179,
+      "heading": 123.9,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2531352,
+      "lng": -71.1258708,
+      "heading": 123.9,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2530277,
+      "lng": -71.1256545,
+      "heading": 123.9,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.252918,
+      "lng": -71.1254335,
+      "heading": 123.9,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.252806,
+      "lng": -71.125208,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2527608,
+      "lng": -71.1251043,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2527268,
+      "lng": -71.1250263,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2532565,
+      "lng": -71.1190105,
+      "heading": 323.5,
+      "corridor_idx": 2,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2532685,
+      "lng": -71.1190225,
+      "heading": 323.5,
+      "corridor_idx": 2,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2532805,
+      "lng": -71.1190345,
+      "heading": 320.2,
+      "corridor_idx": 2,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2533248,
+      "lng": -71.1190843,
+      "heading": 320.2,
+      "corridor_idx": 2,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.253369,
+      "lng": -71.119134,
+      "heading": 320.2,
+      "corridor_idx": 2,
+      "road_name": "Fairmount Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2494869,
+      "lng": -71.1276378,
+      "heading": 109.2,
+      "corridor_idx": 3,
+      "road_name": "Dacy Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2494129,
+      "lng": -71.1273421,
+      "heading": 108.1,
+      "corridor_idx": 3,
+      "road_name": "Dacy Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.249345,
+      "lng": -71.127061,
+      "heading": 108.8,
+      "corridor_idx": 3,
+      "road_name": "Dacy Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2492822,
+      "lng": -71.1268112,
+      "heading": 108.8,
+      "corridor_idx": 3,
+      "road_name": "Dacy Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2492452,
+      "lng": -71.1266638,
+      "heading": 108.7,
+      "corridor_idx": 3,
+      "road_name": "Dacy Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hyde Park Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Factory Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Fairmount Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Dacy Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:03Z"
+}

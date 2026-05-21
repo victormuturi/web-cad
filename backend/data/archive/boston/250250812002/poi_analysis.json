@@ -1,0 +1,988 @@
+{
+  "geoid": "250250812002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.324497869398044,
+    "lng": -71.10061090755397
+  },
+  "income": 0,
+  "total_pois": 152,
+  "commercial_pois": 44,
+  "commercial_ratio": 0.289,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 16,
+    "retail": 14,
+    "other": 26,
+    "food_drink": 9,
+    "services": 3,
+    "recreation": 64,
+    "office": 18
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.322866,
+      "centroid_lng": -71.099829,
+      "radius_m": 77.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 1,
+        "food_drink": 2
+      },
+      "road_name": "Parker Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1012125,
+                42.3239758
+              ],
+              [
+                -71.1012004,
+                42.3240028
+              ],
+              [
+                -71.1010676,
+                42.3242995
+              ],
+              [
+                -71.1010413,
+                42.3243582
+              ],
+              [
+                -71.1009384,
+                42.3245882
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Parker Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250812002",
+            "debug_color": "#992bc9",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Jackson Square T at Centre St",
+        "Perfect Dental",
+        "Gangnam Spice",
+        "Viva Mi Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.32224,
+      "centroid_lng": -71.108911,
+      "radius_m": 86.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Pikalo JP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.319525,
+      "centroid_lng": -71.097503,
+      "radius_m": 124.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Massachusetts Rehabilitation Commission (MRC) Roxbury",
+        "Horizons for Homless Children",
+        "Mary Eliza Mahoney House Family Shelter",
+        "Dimock Women's Residential Program",
+        "Nathaniel Hakim Askia Academy",
+        "Dimock Community Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.323451,
+      "centroid_lng": -71.103879,
+      "radius_m": 179.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1012125,
+                42.3239758
+              ],
+              [
+                -71.1012004,
+                42.3240028
+              ],
+              [
+                -71.1010676,
+                42.3242995
+              ],
+              [
+                -71.1010413,
+                42.3243582
+              ],
+              [
+                -71.1009384,
+                42.3245882
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250812002",
+            "debug_color": "#992bc9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1008955,
+                42.3246841
+              ],
+              [
+                -71.1008753,
+                42.3247292
+              ],
+              [
+                -71.1007982,
+                42.3249015
+              ],
+              [
+                -71.1006837,
+                42.3251575
+              ],
+              [
+                -71.1006476,
+                42.3252381
+              ],
+              [
+                -71.1004975,
+                42.3255735
+              ],
+              [
+                -71.1004751,
+                42.3256211
+              ],
+              [
+                -71.1004518,
+                42.3256645
+              ],
+              [
+                -71.1004316,
+                42.3256939
+              ],
+              [
+                -71.1004091,
+                42.3257187
+              ],
+              [
+                -71.1003825,
+                42.325741
+              ],
+              [
+                -71.10035,
+                42.325761
+              ],
+              [
+                -71.1002312,
+                42.3258263
+              ],
+              [
+                -71.1001458,
+                42.3258738
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250812002",
+            "debug_color": "#992bc9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria",
+        "Unknown",
+        "Stop & Shop"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322869,
+      "centroid_lng": -71.096238,
+      "radius_m": 98.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328272,
+      "centroid_lng": -71.101705,
+      "radius_m": 93.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Heath Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1009284,
+                42.3264221
+              ],
+              [
+                -71.1008272,
+                42.326399
+              ],
+              [
+                -71.1007556,
+                42.3263802
+              ],
+              [
+                -71.1006785,
+                42.3263585
+              ],
+              [
+                -71.1006467,
+                42.3263426
+              ],
+              [
+                -71.100617,
+                42.3263282
+              ],
+              [
+                -71.1005867,
+                42.3263107
+              ],
+              [
+                -71.100556,
+                42.3262908
+              ],
+              [
+                -71.1005236,
+                42.3262669
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250812002",
+            "debug_color": "#992bc9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1004547,
+                42.3262084
+              ],
+              [
+                -71.1003539,
+                42.3260941
+              ],
+              [
+                -71.1002597,
+                42.3259835
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Heath Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250812002",
+            "debug_color": "#992bc9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322549,
+      "centroid_lng": -71.106691,
+      "radius_m": 12.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Havanna",
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329522,
+      "centroid_lng": -71.103187,
+      "radius_m": 99.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hillside Market",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330793,
+      "centroid_lng": -71.099122,
+      "radius_m": 73.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.329492,
+      "centroid_lng": -71.095293,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roxbury Community College Bookstore"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317766,
+      "centroid_lng": -71.102732,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Community Servings"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.32508,
+      "centroid_lng": -71.102364,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1012125,
+                42.3239758
+              ],
+              [
+                -71.1012004,
+                42.3240028
+              ],
+              [
+                -71.1010676,
+                42.3242995
+              ],
+              [
+                -71.1010413,
+                42.3243582
+              ],
+              [
+                -71.1009384,
+                42.3245882
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250812002",
+            "debug_color": "#992bc9",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1008955,
+                42.3246841
+              ],
+              [
+                -71.1008753,
+                42.3247292
+              ],
+              [
+                -71.1007982,
+                42.3249015
+              ],
+              [
+                -71.1006837,
+                42.3251575
+              ],
+              [
+                -71.1006476,
+                42.3252381
+              ],
+              [
+                -71.1004975,
+                42.3255735
+              ],
+              [
+                -71.1004751,
+                42.3256211
+              ],
+              [
+                -71.1004518,
+                42.3256645
+              ],
+              [
+                -71.1004316,
+                42.3256939
+              ],
+              [
+                -71.1004091,
+                42.3257187
+              ],
+              [
+                -71.1003825,
+                42.325741
+              ],
+              [
+                -71.10035,
+                42.325761
+              ],
+              [
+                -71.1002312,
+                42.3258263
+              ],
+              [
+                -71.1001458,
+                42.3258738
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250812002",
+            "debug_color": "#992bc9",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.322866,
+    "centroid_lng": -71.099829,
+    "radius_m": 77.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5,
+      "services": 1,
+      "food_drink": 2
+    },
+    "road_name": "Parker Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1012125,
+              42.3239758
+            ],
+            [
+              -71.1012004,
+              42.3240028
+            ],
+            [
+              -71.1010676,
+              42.3242995
+            ],
+            [
+              -71.1010413,
+              42.3243582
+            ],
+            [
+              -71.1009384,
+              42.3245882
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Parker Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 8,
+          "geoid": "250250812002",
+          "debug_color": "#992bc9",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Jackson Square T at Centre St",
+      "Perfect Dental",
+      "Gangnam Spice",
+      "Viva Mi Arepa",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3239815,
+      "lng": -71.10121,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3239872,
+      "lng": -71.1012074,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3239929,
+      "lng": -71.1012049,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3239985,
+      "lng": -71.1012023,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3240184,
+      "lng": -71.1011934,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3240809,
+      "lng": -71.1011655,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3241433,
+      "lng": -71.1011375,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242058,
+      "lng": -71.1011095,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242683,
+      "lng": -71.1010816,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243057,
+      "lng": -71.1010648,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.324318,
+      "lng": -71.1010593,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243304,
+      "lng": -71.1010538,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243428,
+      "lng": -71.1010482,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243551,
+      "lng": -71.1010427,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243945,
+      "lng": -71.1010251,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3244429,
+      "lng": -71.1010034,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3244914,
+      "lng": -71.1009817,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3245398,
+      "lng": -71.1009601,
+      "heading": 18.3,
+      "corridor_idx": 0,
+      "road_name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3239938,
+      "lng": -71.1012044,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3241017,
+      "lng": -71.1011561,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242995,
+      "lng": -71.1010676,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243386,
+      "lng": -71.1010501,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3244349,
+      "lng": -71.101007,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3249442,
+      "lng": -71.1007791,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3253499,
+      "lng": -71.1005976,
+      "heading": 18.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256428,
+      "lng": -71.1004635,
+      "heading": 21.6,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3257104,
+      "lng": -71.1004166,
+      "heading": 33.9,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3257577,
+      "lng": -71.1003554,
+      "heading": 50.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3263802,
+      "lng": -71.1007556,
+      "heading": 110.8,
+      "corridor_idx": 5,
+      "road_name": "Heath Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3263426,
+      "lng": -71.1006467,
+      "heading": 123.3,
+      "corridor_idx": 5,
+      "road_name": "Heath Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3263107,
+      "lng": -71.1005867,
+      "heading": 131.2,
+      "corridor_idx": 5,
+      "road_name": "Heath Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3261512,
+      "lng": -71.1004043,
+      "heading": 146.9,
+      "corridor_idx": 5,
+      "road_name": "Heath Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3260941,
+      "lng": -71.1003539,
+      "heading": 147.8,
+      "corridor_idx": 5,
+      "road_name": "Heath Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3260388,
+      "lng": -71.1003068,
+      "heading": 147.8,
+      "corridor_idx": 5,
+      "road_name": "Heath Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3242995,
+      "lng": -71.1010676,
+      "heading": 18.3,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3256428,
+      "lng": -71.1004635,
+      "heading": 21.6,
+      "corridor_idx": 13,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Parker Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Heath Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:15Z"
+}

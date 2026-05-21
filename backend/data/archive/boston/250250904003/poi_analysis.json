@@ -1,0 +1,386 @@
+{
+  "geoid": "250250904003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.318677960655194,
+    "lng": -71.07324302563973
+  },
+  "income": 0,
+  "total_pois": 91,
+  "commercial_pois": 16,
+  "commercial_ratio": 0.176,
+  "poi_composition": {
+    "other": 27,
+    "civic": 15,
+    "retail": 3,
+    "recreation": 33,
+    "office": 10,
+    "food_drink": 3
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.324936,
+      "centroid_lng": -71.07621,
+      "radius_m": 92.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "WAITT House",
+        "Madhouse Cafe",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.319412,
+      "centroid_lng": -71.071084,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Woodward Park Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0733386,
+                42.318997
+              ],
+              [
+                -71.072708,
+                42.318637
+              ],
+              [
+                -71.072068,
+                42.318263
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Woodward Park Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250904003",
+            "debug_color": "#701dfb",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Salvation Army Field",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.31735,
+      "centroid_lng": -71.064737,
+      "radius_m": 58.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Uphams Corner - Ramsey St at Dudley St",
+        "Comfort Kitchen"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317502,
+      "centroid_lng": -71.075828,
+      "radius_m": 9.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320939,
+      "centroid_lng": -71.06516,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hastone"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.317359,
+      "centroid_lng": -71.082138,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food Mart"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31464,
+      "centroid_lng": -71.079822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323712,
+      "centroid_lng": -71.073344,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.324936,
+    "centroid_lng": -71.07621,
+    "radius_m": 92.6,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3,
+      "food_drink": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "WAITT House",
+      "Madhouse Cafe",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.318961,
+      "lng": -71.0732755,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318925,
+      "lng": -71.0732125,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318889,
+      "lng": -71.0731494,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318853,
+      "lng": -71.0730864,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318817,
+      "lng": -71.0730233,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318781,
+      "lng": -71.0729602,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318745,
+      "lng": -71.0728972,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318709,
+      "lng": -71.0728341,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318673,
+      "lng": -71.0727711,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.318637,
+      "lng": -71.072708,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3185996,
+      "lng": -71.072644,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3185622,
+      "lng": -71.07258,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3185248,
+      "lng": -71.072516,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3184874,
+      "lng": -71.072452,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.31845,
+      "lng": -71.072388,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3184126,
+      "lng": -71.072324,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3183752,
+      "lng": -71.07226,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3183378,
+      "lng": -71.072196,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3183004,
+      "lng": -71.072132,
+      "heading": 128.3,
+      "corridor_idx": 1,
+      "road_name": "Woodward Park Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Woodward Park Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:40Z"
+}

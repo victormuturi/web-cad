@@ -1,0 +1,743 @@
+{
+  "geoid": "250250605011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.336711289378,
+    "lng": -71.03562359064028
+  },
+  "income": 0,
+  "total_pois": 84,
+  "commercial_pois": 20,
+  "commercial_ratio": 0.238,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 10,
+    "other": 15,
+    "food_drink": 13,
+    "retail": 3,
+    "recreation": 37,
+    "office": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": "East Broadway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0366694,
+                42.3356208
+              ],
+              [
+                -71.036514,
+                42.3356252
+              ],
+              [
+                -71.0364456,
+                42.3356265
+              ],
+              [
+                -71.0363969,
+                42.3356268
+              ],
+              [
+                -71.0355785,
+                42.3356405
+              ],
+              [
+                -71.0355385,
+                42.3356414
+              ],
+              [
+                -71.0354232,
+                42.3356453
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Broadway",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250605011",
+            "debug_color": "#637fe4",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0368806,
+                42.3356181
+              ],
+              [
+                -71.0366694,
+                42.3356208
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Broadway",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250605011",
+            "debug_color": "#637fe4",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0374312,
+                42.3356084
+              ],
+              [
+                -71.0373444,
+                42.3356103
+              ],
+              [
+                -71.0368806,
+                42.3356181
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Broadway",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250605011",
+            "debug_color": "#637fe4",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Harold Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0359427,
+                42.336497
+              ],
+              [
+                -71.0359408,
+                42.3365541
+              ],
+              [
+                -71.035935,
+                42.3367332
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Harold Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250605011",
+            "debug_color": "#637fe4",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333108,
+      "centroid_lng": -71.027318,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Local 149"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33778,
+      "centroid_lng": -71.027431,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Galley Diner"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338229,
+      "centroid_lng": -71.044885,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.335994,
+      "centroid_lng": -71.044131,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "G Town"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.335326,
+    "centroid_lng": -71.036005,
+    "radius_m": 84.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 4
+    },
+    "road_name": "East Broadway",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0366694,
+              42.3356208
+            ],
+            [
+              -71.036514,
+              42.3356252
+            ],
+            [
+              -71.0364456,
+              42.3356265
+            ],
+            [
+              -71.0363969,
+              42.3356268
+            ],
+            [
+              -71.0355785,
+              42.3356405
+            ],
+            [
+              -71.0355385,
+              42.3356414
+            ],
+            [
+              -71.0354232,
+              42.3356453
+            ]
+          ]
+        },
+        "properties": {
+          "name": "East Broadway",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 5,
+          "geoid": "250250605011",
+          "debug_color": "#637fe4",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0368806,
+              42.3356181
+            ],
+            [
+              -71.0366694,
+              42.3356208
+            ]
+          ]
+        },
+        "properties": {
+          "name": "East Broadway",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 5,
+          "geoid": "250250605011",
+          "debug_color": "#637fe4",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0374312,
+              42.3356084
+            ],
+            [
+              -71.0373444,
+              42.3356103
+            ],
+            [
+              -71.0368806,
+              42.3356181
+            ]
+          ]
+        },
+        "properties": {
+          "name": "East Broadway",
+          "highway": "secondary",
+          "dominant_category": "food_drink",
+          "poi_count": 5,
+          "geoid": "250250605011",
+          "debug_color": "#637fe4",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Stop & Shop",
+      "Annie's Bakery and Cafe",
+      "Starbucks",
+      "Roza Lyons",
+      "Petula\u2019s"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3356237,
+      "lng": -71.0365658,
+      "heading": 87.8,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356256,
+      "lng": -71.0364912,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356265,
+      "lng": -71.0364456,
+      "heading": 89.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356267,
+      "lng": -71.0364131,
+      "heading": 89.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356314,
+      "lng": -71.0361241,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356405,
+      "lng": -71.0355785,
+      "heading": 88.3,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356411,
+      "lng": -71.0355518,
+      "heading": 88.3,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356427,
+      "lng": -71.0355001,
+      "heading": 87.4,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356184,
+      "lng": -71.0368571,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356187,
+      "lng": -71.0368337,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.335619,
+      "lng": -71.0368102,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356193,
+      "lng": -71.0367867,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356196,
+      "lng": -71.0367633,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356199,
+      "lng": -71.0367398,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356202,
+      "lng": -71.0367163,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356205,
+      "lng": -71.0366929,
+      "heading": 89.0,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356088,
+      "lng": -71.0374119,
+      "heading": 88.3,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356092,
+      "lng": -71.0373926,
+      "heading": 88.3,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356097,
+      "lng": -71.0373733,
+      "heading": 88.3,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356101,
+      "lng": -71.037354,
+      "heading": 88.3,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356112,
+      "lng": -71.0372929,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356129,
+      "lng": -71.0371898,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356146,
+      "lng": -71.0370867,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3356164,
+      "lng": -71.0369837,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365074,
+      "lng": -71.0359424,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365178,
+      "lng": -71.035942,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365281,
+      "lng": -71.0359417,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365385,
+      "lng": -71.0359413,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365489,
+      "lng": -71.035941,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365704,
+      "lng": -71.0359403,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3366029,
+      "lng": -71.0359392,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3366355,
+      "lng": -71.0359382,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3366681,
+      "lng": -71.0359371,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3367006,
+      "lng": -71.0359361,
+      "heading": 1.4,
+      "corridor_idx": 3,
+      "road_name": "Harold Place",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "East Broadway",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Harold Place",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:06Z"
+}

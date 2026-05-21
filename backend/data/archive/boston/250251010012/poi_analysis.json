@@ -1,0 +1,160 @@
+{
+  "geoid": "250251010012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27353886183193,
+    "lng": -71.10456890818669
+  },
+  "income": 0,
+  "total_pois": 24,
+  "commercial_pois": 9,
+  "commercial_ratio": 0.375,
+  "poi_composition": {
+    "civic": 3,
+    "recreation": 9,
+    "office": 8,
+    "other": 3,
+    "services": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.274791,
+      "centroid_lng": -71.097231,
+      "radius_m": 72.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.27145,
+      "centroid_lng": -71.106098,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Alabama Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1064252,
+                42.2717983
+              ],
+              [
+                -71.1064148,
+                42.2718081
+              ],
+              [
+                -71.1062159,
+                42.2720707
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alabama Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251010012",
+            "debug_color": "#fb1c14",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Sunoco"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275511,
+      "centroid_lng": -71.104496,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.274791,
+    "centroid_lng": -71.097231,
+    "radius_m": 72.4,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 7
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2718032,
+      "lng": -71.10642,
+      "heading": 38.1,
+      "corridor_idx": 1,
+      "road_name": "Alabama Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2718081,
+      "lng": -71.1064148,
+      "heading": 29.3,
+      "corridor_idx": 1,
+      "road_name": "Alabama Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2719394,
+      "lng": -71.1063153,
+      "heading": 29.3,
+      "corridor_idx": 1,
+      "road_name": "Alabama Street",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Alabama Street",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:28Z"
+}

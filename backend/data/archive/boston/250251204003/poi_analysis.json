@@ -1,0 +1,882 @@
+{
+  "geoid": "250251204003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30940924750592,
+    "lng": -71.11330694483536
+  },
+  "income": 0,
+  "total_pois": 479,
+  "commercial_pois": 185,
+  "commercial_ratio": 0.386,
+  "poi_composition": {
+    "other": 175,
+    "transit": 3,
+    "civic": 19,
+    "recreation": 97,
+    "services": 16,
+    "retail": 98,
+    "office": 31,
+    "food_drink": 34,
+    "entertainment": 1,
+    "finance": 5
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 56,
+      "centroid_lat": 42.311468,
+      "centroid_lng": -71.114571,
+      "radius_m": 194.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 26,
+        "office": 5,
+        "food_drink": 17,
+        "entertainment": 1,
+        "finance": 4
+      },
+      "road_name": "Brown Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.113553,
+                42.3117041
+              ],
+              [
+                -71.113427,
+                42.3120874
+              ],
+              [
+                -71.113411,
+                42.312138
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Brown Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 56,
+            "geoid": "250251204003",
+            "debug_color": "#2a594a",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Atlantic Dental Partners.",
+        "City Feed and Supply",
+        "On Centre",
+        "Goodwill",
+        "Purple Cactus Burritos",
+        "Vee Vee",
+        "Caff\u00e8 Nero",
+        "JP Seafood Cafe",
+        "The Footlight Club",
+        "The Real Deal"
+      ]
+    },
+    {
+      "poi_count": 30,
+      "centroid_lat": 42.308054,
+      "centroid_lng": -71.115281,
+      "radius_m": 232.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 21,
+        "food_drink": 4,
+        "office": 5
+      },
+      "road_name": "Carolina Square",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1149778,
+                42.3071546
+              ],
+              [
+                -71.1150659,
+                42.3076782
+              ],
+              [
+                -71.1150725,
+                42.307712
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Carolina Square",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 30,
+            "geoid": "250251204003",
+            "debug_color": "#2a594a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ferris Wheels Bike Shop",
+        "Papercuts Bookshop",
+        "Unknown",
+        "Unknown",
+        "Miss Laura's Beauty Culture",
+        "Monumental Market",
+        "Viza Cafe",
+        "Fiore's Bakery",
+        "Unknown",
+        "Blue Bikes"
+      ]
+    },
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.314042,
+      "centroid_lng": -71.114106,
+      "radius_m": 200.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 13,
+        "services": 7
+      },
+      "road_name": "Maple Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1128454,
+                42.311457
+              ],
+              [
+                -71.1126887,
+                42.3119134
+              ],
+              [
+                -71.112672,
+                42.31196
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maple Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250251204003",
+            "debug_color": "#2a594a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Joint",
+        "New Leaf Flores",
+        "TT Bar",
+        "Ten Tables",
+        "Caf\u00e9 Siete",
+        "Southern Jamaica Plain Health Center",
+        "Classic Cleaners",
+        "The Blue Frog Bakery",
+        "Jamaica Plain Animal Clinic",
+        "Eye Q Optical"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.305888,
+      "centroid_lng": -71.108347,
+      "radius_m": 152.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "services": 3,
+        "retail": 3,
+        "office": 6,
+        "finance": 1
+      },
+      "road_name": "Carolina Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1109027,
+                42.3074691
+              ],
+              [
+                -71.1109741,
+                42.3079279
+              ],
+              [
+                -71.1109775,
+                42.3079644
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Carolina Place",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 16,
+            "geoid": "250251204003",
+            "debug_color": "#2a594a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "JP Kitchen",
+        "Pure Dental",
+        "Third Cliff Bakery",
+        "Planet Fitness",
+        "The Cooperative Bank",
+        "Burritos Pizzeria",
+        "Unknown",
+        "Bluebikes",
+        "Midway Cafe",
+        "JP Car Wash"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.310959,
+      "centroid_lng": -71.107617,
+      "radius_m": 162.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Green Street T Stop",
+        "Evergreen Eatery",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bottom Line",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.30494,
+      "centroid_lng": -71.114362,
+      "radius_m": 174.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Verona Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1125956,
+                42.3069155
+              ],
+              [
+                -71.1126023,
+                42.3069567
+              ],
+              [
+                -71.112665,
+                42.307343
+              ],
+              [
+                -71.1126813,
+                42.3074574
+              ],
+              [
+                -71.1127276,
+                42.3078262
+              ],
+              [
+                -71.1127301,
+                42.3078477
+              ],
+              [
+                -71.112734,
+                42.3078922
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Verona Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 13,
+            "geoid": "250251204003",
+            "debug_color": "#2a594a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Botanica San Miguel",
+        "Italian Pizza and Subs",
+        "JKC Deluxe Cleaners",
+        "Jeanie Johnston Pub & Grill",
+        "Maria's Hair Fashion & Day Spa",
+        "Nails 2000",
+        "Professional Barber Shop",
+        "Prophecy of the Beauty",
+        "Elleyo Handmade Jewelry Artisan Goods",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.308207,
+      "centroid_lng": -71.108139,
+      "radius_m": 114.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1109027,
+                42.3074691
+              ],
+              [
+                -71.1109741,
+                42.3079279
+              ],
+              [
+                -71.1109775,
+                42.3079644
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250251204003",
+            "debug_color": "#2a594a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Ethos",
+        "Justice Resource Institute",
+        "Putnam Investments Community Children's Center",
+        "Thom Boston Metro Early Intervention",
+        "English High Basketball Courts",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.30909,
+      "centroid_lng": -71.104894,
+      "radius_m": 123.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ruggiero's Market",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.31284,
+      "centroid_lng": -71.114151,
+      "radius_m": 25.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 1,
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.113553,
+                42.3117041
+              ],
+              [
+                -71.113427,
+                42.3120874
+              ],
+              [
+                -71.113411,
+                42.312138
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251204003",
+            "debug_color": "#2a594a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ace Hardware City",
+        "Chilacates",
+        "Unknown",
+        "JP Licks"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.302981,
+      "centroid_lng": -71.111828,
+      "radius_m": 105.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Instrumental Yoga",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.306937,
+      "centroid_lng": -71.120729,
+      "radius_m": 63.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.313974,
+      "centroid_lng": -71.120573,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315729,
+      "centroid_lng": -71.117398,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305149,
+      "centroid_lng": -71.110274,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.309613,
+      "centroid_lng": -71.116381,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Pondside Dental Associates"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3074,
+      "centroid_lng": -71.106148,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stan Hatoff's"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 56,
+    "centroid_lat": 42.311468,
+    "centroid_lng": -71.114571,
+    "radius_m": 194.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 3,
+      "retail": 26,
+      "office": 5,
+      "food_drink": 17,
+      "entertainment": 1,
+      "finance": 4
+    },
+    "road_name": "Brown Terrace",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.113553,
+              42.3117041
+            ],
+            [
+              -71.113427,
+              42.3120874
+            ],
+            [
+              -71.113411,
+              42.312138
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Brown Terrace",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 56,
+          "geoid": "250251204003",
+          "debug_color": "#2a594a",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Atlantic Dental Partners.",
+      "City Feed and Supply",
+      "On Centre",
+      "Goodwill",
+      "Purple Cactus Burritos",
+      "Vee Vee",
+      "Caff\u00e8 Nero",
+      "JP Seafood Cafe",
+      "The Footlight Club",
+      "The Real Deal"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.311768,
+      "lng": -71.113532,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3118319,
+      "lng": -71.113511,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3118958,
+      "lng": -71.11349,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3119596,
+      "lng": -71.113469,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3120235,
+      "lng": -71.113448,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3120874,
+      "lng": -71.113427,
+      "heading": 13.2,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3120958,
+      "lng": -71.1134243,
+      "heading": 13.2,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3121043,
+      "lng": -71.1134217,
+      "heading": 13.2,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3121127,
+      "lng": -71.113419,
+      "heading": 13.2,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3121211,
+      "lng": -71.1134163,
+      "heading": 13.2,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3121296,
+      "lng": -71.1134137,
+      "heading": 13.2,
+      "corridor_idx": 0,
+      "road_name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3073042,
+      "lng": -71.115003,
+      "heading": 352.9,
+      "corridor_idx": 1,
+      "road_name": "Carolina Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3074538,
+      "lng": -71.1150281,
+      "heading": 352.9,
+      "corridor_idx": 1,
+      "road_name": "Carolina Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3076034,
+      "lng": -71.1150533,
+      "heading": 352.9,
+      "corridor_idx": 1,
+      "road_name": "Carolina Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.307683,
+      "lng": -71.1150668,
+      "heading": 351.8,
+      "corridor_idx": 1,
+      "road_name": "Carolina Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3076927,
+      "lng": -71.1150687,
+      "heading": 351.8,
+      "corridor_idx": 1,
+      "road_name": "Carolina Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3077023,
+      "lng": -71.1150706,
+      "heading": 351.8,
+      "corridor_idx": 1,
+      "road_name": "Carolina Square",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3116091,
+      "lng": -71.1127932,
+      "heading": 14.2,
+      "corridor_idx": 2,
+      "road_name": "Maple Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3117613,
+      "lng": -71.1127409,
+      "heading": 14.2,
+      "corridor_idx": 2,
+      "road_name": "Maple Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3119134,
+      "lng": -71.1126887,
+      "heading": 14.8,
+      "corridor_idx": 2,
+      "road_name": "Maple Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3119289,
+      "lng": -71.1126831,
+      "heading": 14.8,
+      "corridor_idx": 2,
+      "road_name": "Maple Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3119445,
+      "lng": -71.1126776,
+      "heading": 14.8,
+      "corridor_idx": 2,
+      "road_name": "Maple Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3076985,
+      "lng": -71.1109384,
+      "heading": 353.4,
+      "corridor_idx": 3,
+      "road_name": "Carolina Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3079279,
+      "lng": -71.1109741,
+      "heading": 356.1,
+      "corridor_idx": 3,
+      "road_name": "Carolina Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3079462,
+      "lng": -71.1109758,
+      "heading": 356.1,
+      "corridor_idx": 3,
+      "road_name": "Carolina Place",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Brown Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Carolina Square",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Maple Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Carolina Place",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Verona Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:20Z"
+}

@@ -1,0 +1,440 @@
+{
+  "geoid": "250250605012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.336398965565785,
+    "lng": -71.03951428240447
+  },
+  "income": 0,
+  "total_pois": 113,
+  "commercial_pois": 50,
+  "commercial_ratio": 0.442,
+  "poi_composition": {
+    "transit": 2,
+    "food_drink": 19,
+    "retail": 23,
+    "other": 13,
+    "office": 5,
+    "civic": 8,
+    "finance": 2,
+    "services": 1,
+    "recreation": 40
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.337423,
+      "centroid_lng": -71.048748,
+      "radius_m": 34.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": "Schrepel Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.037766,
+                42.3364661
+              ],
+              [
+                -71.037767,
+                42.3365234
+              ],
+              [
+                -71.0377728,
+                42.3368407
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Schrepel Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250605012",
+            "debug_color": "#56b09a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.037766,
+                42.3364661
+              ],
+              [
+                -71.037767,
+                42.3365234
+              ],
+              [
+                -71.0377728,
+                42.3368407
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250605012",
+            "debug_color": "#56b09a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338229,
+      "centroid_lng": -71.044885,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3364765,
+      "lng": -71.0377662,
+      "heading": 359.3,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3364869,
+      "lng": -71.0377664,
+      "heading": 359.3,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3364974,
+      "lng": -71.0377665,
+      "heading": 359.3,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365078,
+      "lng": -71.0377667,
+      "heading": 359.3,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365182,
+      "lng": -71.0377669,
+      "heading": 359.3,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365522,
+      "lng": -71.0377675,
+      "heading": 359.2,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3366099,
+      "lng": -71.0377686,
+      "heading": 359.2,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3366676,
+      "lng": -71.0377696,
+      "heading": 359.2,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3367253,
+      "lng": -71.0377707,
+      "heading": 359.2,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.336783,
+      "lng": -71.0377717,
+      "heading": 359.2,
+      "corridor_idx": 2,
+      "road_name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.336489,
+      "lng": -71.0377664,
+      "heading": 359.3,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365119,
+      "lng": -71.0377668,
+      "heading": 359.3,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365869,
+      "lng": -71.0377682,
+      "heading": 359.2,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3367138,
+      "lng": -71.0377705,
+      "heading": 359.2,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Schrepel Place",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:06Z"
+}

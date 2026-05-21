@@ -1,0 +1,1223 @@
+{
+  "geoid": "250250102053",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34358455348192,
+    "lng": -71.10105375779729
+  },
+  "income": 0,
+  "total_pois": 666,
+  "commercial_pois": 309,
+  "commercial_ratio": 0.464,
+  "poi_composition": {
+    "civic": 30,
+    "office": 20,
+    "other": 237,
+    "retail": 154,
+    "food_drink": 111,
+    "finance": 8,
+    "services": 11,
+    "entertainment": 5,
+    "transit": 1,
+    "recreation": 89
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 59,
+      "centroid_lat": 42.344492,
+      "centroid_lng": -71.100735,
+      "radius_m": 195.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 18,
+        "retail": 31,
+        "services": 4,
+        "finance": 4,
+        "office": 2
+      },
+      "road_name": "Boylston Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100014,
+                42.3439801
+              ],
+              [
+                -71.1000831,
+                42.3439602
+              ],
+              [
+                -71.1001186,
+                42.34395
+              ],
+              [
+                -71.1011392,
+                42.3436753
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Boylston Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 59,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1011392,
+                42.3436753
+              ],
+              [
+                -71.1012368,
+                42.3436486
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Boylston Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 59,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1012368,
+                42.3436486
+              ],
+              [
+                -71.1017584,
+                42.3435064
+              ],
+              [
+                -71.1019198,
+                42.3434624
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Boylston Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 59,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Starbucks",
+        "west elm",
+        "Lapels",
+        "Chipotle",
+        "Blue Bikes - BIDMC - Brookline at Burlington St",
+        "Blue Bikes - Landmark Centre",
+        "Target",
+        "Fenway Health Pharmacy",
+        "Tatte Bakery & Cafe",
+        "Starbucks"
+      ]
+    },
+    {
+      "poi_count": 39,
+      "centroid_lat": 42.347156,
+      "centroid_lng": -71.096968,
+      "radius_m": 215.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 24,
+        "finance": 3,
+        "retail": 5,
+        "entertainment": 2,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bleacher Bar",
+        "House of Blues",
+        "The Lansdowne Pub",
+        "Blue Ribbon",
+        "Bank of America",
+        "Loco Taqueria & Oyster Bar",
+        "Dunkin'",
+        "7-Eleven",
+        "McDonald's",
+        "Loretta's Last Call"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 30,
+      "centroid_lat": 42.348779,
+      "centroid_lng": -71.100603,
+      "radius_m": 219.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "office": 1,
+        "food_drink": 4,
+        "entertainment": 1,
+        "finance": 1,
+        "retail": 23
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Metcalf Center for Science and Engineering",
+        "Starbucks",
+        "Starbucks",
+        "Bread Winners ",
+        "Morse Auditorium",
+        "Berkshire Bank",
+        "Bluebikes",
+        "Unknown",
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.346086,
+      "centroid_lng": -71.107421,
+      "radius_m": 216.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 8,
+        "food_drink": 17,
+        "office": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tatte Bakery",
+        "Japonaise Bakery",
+        "Gyu-Kaku",
+        "Sol Azteca",
+        "Baby Cafe",
+        "Kyo Matcha",
+        "H Mart",
+        "Taberna de Haro",
+        "Sushi Express",
+        "Tbaar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.349806,
+      "centroid_lng": -71.104574,
+      "radius_m": 140.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 9,
+        "retail": 17,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Warren Towers Dining Hall",
+        "City Convenience",
+        "Einstein Bros. Bagels",
+        "Subway",
+        "Insomnia Cookies",
+        "University Grill and Pizza",
+        "Louie's Hair Cuts",
+        "Boston City Florist",
+        "Dugout Cafe",
+        "FedEx Office"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 22,
+      "centroid_lat": 42.33838,
+      "centroid_lng": -71.10619,
+      "radius_m": 218.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 12,
+        "food_drink": 8,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Starbucks",
+        "Starbucks",
+        "Boloco",
+        "Harvard Medical Center Coop",
+        "CVS Pharmacy",
+        "Longwood Galleria Food Court",
+        "Longwood Optical",
+        "Blue Bikes - Longwood Ave / Binney St",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.3435,
+      "centroid_lng": -71.098698,
+      "radius_m": 149.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 13,
+        "office": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100014,
+                42.3439801
+              ],
+              [
+                -71.1000831,
+                42.3439602
+              ],
+              [
+                -71.1001186,
+                42.34395
+              ],
+              [
+                -71.1011392,
+                42.3436753
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 16,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1011392,
+                42.3436753
+              ],
+              [
+                -71.1012368,
+                42.3436486
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 16,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1012368,
+                42.3436486
+              ],
+              [
+                -71.1017584,
+                42.3435064
+              ],
+              [
+                -71.1019198,
+                42.3434624
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 16,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Thornton's",
+        "Phinista",
+        "Rod Dee",
+        "El Pelon",
+        "Blackjack Pasta Bar",
+        "Basho",
+        "The Handle Bar",
+        "Pavement Coffeehouse",
+        "Regina Pizzeria",
+        "Citizen Public House & Oyster Bar"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.345298,
+      "centroid_lng": -71.098193,
+      "radius_m": 151.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100014,
+                42.3439801
+              ],
+              [
+                -71.1000831,
+                42.3439602
+              ],
+              [
+                -71.1001186,
+                42.34395
+              ],
+              [
+                -71.1011392,
+                42.3436753
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 13,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1011392,
+                42.3436753
+              ],
+              [
+                -71.1012368,
+                42.3436486
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 13,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Jersey St at Boylston St.",
+        "Honeygrow",
+        "CorePower Yoga",
+        "The Bullpen Kitchen + Tap",
+        "Official Red Sox Team Store",
+        "Invictus Fenway",
+        "Unknown",
+        "Blaze Pizza",
+        "Bluebikes",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.339708,
+      "centroid_lng": -71.108168,
+      "radius_m": 74.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8,
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bruegger's Bagels",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.349055,
+      "centroid_lng": -71.097486,
+      "radius_m": 82.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.337464,
+      "centroid_lng": -71.102343,
+      "radius_m": 149.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Paul F. Glenn Center for Biology of Aging Research"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.337595,
+      "centroid_lng": -71.098684,
+      "radius_m": 125.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe G"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.339682,
+      "centroid_lng": -71.100695,
+      "radius_m": 174.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1012368,
+                42.3436486
+              ],
+              [
+                -71.1017584,
+                42.3435064
+              ],
+              [
+                -71.1019198,
+                42.3434624
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1011392,
+                42.3436753
+              ],
+              [
+                -71.1012368,
+                42.3436486
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250102053",
+            "debug_color": "#fa649f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Colleges of the Fenway",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.349069,
+      "centroid_lng": -71.095757,
+      "radius_m": 138.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "India Quality",
+        "Cornwall's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.347655,
+      "centroid_lng": -71.105821,
+      "radius_m": 27.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mei Mei",
+        "United States Postal Service",
+        "Domino's",
+        "Futago Udon",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.341739,
+      "centroid_lng": -71.096937,
+      "radius_m": 122.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thaitation",
+        "7-Eleven",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.339448,
+      "centroid_lng": -71.094678,
+      "radius_m": 66.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New American Cafe",
+        "Museum of Fine Arts Bookstore & Shop",
+        "Taste cafe & wine bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.341182,
+      "centroid_lng": -71.109865,
+      "radius_m": 124.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.339802,
+      "centroid_lng": -71.105297,
+      "radius_m": 135.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.347277,
+      "centroid_lng": -71.104224,
+      "radius_m": 88.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Audubon",
+        "Blue Bikes - Buswell St. at Park Dr."
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345331,
+      "centroid_lng": -71.095248,
+      "radius_m": 39.1,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sunoco",
+        "Shell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.341708,
+      "centroid_lng": -71.105187,
+      "radius_m": 82.7,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Wheelock Family Theatre",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.339246,
+      "centroid_lng": -71.097488,
+      "radius_m": 88.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.34948,
+      "centroid_lng": -71.106585,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.341422,
+      "centroid_lng": -71.092537,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 59,
+    "centroid_lat": 42.344492,
+    "centroid_lng": -71.100735,
+    "radius_m": 195.7,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 18,
+      "retail": 31,
+      "services": 4,
+      "finance": 4,
+      "office": 2
+    },
+    "road_name": "Boylston Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.100014,
+              42.3439801
+            ],
+            [
+              -71.1000831,
+              42.3439602
+            ],
+            [
+              -71.1001186,
+              42.34395
+            ],
+            [
+              -71.1011392,
+              42.3436753
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Boylston Street",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 59,
+          "geoid": "250250102053",
+          "debug_color": "#fa649f",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1011392,
+              42.3436753
+            ],
+            [
+              -71.1012368,
+              42.3436486
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Boylston Street",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 59,
+          "geoid": "250250102053",
+          "debug_color": "#fa649f",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1012368,
+              42.3436486
+            ],
+            [
+              -71.1017584,
+              42.3435064
+            ],
+            [
+              -71.1019198,
+              42.3434624
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Boylston Street",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 59,
+          "geoid": "250250102053",
+          "debug_color": "#fa649f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Starbucks",
+      "west elm",
+      "Lapels",
+      "Chipotle",
+      "Blue Bikes - BIDMC - Brookline at Burlington St",
+      "Blue Bikes - Landmark Centre",
+      "Target",
+      "Fenway Health Pharmacy",
+      "Tatte Bakery & Cafe",
+      "Starbucks"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3439716,
+      "lng": -71.1000436,
+      "heading": 248.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.343963,
+      "lng": -71.1000732,
+      "heading": 248.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3439573,
+      "lng": -71.1000932,
+      "heading": 248.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3439529,
+      "lng": -71.1001085,
+      "heading": 248.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3439108,
+      "lng": -71.1002644,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.343793,
+      "lng": -71.1007018,
+      "heading": 250.0,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436715,
+      "lng": -71.1011531,
+      "heading": 249.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436677,
+      "lng": -71.1011671,
+      "heading": 249.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436639,
+      "lng": -71.101181,
+      "heading": 249.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.34366,
+      "lng": -71.101195,
+      "heading": 249.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436562,
+      "lng": -71.1012089,
+      "heading": 249.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436524,
+      "lng": -71.1012229,
+      "heading": 249.7,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.343608,
+      "lng": -71.1013858,
+      "heading": 249.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3435673,
+      "lng": -71.1015349,
+      "heading": 249.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3435267,
+      "lng": -71.1016839,
+      "heading": 249.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3435001,
+      "lng": -71.1017815,
+      "heading": 249.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3434875,
+      "lng": -71.1018276,
+      "heading": 249.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.343475,
+      "lng": -71.1018737,
+      "heading": 249.8,
+      "corridor_idx": 0,
+      "road_name": "Boylston Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3439551,
+      "lng": -71.1001009,
+      "heading": 248.8,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3436619,
+      "lng": -71.101188,
+      "heading": 249.7,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3435064,
+      "lng": -71.1017584,
+      "heading": 249.8,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3439602,
+      "lng": -71.1000831,
+      "heading": 248.8,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.34395,
+      "lng": -71.1001186,
+      "heading": 250.0,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436664,
+      "lng": -71.1011717,
+      "heading": 249.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436575,
+      "lng": -71.1012043,
+      "heading": 249.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3435064,
+      "lng": -71.1017584,
+      "heading": 249.8,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3436619,
+      "lng": -71.101188,
+      "heading": 249.7,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Boylston Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:40Z"
+}

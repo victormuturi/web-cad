@@ -1,0 +1,707 @@
+{
+  "geoid": "250250005061",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34145921320042,
+    "lng": -71.14432685106247
+  },
+  "income": 0,
+  "total_pois": 490,
+  "commercial_pois": 81,
+  "commercial_ratio": 0.165,
+  "poi_composition": {
+    "transit": 1,
+    "recreation": 329,
+    "civic": 11,
+    "other": 68,
+    "food_drink": 33,
+    "retail": 20,
+    "finance": 3,
+    "services": 14,
+    "office": 11
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 19,
+      "centroid_lat": 42.336464,
+      "centroid_lng": -71.150017,
+      "radius_m": 155.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 2,
+        "retail": 4,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cityside American Tavern",
+        "CVS Pharmacy",
+        "7-Eleven",
+        "Ccc's Cleveland Circle Convenience",
+        "Agoro's Pizza Bar & Grill Brighton",
+        "Bank of America",
+        "Fin's Sushi & Grill",
+        "Amelia's Taqueria",
+        "My Happy Hunan Kitchen",
+        "Cleveland Circle Hardware"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.339173,
+      "centroid_lng": -71.136438,
+      "radius_m": 227.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 2,
+        "finance": 2,
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bartaco",
+        "The Publick House",
+        "7-Eleven",
+        "TD Bank",
+        "Golden Temple",
+        "Starbucks",
+        "The Abbey",
+        "Brookline Veterinary Center",
+        "Brookline Bank",
+        "New Rod Dee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.343636,
+      "centroid_lng": -71.142592,
+      "radius_m": 190.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 6,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.143374,
+                42.3428622
+              ],
+              [
+                -71.1433045,
+                42.3428211
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250005061",
+            "debug_color": "#91e09d",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.144086,
+                42.342278
+              ],
+              [
+                -71.14403,
+                42.342226
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250005061",
+            "debug_color": "#91e09d",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1446513,
+                42.3419713
+              ],
+              [
+                -71.1446052,
+                42.3419163
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250005061",
+            "debug_color": "#91e09d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bamboo",
+        "Tasca",
+        "Arandia & Meola Dental Group",
+        "Babushka Deli",
+        "Brighton Dry Cleaners",
+        "La Fonda St",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.34149,
+      "centroid_lng": -71.152586,
+      "radius_m": 173.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 3,
+        "services": 1,
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "2 Life Communities",
+        "Cumberland Farms",
+        "Huntington Market",
+        "Blue Bikes",
+        "Cumberland Farms",
+        "In House Cafe",
+        "Yamato",
+        "Pho 1",
+        "2Life Communities Brighton Campus"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341222,
+      "centroid_lng": -71.146431,
+      "radius_m": 113.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "office": 1,
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": "Wilson Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.146187,
+                42.341033
+              ],
+              [
+                -71.1461697,
+                42.3409504
+              ],
+              [
+                -71.146165,
+                42.340928
+              ],
+              [
+                -71.146137,
+                42.340894
+              ],
+              [
+                -71.146087,
+                42.340873
+              ],
+              [
+                -71.146008,
+                42.340864
+              ],
+              [
+                -71.145878,
+                42.340877
+              ],
+              [
+                -71.145765,
+                42.340906
+              ],
+              [
+                -71.145731,
+                42.34093
+              ],
+              [
+                -71.145703,
+                42.340977
+              ],
+              [
+                -71.145713,
+                42.341031
+              ],
+              [
+                -71.145747,
+                42.341086
+              ],
+              [
+                -71.145787,
+                42.341095
+              ],
+              [
+                -71.145871,
+                42.341086
+              ],
+              [
+                -71.14619,
+                42.3410441
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Wilson Park",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 9,
+            "geoid": "250250005061",
+            "debug_color": "#91e09d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Health First Pharmacy",
+        "Beacon Hill Athletic Club",
+        "Divers Laundry",
+        "Andalus Cafe and Pizza",
+        "Vaisakhi Indian Kitchen",
+        "Chansky's Super Market",
+        "Dolce Vita Caf\u00e8",
+        "Primos Barber Shop",
+        "Brighton Pharmacy"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.338461,
+      "centroid_lng": -71.139066,
+      "radius_m": 76.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Barcelona Wine Bar",
+        "Sanela Salon",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33698,
+      "centroid_lng": -71.144897,
+      "radius_m": 65.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Smile Institute",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.348092,
+      "centroid_lng": -71.143972,
+      "radius_m": 8.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.346845,
+      "centroid_lng": -71.141439,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342806,
+      "centroid_lng": -71.140376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whole Foods Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.336488,
+      "centroid_lng": -71.142719,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 19,
+    "centroid_lat": 42.336464,
+    "centroid_lng": -71.150017,
+    "radius_m": 155.9,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 11,
+      "services": 2,
+      "retail": 4,
+      "finance": 1,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Cityside American Tavern",
+      "CVS Pharmacy",
+      "7-Eleven",
+      "Ccc's Cleveland Circle Convenience",
+      "Agoro's Pizza Bar & Grill Brighton",
+      "Bank of America",
+      "Fin's Sushi & Grill",
+      "Amelia's Taqueria",
+      "My Happy Hunan Kitchen",
+      "Cleveland Circle Hardware"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3428563,
+      "lng": -71.1433641,
+      "heading": 128.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3428505,
+      "lng": -71.1433541,
+      "heading": 128.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3428446,
+      "lng": -71.1433442,
+      "heading": 128.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3428387,
+      "lng": -71.1433343,
+      "heading": 128.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3428328,
+      "lng": -71.1433244,
+      "heading": 128.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.342827,
+      "lng": -71.1433144,
+      "heading": 128.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3422706,
+      "lng": -71.144078,
+      "heading": 141.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3422631,
+      "lng": -71.14407,
+      "heading": 141.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3422557,
+      "lng": -71.144062,
+      "heading": 141.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3422483,
+      "lng": -71.144054,
+      "heading": 141.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3422409,
+      "lng": -71.144046,
+      "heading": 141.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3422334,
+      "lng": -71.144038,
+      "heading": 141.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3419634,
+      "lng": -71.1446447,
+      "heading": 148.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3419556,
+      "lng": -71.1446381,
+      "heading": 148.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3419477,
+      "lng": -71.1446315,
+      "heading": 148.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3419399,
+      "lng": -71.144625,
+      "heading": 148.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.341932,
+      "lng": -71.1446184,
+      "heading": 148.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3419242,
+      "lng": -71.1446118,
+      "heading": 148.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3409467,
+      "lng": -71.1461689,
+      "heading": 171.2,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3409167,
+      "lng": -71.1461557,
+      "heading": 148.7,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3408835,
+      "lng": -71.146112,
+      "heading": 119.6,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.340867,
+      "lng": -71.1460343,
+      "heading": 98.8,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3408748,
+      "lng": -71.1458997,
+      "heading": 82.3,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.340906,
+      "lng": -71.145765,
+      "heading": 46.3,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3409378,
+      "lng": -71.1457263,
+      "heading": 23.8,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.340995,
+      "lng": -71.1457063,
+      "heading": 352.2,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3410585,
+      "lng": -71.14573,
+      "heading": 335.4,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.341092,
+      "lng": -71.1457737,
+      "heading": 286.9,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3410875,
+      "lng": -71.145857,
+      "heading": 261.8,
+      "corridor_idx": 4,
+      "road_name": "Wilson Park",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Wilson Park",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:46Z"
+}

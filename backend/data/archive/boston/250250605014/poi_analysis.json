@@ -1,0 +1,424 @@
+{
+  "geoid": "250250605014",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33706297942342,
+    "lng": -71.03177134367073
+  },
+  "income": 0,
+  "total_pois": 95,
+  "commercial_pois": 20,
+  "commercial_ratio": 0.211,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 9,
+    "other": 32,
+    "food_drink": 10,
+    "retail": 3,
+    "recreation": 32,
+    "office": 7
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.337273,
+      "centroid_lng": -71.023904,
+      "radius_m": 108.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Sal's On The Lagoon",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "N Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0313032,
+                42.3365708
+              ],
+              [
+                -71.0313237,
+                42.3373413
+              ],
+              [
+                -71.0313249,
+                42.3373883
+              ]
+            ]
+          },
+          "properties": {
+            "name": "N Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250605014",
+            "debug_color": "#5c3f98",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0312813,
+                42.3357091
+              ],
+              [
+                -71.0312852,
+                42.3357945
+              ],
+              [
+                -71.0312834,
+                42.3358236
+              ],
+              [
+                -71.0313017,
+                42.3365141
+              ],
+              [
+                -71.0313032,
+                42.3365708
+              ]
+            ]
+          },
+          "properties": {
+            "name": "N Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250605014",
+            "debug_color": "#5c3f98",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333108,
+      "centroid_lng": -71.027318,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Local 149"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33778,
+      "centroid_lng": -71.027431,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Galley Diner"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.337273,
+    "centroid_lng": -71.023904,
+    "radius_m": 108.9,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 1,
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bluebikes",
+      "Sal's On The Lagoon",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3367109,
+      "lng": -71.0313069,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.336851,
+      "lng": -71.0313107,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3369911,
+      "lng": -71.0313144,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3371312,
+      "lng": -71.0313181,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3372713,
+      "lng": -71.0313218,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3373456,
+      "lng": -71.0313238,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3373541,
+      "lng": -71.031324,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3373627,
+      "lng": -71.0313242,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3373712,
+      "lng": -71.0313245,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3373798,
+      "lng": -71.0313247,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3357402,
+      "lng": -71.0312827,
+      "heading": 358.1,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3357712,
+      "lng": -71.0312841,
+      "heading": 358.1,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3357971,
+      "lng": -71.031285,
+      "heading": 2.6,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3358077,
+      "lng": -71.0312844,
+      "heading": 2.6,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3358183,
+      "lng": -71.0312837,
+      "heading": 2.6,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3359491,
+      "lng": -71.0312867,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3362002,
+      "lng": -71.0312934,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3364513,
+      "lng": -71.0313,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3365296,
+      "lng": -71.0313021,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3365502,
+      "lng": -71.0313027,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "N Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "N Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:06Z"
+}

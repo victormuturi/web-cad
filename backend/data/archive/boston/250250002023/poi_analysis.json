@@ -1,0 +1,1264 @@
+{
+  "geoid": "250250002023",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35323632723156,
+    "lng": -71.15208555842243
+  },
+  "income": 0,
+  "total_pois": 170,
+  "commercial_pois": 68,
+  "commercial_ratio": 0.4,
+  "poi_composition": {
+    "services": 9,
+    "other": 28,
+    "civic": 18,
+    "finance": 7,
+    "retail": 17,
+    "food_drink": 29,
+    "recreation": 56,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.349051,
+      "centroid_lng": -71.153593,
+      "radius_m": 206.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 14,
+        "retail": 6,
+        "services": 1
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1547673,
+                42.349134
+              ],
+              [
+                -71.1547059,
+                42.3491342
+              ],
+              [
+                -71.1546334,
+                42.3491344
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Daniel's Bakery",
+        "Little Pizza King",
+        "Dunkin'",
+        "Jim's Deli & Restaurant",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Europe Today Furniture",
+        "Gentle Dental",
+        "Tina's Hair Salon"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.34894,
+      "centroid_lng": -71.15684,
+      "radius_m": 182.8,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": "Leicester Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1543553,
+                42.3503538
+              ],
+              [
+                -71.1543664,
+                42.3503118
+              ],
+              [
+                -71.1545055,
+                42.3498983
+              ],
+              [
+                -71.1545906,
+                42.3496419
+              ],
+              [
+                -71.1546198,
+                42.3494746
+              ],
+              [
+                -71.1546135,
+                42.3492656
+              ],
+              [
+                -71.1546334,
+                42.3491344
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Leicester Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 10,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1543553,
+                42.3503538
+              ],
+              [
+                -71.1543389,
+                42.3504021
+              ],
+              [
+                -71.154239,
+                42.350707
+              ],
+              [
+                -71.154139,
+                42.351059
+              ],
+              [
+                -71.1540576,
+                42.3512727
+              ],
+              [
+                -71.1540499,
+                42.3512917
+              ],
+              [
+                -71.1540267,
+                42.3513537
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Leicester Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 10,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1540267,
+                42.3513537
+              ],
+              [
+                -71.1539959,
+                42.3514073
+              ],
+              [
+                -71.153858,
+                42.351645
+              ],
+              [
+                -71.1536098,
+                42.3520754
+              ],
+              [
+                -71.153568,
+                42.352148
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Leicester Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 10,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Domino's",
+        "Chase",
+        "Subway",
+        "Chipotle",
+        "Allston-Brighton Food Pantry",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.356558,
+      "centroid_lng": -71.148466,
+      "radius_m": 168.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 4,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": "Seager Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1508249,
+                42.3546532
+              ],
+              [
+                -71.1506991,
+                42.3546783
+              ],
+              [
+                -71.1506656,
+                42.3546839
+              ],
+              [
+                -71.1506353,
+                42.3546992
+              ],
+              [
+                -71.1506122,
+                42.354722
+              ],
+              [
+                -71.1504712,
+                42.3549356
+              ],
+              [
+                -71.1504364,
+                42.3549883
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Seager Court",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - New Balance - 20 Guest St.",
+        "Brato Brewhouse Kitchen",
+        "Unknown",
+        "Sets & Reps Fitness Training",
+        "Bank of America",
+        "Stockyard Restaurant",
+        "New Balance Factory Store",
+        "Tin Tin Buffet",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348923,
+      "centroid_lng": -71.150556,
+      "radius_m": 89.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.358926,
+      "centroid_lng": -71.153663,
+      "radius_m": 132.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Staples",
+        "California Closets",
+        "Alfa Romeo-Maserati",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.355481,
+      "centroid_lng": -71.150054,
+      "radius_m": 88.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 2
+      },
+      "road_name": "Sanderson Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1517648,
+                42.3543621
+              ],
+              [
+                -71.151534,
+                42.354754
+              ],
+              [
+                -71.1512464,
+                42.3552317
+              ],
+              [
+                -71.1512121,
+                42.3552887
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sanderson Place",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 3,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "7-Eleven",
+        "CVS Pharmacy",
+        "Gulf"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.357087,
+      "centroid_lng": -71.14423,
+      "radius_m": 10.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Bagel Table",
+        "American Flatbread"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.353041,
+      "centroid_lng": -71.152715,
+      "radius_m": 15.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Ryan Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1521568,
+                42.3536219
+              ],
+              [
+                -71.151951,
+                42.354013
+              ],
+              [
+                -71.1518224,
+                42.3542709
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ryan Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359455,
+      "centroid_lng": -71.150727,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Acura of Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.358631,
+      "centroid_lng": -71.157303,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "IHOP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.355328,
+      "centroid_lng": -71.152709,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Goodenough Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1534002,
+                42.3539681
+              ],
+              [
+                -71.1537544,
+                42.3540981
+              ],
+              [
+                -71.1538309,
+                42.3541392
+              ],
+              [
+                -71.1539009,
+                42.354193
+              ],
+              [
+                -71.1542,
+                42.354482
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Goodenough Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250002023",
+            "debug_color": "#49741f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.349051,
+    "centroid_lng": -71.153593,
+    "radius_m": 206.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "finance": 4,
+      "food_drink": 14,
+      "retail": 6,
+      "services": 1
+    },
+    "road_name": "Washington Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1547673,
+              42.349134
+            ],
+            [
+              -71.1547059,
+              42.3491342
+            ],
+            [
+              -71.1546334,
+              42.3491344
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Washington Street",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250002023",
+          "debug_color": "#49741f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bank of America",
+      "Daniel's Bakery",
+      "Little Pizza King",
+      "Dunkin'",
+      "Jim's Deli & Restaurant",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Europe Today Furniture",
+      "Gentle Dental",
+      "Tina's Hair Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.349134,
+      "lng": -71.1547641,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349134,
+      "lng": -71.1547608,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349134,
+      "lng": -71.1547576,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349134,
+      "lng": -71.1547544,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547511,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547479,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547447,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547414,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547382,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.154735,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547318,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547285,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547253,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491341,
+      "lng": -71.1547221,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1547188,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1547156,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1547124,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1547091,
+      "heading": 89.7,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1547059,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1547021,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1546983,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1546945,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491342,
+      "lng": -71.1546906,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546868,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.154683,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546792,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546754,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546716,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546677,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546639,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546601,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546563,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491343,
+      "lng": -71.1546525,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491344,
+      "lng": -71.1546487,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491344,
+      "lng": -71.1546448,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491344,
+      "lng": -71.154641,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491344,
+      "lng": -71.1546372,
+      "heading": 89.8,
+      "corridor_idx": 0,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3503118,
+      "lng": -71.1543664,
+      "heading": 194.0,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3498983,
+      "lng": -71.1545055,
+      "heading": 193.8,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3496419,
+      "lng": -71.1545906,
+      "heading": 187.4,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3494746,
+      "lng": -71.1546198,
+      "heading": 178.7,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3492656,
+      "lng": -71.1546135,
+      "heading": 186.4,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3504021,
+      "lng": -71.1543389,
+      "heading": 13.6,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.350707,
+      "lng": -71.154239,
+      "heading": 11.9,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.351059,
+      "lng": -71.154139,
+      "heading": 15.7,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3512727,
+      "lng": -71.1540576,
+      "heading": 16.7,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3512917,
+      "lng": -71.1540499,
+      "heading": 15.5,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3513894,
+      "lng": -71.1540062,
+      "heading": 23.0,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3514865,
+      "lng": -71.1539499,
+      "heading": 23.2,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.351645,
+      "lng": -71.153858,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3519319,
+      "lng": -71.1536925,
+      "heading": 23.1,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3520996,
+      "lng": -71.1535959,
+      "heading": 23.0,
+      "corridor_idx": 1,
+      "road_name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.354664,
+      "lng": -71.150771,
+      "heading": 74.9,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3546747,
+      "lng": -71.1507171,
+      "heading": 74.9,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3546799,
+      "lng": -71.1506895,
+      "heading": 77.3,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3546823,
+      "lng": -71.1506752,
+      "heading": 77.3,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3546861,
+      "lng": -71.1506613,
+      "heading": 55.7,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3546926,
+      "lng": -71.1506483,
+      "heading": 55.7,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3546992,
+      "lng": -71.1506353,
+      "heading": 36.8,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.354709,
+      "lng": -71.1506254,
+      "heading": 36.8,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3547187,
+      "lng": -71.1506155,
+      "heading": 36.8,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.354783,
+      "lng": -71.1505719,
+      "heading": 26.0,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3548746,
+      "lng": -71.1505115,
+      "heading": 26.0,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3549431,
+      "lng": -71.1504662,
+      "heading": 26.0,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3549657,
+      "lng": -71.1504513,
+      "heading": 26.0,
+      "corridor_idx": 2,
+      "road_name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3545972,
+      "lng": -71.1516263,
+      "heading": 23.5,
+      "corridor_idx": 6,
+      "road_name": "Sanderson Place",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3548495,
+      "lng": -71.1514765,
+      "heading": 24.0,
+      "corridor_idx": 6,
+      "road_name": "Sanderson Place",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3551362,
+      "lng": -71.1513039,
+      "heading": 24.0,
+      "corridor_idx": 6,
+      "road_name": "Sanderson Place",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3552545,
+      "lng": -71.1512327,
+      "heading": 24.0,
+      "corridor_idx": 6,
+      "road_name": "Sanderson Place",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3538175,
+      "lng": -71.1520539,
+      "heading": 21.2,
+      "corridor_idx": 8,
+      "road_name": "Ryan Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.354013,
+      "lng": -71.151951,
+      "heading": 20.2,
+      "corridor_idx": 8,
+      "road_name": "Ryan Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3541419,
+      "lng": -71.1518867,
+      "heading": 20.2,
+      "corridor_idx": 8,
+      "road_name": "Ryan Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3541118,
+      "lng": -71.1537799,
+      "heading": 306.0,
+      "corridor_idx": 12,
+      "road_name": "Goodenough Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3541751,
+      "lng": -71.1538776,
+      "heading": 316.1,
+      "corridor_idx": 12,
+      "road_name": "Goodenough Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Leicester Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Seager Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Sanderson Place",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Ryan Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Goodenough Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:30Z"
+}

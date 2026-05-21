@@ -1,0 +1,509 @@
+{
+  "geoid": "250250922004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29468275930734,
+    "lng": -71.06932511371154
+  },
+  "income": 0,
+  "total_pois": 86,
+  "commercial_pois": 25,
+  "commercial_ratio": 0.291,
+  "poi_composition": {
+    "civic": 18,
+    "services": 4,
+    "recreation": 29,
+    "other": 14,
+    "retail": 8,
+    "food_drink": 3,
+    "office": 10
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.291084,
+      "centroid_lng": -71.062821,
+      "radius_m": 160.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Boston Hairnista"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.297496,
+      "centroid_lng": -71.061737,
+      "radius_m": 122.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.295591,
+      "centroid_lng": -71.071993,
+      "radius_m": 64.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": "Regina Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.072042,
+                42.295029
+              ],
+              [
+                -71.0719293,
+                42.2950559
+              ],
+              [
+                -71.0710551,
+                42.2952647
+              ],
+              [
+                -71.0701774,
+                42.295472
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Regina Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250922004",
+            "debug_color": "#66eb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Healthworks Community Fitness",
+        "KFC",
+        "Lucy Stone Schoolyard Park",
+        "Daily Table"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.290341,
+      "centroid_lng": -71.066631,
+      "radius_m": 116.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Center Post Office",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.291324,
+      "centroid_lng": -71.071672,
+      "radius_m": 97.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": "Melville Lane",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.071067,
+                42.2930688
+              ],
+              [
+                -71.0712005,
+                42.2934356
+              ],
+              [
+                -71.071224,
+                42.29349
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Melville Lane",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250250922004",
+            "debug_color": "#66eb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Codman Square Post Office",
+        "McDonald's"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.29935,
+      "centroid_lng": -71.076069,
+      "radius_m": 39.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289046,
+      "centroid_lng": -71.063473,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.299241,
+      "centroid_lng": -71.062748,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Target"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289448,
+      "centroid_lng": -71.072154,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Codman Square Health Center"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.291084,
+    "centroid_lng": -71.062821,
+    "radius_m": 160.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Boston Hairnista"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2950328,
+      "lng": -71.0720259,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2950367,
+      "lng": -71.0720098,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2950405,
+      "lng": -71.0719937,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2950444,
+      "lng": -71.0719776,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2950482,
+      "lng": -71.0719615,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2950521,
+      "lng": -71.0719454,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2950559,
+      "lng": -71.0719293,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2950857,
+      "lng": -71.0718044,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2951156,
+      "lng": -71.0716795,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2951454,
+      "lng": -71.0715546,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2951752,
+      "lng": -71.0714298,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.295205,
+      "lng": -71.0713049,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2952349,
+      "lng": -71.07118,
+      "heading": 72.1,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2952647,
+      "lng": -71.0710551,
+      "heading": 72.3,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2952943,
+      "lng": -71.0709297,
+      "heading": 72.3,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2953239,
+      "lng": -71.0708043,
+      "heading": 72.3,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2953535,
+      "lng": -71.0706789,
+      "heading": 72.3,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2953832,
+      "lng": -71.0705536,
+      "heading": 72.3,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2954128,
+      "lng": -71.0704282,
+      "heading": 72.3,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2954424,
+      "lng": -71.0703028,
+      "heading": 72.3,
+      "corridor_idx": 2,
+      "road_name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2931503,
+      "lng": -71.0710967,
+      "heading": 344.9,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2932318,
+      "lng": -71.0711263,
+      "heading": 344.9,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933133,
+      "lng": -71.071156,
+      "heading": 344.9,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933948,
+      "lng": -71.0711857,
+      "heading": 344.9,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2934416,
+      "lng": -71.0712031,
+      "heading": 342.3,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2934537,
+      "lng": -71.0712083,
+      "heading": 342.3,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2934658,
+      "lng": -71.0712136,
+      "heading": 342.3,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2934779,
+      "lng": -71.0712188,
+      "heading": 342.3,
+      "corridor_idx": 4,
+      "road_name": "Melville Lane",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Regina Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Melville Lane",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:20Z"
+}

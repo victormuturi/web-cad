@@ -1,0 +1,547 @@
+{
+  "geoid": "250250906002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32356380163366,
+    "lng": -71.07052762342795
+  },
+  "income": 0,
+  "total_pois": 152,
+  "commercial_pois": 44,
+  "commercial_ratio": 0.289,
+  "poi_composition": {
+    "civic": 9,
+    "retail": 9,
+    "recreation": 59,
+    "other": 39,
+    "food_drink": 16,
+    "office": 16,
+    "transit": 1,
+    "finance": 1,
+    "services": 1,
+    "entertainment": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.325361,
+      "centroid_lng": -71.062287,
+      "radius_m": 120.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 7,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "TJ Maxx",
+        "The Pearl",
+        "Totto Ramen",
+        "Wahlburgers",
+        "110 Grill",
+        "Gyu-Kaku",
+        "Chipotle",
+        "Carter's",
+        "J.P. Licks",
+        "Converse"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.32611,
+      "centroid_lng": -71.064266,
+      "radius_m": 231.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Blue Bikes - Newmarket Square",
+        "Applebee's",
+        "Old Navy",
+        "Starbucks",
+        "Ulta Beauty",
+        "Kura Sushi",
+        "Victoria's Diner",
+        "Bank of America",
+        "Olive Garden"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.32704,
+      "centroid_lng": -71.068563,
+      "radius_m": 116.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 4
+      },
+      "road_name": "Roswell Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.070383,
+                42.32514
+              ],
+              [
+                -71.070262,
+                42.325096
+              ],
+              [
+                -71.07007,
+                42.324986
+              ],
+              [
+                -71.0698887,
+                42.324876
+              ],
+              [
+                -71.069598,
+                42.324698
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Roswell Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250250906002",
+            "debug_color": "#8cd184",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Liberty Diner",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.324936,
+      "centroid_lng": -71.07621,
+      "radius_m": 92.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "WAITT House",
+        "Madhouse Cafe",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.319412,
+      "centroid_lng": -71.071084,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Salvation Army Field",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322241,
+      "centroid_lng": -71.06178,
+      "radius_m": 66.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Brewing Company",
+        "224 Boston Street Neighborhood"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.325924,
+      "centroid_lng": -71.069653,
+      "radius_m": 31.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.070383,
+                42.32514
+              ],
+              [
+                -71.070262,
+                42.325096
+              ],
+              [
+                -71.07007,
+                42.324986
+              ],
+              [
+                -71.0698887,
+                42.324876
+              ],
+              [
+                -71.069598,
+                42.324698
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250906002",
+            "debug_color": "#8cd184",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329211,
+      "centroid_lng": -71.076512,
+      "radius_m": 8.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320939,
+      "centroid_lng": -71.06516,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hastone"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.328339,
+      "centroid_lng": -71.063822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Home Depot"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323712,
+      "centroid_lng": -71.073344,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Rockford Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0730367,
+                42.3228254
+              ],
+              [
+                -71.0729413,
+                42.3228612
+              ],
+              [
+                -71.072228,
+                42.32313
+              ],
+              [
+                -71.072035,
+                42.323206
+              ],
+              [
+                -71.07179,
+                42.323275
+              ],
+              [
+                -71.071583,
+                42.323319
+              ],
+              [
+                -71.071357,
+                42.323367
+              ],
+              [
+                -71.071155,
+                42.323422
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rockford Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250906002",
+            "debug_color": "#8cd184",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 12,
+    "centroid_lat": 42.325361,
+    "centroid_lng": -71.062287,
+    "radius_m": 120.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 7,
+      "entertainment": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "TJ Maxx",
+      "The Pearl",
+      "Totto Ramen",
+      "Wahlburgers",
+      "110 Grill",
+      "Gyu-Kaku",
+      "Chipotle",
+      "Carter's",
+      "J.P. Licks",
+      "Converse"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3251253,
+      "lng": -71.0703427,
+      "heading": 116.2,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3251107,
+      "lng": -71.0703023,
+      "heading": 116.2,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.325096,
+      "lng": -71.070262,
+      "heading": 127.8,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3250593,
+      "lng": -71.070198,
+      "heading": 127.8,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3250227,
+      "lng": -71.070134,
+      "heading": 127.8,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.324986,
+      "lng": -71.07007,
+      "heading": 129.4,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3249493,
+      "lng": -71.0700096,
+      "heading": 129.4,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3249127,
+      "lng": -71.0699491,
+      "heading": 129.4,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.324876,
+      "lng": -71.0698887,
+      "heading": 129.6,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3248167,
+      "lng": -71.0697918,
+      "heading": 129.6,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3247573,
+      "lng": -71.0696949,
+      "heading": 129.6,
+      "corridor_idx": 2,
+      "road_name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3251107,
+      "lng": -71.0703023,
+      "heading": 116.2,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3250593,
+      "lng": -71.070198,
+      "heading": 127.8,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.324986,
+      "lng": -71.07007,
+      "heading": 129.4,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3249127,
+      "lng": -71.0699491,
+      "heading": 129.4,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3248167,
+      "lng": -71.0697918,
+      "heading": 129.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3231553,
+      "lng": -71.0721637,
+      "heading": 62.0,
+      "corridor_idx": 10,
+      "road_name": "Rockford Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3233043,
+      "lng": -71.071652,
+      "heading": 74.0,
+      "corridor_idx": 10,
+      "road_name": "Rockford Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Roswell Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Rockford Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:40Z"
+}

@@ -1,0 +1,712 @@
+{
+  "geoid": "250259812022",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34370051179543,
+    "lng": -71.02760637932835
+  },
+  "income": 0,
+  "total_pois": 64,
+  "commercial_pois": 17,
+  "commercial_ratio": 0.266,
+  "poi_composition": {
+    "transit": 1,
+    "other": 14,
+    "food_drink": 6,
+    "retail": 4,
+    "recreation": 32,
+    "office": 7
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344475,
+      "centroid_lng": -71.029044,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3
+      },
+      "road_name": "Drydock Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0304153,
+                42.3447396
+              ],
+              [
+                -71.0302741,
+                42.3447419
+              ],
+              [
+                -71.0301691,
+                42.3447436
+              ],
+              [
+                -71.0299671,
+                42.344747
+              ],
+              [
+                -71.0292675,
+                42.3447584
+              ],
+              [
+                -71.0290524,
+                42.3447619
+              ],
+              [
+                -71.0289733,
+                42.3447631
+              ],
+              [
+                -71.0281958,
+                42.344776
+              ],
+              [
+                -71.0279299,
+                42.3447804
+              ],
+              [
+                -71.0278429,
+                42.3447818
+              ],
+              [
+                -71.0274985,
+                42.3447875
+              ],
+              [
+                -71.0274435,
+                42.344787
+              ],
+              [
+                -71.0273933,
+                42.3447822
+              ],
+              [
+                -71.0273461,
+                42.3447726
+              ],
+              [
+                -71.0273088,
+                42.3447596
+              ],
+              [
+                -71.0272724,
+                42.3447426
+              ],
+              [
+                -71.0272351,
+                42.3447193
+              ],
+              [
+                -71.0272087,
+                42.344696
+              ],
+              [
+                -71.0271826,
+                42.3446691
+              ],
+              [
+                -71.027161,
+                42.344633
+              ],
+              [
+                -71.0271511,
+                42.3446074
+              ],
+              [
+                -71.0271466,
+                42.3445743
+              ],
+              [
+                -71.027148,
+                42.3445036
+              ],
+              [
+                -71.0271462,
+                42.3444683
+              ],
+              [
+                -71.0271469,
+                42.3443099
+              ],
+              [
+                -71.0271438,
+                42.3440632
+              ],
+              [
+                -71.027143,
+                42.344004
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Drydock Avenue",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250259812022",
+            "debug_color": "#000a77",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "The Farmacy Cafe",
+        "Fare Well Restaurant",
+        "The Farmacy Cafe"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.34468,
+      "centroid_lng": -71.032283,
+      "radius_m": 142.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": "Tide Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0318255,
+                42.3450957
+              ],
+              [
+                -71.0318959,
+                42.3450113
+              ],
+              [
+                -71.032078,
+                42.3447923
+              ],
+              [
+                -71.0321455,
+                42.3447112
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tide Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250259812022",
+            "debug_color": "#000a77",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0305547,
+                42.3466234
+              ],
+              [
+                -71.0306506,
+                42.3465082
+              ],
+              [
+                -71.0309625,
+                42.3461336
+              ],
+              [
+                -71.0312978,
+                42.3457266
+              ],
+              [
+                -71.0317431,
+                42.3451944
+              ],
+              [
+                -71.0318255,
+                42.3450957
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tide Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250259812022",
+            "debug_color": "#000a77",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Chickadee",
+        "CycleWash"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.337726,
+      "centroid_lng": -71.024007,
+      "radius_m": 90.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Shore Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0251269,
+                42.3383182
+              ],
+              [
+                -71.0250958,
+                42.3383471
+              ],
+              [
+                -71.0250635,
+                42.3383742
+              ],
+              [
+                -71.025031,
+                42.3383966
+              ],
+              [
+                -71.0249792,
+                42.3384269
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Shore Road",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250259812022",
+            "debug_color": "#000a77",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34758,
+      "centroid_lng": -71.034714,
+      "radius_m": 76.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": "Fid Kennedy Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0340744,
+                42.3482003
+              ],
+              [
+                -71.033767,
+                42.3480738
+              ],
+              [
+                -71.0330323,
+                42.3477715
+              ],
+              [
+                -71.0329933,
+                42.3477535
+              ],
+              [
+                -71.0329464,
+                42.3477283
+              ],
+              [
+                -71.0329,
+                42.3476957
+              ],
+              [
+                -71.0328582,
+                42.3476582
+              ],
+              [
+                -71.0328107,
+                42.3476099
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fid Kennedy Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250259812022",
+            "debug_color": "#000a77",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Harpoon Brewery Beer Hall",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33778,
+      "centroid_lng": -71.027431,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Galley Diner"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.344475,
+    "centroid_lng": -71.029044,
+    "radius_m": 50.0,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 3
+    },
+    "road_name": "Drydock Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0304153,
+              42.3447396
+            ],
+            [
+              -71.0302741,
+              42.3447419
+            ],
+            [
+              -71.0301691,
+              42.3447436
+            ],
+            [
+              -71.0299671,
+              42.344747
+            ],
+            [
+              -71.0292675,
+              42.3447584
+            ],
+            [
+              -71.0290524,
+              42.3447619
+            ],
+            [
+              -71.0289733,
+              42.3447631
+            ],
+            [
+              -71.0281958,
+              42.344776
+            ],
+            [
+              -71.0279299,
+              42.3447804
+            ],
+            [
+              -71.0278429,
+              42.3447818
+            ],
+            [
+              -71.0274985,
+              42.3447875
+            ],
+            [
+              -71.0274435,
+              42.344787
+            ],
+            [
+              -71.0273933,
+              42.3447822
+            ],
+            [
+              -71.0273461,
+              42.3447726
+            ],
+            [
+              -71.0273088,
+              42.3447596
+            ],
+            [
+              -71.0272724,
+              42.3447426
+            ],
+            [
+              -71.0272351,
+              42.3447193
+            ],
+            [
+              -71.0272087,
+              42.344696
+            ],
+            [
+              -71.0271826,
+              42.3446691
+            ],
+            [
+              -71.027161,
+              42.344633
+            ],
+            [
+              -71.0271511,
+              42.3446074
+            ],
+            [
+              -71.0271466,
+              42.3445743
+            ],
+            [
+              -71.027148,
+              42.3445036
+            ],
+            [
+              -71.0271462,
+              42.3444683
+            ],
+            [
+              -71.0271469,
+              42.3443099
+            ],
+            [
+              -71.0271438,
+              42.3440632
+            ],
+            [
+              -71.027143,
+              42.344004
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Drydock Avenue",
+          "highway": "tertiary",
+          "dominant_category": "food_drink",
+          "poi_count": 4,
+          "geoid": "250259812022",
+          "debug_color": "#000a77",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes",
+      "The Farmacy Cafe",
+      "Fare Well Restaurant",
+      "The Farmacy Cafe"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3447498,
+      "lng": -71.0297922,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3447696,
+      "lng": -71.0285846,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3447861,
+      "lng": -71.0275846,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3447726,
+      "lng": -71.0273461,
+      "heading": 115.2,
+      "corridor_idx": 0,
+      "road_name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3447135,
+      "lng": -71.0272285,
+      "heading": 140.1,
+      "corridor_idx": 0,
+      "road_name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3446202,
+      "lng": -71.0271561,
+      "heading": 164.0,
+      "corridor_idx": 0,
+      "road_name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3444771,
+      "lng": -71.0271467,
+      "heading": 177.8,
+      "corridor_idx": 0,
+      "road_name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3450113,
+      "lng": -71.0318959,
+      "heading": 211.6,
+      "corridor_idx": 2,
+      "road_name": "Tide Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3447923,
+      "lng": -71.032078,
+      "heading": 211.6,
+      "corridor_idx": 2,
+      "road_name": "Tide Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3462585,
+      "lng": -71.0308585,
+      "heading": 211.6,
+      "corridor_idx": 2,
+      "road_name": "Tide Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3455492,
+      "lng": -71.0314462,
+      "heading": 211.7,
+      "corridor_idx": 2,
+      "road_name": "Tide Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3383375,
+      "lng": -71.0251062,
+      "heading": 38.5,
+      "corridor_idx": 3,
+      "road_name": "Shore Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3383561,
+      "lng": -71.025085,
+      "heading": 41.4,
+      "corridor_idx": 3,
+      "road_name": "Shore Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3383742,
+      "lng": -71.0250635,
+      "heading": 47.0,
+      "corridor_idx": 3,
+      "road_name": "Shore Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3383891,
+      "lng": -71.0250418,
+      "heading": 47.0,
+      "corridor_idx": 3,
+      "road_name": "Shore Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3384067,
+      "lng": -71.0250137,
+      "heading": 51.6,
+      "corridor_idx": 3,
+      "road_name": "Shore Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Drydock Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Tide Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Shore Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Fid Kennedy Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:20Z"
+}

@@ -1,0 +1,213 @@
+{
+  "geoid": "250251404007",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.273784333513305,
+    "lng": -71.12054537049991
+  },
+  "income": 0,
+  "total_pois": 28,
+  "commercial_pois": 13,
+  "commercial_ratio": 0.464,
+  "poi_composition": {
+    "transit": 1,
+    "services": 4,
+    "food_drink": 2,
+    "finance": 3,
+    "other": 6,
+    "retail": 2,
+    "office": 2,
+    "recreation": 6,
+    "civic": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.279589,
+      "centroid_lng": -71.118994,
+      "radius_m": 84.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Asia Nails & Spa",
+        "R & S Jamaican Restaurant",
+        "Laundromax",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.276015,
+      "centroid_lng": -71.114544,
+      "radius_m": 84.9,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "services": 1,
+        "finance": 2,
+        "office": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Citizens Bank",
+        "Crunch Fitness",
+        "Stop & Shop",
+        "TD Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.26753,
+      "centroid_lng": -71.120637,
+      "radius_m": 58.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Pizza Hut",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271312,
+      "centroid_lng": -71.12409,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Metropolitan Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1218485,
+                42.27117
+              ],
+              [
+                -71.1218752,
+                42.271209
+              ],
+              [
+                -71.1220417,
+                42.2713172
+              ],
+              [
+                -71.122198,
+                42.271433
+              ],
+              [
+                -71.1224563,
+                42.2716329
+              ],
+              [
+                -71.122661,
+                42.271776
+              ],
+              [
+                -71.1227832,
+                42.271882
+              ],
+              [
+                -71.1229279,
+                42.2720402
+              ],
+              [
+                -71.1230255,
+                42.2721718
+              ],
+              [
+                -71.1231456,
+                42.2723548
+              ],
+              [
+                -71.123254,
+                42.272625
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Metropolitan Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251404007",
+            "debug_color": "#a5e8c6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.279589,
+    "centroid_lng": -71.118994,
+    "radius_m": 84.5,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "services": 3,
+      "retail": 1,
+      "food_drink": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Asia Nails & Spa",
+      "R & S Jamaican Restaurant",
+      "Laundromax",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2714996,
+      "lng": -71.1222841,
+      "heading": 316.3,
+      "corridor_idx": 3,
+      "road_name": "Metropolitan Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2719875,
+      "lng": -71.1228797,
+      "heading": 325.9,
+      "corridor_idx": 3,
+      "road_name": "Metropolitan Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Metropolitan Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:54:09Z"
+}

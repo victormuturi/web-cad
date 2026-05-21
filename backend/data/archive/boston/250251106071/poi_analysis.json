@@ -1,0 +1,203 @@
+{
+  "geoid": "250251106071",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.290794437195395,
+    "lng": -71.1362400562701
+  },
+  "income": 0,
+  "total_pois": 231,
+  "commercial_pois": 40,
+  "commercial_ratio": 0.173,
+  "poi_composition": {
+    "civic": 8,
+    "other": 22,
+    "retail": 25,
+    "food_drink": 7,
+    "finance": 2,
+    "services": 1,
+    "recreation": 161,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.286592,
+      "centroid_lng": -71.129793,
+      "radius_m": 93.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 20,
+        "food_drink": 5,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Fornax",
+        "Unknown",
+        "Unknown",
+        "Rozzie Bound Co-op",
+        "Blue Star",
+        "Sophia\u2019s Grotto",
+        "Midnight Morning",
+        "Tremont Credit Union",
+        "Sullivan\u2019s Pharmacy & Medical Supply",
+        "sweeties"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.286876,
+      "centroid_lng": -71.136731,
+      "radius_m": 71.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Busted Knuckle Bicycle Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.292168,
+      "centroid_lng": -71.132933,
+      "radius_m": 5.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Little Free Library",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.291271,
+      "centroid_lng": -71.127561,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.293993,
+      "centroid_lng": -71.136803,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yucatan Tacos"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.287565,
+      "centroid_lng": -71.134782,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "South Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.134803,
+                42.288615
+              ],
+              [
+                -71.1350162,
+                42.2885354
+              ]
+            ]
+          },
+          "properties": {
+            "name": "South Street",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251106071",
+            "debug_color": "#f53125",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 28,
+    "centroid_lat": 42.286592,
+    "centroid_lng": -71.129793,
+    "radius_m": 93.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 20,
+      "food_drink": 5,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Fornax",
+      "Unknown",
+      "Unknown",
+      "Rozzie Bound Co-op",
+      "Blue Star",
+      "Sophia\u2019s Grotto",
+      "Midnight Morning",
+      "Tremont Credit Union",
+      "Sullivan\u2019s Pharmacy & Medical Supply",
+      "sweeties"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "South Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:59Z"
+}

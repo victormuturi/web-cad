@@ -1,0 +1,163 @@
+{
+  "geoid": "250251401061",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.274460519473536,
+    "lng": -71.1366492812914
+  },
+  "income": 0,
+  "total_pois": 17,
+  "commercial_pois": 6,
+  "commercial_ratio": 0.353,
+  "poi_composition": {
+    "recreation": 8,
+    "food_drink": 2,
+    "office": 4,
+    "civic": 2,
+    "other": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277945,
+      "centroid_lng": -71.137023,
+      "radius_m": 129.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bani",
+        "Pleasant Cafe",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.269309,
+      "centroid_lng": -71.132587,
+      "radius_m": 18.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.274769,
+      "centroid_lng": -71.134714,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Grandview Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1348092,
+                42.2753385
+              ],
+              [
+                -71.134113,
+                42.275927
+              ],
+              [
+                -71.133751,
+                42.276239
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Grandview Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251401061",
+            "debug_color": "#70237a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.277945,
+    "centroid_lng": -71.137023,
+    "radius_m": 129.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 2,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bani",
+      "Pleasant Cafe",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2755739,
+      "lng": -71.1345307,
+      "heading": 41.2,
+      "corridor_idx": 2,
+      "road_name": "Grandview Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2758093,
+      "lng": -71.1342522,
+      "heading": 41.2,
+      "corridor_idx": 2,
+      "road_name": "Grandview Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2759894,
+      "lng": -71.1340406,
+      "heading": 40.6,
+      "corridor_idx": 2,
+      "road_name": "Grandview Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2761142,
+      "lng": -71.1338958,
+      "heading": 40.6,
+      "corridor_idx": 2,
+      "road_name": "Grandview Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Grandview Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:52Z"
+}

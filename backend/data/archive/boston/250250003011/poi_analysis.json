@@ -1,0 +1,805 @@
+{
+  "geoid": "250250003011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35625970622478,
+    "lng": -71.16599344428862
+  },
+  "income": 0,
+  "total_pois": 124,
+  "commercial_pois": 49,
+  "commercial_ratio": 0.395,
+  "poi_composition": {
+    "civic": 8,
+    "other": 21,
+    "retail": 10,
+    "recreation": 45,
+    "food_drink": 16,
+    "entertainment": 1,
+    "services": 1,
+    "transit": 1,
+    "office": 21
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.350582,
+      "centroid_lng": -71.167242,
+      "radius_m": 204.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 12,
+        "retail": 6,
+        "services": 1,
+        "office": 2
+      },
+      "road_name": "Perthshire Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.16562,
+                42.353434
+              ],
+              [
+                -71.165372,
+                42.35345
+              ],
+              [
+                -71.165132,
+                42.3535
+              ],
+              [
+                -71.164936,
+                42.353577
+              ],
+              [
+                -71.1648,
+                42.353672
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Perthshire Road",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 21,
+            "geoid": "250250003011",
+            "debug_color": "#c76e63",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'",
+        "Bluebikes - Oak Square - 615 Washington St",
+        "Energize",
+        "Glasser Coffee Co",
+        "Ziggy's",
+        "Teresa Market",
+        "From Scratch",
+        "New Hong Kong",
+        "Brighton Nails",
+        "Flo Salon"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.360935,
+      "centroid_lng": -71.159946,
+      "radius_m": 155.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.358593,
+      "centroid_lng": -71.167813,
+      "radius_m": 94.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Daly Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.362751,
+      "centroid_lng": -71.164717,
+      "radius_m": 35.8,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mosesian Center for the Arts",
+        "Branch Line"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355924,
+      "centroid_lng": -71.161765,
+      "radius_m": 45.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": "Woodmont Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1628999,
+                42.3569719
+              ],
+              [
+                -71.162487,
+                42.3567703
+              ],
+              [
+                -71.1624564,
+                42.3567547
+              ],
+              [
+                -71.162426,
+                42.3567383
+              ],
+              [
+                -71.1623936,
+                42.3567192
+              ],
+              [
+                -71.1623693,
+                42.3567043
+              ],
+              [
+                -71.1623451,
+                42.3566908
+              ],
+              [
+                -71.1623243,
+                42.3566804
+              ],
+              [
+                -71.1623071,
+                42.3566728
+              ],
+              [
+                -71.1622846,
+                42.3566645
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Woodmont Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250003011",
+            "debug_color": "#c76e63",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Solodko Boston",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.349841,
+      "centroid_lng": -71.164299,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thonglor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.358631,
+      "centroid_lng": -71.157303,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "IHOP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352779,
+      "centroid_lng": -71.165749,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.16562,
+                42.353434
+              ],
+              [
+                -71.165372,
+                42.35345
+              ],
+              [
+                -71.165132,
+                42.3535
+              ],
+              [
+                -71.164936,
+                42.353577
+              ],
+              [
+                -71.1648,
+                42.353672
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250003011",
+            "debug_color": "#c76e63",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Crittenton Hastings House"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 21,
+    "centroid_lat": 42.350582,
+    "centroid_lng": -71.167242,
+    "radius_m": 204.2,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 12,
+      "retail": 6,
+      "services": 1,
+      "office": 2
+    },
+    "road_name": "Perthshire Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.16562,
+              42.353434
+            ],
+            [
+              -71.165372,
+              42.35345
+            ],
+            [
+              -71.165132,
+              42.3535
+            ],
+            [
+              -71.164936,
+              42.353577
+            ],
+            [
+              -71.1648,
+              42.353672
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Perthshire Road",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 21,
+          "geoid": "250250003011",
+          "debug_color": "#c76e63",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Dunkin'",
+      "Bluebikes - Oak Square - 615 Washington St",
+      "Energize",
+      "Glasser Coffee Co",
+      "Ziggy's",
+      "Teresa Market",
+      "From Scratch",
+      "New Hong Kong",
+      "Brighton Nails",
+      "Flo Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3534355,
+      "lng": -71.1655975,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534369,
+      "lng": -71.1655749,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534384,
+      "lng": -71.1655524,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534398,
+      "lng": -71.1655298,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534413,
+      "lng": -71.1655073,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534427,
+      "lng": -71.1654847,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534442,
+      "lng": -71.1654622,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534456,
+      "lng": -71.1654396,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534471,
+      "lng": -71.1654171,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534485,
+      "lng": -71.1653945,
+      "heading": 85.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35345,
+      "lng": -71.165372,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534545,
+      "lng": -71.1653502,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534591,
+      "lng": -71.1653284,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534636,
+      "lng": -71.1653065,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534682,
+      "lng": -71.1652847,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534727,
+      "lng": -71.1652629,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534773,
+      "lng": -71.1652411,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534818,
+      "lng": -71.1652193,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534864,
+      "lng": -71.1651975,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534909,
+      "lng": -71.1651756,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534955,
+      "lng": -71.1651538,
+      "heading": 74.3,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535,
+      "lng": -71.165132,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353507,
+      "lng": -71.1651142,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353514,
+      "lng": -71.1650964,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353521,
+      "lng": -71.1650785,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353528,
+      "lng": -71.1650607,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353535,
+      "lng": -71.1650429,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353542,
+      "lng": -71.1650251,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353549,
+      "lng": -71.1650073,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353556,
+      "lng": -71.1649895,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353563,
+      "lng": -71.1649716,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35357,
+      "lng": -71.1649538,
+      "heading": 62.0,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353577,
+      "lng": -71.164936,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535856,
+      "lng": -71.1649236,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535943,
+      "lng": -71.1649113,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536029,
+      "lng": -71.1648989,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536115,
+      "lng": -71.1648865,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536202,
+      "lng": -71.1648742,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536288,
+      "lng": -71.1648618,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536375,
+      "lng": -71.1648495,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536461,
+      "lng": -71.1648371,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536547,
+      "lng": -71.1648247,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536634,
+      "lng": -71.1648124,
+      "heading": 46.6,
+      "corridor_idx": 0,
+      "road_name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3567578,
+      "lng": -71.1624625,
+      "heading": 124.6,
+      "corridor_idx": 5,
+      "road_name": "Woodmont Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3567268,
+      "lng": -71.1624066,
+      "heading": 128.6,
+      "corridor_idx": 5,
+      "road_name": "Woodmont Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3566989,
+      "lng": -71.1623596,
+      "heading": 127.0,
+      "corridor_idx": 5,
+      "road_name": "Woodmont Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3566789,
+      "lng": -71.1623209,
+      "heading": 120.9,
+      "corridor_idx": 5,
+      "road_name": "Woodmont Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534667,
+      "lng": -71.165292,
+      "heading": 74.3,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3535513,
+      "lng": -71.1650013,
+      "heading": 62.0,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Perthshire Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Woodmont Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:30Z"
+}

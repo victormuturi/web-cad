@@ -1,0 +1,710 @@
+{
+  "geoid": "250250821002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30740842632782,
+    "lng": -71.08639074420579
+  },
+  "income": 0,
+  "total_pois": 117,
+  "commercial_pois": 32,
+  "commercial_ratio": 0.274,
+  "poi_composition": {
+    "transit": 3,
+    "civic": 16,
+    "other": 17,
+    "retail": 13,
+    "food_drink": 8,
+    "recreation": 49,
+    "services": 2,
+    "entertainment": 1,
+    "office": 8
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.308554,
+      "centroid_lng": -71.08168,
+      "radius_m": 156.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 3,
+        "services": 1,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": "Blue Hill Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0845224,
+                42.3064665
+              ],
+              [
+                -71.084552,
+                42.306378
+              ],
+              [
+                -71.084619,
+                42.306116
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Blue Hill Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250821002",
+            "debug_color": "#6e2b6f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "New York Fried Chicken",
+        "Don Teque\u00f1o y Do\u00f1a Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Stop & Shop",
+        "William E. Reed Auditorium"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.308897,
+      "centroid_lng": -71.094805,
+      "radius_m": 46.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.307972,
+      "centroid_lng": -71.091572,
+      "radius_m": 118.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.307377,
+      "centroid_lng": -71.094181,
+      "radius_m": 77.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.309923,
+      "centroid_lng": -71.082793,
+      "radius_m": 24.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food For The Soul",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303327,
+      "centroid_lng": -71.085209,
+      "radius_m": 25.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Stash's Pizza"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.304421,
+      "centroid_lng": -71.089399,
+      "radius_m": 83.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Things Wild",
+        "Farmhouse Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.311769,
+      "centroid_lng": -71.080989,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Carmelo Bakery & Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.312764,
+      "centroid_lng": -71.089999,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Prieto Empanadas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305263,
+      "centroid_lng": -71.080062,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sage Family Dental"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.30521,
+      "centroid_lng": -71.087484,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Seaver Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0874479,
+                42.3066634
+              ],
+              [
+                -71.0874162,
+                42.3066452
+              ],
+              [
+                -71.0872381,
+                42.3065438
+              ],
+              [
+                -71.086561,
+                42.3061277
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Seaver Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250821002",
+            "debug_color": "#6e2b6f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0853252,
+                42.3055208
+              ],
+              [
+                -71.0854045,
+                42.3055601
+              ],
+              [
+                -71.0855046,
+                42.3056128
+              ],
+              [
+                -71.085627,
+                42.3056806
+              ],
+              [
+                -71.0867583,
+                42.3063505
+              ],
+              [
+                -71.0873546,
+                42.3067099
+              ],
+              [
+                -71.087414,
+                42.306746
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Seaver Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250821002",
+            "debug_color": "#6e2b6f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303177,
+      "centroid_lng": -71.079615,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.308554,
+    "centroid_lng": -71.08168,
+    "radius_m": 156.4,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5,
+      "food_drink": 3,
+      "services": 1,
+      "entertainment": 1,
+      "office": 1
+    },
+    "road_name": "Blue Hill Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0845224,
+              42.3064665
+            ],
+            [
+              -71.084552,
+              42.306378
+            ],
+            [
+              -71.084619,
+              42.306116
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Blue Hill Avenue",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250821002",
+          "debug_color": "#6e2b6f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "New York Fried Chicken",
+      "Don Teque\u00f1o y Do\u00f1a Arepa",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Stop & Shop",
+      "William E. Reed Auditorium"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3064614,
+      "lng": -71.0845241,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064564,
+      "lng": -71.0845258,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064513,
+      "lng": -71.0845275,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064463,
+      "lng": -71.0845292,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064412,
+      "lng": -71.0845309,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064362,
+      "lng": -71.0845325,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064311,
+      "lng": -71.0845342,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.306426,
+      "lng": -71.0845359,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.306421,
+      "lng": -71.0845376,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064159,
+      "lng": -71.0845393,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064109,
+      "lng": -71.084541,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064058,
+      "lng": -71.0845427,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3064008,
+      "lng": -71.0845444,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063957,
+      "lng": -71.0845461,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063906,
+      "lng": -71.0845478,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063856,
+      "lng": -71.0845495,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063805,
+      "lng": -71.0845512,
+      "heading": 193.9,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063705,
+      "lng": -71.0845539,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063555,
+      "lng": -71.0845577,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063406,
+      "lng": -71.0845616,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063256,
+      "lng": -71.0845654,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3063106,
+      "lng": -71.0845692,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3062957,
+      "lng": -71.0845731,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3062807,
+      "lng": -71.0845769,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3062657,
+      "lng": -71.0845807,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3062507,
+      "lng": -71.0845845,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3062358,
+      "lng": -71.0845884,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3062208,
+      "lng": -71.0845922,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3062058,
+      "lng": -71.084596,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3061909,
+      "lng": -71.0845999,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3061759,
+      "lng": -71.0846037,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3061609,
+      "lng": -71.0846075,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3061459,
+      "lng": -71.0846113,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.306131,
+      "lng": -71.0846152,
+      "heading": 190.7,
+      "corridor_idx": 0,
+      "road_name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3065945,
+      "lng": -71.0873271,
+      "heading": 127.6,
+      "corridor_idx": 10,
+      "road_name": "Seaver Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3056806,
+      "lng": -71.085627,
+      "heading": 308.7,
+      "corridor_idx": 10,
+      "road_name": "Seaver Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Blue Hill Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Seaver Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:32Z"
+}

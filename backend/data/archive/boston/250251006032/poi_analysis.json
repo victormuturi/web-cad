@@ -1,0 +1,715 @@
+{
+  "geoid": "250251006032",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.2915539600229,
+    "lng": -71.04130032788825
+  },
+  "income": 0,
+  "total_pois": 115,
+  "commercial_pois": 25,
+  "commercial_ratio": 0.217,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 4,
+    "food_drink": 6,
+    "other": 65,
+    "retail": 7,
+    "recreation": 20,
+    "office": 9,
+    "finance": 1,
+    "services": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.287753,
+      "centroid_lng": -71.045468,
+      "radius_m": 118.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McGonagles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.293996,
+      "centroid_lng": -71.047679,
+      "radius_m": 110.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Deadwood Cafe",
+        "Lambert's",
+        "Subway",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.295949,
+      "centroid_lng": -71.048426,
+      "radius_m": 78.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 1,
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Citgo",
+        "7-Eleven",
+        "Citgo"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.292731,
+      "centroid_lng": -71.04972,
+      "radius_m": 57.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "APC Integrated / A Plus Computer Services",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.288331,
+      "centroid_lng": -71.046745,
+      "radius_m": 19.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Tedeschi Food Shops"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.291611,
+      "centroid_lng": -71.043248,
+      "radius_m": 98.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Tenean Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.042436,
+                42.289711
+              ],
+              [
+                -71.042866,
+                42.290094
+              ],
+              [
+                -71.0429603,
+                42.2901796
+              ],
+              [
+                -71.0430766,
+                42.2902889
+              ],
+              [
+                -71.0431036,
+                42.2903298
+              ],
+              [
+                -71.043124,
+                42.2903697
+              ],
+              [
+                -71.0431387,
+                42.2904004
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tenean Street",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.285678,
+      "centroid_lng": -71.041094,
+      "radius_m": 90.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1
+      },
+      "road_name": "Neponset Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0405896,
+                42.2849455
+              ],
+              [
+                -71.0405653,
+                42.2849808
+              ],
+              [
+                -71.0405494,
+                42.2850126
+              ],
+              [
+                -71.0405427,
+                42.2850429
+              ],
+              [
+                -71.040547,
+                42.2850743
+              ],
+              [
+                -71.0405552,
+                42.2851017
+              ],
+              [
+                -71.0405687,
+                42.2851224
+              ],
+              [
+                -71.0405921,
+                42.2851422
+              ],
+              [
+                -71.0406241,
+                42.2851631
+              ],
+              [
+                -71.0407339,
+                42.2852254
+              ],
+              [
+                -71.0411,
+                42.285433
+              ],
+              [
+                -71.041446,
+                42.2856326
+              ],
+              [
+                -71.0417176,
+                42.2857894
+              ],
+              [
+                -71.0418171,
+                42.2858468
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Neponset Avenue",
+            "highway": "unclassified",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0409648,
+                42.285217
+              ],
+              [
+                -71.041289,
+                42.2853866
+              ],
+              [
+                -71.041407,
+                42.2854533
+              ],
+              [
+                -71.0415142,
+                42.2855157
+              ],
+              [
+                -71.0416308,
+                42.2855862
+              ],
+              [
+                -71.0417428,
+                42.2856544
+              ],
+              [
+                -71.0418267,
+                42.2857129
+              ],
+              [
+                -71.0418998,
+                42.2857699
+              ],
+              [
+                -71.0419718,
+                42.2858327
+              ],
+              [
+                -71.0420385,
+                42.2858943
+              ],
+              [
+                -71.0420977,
+                42.285957
+              ],
+              [
+                -71.0421233,
+                42.2859891
+              ],
+              [
+                -71.0421414,
+                42.2860118
+              ],
+              [
+                -71.0421808,
+                42.2860686
+              ],
+              [
+                -71.0422073,
+                42.2861206
+              ],
+              [
+                -71.0422265,
+                42.286176
+              ],
+              [
+                -71.0422437,
+                42.2862521
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Neponset Avenue",
+            "highway": "unclassified",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0422298,
+                42.2856483
+              ],
+              [
+                -71.0420702,
+                42.2856009
+              ],
+              [
+                -71.0419956,
+                42.2855783
+              ],
+              [
+                -71.0419272,
+                42.2855553
+              ],
+              [
+                -71.0418647,
+                42.285531
+              ],
+              [
+                -71.0417959,
+                42.2855019
+              ],
+              [
+                -71.0417426,
+                42.2854765
+              ],
+              [
+                -71.0416265,
+                42.2854179
+              ],
+              [
+                -71.0415063,
+                42.2853577
+              ],
+              [
+                -71.0410511,
+                42.2851234
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Neponset Avenue",
+            "highway": "unclassified",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0418171,
+                42.2858468
+              ],
+              [
+                -71.0419208,
+                42.285911
+              ],
+              [
+                -71.0419453,
+                42.2859264
+              ],
+              [
+                -71.0419862,
+                42.2859566
+              ],
+              [
+                -71.0420389,
+                42.2860005
+              ],
+              [
+                -71.0420634,
+                42.2860233
+              ],
+              [
+                -71.0420921,
+                42.2860501
+              ],
+              [
+                -71.0421395,
+                42.2860983
+              ],
+              [
+                -71.0421785,
+                42.286146
+              ],
+              [
+                -71.0422095,
+                42.2861941
+              ],
+              [
+                -71.0422437,
+                42.2862521
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Neponset Avenue",
+            "highway": "unclassified",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0425363,
+                42.2857405
+              ],
+              [
+                -71.0424378,
+                42.2857133
+              ],
+              [
+                -71.0422298,
+                42.2856483
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Neponset Avenue",
+            "highway": "unclassified",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0429941,
+                42.2859298
+              ],
+              [
+                -71.042867,
+                42.2858705
+              ],
+              [
+                -71.0427962,
+                42.2858369
+              ],
+              [
+                -71.0427375,
+                42.2858113
+              ],
+              [
+                -71.0426721,
+                42.2857854
+              ],
+              [
+                -71.0426258,
+                42.2857731
+              ],
+              [
+                -71.0425363,
+                42.2857405
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Neponset Avenue",
+            "highway": "unclassified",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Planet Fitness"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.292816,
+      "centroid_lng": -71.040113,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Ericsson Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0411462,
+                42.2916295
+              ],
+              [
+                -71.0411159,
+                42.291644
+              ],
+              [
+                -71.0410761,
+                42.2916494
+              ],
+              [
+                -71.0405195,
+                42.2916151
+              ],
+              [
+                -71.0404761,
+                42.2916124
+              ],
+              [
+                -71.0397063,
+                42.2915647
+              ],
+              [
+                -71.0396597,
+                42.2915618
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ericsson Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Venezia"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.290532,
+      "centroid_lng": -71.042807,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Lawley Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0414483,
+                42.2887572
+              ],
+              [
+                -71.0414257,
+                42.2890011
+              ],
+              [
+                -71.0413127,
+                42.2902199
+              ],
+              [
+                -71.0411879,
+                42.291566
+              ],
+              [
+                -71.0411752,
+                42.2915996
+              ],
+              [
+                -71.0411462,
+                42.2916295
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lawley Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251006032",
+            "debug_color": "#d0a4e6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 7,
+    "centroid_lat": 42.287753,
+    "centroid_lng": -71.045468,
+    "radius_m": 118.0,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "food_drink": 1,
+      "office": 6
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "McGonagles",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "Tenean Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Neponset Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Ericsson Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Lawley Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:17Z"
+}

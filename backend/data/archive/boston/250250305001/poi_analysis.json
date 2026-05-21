@@ -1,0 +1,1699 @@
+{
+  "geoid": "250250305001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.367892619717615,
+    "lng": -71.05172760062972
+  },
+  "income": 0,
+  "total_pois": 697,
+  "commercial_pois": 231,
+  "commercial_ratio": 0.331,
+  "poi_composition": {
+    "civic": 14,
+    "recreation": 120,
+    "food_drink": 86,
+    "other": 330,
+    "retail": 105,
+    "services": 7,
+    "finance": 7,
+    "transit": 2,
+    "office": 26
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 84,
+      "centroid_lat": 42.363799,
+      "centroid_lng": -71.054901,
+      "radius_m": 204.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 52,
+        "retail": 17,
+        "services": 7,
+        "finance": 6,
+        "office": 2
+      },
+      "road_name": "Eastern Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0510724,
+                42.3641983
+              ],
+              [
+                -71.0509628,
+                42.3641866
+              ],
+              [
+                -71.0509169,
+                42.3641816
+              ],
+              [
+                -71.0508795,
+                42.3641776
+              ],
+              [
+                -71.0507312,
+                42.3641616
+              ],
+              [
+                -71.0506717,
+                42.3641552
+              ],
+              [
+                -71.0506598,
+                42.3641539
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eastern Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 84,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Quattro",
+        "Boston Common Coffee Co.",
+        "Terramia Ristorante",
+        "Gennaro's",
+        "Bella Vista",
+        "Bricco",
+        "Caff\u00e9 Pompei",
+        "Caff\u00e9 Vittoria",
+        "Carmelina's",
+        "Modern Pastry"
+      ]
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.364272,
+      "centroid_lng": -71.051114,
+      "radius_m": 208.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 20,
+        "food_drink": 7
+      },
+      "road_name": "Battery Wharf",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0504606,
+                42.3670786
+              ],
+              [
+                -71.0503939,
+                42.3670872
+              ],
+              [
+                -71.050334,
+                42.3670975
+              ],
+              [
+                -71.0503123,
+                42.3671049
+              ],
+              [
+                -71.0502905,
+                42.3671161
+              ],
+              [
+                -71.0502604,
+                42.3671341
+              ],
+              [
+                -71.0502489,
+                42.3671453
+              ],
+              [
+                -71.0502424,
+                42.3671572
+              ],
+              [
+                -71.0502346,
+                42.3671792
+              ],
+              [
+                -71.0502358,
+                42.3671924
+              ],
+              [
+                -71.0502411,
+                42.3672027
+              ],
+              [
+                -71.0502472,
+                42.3672149
+              ],
+              [
+                -71.0502574,
+                42.3672232
+              ],
+              [
+                -71.0502726,
+                42.3672301
+              ],
+              [
+                -71.0502867,
+                42.3672324
+              ],
+              [
+                -71.0503028,
+                42.3672339
+              ],
+              [
+                -71.0503225,
+                42.367232
+              ],
+              [
+                -71.0503377,
+                42.367228
+              ],
+              [
+                -71.050353,
+                42.3672219
+              ],
+              [
+                -71.0503701,
+                42.3672125
+              ],
+              [
+                -71.0503851,
+                42.3672032
+              ],
+              [
+                -71.0503992,
+                42.3671939
+              ],
+              [
+                -71.0504112,
+                42.3671838
+              ],
+              [
+                -71.0504222,
+                42.3671687
+              ],
+              [
+                -71.050431,
+                42.3671533
+              ],
+              [
+                -71.050439,
+                42.367137
+              ],
+              [
+                -71.050446,
+                42.367118
+              ],
+              [
+                -71.0504606,
+                42.3670786
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Battery Wharf",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Boston Sail Loft",
+        "Starbucks",
+        "The Daily Catch",
+        "Sunny Girl",
+        "The Red Fox",
+        "Salon Mirabella",
+        "Golden Goose Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.367127,
+      "centroid_lng": -71.059327,
+      "radius_m": 203.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 4,
+        "office": 3,
+        "retail": 10
+      },
+      "road_name": "Commercial Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0566092,
+                42.3682441
+              ],
+              [
+                -71.0566847,
+                42.3682118
+              ],
+              [
+                -71.0567355,
+                42.3681868
+              ],
+              [
+                -71.0568007,
+                42.3681519
+              ],
+              [
+                -71.0569057,
+                42.368089
+              ],
+              [
+                -71.0570891,
+                42.3679678
+              ],
+              [
+                -71.0572692,
+                42.3678487
+              ],
+              [
+                -71.0574028,
+                42.3677605
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Commercial Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Night Shift Brewing",
+        "Row House",
+        "A&B Kitchen \u2022 Bar",
+        "Alcove",
+        "Caff\u00e9 Ducali",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.367288,
+      "centroid_lng": -71.05372,
+      "radius_m": 201.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 12
+      },
+      "road_name": "Fiskes Wharf",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0534,
+                42.367525
+              ],
+              [
+                -71.0533573,
+                42.3675833
+              ],
+              [
+                -71.0533404,
+                42.3676064
+              ],
+              [
+                -71.053313,
+                42.3676438
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fiskes Wharf",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.053313,
+                42.3676438
+              ],
+              [
+                -71.0530666,
+                42.3679782
+              ],
+              [
+                -71.0530105,
+                42.3680544
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fiskes Wharf",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0530105,
+                42.3680544
+              ],
+              [
+                -71.0529114,
+                42.3681843
+              ],
+              [
+                -71.0528067,
+                42.368323
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fiskes Wharf",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lil Italy",
+        "Unknown",
+        "Lucia Ristorante",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.370457,
+      "centroid_lng": -71.043758,
+      "radius_m": 107.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 1,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Reel House",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.366663,
+      "centroid_lng": -71.051484,
+      "radius_m": 112.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 12
+      },
+      "road_name": "Hanover Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0525218,
+                42.3672707
+              ],
+              [
+                -71.0525079,
+                42.3672942
+              ],
+              [
+                -71.0523302,
+                42.3675954
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hanover Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0523302,
+                42.3675954
+              ],
+              [
+                -71.0522748,
+                42.367679
+              ],
+              [
+                -71.0522681,
+                42.3676891
+              ],
+              [
+                -71.0520792,
+                42.3679742
+              ],
+              [
+                -71.052072,
+                42.367985
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hanover Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Battery Wharf Grille",
+        "Caf\u00e9 Amalfi",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.364219,
+      "centroid_lng": -71.059572,
+      "radius_m": 92.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Grand Canal",
+        "Boston Common Coffee Co.",
+        "Unknown",
+        "Mulligans",
+        "Kim Navy's Nails",
+        "Rustico",
+        "Bonne Chance Caf\u00e8",
+        "AlphaGraphics",
+        "The Ski Monster",
+        "City Winery"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.368565,
+      "centroid_lng": -71.055059,
+      "radius_m": 157.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0534,
+                42.367525
+              ],
+              [
+                -71.0533573,
+                42.3675833
+              ],
+              [
+                -71.0533404,
+                42.3676064
+              ],
+              [
+                -71.053313,
+                42.3676438
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.053313,
+                42.3676438
+              ],
+              [
+                -71.0530666,
+                42.3679782
+              ],
+              [
+                -71.0530105,
+                42.3680544
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0566092,
+                42.3682441
+              ],
+              [
+                -71.0566847,
+                42.3682118
+              ],
+              [
+                -71.0567355,
+                42.3681868
+              ],
+              [
+                -71.0568007,
+                42.3681519
+              ],
+              [
+                -71.0569057,
+                42.368089
+              ],
+              [
+                -71.0570891,
+                42.3679678
+              ],
+              [
+                -71.0572692,
+                42.3678487
+              ],
+              [
+                -71.0574028,
+                42.3677605
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Coast Guard Exchange",
+        "Unknown",
+        "Andrew P. Puopolo Junior Athletic Field",
+        "Langone Park Basketball Court",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.366282,
+      "centroid_lng": -71.056836,
+      "radius_m": 149.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0566092,
+                42.3682441
+              ],
+              [
+                -71.0566847,
+                42.3682118
+              ],
+              [
+                -71.0567355,
+                42.3681868
+              ],
+              [
+                -71.0568007,
+                42.3681519
+              ],
+              [
+                -71.0569057,
+                42.368089
+              ],
+              [
+                -71.0570891,
+                42.3679678
+              ],
+              [
+                -71.0572692,
+                42.3678487
+              ],
+              [
+                -71.0574028,
+                42.3677605
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Pizzeria Regina",
+        "Theo's Cozy Corner",
+        "Massimino's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.361961,
+      "centroid_lng": -71.056621,
+      "radius_m": 91.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Durty Nelly's",
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Kala Thai",
+        "Gordon Ramsey Burger",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.368387,
+      "centroid_lng": -71.056132,
+      "radius_m": 90.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0566092,
+                42.3682441
+              ],
+              [
+                -71.0566847,
+                42.3682118
+              ],
+              [
+                -71.0567355,
+                42.3681868
+              ],
+              [
+                -71.0568007,
+                42.3681519
+              ],
+              [
+                -71.0569057,
+                42.368089
+              ],
+              [
+                -71.0570891,
+                42.3679678
+              ],
+              [
+                -71.0572692,
+                42.3678487
+              ],
+              [
+                -71.0574028,
+                42.3677605
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250305001",
+            "debug_color": "#91e77a",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Langone Little League Baseball Field",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.368787,
+      "centroid_lng": -71.042532,
+      "radius_m": 149.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "MIDA",
+        "Tea By The Sea"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.361662,
+      "centroid_lng": -71.051667,
+      "radius_m": 88.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Urban AdvenTours",
+        "Urban Cycles",
+        "Joe's American Grill",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.371522,
+      "centroid_lng": -71.058616,
+      "radius_m": 77.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.373415,
+      "centroid_lng": -71.050887,
+      "radius_m": 86.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Style Caf\u00e9",
+        "Pier 6 Restaurant"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.374159,
+      "centroid_lng": -71.055577,
+      "radius_m": 60.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Charlestown Navy Yard",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 84,
+    "centroid_lat": 42.363799,
+    "centroid_lng": -71.054901,
+    "radius_m": 204.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 52,
+      "retail": 17,
+      "services": 7,
+      "finance": 6,
+      "office": 2
+    },
+    "road_name": "Eastern Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0510724,
+              42.3641983
+            ],
+            [
+              -71.0509628,
+              42.3641866
+            ],
+            [
+              -71.0509169,
+              42.3641816
+            ],
+            [
+              -71.0508795,
+              42.3641776
+            ],
+            [
+              -71.0507312,
+              42.3641616
+            ],
+            [
+              -71.0506717,
+              42.3641552
+            ],
+            [
+              -71.0506598,
+              42.3641539
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Eastern Avenue",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 84,
+          "geoid": "250250305001",
+          "debug_color": "#91e77a",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Quattro",
+      "Boston Common Coffee Co.",
+      "Terramia Ristorante",
+      "Gennaro's",
+      "Bella Vista",
+      "Bricco",
+      "Caff\u00e9 Pompei",
+      "Caff\u00e9 Vittoria",
+      "Carmelina's",
+      "Modern Pastry"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3641964,
+      "lng": -71.0510546,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641945,
+      "lng": -71.0510369,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641926,
+      "lng": -71.0510191,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641907,
+      "lng": -71.0510013,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641888,
+      "lng": -71.0509835,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641869,
+      "lng": -71.0509658,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641859,
+      "lng": -71.0509566,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641851,
+      "lng": -71.0509492,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641843,
+      "lng": -71.0509417,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641835,
+      "lng": -71.0509343,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641827,
+      "lng": -71.0509268,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641819,
+      "lng": -71.0509194,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641812,
+      "lng": -71.0509129,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641805,
+      "lng": -71.0509068,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641799,
+      "lng": -71.0509007,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641792,
+      "lng": -71.0508947,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641786,
+      "lng": -71.0508886,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641779,
+      "lng": -71.0508825,
+      "heading": 98.2,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641763,
+      "lng": -71.0508675,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641737,
+      "lng": -71.0508434,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641711,
+      "lng": -71.0508194,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641685,
+      "lng": -71.0507953,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641659,
+      "lng": -71.0507713,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641633,
+      "lng": -71.0507472,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641613,
+      "lng": -71.050728,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641602,
+      "lng": -71.0507183,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641592,
+      "lng": -71.0507087,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641581,
+      "lng": -71.050699,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641571,
+      "lng": -71.0506894,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641561,
+      "lng": -71.0506797,
+      "heading": 98.3,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641552,
+      "lng": -71.0506714,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.364155,
+      "lng": -71.0506694,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641547,
+      "lng": -71.0506675,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641545,
+      "lng": -71.0506656,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641543,
+      "lng": -71.0506637,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641541,
+      "lng": -71.0506617,
+      "heading": 98.4,
+      "corridor_idx": 0,
+      "road_name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3670981,
+      "lng": -71.0503323,
+      "heading": 65.2,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3671189,
+      "lng": -71.0502859,
+      "heading": 51.0,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367148,
+      "lng": -71.0502474,
+      "heading": 22.0,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3671833,
+      "lng": -71.050235,
+      "heading": 356.2,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672074,
+      "lng": -71.0502434,
+      "heading": 339.7,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672264,
+      "lng": -71.0502644,
+      "heading": 301.6,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672332,
+      "lng": -71.0502954,
+      "heading": 277.2,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672295,
+      "lng": -71.0503319,
+      "heading": 250.4,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672154,
+      "lng": -71.0503648,
+      "heading": 233.4,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367196,
+      "lng": -71.0503959,
+      "heading": 228.2,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367171,
+      "lng": -71.0504205,
+      "heading": 208.3,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3671383,
+      "lng": -71.0504384,
+      "heading": 199.9,
+      "corridor_idx": 1,
+      "road_name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682158,
+      "lng": -71.0566753,
+      "heading": 239.9,
+      "corridor_idx": 2,
+      "road_name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368193,
+      "lng": -71.0567228,
+      "heading": 236.3,
+      "corridor_idx": 2,
+      "road_name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368165,
+      "lng": -71.0567762,
+      "heading": 234.1,
+      "corridor_idx": 2,
+      "road_name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681204,
+      "lng": -71.0568532,
+      "heading": 231.0,
+      "corridor_idx": 2,
+      "road_name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3680435,
+      "lng": -71.0569745,
+      "heading": 228.2,
+      "corridor_idx": 2,
+      "road_name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367938,
+      "lng": -71.0571341,
+      "heading": 228.2,
+      "corridor_idx": 2,
+      "road_name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3678377,
+      "lng": -71.0572859,
+      "heading": 228.2,
+      "corridor_idx": 2,
+      "road_name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675833,
+      "lng": -71.0533573,
+      "heading": 28.4,
+      "corridor_idx": 3,
+      "road_name": "Fiskes Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3676064,
+      "lng": -71.0533404,
+      "heading": 28.4,
+      "corridor_idx": 3,
+      "road_name": "Fiskes Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3678667,
+      "lng": -71.0531487,
+      "heading": 28.6,
+      "corridor_idx": 3,
+      "road_name": "Fiskes Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3680036,
+      "lng": -71.0530479,
+      "heading": 28.5,
+      "corridor_idx": 3,
+      "road_name": "Fiskes Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368141,
+      "lng": -71.0529444,
+      "heading": 29.4,
+      "corridor_idx": 3,
+      "road_name": "Fiskes Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682305,
+      "lng": -71.0528765,
+      "heading": 29.1,
+      "corridor_idx": 3,
+      "road_name": "Fiskes Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672825,
+      "lng": -71.0525148,
+      "heading": 23.6,
+      "corridor_idx": 5,
+      "road_name": "Hanover Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3672942,
+      "lng": -71.0525079,
+      "heading": 23.6,
+      "corridor_idx": 5,
+      "road_name": "Hanover Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674448,
+      "lng": -71.052419,
+      "heading": 23.6,
+      "corridor_idx": 5,
+      "road_name": "Hanover Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367679,
+      "lng": -71.0522748,
+      "heading": 26.1,
+      "corridor_idx": 5,
+      "road_name": "Hanover Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3676891,
+      "lng": -71.0522681,
+      "heading": 26.1,
+      "corridor_idx": 5,
+      "road_name": "Hanover Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3679742,
+      "lng": -71.0520792,
+      "heading": 26.2,
+      "corridor_idx": 5,
+      "road_name": "Hanover Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675949,
+      "lng": -71.0533488,
+      "heading": 28.4,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3679782,
+      "lng": -71.0530666,
+      "heading": 28.5,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3681204,
+      "lng": -71.0568532,
+      "heading": 231.0,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.368193,
+      "lng": -71.0567228,
+      "heading": 236.3,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3681204,
+      "lng": -71.0568532,
+      "heading": 231.0,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.367938,
+      "lng": -71.0571341,
+      "heading": 228.2,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.368193,
+      "lng": -71.0567228,
+      "heading": 236.3,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681204,
+      "lng": -71.0568532,
+      "heading": 231.0,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.367938,
+      "lng": -71.0571341,
+      "heading": 228.2,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Eastern Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Battery Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Commercial Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Fiskes Wharf",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Hanover Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:04Z"
+}

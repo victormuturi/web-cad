@@ -1,0 +1,398 @@
+{
+  "geoid": "250251201051",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.3046658956167,
+    "lng": -71.13190887289007
+  },
+  "income": 0,
+  "total_pois": 80,
+  "commercial_pois": 12,
+  "commercial_ratio": 0.15,
+  "poi_composition": {
+    "other": 21,
+    "civic": 8,
+    "recreation": 39,
+    "retail": 2,
+    "office": 10
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.306137,
+      "centroid_lng": -71.13223,
+      "radius_m": 79.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Louder's Lane",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1306937,
+                42.3058911
+              ],
+              [
+                -71.1306111,
+                42.3059001
+              ],
+              [
+                -71.1305545,
+                42.3059087
+              ],
+              [
+                -71.1305152,
+                42.3059116
+              ],
+              [
+                -71.1304486,
+                42.3059083
+              ],
+              [
+                -71.1303632,
+                42.3058898
+              ],
+              [
+                -71.1302668,
+                42.3058648
+              ],
+              [
+                -71.1301638,
+                42.3058328
+              ],
+              [
+                -71.1300118,
+                42.3057831
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Louder's Lane",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251201051",
+            "debug_color": "#d4b127",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.30742,
+      "centroid_lng": -71.139071,
+      "radius_m": 63.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.305304,
+      "centroid_lng": -71.123354,
+      "radius_m": 7.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.300956,
+      "centroid_lng": -71.127262,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.301947,
+      "centroid_lng": -71.124764,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303406,
+      "centroid_lng": -71.127123,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Winchester Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.12667,
+                42.303503
+              ],
+              [
+                -71.126629,
+                42.3035522
+              ],
+              [
+                -71.126439,
+                42.30378
+              ],
+              [
+                -71.126096,
+                42.30418
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Winchester Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251201051",
+            "debug_color": "#d4b127",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.298264,
+      "centroid_lng": -71.130965,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sophia Snow Place"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.306137,
+    "centroid_lng": -71.13223,
+    "radius_m": 79.5,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 4
+    },
+    "road_name": "Louder's Lane",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1306937,
+              42.3058911
+            ],
+            [
+              -71.1306111,
+              42.3059001
+            ],
+            [
+              -71.1305545,
+              42.3059087
+            ],
+            [
+              -71.1305152,
+              42.3059116
+            ],
+            [
+              -71.1304486,
+              42.3059083
+            ],
+            [
+              -71.1303632,
+              42.3058898
+            ],
+            [
+              -71.1302668,
+              42.3058648
+            ],
+            [
+              -71.1301638,
+              42.3058328
+            ],
+            [
+              -71.1300118,
+              42.3057831
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Louder's Lane",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 4,
+          "geoid": "250251201051",
+          "debug_color": "#d4b127",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3058971,
+      "lng": -71.1306386,
+      "heading": 81.6,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.305903,
+      "lng": -71.1305922,
+      "heading": 78.4,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3059087,
+      "lng": -71.1305545,
+      "heading": 84.3,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3059106,
+      "lng": -71.1305283,
+      "heading": 84.3,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3059105,
+      "lng": -71.130493,
+      "heading": 93.8,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3059083,
+      "lng": -71.1304486,
+      "heading": 106.3,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.305896,
+      "lng": -71.1303917,
+      "heading": 106.3,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3058815,
+      "lng": -71.1303311,
+      "heading": 109.3,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3058648,
+      "lng": -71.1302668,
+      "heading": 112.8,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3058435,
+      "lng": -71.1301981,
+      "heading": 112.8,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3058162,
+      "lng": -71.1301131,
+      "heading": 113.9,
+      "corridor_idx": 0,
+      "road_name": "Louder's Lane",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Louder's Lane",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Winchester Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:04Z"
+}

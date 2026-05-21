@@ -1,0 +1,263 @@
+{
+  "geoid": "250251105013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.2845369237569,
+    "lng": -71.14481960421094
+  },
+  "income": 0,
+  "total_pois": 305,
+  "commercial_pois": 22,
+  "commercial_ratio": 0.072,
+  "poi_composition": {
+    "other": 14,
+    "civic": 7,
+    "services": 4,
+    "retail": 9,
+    "food_drink": 5,
+    "office": 4,
+    "recreation": 262
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.287299,
+      "centroid_lng": -71.15112,
+      "radius_m": 149.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Speedway",
+        "Adis Bike World",
+        "Sharon Korean Kitchen",
+        "Roche Bros.",
+        "Speedway",
+        "Himalayan Bistro",
+        "Nails Maxx Company",
+        "Zoots Dry Cleaning"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.286876,
+      "centroid_lng": -71.136731,
+      "radius_m": 71.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Busted Knuckle Bicycle Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.285713,
+      "centroid_lng": -71.153853,
+      "radius_m": 86.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Comella's Restaurants West Roxbury",
+        "West Roxbury Post Office"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.286417,
+      "centroid_lng": -71.144929,
+      "radius_m": 12.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Belgrade Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.145395,
+                42.2860358
+              ],
+              [
+                -71.1455012,
+                42.2860339
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251105013",
+            "debug_color": "#9126c1",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1455012,
+                42.2860339
+              ],
+              [
+                -71.1459042,
+                42.2860267
+              ],
+              [
+                -71.1461911,
+                42.2860205
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Belgrade Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251105013",
+            "debug_color": "#9126c1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Exodus Bagels",
+        "Exodus Bagels"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286274,
+      "centroid_lng": -71.148302,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Anawan Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.147075,
+                42.285523
+              ],
+              [
+                -71.1470185,
+                42.2854864
+              ],
+              [
+                -71.1466733,
+                42.285271
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Anawan Terrace",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251105013",
+            "debug_color": "#9126c1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "B&G Dental"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.287299,
+    "centroid_lng": -71.15112,
+    "radius_m": 149.2,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 2,
+      "retail": 4,
+      "food_drink": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Speedway",
+      "Adis Bike World",
+      "Sharon Korean Kitchen",
+      "Roche Bros.",
+      "Speedway",
+      "Himalayan Bistro",
+      "Nails Maxx Company",
+      "Zoots Dry Cleaning"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2860349,
+      "lng": -71.1454481,
+      "heading": 268.6,
+      "corridor_idx": 3,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2860267,
+      "lng": -71.1459042,
+      "heading": 268.3,
+      "corridor_idx": 3,
+      "road_name": "Belgrade Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Belgrade Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Anawan Terrace",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:55Z"
+}

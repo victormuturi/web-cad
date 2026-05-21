@@ -1,0 +1,2242 @@
+{
+  "geoid": "250250806011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33640421071737,
+    "lng": -71.08781865084819
+  },
+  "income": 0,
+  "total_pois": 542,
+  "commercial_pois": 251,
+  "commercial_ratio": 0.463,
+  "poi_composition": {
+    "recreation": 121,
+    "transit": 1,
+    "civic": 35,
+    "retail": 119,
+    "entertainment": 13,
+    "food_drink": 57,
+    "finance": 10,
+    "other": 134,
+    "services": 11,
+    "office": 41
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 47,
+      "centroid_lat": 42.341829,
+      "centroid_lng": -71.085978,
+      "radius_m": 217.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "entertainment": 11,
+        "food_drink": 18,
+        "retail": 11,
+        "services": 3,
+        "finance": 3,
+        "office": 1
+      },
+      "road_name": "Douglass Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0841783,
+                42.338649
+              ],
+              [
+                -71.0841207,
+                42.3386113
+              ],
+              [
+                -71.084088,
+                42.3385899
+              ],
+              [
+                -71.0837766,
+                42.3383862
+              ],
+              [
+                -71.0834633,
+                42.3381802
+              ],
+              [
+                -71.0831499,
+                42.3379741
+              ],
+              [
+                -71.0831164,
+                42.3379571
+              ],
+              [
+                -71.0829829,
+                42.3378964
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Douglass Park",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 47,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Huntington Theatre Company",
+        "Our House East",
+        "Symphony Market",
+        "Pavement Coffeehouse",
+        "Symphony Cleaners",
+        "Boston House of Pizza",
+        "Unknown",
+        "Sal's Barber Shop",
+        "Boston Shawarma",
+        "Ruby Nails"
+      ]
+    },
+    {
+      "poi_count": 39,
+      "centroid_lat": 42.338957,
+      "centroid_lng": -71.089837,
+      "radius_m": 235.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 28,
+        "finance": 1,
+        "food_drink": 6,
+        "services": 1,
+        "entertainment": 1,
+        "office": 2
+      },
+      "road_name": "Columbus Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0886763,
+                42.3357038
+              ],
+              [
+                -71.0882336,
+                42.3360184
+              ],
+              [
+                -71.0881663,
+                42.3360768
+              ],
+              [
+                -71.0880957,
+                42.336138
+              ],
+              [
+                -71.087922,
+                42.3362887
+              ],
+              [
+                -71.087891,
+                42.3363104
+              ],
+              [
+                -71.0878601,
+                42.3363322
+              ],
+              [
+                -71.0877342,
+                42.3364204
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbus Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 39,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0886763,
+                42.3357038
+              ],
+              [
+                -71.0887415,
+                42.3356576
+              ],
+              [
+                -71.0888188,
+                42.3355895
+              ],
+              [
+                -71.0887247,
+                42.3353433
+              ],
+              [
+                -71.0886415,
+                42.3351518
+              ],
+              [
+                -71.0886168,
+                42.3350834
+              ],
+              [
+                -71.0886028,
+                42.3350461
+              ],
+              [
+                -71.0885995,
+                42.3350298
+              ],
+              [
+                -71.0885987,
+                42.335017
+              ],
+              [
+                -71.0886066,
+                42.334988
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbus Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 39,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0882059,
+                42.335178
+              ],
+              [
+                -71.0882647,
+                42.3352478
+              ],
+              [
+                -71.0884253,
+                42.3354258
+              ],
+              [
+                -71.0886311,
+                42.3356537
+              ],
+              [
+                -71.0886763,
+                42.3357038
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbus Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 39,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bank of America",
+        "Argo Tea",
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Wollaston's Market",
+        "Tatte"
+      ]
+    },
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.339435,
+      "centroid_lng": -71.087408,
+      "radius_m": 176.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 7,
+        "food_drink": 9,
+        "office": 2
+      },
+      "road_name": "Cunard Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0867004,
+                42.3370554
+              ],
+              [
+                -71.0866474,
+                42.3370019
+              ],
+              [
+                -71.0866261,
+                42.3369804
+              ],
+              [
+                -71.0864731,
+                42.3368261
+              ],
+              [
+                -71.086343,
+                42.3366949
+              ],
+              [
+                -71.0861632,
+                42.3365192
+              ],
+              [
+                -71.0859834,
+                42.3363435
+              ],
+              [
+                -71.0859214,
+                42.3362828
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cunard Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 20,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Northeastern University Bookstore",
+        "Kigo Kitchen",
+        "Starbucks",
+        "Popeyes",
+        "Sweet Tomatoes Pizza",
+        "Burger 373",
+        "Chaat House",
+        "Mamacitas",
+        "Wings Over Boston"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.336935,
+      "centroid_lng": -71.08565,
+      "radius_m": 187.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 7,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": "Saint Cyprians Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0864085,
+                42.3360172
+              ],
+              [
+                -71.0864905,
+                42.3360869
+              ],
+              [
+                -71.086647,
+                42.3362442
+              ],
+              [
+                -71.0868473,
+                42.3364457
+              ],
+              [
+                -71.0868785,
+                42.3364771
+              ],
+              [
+                -71.0870903,
+                42.3366902
+              ],
+              [
+                -71.0870969,
+                42.3366969
+              ],
+              [
+                -71.0871157,
+                42.3367158
+              ],
+              [
+                -71.0871654,
+                42.3367658
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Saint Cyprians Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Streets Boutique",
+        "Bangkok Pinto",
+        "Pe\u00f1a's Market",
+        "Ali's Roti",
+        "T&J Nails Design",
+        "Elegance Salon",
+        "Subway",
+        "Papa John's",
+        "Quick Pick",
+        "Sun rise Chinese Food"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.340706,
+      "centroid_lng": -71.081983,
+      "radius_m": 191.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 7,
+        "services": 3,
+        "entertainment": 1
+      },
+      "road_name": "Davenport Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0846928,
+                42.3383204
+              ],
+              [
+                -71.084645,
+                42.3382739
+              ],
+              [
+                -71.0846166,
+                42.3382464
+              ],
+              [
+                -71.0842933,
+                42.3379198
+              ],
+              [
+                -71.0842499,
+                42.3378764
+              ],
+              [
+                -71.0841076,
+                42.337734
+              ],
+              [
+                -71.0840779,
+                42.3377043
+              ],
+              [
+                -71.0839173,
+                42.3375315
+              ],
+              [
+                -71.0838936,
+                42.3375063
+              ],
+              [
+                -71.0838191,
+                42.3374336
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Davenport Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Render Coffee",
+        "A-1 Barber Shop",
+        "Bijan Cleaners",
+        "Cut-N-Edge",
+        "Darcy Barber Shop",
+        "New York Pizza",
+        "Darryl's Corner Bar & Kitchen",
+        "Dunkin'",
+        "The Food Basket",
+        "South End Laundry"
+      ]
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.335778,
+      "centroid_lng": -71.089227,
+      "radius_m": 213.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 8,
+        "finance": 2,
+        "office": 2
+      },
+      "road_name": "Ruggles Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0902337,
+                42.3354226
+              ],
+              [
+                -71.0901732,
+                42.3353481
+              ],
+              [
+                -71.0901508,
+                42.3353185
+              ],
+              [
+                -71.0900673,
+                42.3352162
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ruggles Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 15,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0900673,
+                42.3352162
+              ],
+              [
+                -71.08994,
+                42.3350601
+              ],
+              [
+                -71.0896134,
+                42.3346644
+              ],
+              [
+                -71.0895796,
+                42.3346234
+              ],
+              [
+                -71.0895729,
+                42.3346152
+              ],
+              [
+                -71.0895122,
+                42.3345442
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ruggles Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 15,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0895122,
+                42.3345442
+              ],
+              [
+                -71.0894186,
+                42.3344314
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ruggles Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 15,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cafe Crossing",
+        "Ruggles Pizza & Cafe",
+        "Bank of America",
+        "Bank of America",
+        "Blue Bikes - Ruggles Station / Columbus Ave.",
+        "Unknown",
+        "Unknown",
+        "International Village Dining Hall",
+        "Unknown",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.341114,
+      "centroid_lng": -71.090579,
+      "radius_m": 164.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Social House at Stetson West",
+        "Unknown",
+        "Outtakes at Stetson West",
+        "The Eatery at Stetson East",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.338285,
+      "centroid_lng": -71.09327,
+      "radius_m": 137.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 11,
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "University Pizza",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.337042,
+      "centroid_lng": -71.091366,
+      "radius_m": 114.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 7,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0902337,
+                42.3354226
+              ],
+              [
+                -71.0901732,
+                42.3353481
+              ],
+              [
+                -71.0901508,
+                42.3353185
+              ],
+              [
+                -71.0900673,
+                42.3352162
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0900673,
+                42.3352162
+              ],
+              [
+                -71.08994,
+                42.3350601
+              ],
+              [
+                -71.0896134,
+                42.3346644
+              ],
+              [
+                -71.0895796,
+                42.3346234
+              ],
+              [
+                -71.0895729,
+                42.3346152
+              ],
+              [
+                -71.0895122,
+                42.3345442
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Subway",
+        "Wollaston's Market",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Santander",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.334722,
+      "centroid_lng": -71.080031,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Washington St. at Lenox St.",
+        "restoration resources",
+        "Jim Rice Field at Ramsey Park",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.331232,
+      "centroid_lng": -71.086918,
+      "radius_m": 239.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 6,
+        "services": 1
+      },
+      "road_name": "Tremont Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0894186,
+                42.3344314
+              ],
+              [
+                -71.0892861,
+                42.3345016
+              ],
+              [
+                -71.0890883,
+                42.3346071
+              ],
+              [
+                -71.0888905,
+                42.3347125
+              ],
+              [
+                -71.0886297,
+                42.3348504
+              ],
+              [
+                -71.0885794,
+                42.3348756
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0885794,
+                42.3348756
+              ],
+              [
+                -71.0884462,
+                42.3349387
+              ],
+              [
+                -71.0883589,
+                42.3349819
+              ],
+              [
+                -71.0879601,
+                42.3351756
+              ],
+              [
+                -71.0875208,
+                42.3353915
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0888114,
+                42.3348864
+              ],
+              [
+                -71.0893429,
+                42.3346208
+              ],
+              [
+                -71.0893822,
+                42.3346019
+              ],
+              [
+                -71.0895122,
+                42.3345442
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0872849,
+                42.3355564
+              ],
+              [
+                -71.0876805,
+                42.3354177
+              ],
+              [
+                -71.087888,
+                42.335324
+              ],
+              [
+                -71.0882059,
+                42.335178
+              ],
+              [
+                -71.0883612,
+                42.3351076
+              ],
+              [
+                -71.0884363,
+                42.3350705
+              ],
+              [
+                -71.0885181,
+                42.3350296
+              ],
+              [
+                -71.0886066,
+                42.334988
+              ],
+              [
+                -71.0886283,
+                42.3349754
+              ],
+              [
+                -71.0888114,
+                42.3348864
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0902593,
+                42.3339804
+              ],
+              [
+                -71.0900375,
+                42.3341005
+              ],
+              [
+                -71.0895574,
+                42.3343589
+              ],
+              [
+                -71.089529,
+                42.3343747
+              ],
+              [
+                -71.0894186,
+                42.3344314
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0875208,
+                42.3353915
+              ],
+              [
+                -71.0872849,
+                42.3355564
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0872849,
+                42.3355564
+              ],
+              [
+                -71.0871955,
+                42.3355989
+              ],
+              [
+                -71.087169,
+                42.3356123
+              ],
+              [
+                -71.0870299,
+                42.3356941
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0870299,
+                42.3356941
+              ],
+              [
+                -71.0868616,
+                42.3357704
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tremont Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unitarian Universalist Urban Ministry",
+        "Ethiopian Market",
+        "Roxbury Post Office",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.339593,
+      "centroid_lng": -71.084353,
+      "radius_m": 68.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0841783,
+                42.338649
+              ],
+              [
+                -71.0841207,
+                42.3386113
+              ],
+              [
+                -71.084088,
+                42.3385899
+              ],
+              [
+                -71.0837766,
+                42.3383862
+              ],
+              [
+                -71.0834633,
+                42.3381802
+              ],
+              [
+                -71.0831499,
+                42.3379741
+              ],
+              [
+                -71.0831164,
+                42.3379571
+              ],
+              [
+                -71.0829829,
+                42.3378964
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0846928,
+                42.3383204
+              ],
+              [
+                -71.084645,
+                42.3382739
+              ],
+              [
+                -71.0846166,
+                42.3382464
+              ],
+              [
+                -71.0842933,
+                42.3379198
+              ],
+              [
+                -71.0842499,
+                42.3378764
+              ],
+              [
+                -71.0841076,
+                42.337734
+              ],
+              [
+                -71.0840779,
+                42.3377043
+              ],
+              [
+                -71.0839173,
+                42.3375315
+              ],
+              [
+                -71.0838936,
+                42.3375063
+              ],
+              [
+                -71.0838191,
+                42.3374336
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.335674,
+      "centroid_lng": -71.095115,
+      "radius_m": 162.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0924106,
+                42.332953
+              ],
+              [
+                -71.0924853,
+                42.3329137
+              ],
+              [
+                -71.0933354,
+                42.3324625
+              ],
+              [
+                -71.0934896,
+                42.3323743
+              ],
+              [
+                -71.0936314,
+                42.3322879
+              ],
+              [
+                -71.0937498,
+                42.3322028
+              ],
+              [
+                -71.0938797,
+                42.3320991
+              ],
+              [
+                -71.0939898,
+                42.3320009
+              ],
+              [
+                -71.0940482,
+                42.3319503
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.332653,
+      "centroid_lng": -71.086309,
+      "radius_m": 112.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.330457,
+      "centroid_lng": -71.083777,
+      "radius_m": 90.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Daily Table",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.338986,
+      "centroid_lng": -71.081029,
+      "radius_m": 82.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "MIDA",
+        "ilona",
+        "Bluebikes",
+        "Gulf"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.333637,
+      "centroid_lng": -71.092275,
+      "radius_m": 102.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 3
+      },
+      "road_name": "Prentiss Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0924106,
+                42.332953
+              ],
+              [
+                -71.0923294,
+                42.3328739
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Prentiss Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250806011",
+            "debug_color": "#25595f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Whittier Street Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.339448,
+      "centroid_lng": -71.094678,
+      "radius_m": 66.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New American Cafe",
+        "Museum of Fine Arts Bookstore & Shop",
+        "Taste cafe & wine bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.337498,
+      "centroid_lng": -71.097293,
+      "radius_m": 114.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330702,
+      "centroid_lng": -71.091942,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.334057,
+      "centroid_lng": -71.082858,
+      "radius_m": 99.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tropical Foods",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 47,
+    "centroid_lat": 42.341829,
+    "centroid_lng": -71.085978,
+    "radius_m": 217.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "entertainment": 11,
+      "food_drink": 18,
+      "retail": 11,
+      "services": 3,
+      "finance": 3,
+      "office": 1
+    },
+    "road_name": "Douglass Park",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0841783,
+              42.338649
+            ],
+            [
+              -71.0841207,
+              42.3386113
+            ],
+            [
+              -71.084088,
+              42.3385899
+            ],
+            [
+              -71.0837766,
+              42.3383862
+            ],
+            [
+              -71.0834633,
+              42.3381802
+            ],
+            [
+              -71.0831499,
+              42.3379741
+            ],
+            [
+              -71.0831164,
+              42.3379571
+            ],
+            [
+              -71.0829829,
+              42.3378964
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Douglass Park",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 47,
+          "geoid": "250250806011",
+          "debug_color": "#25595f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Huntington Theatre Company",
+      "Our House East",
+      "Symphony Market",
+      "Pavement Coffeehouse",
+      "Symphony Cleaners",
+      "Boston House of Pizza",
+      "Unknown",
+      "Sal's Barber Shop",
+      "Boston Shawarma",
+      "Ruby Nails"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3386358,
+      "lng": -71.0841581,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3386226,
+      "lng": -71.084138,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3386102,
+      "lng": -71.0841191,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3386027,
+      "lng": -71.0841076,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3385952,
+      "lng": -71.0840962,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3385695,
+      "lng": -71.0840569,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3384982,
+      "lng": -71.0839479,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3384269,
+      "lng": -71.0838389,
+      "heading": 131.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3383553,
+      "lng": -71.0837296,
+      "heading": 131.7,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382832,
+      "lng": -71.0836199,
+      "heading": 131.7,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3382111,
+      "lng": -71.0835103,
+      "heading": 131.7,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.338139,
+      "lng": -71.0834006,
+      "heading": 131.7,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3380668,
+      "lng": -71.0832909,
+      "heading": 131.7,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3379947,
+      "lng": -71.0831812,
+      "heading": 131.7,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3379698,
+      "lng": -71.0831415,
+      "heading": 124.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3379639,
+      "lng": -71.0831298,
+      "heading": 124.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3379579,
+      "lng": -71.0831181,
+      "heading": 124.5,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3379389,
+      "lng": -71.0830763,
+      "heading": 121.6,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3379176,
+      "lng": -71.0830296,
+      "heading": 121.6,
+      "corridor_idx": 0,
+      "road_name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3360281,
+      "lng": -71.0882224,
+      "heading": 40.4,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3360972,
+      "lng": -71.0881428,
+      "heading": 40.5,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3362133,
+      "lng": -71.0880088,
+      "heading": 40.4,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3363032,
+      "lng": -71.0879013,
+      "heading": 46.6,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3363286,
+      "lng": -71.0878652,
+      "heading": 46.3,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3356235,
+      "lng": -71.0887801,
+      "heading": 220.0,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3353433,
+      "lng": -71.0887247,
+      "heading": 162.2,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3351176,
+      "lng": -71.0886292,
+      "heading": 165.1,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350461,
+      "lng": -71.0886028,
+      "heading": 171.5,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350234,
+      "lng": -71.0885991,
+      "heading": 177.4,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3352245,
+      "lng": -71.0882451,
+      "heading": 328.1,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3353071,
+      "lng": -71.0883182,
+      "heading": 326.3,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354258,
+      "lng": -71.0884253,
+      "heading": 326.3,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355777,
+      "lng": -71.0885625,
+      "heading": 326.3,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3356704,
+      "lng": -71.0886462,
+      "heading": 326.3,
+      "corridor_idx": 1,
+      "road_name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3370138,
+      "lng": -71.0866592,
+      "heading": 143.8,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.33699,
+      "lng": -71.0866356,
+      "heading": 143.8,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.336929,
+      "lng": -71.0865751,
+      "heading": 143.8,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3368115,
+      "lng": -71.0864586,
+      "heading": 143.8,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3367095,
+      "lng": -71.0863575,
+      "heading": 143.8,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365778,
+      "lng": -71.0862231,
+      "heading": 142.9,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3364411,
+      "lng": -71.0860833,
+      "heading": 142.9,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.33633,
+      "lng": -71.0859696,
+      "heading": 142.9,
+      "corridor_idx": 2,
+      "road_name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3360869,
+      "lng": -71.0864905,
+      "heading": 323.7,
+      "corridor_idx": 3,
+      "road_name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3362442,
+      "lng": -71.086647,
+      "heading": 323.7,
+      "corridor_idx": 3,
+      "road_name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3364457,
+      "lng": -71.0868473,
+      "heading": 323.7,
+      "corridor_idx": 3,
+      "road_name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3364771,
+      "lng": -71.0868785,
+      "heading": 323.7,
+      "corridor_idx": 3,
+      "road_name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3366902,
+      "lng": -71.0870903,
+      "heading": 323.9,
+      "corridor_idx": 3,
+      "road_name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3366969,
+      "lng": -71.0870969,
+      "heading": 323.7,
+      "corridor_idx": 3,
+      "road_name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3367158,
+      "lng": -71.0871157,
+      "heading": 323.7,
+      "corridor_idx": 3,
+      "road_name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.338266,
+      "lng": -71.0846369,
+      "heading": 142.6,
+      "corridor_idx": 4,
+      "road_name": "Davenport Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3380598,
+      "lng": -71.0844319,
+      "heading": 143.8,
+      "corridor_idx": 4,
+      "road_name": "Davenport Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3378826,
+      "lng": -71.0842561,
+      "heading": 143.5,
+      "corridor_idx": 4,
+      "road_name": "Davenport Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3377298,
+      "lng": -71.0841034,
+      "heading": 143.5,
+      "corridor_idx": 4,
+      "road_name": "Davenport Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3376302,
+      "lng": -71.0840091,
+      "heading": 145.5,
+      "corridor_idx": 4,
+      "road_name": "Davenport Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3375135,
+      "lng": -71.0839004,
+      "heading": 145.2,
+      "corridor_idx": 4,
+      "road_name": "Davenport Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3353481,
+      "lng": -71.0901732,
+      "heading": 150.8,
+      "corridor_idx": 5,
+      "road_name": "Ruggles Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3353185,
+      "lng": -71.0901508,
+      "heading": 148.9,
+      "corridor_idx": 5,
+      "road_name": "Ruggles Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347963,
+      "lng": -71.0897223,
+      "heading": 148.6,
+      "corridor_idx": 5,
+      "road_name": "Ruggles Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346207,
+      "lng": -71.0895774,
+      "heading": 148.9,
+      "corridor_idx": 5,
+      "road_name": "Ruggles Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345066,
+      "lng": -71.089481,
+      "heading": 148.5,
+      "corridor_idx": 5,
+      "road_name": "Ruggles Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.334469,
+      "lng": -71.0894498,
+      "heading": 148.5,
+      "corridor_idx": 5,
+      "road_name": "Ruggles Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3353481,
+      "lng": -71.0901732,
+      "heading": 150.8,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3353185,
+      "lng": -71.0901508,
+      "heading": 148.9,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347963,
+      "lng": -71.0897223,
+      "heading": 148.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346207,
+      "lng": -71.0895774,
+      "heading": 148.9,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346598,
+      "lng": -71.0889894,
+      "heading": 54.2,
+      "corridor_idx": 10,
+      "road_name": "Tremont Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3349819,
+      "lng": -71.0883589,
+      "heading": 56.7,
+      "corridor_idx": 10,
+      "road_name": "Tremont Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3346114,
+      "lng": -71.0893626,
+      "heading": 237.0,
+      "corridor_idx": 10,
+      "road_name": "Tremont Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3350891,
+      "lng": -71.0883987,
+      "heading": 236.2,
+      "corridor_idx": 10,
+      "road_name": "Tremont Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3382832,
+      "lng": -71.0836199,
+      "heading": 131.7,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3378052,
+      "lng": -71.0841788,
+      "heading": 143.5,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3324037,
+      "lng": -71.0934382,
+      "heading": 232.3,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3321682,
+      "lng": -71.0937931,
+      "heading": 222.8,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3329266,
+      "lng": -71.0923835,
+      "heading": 142.8,
+      "corridor_idx": 16,
+      "road_name": "Prentiss Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3329003,
+      "lng": -71.0923565,
+      "heading": 142.8,
+      "corridor_idx": 16,
+      "road_name": "Prentiss Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Douglass Park",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Columbus Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Cunard Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Saint Cyprians Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Davenport Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Ruggles Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Tremont Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Prentiss Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:01Z"
+}

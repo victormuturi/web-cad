@@ -1,0 +1,353 @@
+{
+  "geoid": "250250919003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.299606725425726,
+    "lng": -71.07730680243843
+  },
+  "income": 0,
+  "total_pois": 82,
+  "commercial_pois": 13,
+  "commercial_ratio": 0.159,
+  "poi_composition": {
+    "civic": 10,
+    "recreation": 35,
+    "retail": 4,
+    "other": 22,
+    "services": 2,
+    "food_drink": 2,
+    "transit": 2,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.295591,
+      "centroid_lng": -71.071993,
+      "radius_m": 64.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Healthworks Community Fitness",
+        "KFC",
+        "Lucy Stone Schoolyard Park",
+        "Daily Table"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303772,
+      "centroid_lng": -71.070792,
+      "radius_m": 37.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303327,
+      "centroid_lng": -71.085209,
+      "radius_m": 25.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Stash's Pizza"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.29935,
+      "centroid_lng": -71.076069,
+      "radius_m": 39.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Ripley Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0770055,
+                42.299988
+              ],
+              [
+                -71.0769745,
+                42.2999725
+              ],
+              [
+                -71.07681,
+                42.29989
+              ],
+              [
+                -71.076534,
+                42.299751
+              ],
+              [
+                -71.076458,
+                42.299695
+              ],
+              [
+                -71.076415,
+                42.299629
+              ],
+              [
+                -71.076324,
+                42.29941
+              ],
+              [
+                -71.0761995,
+                42.2991057
+              ],
+              [
+                -71.0759729,
+                42.2985323
+              ],
+              [
+                -71.0759572,
+                42.2984977
+              ],
+              [
+                -71.0759215,
+                42.2984676
+              ],
+              [
+                -71.0758233,
+                42.298431
+              ],
+              [
+                -71.075746,
+                42.2984066
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ripley Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250919003",
+            "debug_color": "#edb4f8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305263,
+      "centroid_lng": -71.080062,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sage Family Dental"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303177,
+      "centroid_lng": -71.079615,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.295591,
+    "centroid_lng": -71.071993,
+    "radius_m": 64.0,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "services": 1,
+      "office": 2,
+      "food_drink": 1,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "CVS Pharmacy",
+      "Healthworks Community Fitness",
+      "KFC",
+      "Lucy Stone Schoolyard Park",
+      "Daily Table"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2999764,
+      "lng": -71.0769823,
+      "heading": 124.1,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2999313,
+      "lng": -71.0768923,
+      "heading": 124.1,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2998553,
+      "lng": -71.076741,
+      "heading": 124.3,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.299751,
+      "lng": -71.076534,
+      "heading": 134.9,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.299709,
+      "lng": -71.076477,
+      "heading": 134.9,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.299662,
+      "lng": -71.0764365,
+      "heading": 154.3,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2995743,
+      "lng": -71.0763922,
+      "heading": 162.9,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.29941,
+      "lng": -71.076324,
+      "heading": 163.2,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2991818,
+      "lng": -71.0762306,
+      "heading": 163.2,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.298819,
+      "lng": -71.0760862,
+      "heading": 163.7,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2985236,
+      "lng": -71.075969,
+      "heading": 161.4,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2984977,
+      "lng": -71.0759572,
+      "heading": 138.7,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2984751,
+      "lng": -71.0759304,
+      "heading": 138.7,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2984493,
+      "lng": -71.0758724,
+      "heading": 116.7,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2984249,
+      "lng": -71.075804,
+      "heading": 113.1,
+      "corridor_idx": 3,
+      "road_name": "Ripley Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Ripley Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:12Z"
+}

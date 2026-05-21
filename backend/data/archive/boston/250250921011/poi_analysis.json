@@ -1,0 +1,861 @@
+{
+  "geoid": "250250921011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29474531470754,
+    "lng": -71.05230992484101
+  },
+  "income": 0,
+  "total_pois": 99,
+  "commercial_pois": 23,
+  "commercial_ratio": 0.232,
+  "poi_composition": {
+    "other": 40,
+    "transit": 1,
+    "civic": 7,
+    "food_drink": 6,
+    "retail": 6,
+    "office": 7,
+    "recreation": 28,
+    "finance": 1,
+    "services": 3
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.296092,
+      "centroid_lng": -71.048748,
+      "radius_m": 164.4,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "finance": 1,
+        "services": 2,
+        "retail": 2,
+        "office": 1
+      },
+      "road_name": "Worrell Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0490171,
+                42.2932714
+              ],
+              [
+                -71.0490573,
+                42.2933219
+              ],
+              [
+                -71.0493784,
+                42.2937259
+              ],
+              [
+                -71.0496604,
+                42.2940805
+              ],
+              [
+                -71.0497996,
+                42.2942556
+              ],
+              [
+                -71.0499426,
+                42.2944355
+              ],
+              [
+                -71.0501546,
+                42.2947021
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Worrell Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250250921011",
+            "debug_color": "#50e6a3",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Citgo",
+        "Herb Chambers Honda of Boston",
+        "7-Eleven",
+        "Citgo",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.293996,
+      "centroid_lng": -71.047679,
+      "radius_m": 110.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4
+      },
+      "road_name": "Popes Hill Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0490171,
+                42.2932714
+              ],
+              [
+                -71.0489665,
+                42.2932843
+              ],
+              [
+                -71.0487949,
+                42.293328
+              ],
+              [
+                -71.0485409,
+                42.2933935
+              ],
+              [
+                -71.0484278,
+                42.2934216
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Popes Hill Street",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250921011",
+            "debug_color": "#50e6a3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Deadwood Cafe",
+        "Lambert's",
+        "Subway",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.293019,
+      "centroid_lng": -71.050794,
+      "radius_m": 155.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": "Rowley Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0501674,
+                42.2935247
+              ],
+              [
+                -71.0493784,
+                42.2937259
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rowley Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250250921011",
+            "debug_color": "#50e6a3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "APC Integrated / A Plus Computer Services",
+        "Salon Serenity",
+        "Unknown",
+        "Stop & Shop"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.291568,
+      "centroid_lng": -71.056445,
+      "radius_m": 29.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.296294,
+      "centroid_lng": -71.051795,
+      "radius_m": 33.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.296915,
+      "centroid_lng": -71.060478,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288188,
+      "centroid_lng": -71.05506,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Deli"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.292464,
+      "centroid_lng": -71.043585,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.299441,
+      "centroid_lng": -71.048944,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Expressway Toyota"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.296092,
+    "centroid_lng": -71.048748,
+    "radius_m": 164.4,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "finance": 1,
+      "services": 2,
+      "retail": 2,
+      "office": 1
+    },
+    "road_name": "Worrell Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0490171,
+              42.2932714
+            ],
+            [
+              -71.0490573,
+              42.2933219
+            ],
+            [
+              -71.0493784,
+              42.2937259
+            ],
+            [
+              -71.0496604,
+              42.2940805
+            ],
+            [
+              -71.0497996,
+              42.2942556
+            ],
+            [
+              -71.0499426,
+              42.2944355
+            ],
+            [
+              -71.0501546,
+              42.2947021
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Worrell Street",
+          "highway": "residential",
+          "dominant_category": "services",
+          "poi_count": 6,
+          "geoid": "250250921011",
+          "debug_color": "#50e6a3",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Citgo",
+      "Herb Chambers Honda of Boston",
+      "7-Eleven",
+      "Citgo",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2932826,
+      "lng": -71.049026,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2932938,
+      "lng": -71.049035,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933051,
+      "lng": -71.0490439,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933163,
+      "lng": -71.0490528,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2933668,
+      "lng": -71.049093,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2934566,
+      "lng": -71.0491643,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2935463,
+      "lng": -71.0492357,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2936361,
+      "lng": -71.049307,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2937259,
+      "lng": -71.0493784,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2938047,
+      "lng": -71.0494411,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2938835,
+      "lng": -71.0495037,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2939623,
+      "lng": -71.0495664,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2940411,
+      "lng": -71.0496291,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2941,
+      "lng": -71.0496759,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2941389,
+      "lng": -71.0497068,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2941778,
+      "lng": -71.0497377,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2942167,
+      "lng": -71.0497687,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2942556,
+      "lng": -71.0497996,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2942956,
+      "lng": -71.0498314,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2943356,
+      "lng": -71.0498632,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2943755,
+      "lng": -71.0498949,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2944155,
+      "lng": -71.0499267,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2944651,
+      "lng": -71.0499662,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2945244,
+      "lng": -71.0500133,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2945836,
+      "lng": -71.0500604,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2946429,
+      "lng": -71.0501075,
+      "heading": 329.5,
+      "corridor_idx": 0,
+      "road_name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2932743,
+      "lng": -71.0490059,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2932771,
+      "lng": -71.0489946,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.29328,
+      "lng": -71.0489834,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2932829,
+      "lng": -71.0489721,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2932892,
+      "lng": -71.0489474,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2932989,
+      "lng": -71.0489093,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2933086,
+      "lng": -71.0488712,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2933183,
+      "lng": -71.048833,
+      "heading": 71.0,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.293328,
+      "lng": -71.0487949,
+      "heading": 70.8,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2933426,
+      "lng": -71.0487385,
+      "heading": 70.8,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2933571,
+      "lng": -71.048682,
+      "heading": 70.8,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2933717,
+      "lng": -71.0486256,
+      "heading": 70.8,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2933862,
+      "lng": -71.0485691,
+      "heading": 70.8,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2933966,
+      "lng": -71.0485283,
+      "heading": 71.4,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2934029,
+      "lng": -71.0485032,
+      "heading": 71.4,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2934091,
+      "lng": -71.0484781,
+      "heading": 71.4,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2934154,
+      "lng": -71.0484529,
+      "heading": 71.4,
+      "corridor_idx": 1,
+      "road_name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2935359,
+      "lng": -71.0501236,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2935471,
+      "lng": -71.0500797,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2935582,
+      "lng": -71.0500359,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2935694,
+      "lng": -71.0499921,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2935806,
+      "lng": -71.0499482,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2935918,
+      "lng": -71.0499044,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936029,
+      "lng": -71.0498606,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936141,
+      "lng": -71.0498167,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936253,
+      "lng": -71.0497729,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936365,
+      "lng": -71.0497291,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936477,
+      "lng": -71.0496852,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936588,
+      "lng": -71.0496414,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.29367,
+      "lng": -71.0495976,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936812,
+      "lng": -71.0495537,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2936924,
+      "lng": -71.0495099,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2937035,
+      "lng": -71.0494661,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2937147,
+      "lng": -71.0494222,
+      "heading": 71.0,
+      "corridor_idx": 2,
+      "road_name": "Rowley Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Worrell Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Popes Hill Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Rowley Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:17Z"
+}

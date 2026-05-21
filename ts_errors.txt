@@ -1,0 +1,7 @@
+src/components/lab/ModelMapPreview.tsx(4,1): error TS6133: 'cellToBoundary' is declared but its value is never read.
+src/components/lab/ModelMapPreview.tsx(201,11): error TS6133: 'mapZoom' is declared but its value is never read.
+src/components/lab/ModelMapPreview.tsx(275,81): error TS2345: Argument of type 'Feature<LineString | MultiLineString, GeoJsonProperties> | FeatureCollection<LineString | MultiLineString, GeoJsonProperties>' is not assignable to parameter of type 'LineString | Feature<LineString, GeoJsonProperties>'.
+src/components/lab/ModelMapPreview.tsx(316,55): error TS2322: Type '{ type: string; features: any[]; }' is not assignable to type 'string | GeoJSON<Geometry, GeoJsonProperties> | undefined'.
+src/components/lab/ModelMapPreview.tsx(861,82): error TS6133: 'id' is declared but its value is never read.
+src/components/lab/ModelMapPreview.tsx(1153,11): error TS6133: 'isFlat' is declared but its value is never read.
+src/components/lab/ModelMapPreview.tsx(1315,15): error TS6133: 'h3' is declared but its value is never read.

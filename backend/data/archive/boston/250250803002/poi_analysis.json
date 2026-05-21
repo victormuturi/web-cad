@@ -1,0 +1,844 @@
+{
+  "geoid": "250250803002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32677198422631,
+    "lng": -71.08021744422851
+  },
+  "income": 0,
+  "total_pois": 191,
+  "commercial_pois": 47,
+  "commercial_ratio": 0.246,
+  "poi_composition": {
+    "civic": 23,
+    "retail": 19,
+    "office": 19,
+    "other": 16,
+    "food_drink": 7,
+    "recreation": 103,
+    "finance": 1,
+    "services": 1,
+    "transit": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.328787,
+      "centroid_lng": -71.084226,
+      "radius_m": 217.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": "Harrison Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0829419,
+                42.3280097
+              ],
+              [
+                -71.0829179,
+                42.3281032
+              ],
+              [
+                -71.0829074,
+                42.3281774
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Harrison Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250803002",
+            "debug_color": "#1d1be4",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.331296,
+      "centroid_lng": -71.086432,
+      "radius_m": 117.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Roxbury Post Office",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.329363,
+      "centroid_lng": -71.076529,
+      "radius_m": 33.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.324936,
+      "centroid_lng": -71.07621,
+      "radius_m": 92.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 1
+      },
+      "road_name": "Vine Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0773771,
+                42.3265284
+              ],
+              [
+                -71.0779514,
+                42.3260879
+              ],
+              [
+                -71.0782021,
+                42.3258913
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Vine Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250803002",
+            "debug_color": "#1d1be4",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0766431,
+                42.3271133
+              ],
+              [
+                -71.0767032,
+                42.3270662
+              ],
+              [
+                -71.0769818,
+                42.3268479
+              ],
+              [
+                -71.0773771,
+                42.3265284
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Vine Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250803002",
+            "debug_color": "#1d1be4",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "WAITT House",
+        "Madhouse Cafe",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.330679,
+      "centroid_lng": -71.083492,
+      "radius_m": 57.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Daily Table",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.332491,
+      "centroid_lng": -71.085844,
+      "radius_m": 15.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327817,
+      "centroid_lng": -71.08751,
+      "radius_m": 22.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322242,
+      "centroid_lng": -71.081995,
+      "radius_m": 2.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331177,
+      "centroid_lng": -71.080126,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Goodwill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333255,
+      "centroid_lng": -71.082322,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tropical Foods"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327008,
+      "centroid_lng": -71.079086,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Mount Pleasant Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0799796,
+                42.326585
+              ],
+              [
+                -71.0796185,
+                42.3268438
+              ],
+              [
+                -71.0795215,
+                42.3268801
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Mount Pleasant Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250803002",
+            "debug_color": "#1d1be4",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323712,
+      "centroid_lng": -71.073344,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 17,
+    "centroid_lat": 42.328787,
+    "centroid_lng": -71.084226,
+    "radius_m": 217.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 9,
+      "food_drink": 5,
+      "finance": 1,
+      "office": 2
+    },
+    "road_name": "Harrison Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0829419,
+              42.3280097
+            ],
+            [
+              -71.0829179,
+              42.3281032
+            ],
+            [
+              -71.0829074,
+              42.3281774
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Harrison Avenue",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250803002",
+          "debug_color": "#1d1be4",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes",
+      "Dudley Cafe",
+      "Dunkin'",
+      "Yummy Yummy Chinese Food",
+      "Arizona BBQ House of Pizza",
+      "Regal Fried Chicken",
+      "Pedal and Park",
+      "Ethiopian Market",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3280148,
+      "lng": -71.0829406,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280198,
+      "lng": -71.0829393,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280249,
+      "lng": -71.082938,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280299,
+      "lng": -71.0829367,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.328035,
+      "lng": -71.0829354,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.32804,
+      "lng": -71.0829341,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280451,
+      "lng": -71.0829328,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280501,
+      "lng": -71.0829315,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280552,
+      "lng": -71.0829302,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280602,
+      "lng": -71.0829289,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280653,
+      "lng": -71.0829276,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280703,
+      "lng": -71.0829263,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280754,
+      "lng": -71.082925,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280805,
+      "lng": -71.0829237,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280855,
+      "lng": -71.0829224,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280906,
+      "lng": -71.0829211,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3280956,
+      "lng": -71.0829198,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281007,
+      "lng": -71.0829185,
+      "heading": 10.7,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281052,
+      "lng": -71.0829176,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281092,
+      "lng": -71.082917,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281132,
+      "lng": -71.0829165,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281172,
+      "lng": -71.0829159,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281212,
+      "lng": -71.0829153,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281253,
+      "lng": -71.0829148,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281293,
+      "lng": -71.0829142,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281333,
+      "lng": -71.0829136,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281373,
+      "lng": -71.0829131,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281413,
+      "lng": -71.0829125,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281453,
+      "lng": -71.0829119,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281493,
+      "lng": -71.0829114,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281533,
+      "lng": -71.0829108,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281573,
+      "lng": -71.0829102,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281614,
+      "lng": -71.0829097,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281654,
+      "lng": -71.0829091,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281694,
+      "lng": -71.0829085,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3281734,
+      "lng": -71.082908,
+      "heading": 6.0,
+      "corridor_idx": 0,
+      "road_name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3263522,
+      "lng": -71.0776068,
+      "heading": 223.9,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.326176,
+      "lng": -71.0778365,
+      "heading": 223.9,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3260486,
+      "lng": -71.0780015,
+      "heading": 223.3,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3259699,
+      "lng": -71.0781018,
+      "heading": 223.3,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.327085,
+      "lng": -71.0766792,
+      "heading": 223.3,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3270225,
+      "lng": -71.0767589,
+      "heading": 223.3,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3268916,
+      "lng": -71.0769261,
+      "heading": 223.3,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3267201,
+      "lng": -71.0771399,
+      "heading": 222.4,
+      "corridor_idx": 3,
+      "road_name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3267575,
+      "lng": -71.0797389,
+      "heading": 45.9,
+      "corridor_idx": 12,
+      "road_name": "Mount Pleasant Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3268559,
+      "lng": -71.0795862,
+      "heading": 63.2,
+      "corridor_idx": 12,
+      "road_name": "Mount Pleasant Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Harrison Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Vine Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Mount Pleasant Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:58Z"
+}

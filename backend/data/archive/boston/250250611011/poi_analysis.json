@@ -1,0 +1,562 @@
+{
+  "geoid": "250250611011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.327884564274065,
+    "lng": -71.05488378557166
+  },
+  "income": 0,
+  "total_pois": 150,
+  "commercial_pois": 80,
+  "commercial_ratio": 0.533,
+  "poi_composition": {
+    "civic": 7,
+    "food_drink": 21,
+    "other": 22,
+    "retail": 25,
+    "finance": 1,
+    "recreation": 40,
+    "transit": 1,
+    "services": 2,
+    "office": 30,
+    "entertainment": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.325589,
+      "centroid_lng": -71.062703,
+      "radius_m": 209.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 5,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Applebee's",
+        "Old Navy",
+        "Starbucks",
+        "The Pearl",
+        "Totto Ramen",
+        "Wahlburgers",
+        "Gyu-Kaku",
+        "Chipotle",
+        "Ulta Beauty",
+        "Carter's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.329279,
+      "centroid_lng": -71.05672,
+      "radius_m": 120.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6,
+        "office": 3
+      },
+      "road_name": "Kemp Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0555133,
+                42.3268681
+              ],
+              [
+                -71.0556876,
+                42.3268655
+              ],
+              [
+                -71.055982,
+                42.326861
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kemp Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 15,
+            "geoid": "250250611011",
+            "debug_color": "#e74d6f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Baltic European Delicatessen",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe Polonia",
+        "Small Victories",
+        "Andrew Square House Of Pizza",
+        "Unknown",
+        "Unknown",
+        "Armani Barber Shop"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.328061,
+      "centroid_lng": -71.050681,
+      "radius_m": 197.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.32463,
+      "centroid_lng": -71.050825,
+      "radius_m": 168.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 10
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.321806,
+      "centroid_lng": -71.056727,
+      "radius_m": 164.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Euromart",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.327743,
+      "centroid_lng": -71.060928,
+      "radius_m": 172.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Best Buy",
+        "T-Mobile",
+        "Santander",
+        "Marshalls",
+        "TJ Maxx"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.330399,
+      "centroid_lng": -71.056961,
+      "radius_m": 35.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tedeschi food shops",
+        "Bluebikes",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.328962,
+      "centroid_lng": -71.063068,
+      "radius_m": 93.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Target",
+        "Unknown",
+        "The Home Depot"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33451,
+      "centroid_lng": -71.055296,
+      "radius_m": 11.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Speedway",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329504,
+      "centroid_lng": -71.049076,
+      "radius_m": 57.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324044,
+      "centroid_lng": -71.057023,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Triangle Point Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.322318,
+      "centroid_lng": -71.060976,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "224 Boston Street Neighborhood"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324939,
+      "centroid_lng": -71.061381,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "110 Grill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325812,
+      "centroid_lng": -71.049341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323021,
+      "centroid_lng": -71.050285,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 16,
+    "centroid_lat": 42.325589,
+    "centroid_lng": -71.062703,
+    "radius_m": 209.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 10,
+      "retail": 5,
+      "entertainment": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Applebee's",
+      "Old Navy",
+      "Starbucks",
+      "The Pearl",
+      "Totto Ramen",
+      "Wahlburgers",
+      "Gyu-Kaku",
+      "Chipotle",
+      "Ulta Beauty",
+      "Carter's"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3268678,
+      "lng": -71.0555307,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268676,
+      "lng": -71.0555482,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268673,
+      "lng": -71.0555656,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268671,
+      "lng": -71.055583,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268668,
+      "lng": -71.0556005,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268665,
+      "lng": -71.0556179,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268663,
+      "lng": -71.0556353,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.326866,
+      "lng": -71.0556527,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268658,
+      "lng": -71.0556702,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268655,
+      "lng": -71.0556876,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.326865,
+      "lng": -71.055717,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268646,
+      "lng": -71.0557465,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268641,
+      "lng": -71.0557759,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268637,
+      "lng": -71.0558054,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268633,
+      "lng": -71.0558348,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268628,
+      "lng": -71.0558642,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268623,
+      "lng": -71.0558937,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268619,
+      "lng": -71.0559231,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3268615,
+      "lng": -71.0559526,
+      "heading": 268.8,
+      "corridor_idx": 1,
+      "road_name": "Kemp Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Kemp Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:22Z"
+}

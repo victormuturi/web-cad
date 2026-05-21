@@ -1,0 +1,1308 @@
+{
+  "geoid": "250250504002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.367661347163896,
+    "lng": -71.03724897048183
+  },
+  "income": 0,
+  "total_pois": 816,
+  "commercial_pois": 216,
+  "commercial_ratio": 0.265,
+  "poi_composition": {
+    "food_drink": 53,
+    "recreation": 139,
+    "retail": 119,
+    "other": 448,
+    "services": 12,
+    "finance": 7,
+    "office": 25,
+    "civic": 12,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 44,
+      "centroid_lat": 42.373907,
+      "centroid_lng": -71.039094,
+      "radius_m": 192.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 14,
+        "retail": 24,
+        "finance": 1,
+        "services": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "La Hacienda Restaurant and Bar",
+        "Unknown",
+        "Los Primos Barber Shop Unisex",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Tattis Nails Art It"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 38,
+      "centroid_lat": 42.37098,
+      "centroid_lng": -71.038811,
+      "radius_m": 136.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 5,
+        "food_drink": 9,
+        "retail": 19,
+        "office": 1,
+        "finance": 4
+      },
+      "road_name": "Sumner Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0385777,
+                42.3683737
+              ],
+              [
+                -71.0384981,
+                42.3683398
+              ],
+              [
+                -71.0380566,
+                42.3681476
+              ],
+              [
+                -71.0379809,
+                42.3681145
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sumner Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 38,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Shell",
+        "Toasted Flats",
+        "Marlen Salon",
+        "East Boston Postal Station",
+        "Cactus Grill",
+        "La Sultana Bakery",
+        "Eagle Hill Cafe",
+        "East Boston Farmstand",
+        "Mi Rancho",
+        "La Abundancia"
+      ]
+    },
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.369223,
+      "centroid_lng": -71.039075,
+      "radius_m": 216.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 16,
+        "finance": 2,
+        "services": 2,
+        "office": 1
+      },
+      "road_name": "Webster Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.038546,
+                42.3673957
+              ],
+              [
+                -71.0386263,
+                42.3674307
+              ],
+              [
+                -71.0388351,
+                42.3675218
+              ],
+              [
+                -71.0389595,
+                42.3675761
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Webster Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 28,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Burger King",
+        "Hong Kong Harbor",
+        "The T Station Grocery",
+        "Dunkin'",
+        "Western Union",
+        "Brasil Brazil",
+        "Rossy Jewelry",
+        "809 Barbershop",
+        "Dr. Dental",
+        "Bank of America"
+      ]
+    },
+    {
+      "poi_count": 22,
+      "centroid_lat": 42.368463,
+      "centroid_lng": -71.041289,
+      "radius_m": 225.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "food_drink": 8,
+        "office": 1
+      },
+      "road_name": "Marginal Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0390891,
+                42.3667111
+              ],
+              [
+                -71.0390534,
+                42.3666955
+              ],
+              [
+                -71.0385488,
+                42.3664749
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Marginal Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 22,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Los Alebrijes",
+        "La Pi\u00f1ata",
+        "D'Parma",
+        "Robert's Barbershop",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.372809,
+      "centroid_lng": -71.035282,
+      "radius_m": 171.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 10,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Santarpio's Pizza",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Los Menores",
+        "Pazza on Porter",
+        "Topacio",
+        "Inner Harbor Jewelers",
+        "La Union",
+        "Million Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.370434,
+      "centroid_lng": -71.043935,
+      "radius_m": 113.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Reel House",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.365541,
+      "centroid_lng": -71.039959,
+      "radius_m": 189.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": "Haynes Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0388146,
+                42.3670555
+              ],
+              [
+                -71.0387573,
+                42.3670304
+              ],
+              [
+                -71.038516,
+                42.3669246
+              ],
+              [
+                -71.0384596,
+                42.3668999
+              ],
+              [
+                -71.0383841,
+                42.3668668
+              ],
+              [
+                -71.0382921,
+                42.3668265
+              ],
+              [
+                -71.0372513,
+                42.3663702
+              ],
+              [
+                -71.037223,
+                42.3663516
+              ],
+              [
+                -71.037202,
+                42.3663261
+              ],
+              [
+                -71.0371332,
+                42.3662256
+              ],
+              [
+                -71.0371279,
+                42.3662026
+              ],
+              [
+                -71.0371351,
+                42.3661768
+              ],
+              [
+                -71.0372798,
+                42.3659904
+              ],
+              [
+                -71.0373205,
+                42.365938
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Haynes Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Lewis Mall Wharf",
+        "Unknown",
+        "The Tall Ship",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.37081,
+      "centroid_lng": -71.043071,
+      "radius_m": 173.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dough East Boston",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.365065,
+      "centroid_lng": -71.02867,
+      "radius_m": 121.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tawakal Halal",
+        "Starbucks",
+        "Meridian Food Market",
+        "Bluebikes",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.368298,
+      "centroid_lng": -71.033597,
+      "radius_m": 115.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.365198,
+      "centroid_lng": -71.03556,
+      "radius_m": 203.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": "Emmet Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0368786,
+                42.3684635
+              ],
+              [
+                -71.0369196,
+                42.3684126
+              ],
+              [
+                -71.0370977,
+                42.3681917
+              ],
+              [
+                -71.0371001,
+                42.3681786
+              ],
+              [
+                -71.0370897,
+                42.3681681
+              ],
+              [
+                -71.0366395,
+                42.367973
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Emmet Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.037393,
+                42.3682986
+              ],
+              [
+                -71.0371196,
+                42.368188
+              ],
+              [
+                -71.0370977,
+                42.3681917
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Emmet Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.367246,
+      "centroid_lng": -71.036142,
+      "radius_m": 50.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 3
+      },
+      "road_name": "Murray Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0382628,
+                42.3677526
+              ],
+              [
+                -71.0382069,
+                42.3677285
+              ],
+              [
+                -71.037507,
+                42.367427
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Murray Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Adela's Bakery",
+        "Koro Ramen & Sushi",
+        "Logan Barbershop",
+        "Santa Fe Burrito Grill",
+        "A&L Bakery",
+        "The Quiet Few"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.370227,
+      "centroid_lng": -71.036812,
+      "radius_m": 104.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.037393,
+                42.3682986
+              ],
+              [
+                -71.0371196,
+                42.368188
+              ],
+              [
+                -71.0370977,
+                42.3681917
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0368786,
+                42.3684635
+              ],
+              [
+                -71.0369196,
+                42.3684126
+              ],
+              [
+                -71.0370977,
+                42.3681917
+              ],
+              [
+                -71.0371001,
+                42.3681786
+              ],
+              [
+                -71.0370897,
+                42.3681681
+              ],
+              [
+                -71.0366395,
+                42.367973
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0385777,
+                42.3683737
+              ],
+              [
+                -71.0384981,
+                42.3683398
+              ],
+              [
+                -71.0380566,
+                42.3681476
+              ],
+              [
+                -71.0379809,
+                42.3681145
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250504002",
+            "debug_color": "#e24e33",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Maverick Marketplace Cafe",
+        "Frankie's Cleaners",
+        "Bluebikes",
+        "Estefany Unisex Beauty Salon"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.371927,
+      "centroid_lng": -71.030174,
+      "radius_m": 89.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.364519,
+      "centroid_lng": -71.03274,
+      "radius_m": 157.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Downeast Cider",
+        "Downeast Pop-Up Bar",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.373186,
+      "centroid_lng": -71.031533,
+      "radius_m": 82.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.370842,
+      "centroid_lng": -71.031509,
+      "radius_m": 96.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Salon International",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.368511,
+      "centroid_lng": -71.029175,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Rental Car Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.363893,
+      "centroid_lng": -71.029249,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 44,
+    "centroid_lat": 42.373907,
+    "centroid_lng": -71.039094,
+    "radius_m": 192.7,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 14,
+      "retail": 24,
+      "finance": 1,
+      "services": 4,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "La Hacienda Restaurant and Bar",
+      "Unknown",
+      "Los Primos Barber Shop Unisex",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Bluebikes",
+      "Unknown",
+      "Tattis Nails Art It"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3683683,
+      "lng": -71.0385651,
+      "heading": 120.0,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368363,
+      "lng": -71.0385526,
+      "heading": 120.0,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3683576,
+      "lng": -71.03854,
+      "heading": 120.0,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3683523,
+      "lng": -71.0385274,
+      "heading": 120.0,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3683469,
+      "lng": -71.0385149,
+      "heading": 120.0,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3683416,
+      "lng": -71.0385023,
+      "heading": 120.0,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3683196,
+      "lng": -71.0384516,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682892,
+      "lng": -71.0383819,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682589,
+      "lng": -71.0383122,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3682285,
+      "lng": -71.0382425,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681982,
+      "lng": -71.0381728,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681678,
+      "lng": -71.0381031,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681459,
+      "lng": -71.0380526,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681406,
+      "lng": -71.0380407,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681354,
+      "lng": -71.0380287,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681302,
+      "lng": -71.0380168,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368125,
+      "lng": -71.0380048,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681197,
+      "lng": -71.0379929,
+      "heading": 120.6,
+      "corridor_idx": 1,
+      "road_name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674032,
+      "lng": -71.0385632,
+      "heading": 300.5,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674107,
+      "lng": -71.0385804,
+      "heading": 300.5,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674182,
+      "lng": -71.0385976,
+      "heading": 300.5,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674257,
+      "lng": -71.0386148,
+      "heading": 300.5,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674372,
+      "lng": -71.0386412,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674567,
+      "lng": -71.038686,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674762,
+      "lng": -71.0387307,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3674958,
+      "lng": -71.0387754,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675153,
+      "lng": -71.0388202,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675296,
+      "lng": -71.0388529,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675412,
+      "lng": -71.0388795,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675528,
+      "lng": -71.0389062,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675645,
+      "lng": -71.0389328,
+      "heading": 300.6,
+      "corridor_idx": 2,
+      "road_name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3667083,
+      "lng": -71.0390826,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3667054,
+      "lng": -71.0390761,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3667026,
+      "lng": -71.0390696,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3666998,
+      "lng": -71.0390631,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3666969,
+      "lng": -71.0390566,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3666754,
+      "lng": -71.0390075,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3666353,
+      "lng": -71.0389158,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3665952,
+      "lng": -71.038824,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3665551,
+      "lng": -71.0387323,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.366515,
+      "lng": -71.0386405,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3669098,
+      "lng": -71.0384822,
+      "heading": 120.7,
+      "corridor_idx": 6,
+      "road_name": "Haynes Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3667352,
+      "lng": -71.0380839,
+      "heading": 120.7,
+      "corridor_idx": 6,
+      "road_name": "Haynes Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3663312,
+      "lng": -71.0372062,
+      "heading": 148.7,
+      "corridor_idx": 6,
+      "road_name": "Haynes Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3661923,
+      "lng": -71.0371308,
+      "heading": 191.7,
+      "corridor_idx": 6,
+      "road_name": "Haynes Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681852,
+      "lng": -71.0370989,
+      "heading": 187.7,
+      "corridor_idx": 10,
+      "road_name": "Emmet Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368188,
+      "lng": -71.0371196,
+      "heading": 77.1,
+      "corridor_idx": 10,
+      "road_name": "Emmet Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3677406,
+      "lng": -71.0382349,
+      "heading": 120.3,
+      "corridor_idx": 11,
+      "road_name": "Murray Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3677285,
+      "lng": -71.0382069,
+      "heading": 120.2,
+      "corridor_idx": 11,
+      "road_name": "Murray Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3675777,
+      "lng": -71.037857,
+      "heading": 120.2,
+      "corridor_idx": 11,
+      "road_name": "Murray Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368188,
+      "lng": -71.0371196,
+      "heading": 77.1,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3681852,
+      "lng": -71.0370989,
+      "heading": 187.7,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Sumner Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Webster Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Marginal Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Haynes Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Emmet Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Murray Court",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:36Z"
+}

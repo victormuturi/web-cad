@@ -1,0 +1,514 @@
+{
+  "geoid": "250251206003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31767331316051,
+    "lng": -71.10988314107419
+  },
+  "income": 0,
+  "total_pois": 357,
+  "commercial_pois": 139,
+  "commercial_ratio": 0.389,
+  "poi_composition": {
+    "recreation": 73,
+    "civic": 25,
+    "other": 120,
+    "services": 14,
+    "food_drink": 35,
+    "retail": 69,
+    "office": 15,
+    "finance": 6
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 48,
+      "centroid_lat": 42.31251,
+      "centroid_lng": -71.114149,
+      "radius_m": 173.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 23,
+        "office": 5,
+        "food_drink": 11,
+        "services": 5,
+        "finance": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "City Feed and Supply",
+        "On Centre",
+        "Goodwill",
+        "Purple Cactus Burritos",
+        "Southern Jamaica Plain Health Center",
+        "CVS Pharmacy",
+        "Citizens Bank",
+        "Classic Cleaners",
+        "Galway House",
+        "The Blue Frog Bakery"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.321752,
+      "centroid_lng": -71.110035,
+      "radius_m": 188.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 3,
+        "retail": 11
+      },
+      "road_name": "Adelaide Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1100773,
+                42.3180681
+              ],
+              [
+                -71.109891,
+                42.3179891
+              ],
+              [
+                -71.1096938,
+                42.3179126
+              ],
+              [
+                -71.1096462,
+                42.3178942
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adelaide Terrace",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250251206003",
+            "debug_color": "#e04b9f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Mike and Patty's",
+        "El Esquina Del Sabor",
+        "Jamaica Plain Laundry Centre",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.319311,
+      "centroid_lng": -71.111805,
+      "radius_m": 189.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "food_drink": 4,
+        "retail": 11,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1100773,
+                42.3180681
+              ],
+              [
+                -71.109891,
+                42.3179891
+              ],
+              [
+                -71.1096938,
+                42.3179126
+              ],
+              [
+                -71.1096462,
+                42.3178942
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250251206003",
+            "debug_color": "#e04b9f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Zesto's Pizza and Grille",
+        "Voices of Liberation",
+        "PS Nails & Spa",
+        "Ideal Cafe & Pizza",
+        "Junior\u2019s iCuts",
+        "Life Alive",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.314736,
+      "centroid_lng": -71.114223,
+      "radius_m": 122.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 6,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Joint",
+        "New Leaf Flores",
+        "TT Bar",
+        "Ten Tables",
+        "Caf\u00e9 Siete",
+        "Eye Q Optical",
+        "When Pigs Fly",
+        "Gentle Dental",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.3145,
+      "centroid_lng": -71.104163,
+      "radius_m": 147.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Haven",
+        "Ula Cafe",
+        "Sam Adams Boston Brewery",
+        "Bikes Not Bombs - Hub and Bike Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Jamaica Plain Skatepark"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.311594,
+      "centroid_lng": -71.108088,
+      "radius_m": 70.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Red Sun Press",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.316894,
+      "centroid_lng": -71.104923,
+      "radius_m": 117.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "City Feed and Supply",
+        "Unknown",
+        "Bluebikes - Stony Brook T Stop",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.317462,
+      "centroid_lng": -71.113805,
+      "radius_m": 139.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Rockland Trust",
+        "Rogerson House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.322941,
+      "centroid_lng": -71.104764,
+      "radius_m": 79.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317085,
+      "centroid_lng": -71.102951,
+      "radius_m": 77.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Chilacates",
+        "Community Servings"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322549,
+      "centroid_lng": -71.106691,
+      "radius_m": 12.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Havanna",
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.319851,
+      "centroid_lng": -71.118615,
+      "radius_m": 84.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315729,
+      "centroid_lng": -71.117398,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.321204,
+      "centroid_lng": -71.116371,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 48,
+    "centroid_lat": 42.31251,
+    "centroid_lng": -71.114149,
+    "radius_m": 173.4,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 23,
+      "office": 5,
+      "food_drink": 11,
+      "services": 5,
+      "finance": 4
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "City Feed and Supply",
+      "On Centre",
+      "Goodwill",
+      "Purple Cactus Burritos",
+      "Southern Jamaica Plain Health Center",
+      "CVS Pharmacy",
+      "Citizens Bank",
+      "Classic Cleaners",
+      "Galway House",
+      "The Blue Frog Bakery"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3180342,
+      "lng": -71.1099975,
+      "heading": 119.8,
+      "corridor_idx": 1,
+      "road_name": "Adelaide Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3180004,
+      "lng": -71.1099176,
+      "heading": 119.8,
+      "corridor_idx": 1,
+      "road_name": "Adelaide Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3179672,
+      "lng": -71.1098347,
+      "heading": 117.7,
+      "corridor_idx": 1,
+      "road_name": "Adelaide Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3179345,
+      "lng": -71.1097501,
+      "heading": 117.7,
+      "corridor_idx": 1,
+      "road_name": "Adelaide Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.31791,
+      "lng": -71.109687,
+      "heading": 117.6,
+      "corridor_idx": 1,
+      "road_name": "Adelaide Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3179021,
+      "lng": -71.1096666,
+      "heading": 117.6,
+      "corridor_idx": 1,
+      "road_name": "Adelaide Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3180207,
+      "lng": -71.1099655,
+      "heading": 119.8,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179738,
+      "lng": -71.1098516,
+      "heading": 117.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179279,
+      "lng": -71.1097332,
+      "heading": 117.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3179052,
+      "lng": -71.1096748,
+      "heading": 117.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Adelaide Terrace",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:26Z"
+}

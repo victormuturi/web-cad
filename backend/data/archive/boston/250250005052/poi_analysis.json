@@ -1,0 +1,584 @@
+{
+  "geoid": "250250005052",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34141164120547,
+    "lng": -71.14215851151347
+  },
+  "income": 0,
+  "total_pois": 405,
+  "commercial_pois": 74,
+  "commercial_ratio": 0.183,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 11,
+    "recreation": 258,
+    "other": 61,
+    "food_drink": 29,
+    "retail": 18,
+    "finance": 2,
+    "services": 14,
+    "office": 11
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.338983,
+      "centroid_lng": -71.136003,
+      "radius_m": 127.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 10,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Athan's Bakery",
+        "Bartaco",
+        "The Publick House",
+        "The Washington Square Tavern",
+        "Super Fusion",
+        "7-Eleven",
+        "TD Bank",
+        "Golden Temple",
+        "Starbucks",
+        "The Abbey"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.343636,
+      "centroid_lng": -71.142592,
+      "radius_m": 190.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 6,
+        "retail": 4
+      },
+      "road_name": "Orchard Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1411715,
+                42.3418299
+              ],
+              [
+                -71.141105,
+                42.3417947
+              ],
+              [
+                -71.1407257,
+                42.3415777
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Orchard Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250005052",
+            "debug_color": "#2219c1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bamboo",
+        "Tasca",
+        "Arandia & Meola Dental Group",
+        "Babushka Deli",
+        "Brighton Dry Cleaners",
+        "La Fonda St",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341222,
+      "centroid_lng": -71.146431,
+      "radius_m": 113.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "office": 1,
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Health First Pharmacy",
+        "Beacon Hill Athletic Club",
+        "Divers Laundry",
+        "Andalus Cafe and Pizza",
+        "Vaisakhi Indian Kitchen",
+        "Chansky's Super Market",
+        "Dolce Vita Caf\u00e8",
+        "Primos Barber Shop",
+        "Brighton Pharmacy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.347875,
+      "centroid_lng": -71.139279,
+      "radius_m": 211.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "services": 2,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes",
+        "Charlie's Pizza & Cafe",
+        "Allston Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.338499,
+      "centroid_lng": -71.138415,
+      "radius_m": 109.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Rod Dee",
+        "Barcelona Wine Bar",
+        "The Painted Burro",
+        "Sanela Salon",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.336535,
+      "centroid_lng": -71.149018,
+      "radius_m": 17.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eagle's Deli & Restaurant",
+        "Pino's",
+        "Kung Fu Tea",
+        "Sunshine Center Cleaners",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.340566,
+      "centroid_lng": -71.151629,
+      "radius_m": 30.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Huntington Market",
+        "Blue Bikes",
+        "Yamato",
+        "Pho 1"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.342369,
+      "centroid_lng": -71.133369,
+      "radius_m": 0.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33698,
+      "centroid_lng": -71.144897,
+      "radius_m": 65.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Smile Institute",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.348092,
+      "centroid_lng": -71.143972,
+      "radius_m": 8.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.341022,
+      "centroid_lng": -71.136459,
+      "radius_m": 26.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Driscoll School Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342806,
+      "centroid_lng": -71.140376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1411715,
+                42.3418299
+              ],
+              [
+                -71.141105,
+                42.3417947
+              ],
+              [
+                -71.1407257,
+                42.3415777
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250005052",
+            "debug_color": "#2219c1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Whole Foods Market"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334446,
+      "centroid_lng": -71.142104,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.336488,
+      "centroid_lng": -71.142719,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 16,
+    "centroid_lat": 42.338983,
+    "centroid_lng": -71.136003,
+    "radius_m": 127.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 3,
+      "food_drink": 10,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Athan's Bakery",
+      "Bartaco",
+      "The Publick House",
+      "The Washington Square Tavern",
+      "Super Fusion",
+      "7-Eleven",
+      "TD Bank",
+      "Golden Temple",
+      "Starbucks",
+      "The Abbey"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3418265,
+      "lng": -71.1411652,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418232,
+      "lng": -71.1411588,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418198,
+      "lng": -71.1411525,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418165,
+      "lng": -71.1411462,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418131,
+      "lng": -71.1411398,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418098,
+      "lng": -71.1411335,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418064,
+      "lng": -71.1411272,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418031,
+      "lng": -71.1411208,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3417997,
+      "lng": -71.1411145,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3417964,
+      "lng": -71.1411082,
+      "heading": 125.6,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3417844,
+      "lng": -71.1410869,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3417637,
+      "lng": -71.1410508,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.341743,
+      "lng": -71.1410147,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3417224,
+      "lng": -71.1409786,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3417017,
+      "lng": -71.1409424,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.341681,
+      "lng": -71.1409063,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3416604,
+      "lng": -71.1408702,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3416397,
+      "lng": -71.1408341,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.341619,
+      "lng": -71.1407979,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3415984,
+      "lng": -71.1407618,
+      "heading": 127.7,
+      "corridor_idx": 1,
+      "road_name": "Orchard Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3418064,
+      "lng": -71.1411272,
+      "heading": 125.6,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3417224,
+      "lng": -71.1409786,
+      "heading": 127.7,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Orchard Road",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:46Z"
+}

@@ -1,0 +1,1346 @@
+{
+  "geoid": "250250503003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.367843453628375,
+    "lng": -71.04271139023153
+  },
+  "income": 0,
+  "total_pois": 707,
+  "commercial_pois": 206,
+  "commercial_ratio": 0.291,
+  "poi_composition": {
+    "food_drink": 47,
+    "services": 12,
+    "other": 379,
+    "retail": 126,
+    "recreation": 108,
+    "finance": 6,
+    "transit": 2,
+    "office": 15,
+    "civic": 12
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 40,
+      "centroid_lat": 42.371049,
+      "centroid_lng": -71.038728,
+      "radius_m": 199.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 5,
+        "food_drink": 9,
+        "retail": 20,
+        "office": 2,
+        "finance": 4
+      },
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0414848,
+                42.3686874
+              ],
+              [
+                -71.041393,
+                42.3686471
+              ],
+              [
+                -71.0412849,
+                42.3685998
+              ],
+              [
+                -71.0411503,
+                42.3685408
+              ],
+              [
+                -71.0411003,
+                42.3685222
+              ],
+              [
+                -71.0410308,
+                42.3685043
+              ],
+              [
+                -71.0409635,
+                42.3684951
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Monsignor Albert A Jacobbe Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 40,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0420497,
+                42.368927
+              ],
+              [
+                -71.0418032,
+                42.3688195
+              ],
+              [
+                -71.04165,
+                42.3687526
+              ],
+              [
+                -71.0414848,
+                42.3686874
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Monsignor Albert A Jacobbe Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 40,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Shell",
+        "Toasted Flats",
+        "Marlen Salon",
+        "East Boston Postal Station",
+        "Cactus Grill",
+        "La Sultana Bakery",
+        "Eagle Hill Cafe",
+        "East Boston Farmstand",
+        "Mi Rancho",
+        "La Abundancia"
+      ]
+    },
+    {
+      "poi_count": 35,
+      "centroid_lat": 42.373725,
+      "centroid_lng": -71.039316,
+      "radius_m": 176.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 20,
+        "services": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "La Hacienda Restaurant and Bar",
+        "Unknown",
+        "Unknown",
+        "Pollo Campero",
+        "Los Primos Barber Shop Unisex",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.369223,
+      "centroid_lng": -71.039075,
+      "radius_m": 216.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 16,
+        "finance": 2,
+        "services": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0414848,
+                42.3686874
+              ],
+              [
+                -71.041393,
+                42.3686471
+              ],
+              [
+                -71.0412849,
+                42.3685998
+              ],
+              [
+                -71.0411503,
+                42.3685408
+              ],
+              [
+                -71.0411003,
+                42.3685222
+              ],
+              [
+                -71.0410308,
+                42.3685043
+              ],
+              [
+                -71.0409635,
+                42.3684951
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 28,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0420497,
+                42.368927
+              ],
+              [
+                -71.0418032,
+                42.3688195
+              ],
+              [
+                -71.04165,
+                42.3687526
+              ],
+              [
+                -71.0414848,
+                42.3686874
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 28,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Burger King",
+        "Hong Kong Harbor",
+        "The T Station Grocery",
+        "Dunkin'",
+        "Western Union",
+        "Brasil Brazil",
+        "Rossy Jewelry",
+        "809 Barbershop",
+        "Dr. Dental",
+        "Bank of America"
+      ]
+    },
+    {
+      "poi_count": 22,
+      "centroid_lat": 42.368463,
+      "centroid_lng": -71.041289,
+      "radius_m": 225.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "food_drink": 8,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0414848,
+                42.3686874
+              ],
+              [
+                -71.041393,
+                42.3686471
+              ],
+              [
+                -71.0412849,
+                42.3685998
+              ],
+              [
+                -71.0411503,
+                42.3685408
+              ],
+              [
+                -71.0411003,
+                42.3685222
+              ],
+              [
+                -71.0410308,
+                42.3685043
+              ],
+              [
+                -71.0409635,
+                42.3684951
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 22,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0420497,
+                42.368927
+              ],
+              [
+                -71.0418032,
+                42.3688195
+              ],
+              [
+                -71.04165,
+                42.3687526
+              ],
+              [
+                -71.0414848,
+                42.3686874
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 22,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Los Alebrijes",
+        "La Pi\u00f1ata",
+        "D'Parma",
+        "Robert's Barbershop",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.36501,
+      "centroid_lng": -71.050955,
+      "radius_m": 120.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 14
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "The Red Fox",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.366736,
+      "centroid_lng": -71.05152,
+      "radius_m": 108.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Battery Wharf Grille",
+        "Caf\u00e9 Amalfi",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.370434,
+      "centroid_lng": -71.043935,
+      "radius_m": 113.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0420497,
+                42.368927
+              ],
+              [
+                -71.0418032,
+                42.3688195
+              ],
+              [
+                -71.04165,
+                42.3687526
+              ],
+              [
+                -71.0414848,
+                42.3686874
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Reel House",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.365541,
+      "centroid_lng": -71.039959,
+      "radius_m": 189.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0414848,
+                42.3686874
+              ],
+              [
+                -71.041393,
+                42.3686471
+              ],
+              [
+                -71.0412849,
+                42.3685998
+              ],
+              [
+                -71.0411503,
+                42.3685408
+              ],
+              [
+                -71.0411003,
+                42.3685222
+              ],
+              [
+                -71.0410308,
+                42.3685043
+              ],
+              [
+                -71.0409635,
+                42.3684951
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0420497,
+                42.368927
+              ],
+              [
+                -71.0418032,
+                42.3688195
+              ],
+              [
+                -71.04165,
+                42.3687526
+              ],
+              [
+                -71.0414848,
+                42.3686874
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Lewis Mall Wharf",
+        "Unknown",
+        "The Tall Ship",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.37081,
+      "centroid_lng": -71.043071,
+      "radius_m": 173.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0420497,
+                42.368927
+              ],
+              [
+                -71.0418032,
+                42.3688195
+              ],
+              [
+                -71.04165,
+                42.3687526
+              ],
+              [
+                -71.0414848,
+                42.3686874
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0414848,
+                42.3686874
+              ],
+              [
+                -71.041393,
+                42.3686471
+              ],
+              [
+                -71.0412849,
+                42.3685998
+              ],
+              [
+                -71.0411503,
+                42.3685408
+              ],
+              [
+                -71.0411003,
+                42.3685222
+              ],
+              [
+                -71.0410308,
+                42.3685043
+              ],
+              [
+                -71.0409635,
+                42.3684951
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250503003",
+            "debug_color": "#6b4ba3",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dough East Boston",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.371021,
+      "centroid_lng": -71.03647,
+      "radius_m": 184.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Maverick Marketplace Cafe",
+        "Frankie's Cleaners",
+        "Bluebikes",
+        "Topacio",
+        "La Union",
+        "Million Market",
+        "Estefany Unisex Beauty Salon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.365198,
+      "centroid_lng": -71.03556,
+      "radius_m": 203.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.367246,
+      "centroid_lng": -71.036142,
+      "radius_m": 50.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Adela's Bakery",
+        "Koro Ramen & Sushi",
+        "Logan Barbershop",
+        "Santa Fe Burrito Grill",
+        "A&L Bakery",
+        "The Quiet Few"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.368403,
+      "centroid_lng": -71.033922,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.372875,
+      "centroid_lng": -71.035927,
+      "radius_m": 24.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Pazza on Porter",
+        "Inner Harbor Jewelers"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 40,
+    "centroid_lat": 42.371049,
+    "centroid_lng": -71.038728,
+    "radius_m": 199.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 5,
+      "food_drink": 9,
+      "retail": 20,
+      "office": 2,
+      "finance": 4
+    },
+    "road_name": "Monsignor Albert A Jacobbe Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0414848,
+              42.3686874
+            ],
+            [
+              -71.041393,
+              42.3686471
+            ],
+            [
+              -71.0412849,
+              42.3685998
+            ],
+            [
+              -71.0411503,
+              42.3685408
+            ],
+            [
+              -71.0411003,
+              42.3685222
+            ],
+            [
+              -71.0410308,
+              42.3685043
+            ],
+            [
+              -71.0409635,
+              42.3684951
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Monsignor Albert A Jacobbe Road",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 40,
+          "geoid": "250250503003",
+          "debug_color": "#6b4ba3",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0420497,
+              42.368927
+            ],
+            [
+              -71.0418032,
+              42.3688195
+            ],
+            [
+              -71.04165,
+              42.3687526
+            ],
+            [
+              -71.0414848,
+              42.3686874
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Monsignor Albert A Jacobbe Road",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 40,
+          "geoid": "250250503003",
+          "debug_color": "#6b4ba3",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Shell",
+      "Toasted Flats",
+      "Marlen Salon",
+      "East Boston Postal Station",
+      "Cactus Grill",
+      "La Sultana Bakery",
+      "Eagle Hill Cafe",
+      "East Boston Farmstand",
+      "Mi Rancho",
+      "La Abundancia"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3686632,
+      "lng": -71.0414297,
+      "heading": 120.7,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3686376,
+      "lng": -71.0413714,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3686093,
+      "lng": -71.0413065,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685762,
+      "lng": -71.0412311,
+      "heading": 120.7,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685408,
+      "lng": -71.0411503,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685296,
+      "lng": -71.0411203,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685186,
+      "lng": -71.0410864,
+      "heading": 109.2,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685079,
+      "lng": -71.0410447,
+      "heading": 109.2,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685006,
+      "lng": -71.0410039,
+      "heading": 100.5,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688948,
+      "lng": -71.0419758,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688625,
+      "lng": -71.0419018,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688303,
+      "lng": -71.0418279,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688061,
+      "lng": -71.0417726,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368786,
+      "lng": -71.0417266,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368766,
+      "lng": -71.0416806,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3687461,
+      "lng": -71.0416335,
+      "heading": 118.1,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3687265,
+      "lng": -71.0415839,
+      "heading": 118.1,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368707,
+      "lng": -71.0415344,
+      "heading": 118.1,
+      "corridor_idx": 0,
+      "road_name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3686572,
+      "lng": -71.041416,
+      "heading": 120.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3686235,
+      "lng": -71.0413389,
+      "heading": 120.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685851,
+      "lng": -71.0412512,
+      "heading": 120.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685408,
+      "lng": -71.0411503,
+      "heading": 116.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685269,
+      "lng": -71.0411128,
+      "heading": 116.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685132,
+      "lng": -71.0410655,
+      "heading": 109.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368502,
+      "lng": -71.041014,
+      "heading": 100.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688867,
+      "lng": -71.0419573,
+      "heading": 120.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688464,
+      "lng": -71.0418648,
+      "heading": 120.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688111,
+      "lng": -71.0417841,
+      "heading": 120.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368786,
+      "lng": -71.0417266,
+      "heading": 120.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368761,
+      "lng": -71.0416692,
+      "heading": 120.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3687363,
+      "lng": -71.0416087,
+      "heading": 118.1,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3687118,
+      "lng": -71.0415468,
+      "heading": 118.1,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3686471,
+      "lng": -71.041393,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685998,
+      "lng": -71.0412849,
+      "heading": 120.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685408,
+      "lng": -71.0411503,
+      "heading": 116.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685222,
+      "lng": -71.0411003,
+      "heading": 109.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685043,
+      "lng": -71.0410308,
+      "heading": 100.5,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688733,
+      "lng": -71.0419265,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688195,
+      "lng": -71.0418032,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.368786,
+      "lng": -71.0417266,
+      "heading": 120.6,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3687526,
+      "lng": -71.04165,
+      "heading": 118.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.36872,
+      "lng": -71.0415674,
+      "heading": 118.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688625,
+      "lng": -71.0419018,
+      "heading": 120.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3688061,
+      "lng": -71.0417726,
+      "heading": 120.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.368766,
+      "lng": -71.0416806,
+      "heading": 120.6,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3687265,
+      "lng": -71.0415839,
+      "heading": 118.1,
+      "corridor_idx": 6,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3685998,
+      "lng": -71.0412849,
+      "heading": 120.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685222,
+      "lng": -71.0411003,
+      "heading": 109.2,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688195,
+      "lng": -71.0418032,
+      "heading": 120.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3687526,
+      "lng": -71.04165,
+      "heading": 118.1,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3688195,
+      "lng": -71.0418032,
+      "heading": 120.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3687526,
+      "lng": -71.04165,
+      "heading": 118.1,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685998,
+      "lng": -71.0412849,
+      "heading": 120.7,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3685222,
+      "lng": -71.0411003,
+      "heading": 109.2,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Monsignor Albert A Jacobbe Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:28Z"
+}

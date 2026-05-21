@@ -1,0 +1,1331 @@
+{
+  "geoid": "250250008051",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.354461118657035,
+    "lng": -71.12810282808934
+  },
+  "income": 0,
+  "total_pois": 602,
+  "commercial_pois": 288,
+  "commercial_ratio": 0.478,
+  "poi_composition": {
+    "civic": 27,
+    "food_drink": 127,
+    "other": 190,
+    "services": 19,
+    "retail": 113,
+    "finance": 6,
+    "office": 22,
+    "recreation": 96,
+    "entertainment": 1,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 60,
+      "centroid_lat": 42.353197,
+      "centroid_lng": -71.1327,
+      "radius_m": 214.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 36,
+        "retail": 19,
+        "finance": 1,
+        "services": 4
+      },
+      "road_name": "Linden Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1313137,
+                42.3560159
+              ],
+              [
+                -71.1313351,
+                42.3560543
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Linden Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 60,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Thai Place",
+        "The Silhouette Lounge",
+        "Fish Market",
+        "Dunkin'",
+        "Mala Kung Fu",
+        "Da Long Yi Hot Pot",
+        "OneZo Tapioca",
+        "Myung Dong 1st Ave",
+        "Kaju Tofu House",
+        "kimchipapi kitchen"
+      ]
+    },
+    {
+      "poi_count": 49,
+      "centroid_lat": 42.350553,
+      "centroid_lng": -71.13108,
+      "radius_m": 257.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 24,
+        "finance": 2,
+        "retail": 17,
+        "office": 2,
+        "services": 4
+      },
+      "road_name": "Brighton Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1283587,
+                42.3526175
+              ],
+              [
+                -71.1284568,
+                42.352629
+              ],
+              [
+                -71.1298644,
+                42.3527982
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Brighton Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 49,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Taco Bell",
+        "TD Bank",
+        "TJ Maxx",
+        "McDonald's",
+        "The Avenue",
+        "Seoul Soulongtang",
+        "Pavement Coffeehouse",
+        "Five Guys",
+        "7-Eleven",
+        "Hanmaru"
+      ]
+    },
+    {
+      "poi_count": 32,
+      "centroid_lat": 42.352067,
+      "centroid_lng": -71.123271,
+      "radius_m": 113.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 20,
+        "office": 2,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Kayuga",
+        "Bluebikes",
+        "Landry's Bicycles",
+        "Holly Crab",
+        "Caff\u00e8 Nero",
+        "Rhythm 'N Wraps",
+        "LimeRed Teahouse",
+        "My Gym",
+        "Starbucks"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.352644,
+      "centroid_lng": -71.130278,
+      "radius_m": 166.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 19,
+        "retail": 9,
+        "services": 1,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": "President Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1292123,
+                42.3536583
+              ],
+              [
+                -71.129207,
+                42.3536052
+              ],
+              [
+                -71.1291813,
+                42.3533475
+              ]
+            ]
+          },
+          "properties": {
+            "name": "President Terrace",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 31,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Punjab Palace",
+        "Bonchon Chicken",
+        "Carlo's Cucina Italiana",
+        "Banh Mi K",
+        "Yi Soon Bakery",
+        "Olitoki",
+        "Blue Asia Cafe",
+        "Speedway",
+        "Mala Restaurant",
+        "Pizza Days"
+      ]
+    },
+    {
+      "poi_count": 26,
+      "centroid_lat": 42.35243,
+      "centroid_lng": -71.120646,
+      "radius_m": 211.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 10,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "West Campus Dining Hall",
+        "Pho Viet",
+        "City Convenience",
+        "T. Anthony's",
+        "Ki Bistro",
+        "Goodwill",
+        "Brown Sugar Cafe",
+        "Balance Patch",
+        "Maxilash boutique",
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.353681,
+      "centroid_lng": -71.136868,
+      "radius_m": 154.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "retail": 7,
+        "office": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Lone Star Taco Bar",
+        "Alfredo's Italian Restaurant",
+        "Wai Kru",
+        "Good Glass Gallery"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.352437,
+      "centroid_lng": -71.125337,
+      "radius_m": 171.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "retail": 8,
+        "food_drink": 7,
+        "office": 2,
+        "finance": 1
+      },
+      "road_name": "Ashford Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1261584,
+                42.3543111
+              ],
+              [
+                -71.1261429,
+                42.3543134
+              ],
+              [
+                -71.1261271,
+                42.3543128
+              ],
+              [
+                -71.1261074,
+                42.3543075
+              ],
+              [
+                -71.1260913,
+                42.3542976
+              ],
+              [
+                -71.1260805,
+                42.3542844
+              ],
+              [
+                -71.1260763,
+                42.3542692
+              ],
+              [
+                -71.1260791,
+                42.3542539
+              ],
+              [
+                -71.1260887,
+                42.3542401
+              ],
+              [
+                -71.1261039,
+                42.3542295
+              ],
+              [
+                -71.126123,
+                42.3542232
+              ],
+              [
+                -71.1261438,
+                42.354222
+              ],
+              [
+                -71.1261641,
+                42.3542259
+              ],
+              [
+                -71.1261814,
+                42.3542346
+              ],
+              [
+                -71.1261913,
+                42.3542437
+              ],
+              [
+                -71.1261978,
+                42.3542544
+              ],
+              [
+                -71.1262004,
+                42.354266
+              ],
+              [
+                -71.1261989,
+                42.3542776
+              ],
+              [
+                -71.1261935,
+                42.3542886
+              ],
+              [
+                -71.1261846,
+                42.3542983
+              ],
+              [
+                -71.1261726,
+                42.3543059
+              ],
+              [
+                -71.1261584,
+                42.3543111
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ashford Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 20,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1261271,
+                42.3543128
+              ],
+              [
+                -71.1260957,
+                42.3544512
+              ],
+              [
+                -71.1260854,
+                42.3544967
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ashford Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 20,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The UPS Store",
+        "Pure Pilates",
+        "U-Mart",
+        "Isshindo Ramen",
+        "Starzzone Communication",
+        "Ali's Uyghur Kitchen",
+        "Poke Boys",
+        "B.D. Chilipa",
+        "Tarboosh Pizza and Grill",
+        "CorePower Yoga"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.355293,
+      "centroid_lng": -71.133496,
+      "radius_m": 141.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 8,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1313137,
+                42.3560159
+              ],
+              [
+                -71.1313351,
+                42.3560543
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "LuLu's Allston",
+        "Buried Treasures",
+        "Ten Seconds Yunnan Rice Noodle",
+        "Asia Wok",
+        "O'Brien's Pub",
+        "MG Hair Artistic",
+        "Nelum Beauty Salon",
+        "Sunday Market",
+        "9 Thai Express",
+        "MABWorks"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.350203,
+      "centroid_lng": -71.127107,
+      "radius_m": 107.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Clear Flour Bakery",
+        "Little Tao",
+        "Zaaki",
+        "Clear Flour Coffee Bar",
+        "Herb Chambers Mini of Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.349106,
+      "centroid_lng": -71.133188,
+      "radius_m": 83.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "office": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Allston Green District - Commonwealth Ave & Griggs St",
+        "Hopewell Bar + Kitchen",
+        "Crunch Fitness",
+        "Mafei Hair Salon",
+        "Commonwealth Laundry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.356975,
+      "centroid_lng": -71.132775,
+      "radius_m": 102.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1313137,
+                42.3560159
+              ],
+              [
+                -71.1313351,
+                42.3560543
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Maytag Self-Serve Laundromat",
+        "Red City Fitness",
+        "Vivant Vintage",
+        "Hobson's Bar & Kitchen",
+        "Neighborhood Market"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.360919,
+      "centroid_lng": -71.127273,
+      "radius_m": 77.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.358392,
+      "centroid_lng": -71.126285,
+      "radius_m": 18.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shell",
+        "Dunkin'",
+        "Joe's Kwik Marts"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.359967,
+      "centroid_lng": -71.128924,
+      "radius_m": 98.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coolidge Market",
+        "Unknown",
+        "Bluebikes - Honan Library Dock"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355603,
+      "centroid_lng": -71.130534,
+      "radius_m": 19.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1313137,
+                42.3560159
+              ],
+              [
+                -71.1313351,
+                42.3560543
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250250008051",
+            "debug_color": "#5487a2",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Mentor Adult Day Health Joyful Living Center",
+        "Garage Boston"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.347577,
+      "centroid_lng": -71.128727,
+      "radius_m": 50.0,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Santander"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.359779,
+      "centroid_lng": -71.132888,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Van Mini Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.357678,
+      "centroid_lng": -71.128558,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Lincoln St at Empire St Dock"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 60,
+    "centroid_lat": 42.353197,
+    "centroid_lng": -71.1327,
+    "radius_m": 214.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 36,
+      "retail": 19,
+      "finance": 1,
+      "services": 4
+    },
+    "road_name": "Linden Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1313137,
+              42.3560159
+            ],
+            [
+              -71.1313351,
+              42.3560543
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Linden Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 60,
+          "geoid": "250250008051",
+          "debug_color": "#5487a2",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Thai Place",
+      "The Silhouette Lounge",
+      "Fish Market",
+      "Dunkin'",
+      "Mala Kung Fu",
+      "Da Long Yi Hot Pot",
+      "OneZo Tapioca",
+      "Myung Dong 1st Ave",
+      "Kaju Tofu House",
+      "kimchipapi kitchen"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3560176,
+      "lng": -71.1313147,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560194,
+      "lng": -71.1313156,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560211,
+      "lng": -71.1313166,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560229,
+      "lng": -71.1313176,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560246,
+      "lng": -71.1313186,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560264,
+      "lng": -71.1313195,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560281,
+      "lng": -71.1313205,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560299,
+      "lng": -71.1313215,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560316,
+      "lng": -71.1313225,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560334,
+      "lng": -71.1313234,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560351,
+      "lng": -71.1313244,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560368,
+      "lng": -71.1313254,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560386,
+      "lng": -71.1313263,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560403,
+      "lng": -71.1313273,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560421,
+      "lng": -71.1313283,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560438,
+      "lng": -71.1313293,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560456,
+      "lng": -71.1313302,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560473,
+      "lng": -71.1313312,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560491,
+      "lng": -71.1313322,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560508,
+      "lng": -71.1313332,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3560526,
+      "lng": -71.1313341,
+      "heading": 337.6,
+      "corridor_idx": 0,
+      "road_name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526188,
+      "lng": -71.1283696,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526201,
+      "lng": -71.1283805,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526213,
+      "lng": -71.1283914,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526226,
+      "lng": -71.1284023,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526239,
+      "lng": -71.1284132,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526252,
+      "lng": -71.1284241,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526264,
+      "lng": -71.128435,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526277,
+      "lng": -71.1284459,
+      "heading": 279.0,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352629,
+      "lng": -71.1284568,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526478,
+      "lng": -71.1286132,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526666,
+      "lng": -71.1287696,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3526854,
+      "lng": -71.128926,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3527042,
+      "lng": -71.1290824,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352723,
+      "lng": -71.1292388,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3527418,
+      "lng": -71.1293952,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3527606,
+      "lng": -71.1295516,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3527794,
+      "lng": -71.129708,
+      "heading": 279.2,
+      "corridor_idx": 1,
+      "road_name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536494,
+      "lng": -71.1292114,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536406,
+      "lng": -71.1292105,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536317,
+      "lng": -71.1292097,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536229,
+      "lng": -71.1292088,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.353614,
+      "lng": -71.1292079,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3536052,
+      "lng": -71.129207,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535622,
+      "lng": -71.1292027,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3535193,
+      "lng": -71.1291984,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534763,
+      "lng": -71.1291941,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3534334,
+      "lng": -71.1291899,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3533904,
+      "lng": -71.1291856,
+      "heading": 175.8,
+      "corridor_idx": 3,
+      "road_name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3542806,
+      "lng": -71.1260794,
+      "heading": 168.5,
+      "corridor_idx": 6,
+      "road_name": "Ashford Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3542226,
+      "lng": -71.1261334,
+      "heading": 265.5,
+      "corridor_idx": 6,
+      "road_name": "Ashford Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3542631,
+      "lng": -71.1261997,
+      "heading": 350.6,
+      "corridor_idx": 6,
+      "road_name": "Ashford Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.354382,
+      "lng": -71.1261114,
+      "heading": 9.5,
+      "corridor_idx": 6,
+      "road_name": "Ashford Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3544512,
+      "lng": -71.1260957,
+      "heading": 9.5,
+      "corridor_idx": 6,
+      "road_name": "Ashford Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3544739,
+      "lng": -71.1260905,
+      "heading": 9.5,
+      "corridor_idx": 6,
+      "road_name": "Ashford Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560214,
+      "lng": -71.1313168,
+      "heading": 337.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560269,
+      "lng": -71.1313198,
+      "heading": 337.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560324,
+      "lng": -71.1313229,
+      "heading": 337.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560378,
+      "lng": -71.1313259,
+      "heading": 337.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560433,
+      "lng": -71.131329,
+      "heading": 337.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560488,
+      "lng": -71.131332,
+      "heading": 337.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560287,
+      "lng": -71.1313208,
+      "heading": 337.6,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560415,
+      "lng": -71.131328,
+      "heading": 337.6,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3560287,
+      "lng": -71.1313208,
+      "heading": 337.6,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3560415,
+      "lng": -71.131328,
+      "heading": 337.6,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Linden Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Brighton Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "President Terrace",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Ashford Court",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:09Z"
+}

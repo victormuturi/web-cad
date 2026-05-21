@@ -1,0 +1,289 @@
+{
+  "geoid": "250250604002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33222501336052,
+    "lng": -71.03937891836918
+  },
+  "income": 0,
+  "total_pois": 93,
+  "commercial_pois": 34,
+  "commercial_ratio": 0.366,
+  "poi_composition": {
+    "transit": 1,
+    "food_drink": 15,
+    "retail": 16,
+    "other": 15,
+    "office": 1,
+    "civic": 9,
+    "finance": 2,
+    "recreation": 34
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.33582,
+      "centroid_lng": -71.046006,
+      "radius_m": 155.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "office": 1,
+        "food_drink": 5,
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Capo",
+        "Fat Baby",
+        "Stats Bar & Grille",
+        "PS Gourmet",
+        "Eastern Bank",
+        "G Town",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.3294,
+      "centroid_lng": -71.035358,
+      "radius_m": 182.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Springer Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0408736,
+                42.3322063
+              ],
+              [
+                -71.0408718,
+                42.3321544
+              ],
+              [
+                -71.0408602,
+                42.331799
+              ],
+              [
+                -71.0408485,
+                42.3314436
+              ],
+              [
+                -71.0408465,
+                42.331385
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Springer Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250604002",
+            "debug_color": "#9f2c85",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Shamrock Pub"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 17,
+    "centroid_lat": 42.33582,
+    "centroid_lng": -71.046006,
+    "radius_m": 155.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 9,
+      "office": 1,
+      "food_drink": 5,
+      "finance": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Capo",
+      "Fat Baby",
+      "Stats Bar & Grille",
+      "PS Gourmet",
+      "Eastern Bank",
+      "G Town",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3321544,
+      "lng": -71.0408718,
+      "heading": 178.6,
+      "corridor_idx": 6,
+      "road_name": "Springer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.331799,
+      "lng": -71.0408602,
+      "heading": 178.6,
+      "corridor_idx": 6,
+      "road_name": "Springer Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3314436,
+      "lng": -71.0408485,
+      "heading": 178.6,
+      "corridor_idx": 6,
+      "road_name": "Springer Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Springer Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:02Z"
+}

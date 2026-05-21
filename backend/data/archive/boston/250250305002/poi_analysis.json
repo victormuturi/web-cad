@@ -1,0 +1,1117 @@
+{
+  "geoid": "250250305002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.36515326621751,
+    "lng": -71.05202475340728
+  },
+  "income": 0,
+  "total_pois": 999,
+  "commercial_pois": 328,
+  "commercial_ratio": 0.328,
+  "poi_composition": {
+    "civic": 15,
+    "recreation": 158,
+    "food_drink": 140,
+    "other": 496,
+    "retail": 140,
+    "finance": 14,
+    "services": 9,
+    "transit": 2,
+    "entertainment": 5,
+    "office": 20
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 84,
+      "centroid_lat": 42.363799,
+      "centroid_lng": -71.054901,
+      "radius_m": 204.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 52,
+        "retail": 17,
+        "services": 7,
+        "finance": 6,
+        "office": 2
+      },
+      "road_name": "Powers Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520996,
+                42.3657475
+              ],
+              [
+                -71.0520978,
+                42.3657678
+              ],
+              [
+                -71.0520842,
+                42.3659175
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Powers Court",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 84,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520842,
+                42.3659175
+              ],
+              [
+                -71.0514638,
+                42.3659505
+              ],
+              [
+                -71.0513862,
+                42.3659546
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Powers Court",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 84,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Quattro",
+        "Boston Common Coffee Co.",
+        "Terramia Ristorante",
+        "Gennaro's",
+        "Bella Vista",
+        "Bricco",
+        "Caff\u00e9 Pompei",
+        "Caff\u00e9 Vittoria",
+        "Carmelina's",
+        "Modern Pastry"
+      ]
+    },
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.365208,
+      "centroid_lng": -71.060813,
+      "radius_m": 172.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 2,
+        "food_drink": 14,
+        "services": 2,
+        "retail": 10,
+        "entertainment": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Santander",
+        "The Fours",
+        "Sullivan's Tap",
+        "Hurricane's at the Garden",
+        "Boston Sports Grille",
+        "CVS Pharmacy",
+        "Halftime Pizza",
+        "Hilton's Tent City",
+        "Unknown",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.359385,
+      "centroid_lng": -71.050959,
+      "radius_m": 179.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 13,
+        "retail": 12,
+        "finance": 2,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ben & Jerry",
+        "Koko Coffee",
+        "Legal Sea Foods",
+        "Bluebikes",
+        "Bier Bar",
+        "Tia's",
+        "Central Snack Bar",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.364272,
+      "centroid_lng": -71.051114,
+      "radius_m": 208.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 20,
+        "food_drink": 7
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520842,
+                42.3659175
+              ],
+              [
+                -71.0514638,
+                42.3659505
+              ],
+              [
+                -71.0513862,
+                42.3659546
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520996,
+                42.3657475
+              ],
+              [
+                -71.0520978,
+                42.3657678
+              ],
+              [
+                -71.0520842,
+                42.3659175
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 27,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Boston Sail Loft",
+        "Starbucks",
+        "The Daily Catch",
+        "Sunny Girl",
+        "The Red Fox",
+        "Salon Mirabella",
+        "Golden Goose Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.360492,
+      "centroid_lng": -71.054137,
+      "radius_m": 185.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 8,
+        "retail": 17
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ned Devines",
+        "Urban AdvenTours",
+        "Urban Cycles",
+        "Pepper Palace",
+        "Best of Boston",
+        "Wagamama",
+        "Dick\u2019s last resort",
+        "Boston Chowda",
+        "Sunglass Hut",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.359972,
+      "centroid_lng": -71.056517,
+      "radius_m": 187.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 14,
+        "finance": 3,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Zo Greek",
+        "White Bull Tavern",
+        "Clarke's",
+        "Abercrombie & Fitch",
+        "Anthem",
+        "Cheers Faneuil Hall",
+        "Bill Rodgers Running Center",
+        "Bertucci's",
+        "TD Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.359224,
+      "centroid_lng": -71.053968,
+      "radius_m": 137.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 8,
+        "entertainment": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "The Black Rose",
+        "The Ginger Man",
+        "Coogan\u2018s",
+        "Urban Outfitters",
+        "Dunkin'",
+        "Bostonia Public House",
+        "Unknown",
+        "Unknown",
+        "7-Eleven"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.367288,
+      "centroid_lng": -71.05372,
+      "radius_m": 201.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 12
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520996,
+                42.3657475
+              ],
+              [
+                -71.0520978,
+                42.3657678
+              ],
+              [
+                -71.0520842,
+                42.3659175
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520842,
+                42.3659175
+              ],
+              [
+                -71.0514638,
+                42.3659505
+              ],
+              [
+                -71.0513862,
+                42.3659546
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lil Italy",
+        "Unknown",
+        "Lucia Ristorante",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.361417,
+      "centroid_lng": -71.056405,
+      "radius_m": 150.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 9,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Bell in Hand",
+        "Union Oyster House",
+        "Durty Nelly's",
+        "The Green Dragon Tavern",
+        "Michal Negrin",
+        "Boston Pewter Company",
+        "MIJA Cantina",
+        "The Point",
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.366663,
+      "centroid_lng": -71.051484,
+      "radius_m": 112.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 12
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520842,
+                42.3659175
+              ],
+              [
+                -71.0514638,
+                42.3659505
+              ],
+              [
+                -71.0513862,
+                42.3659546
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520996,
+                42.3657475
+              ],
+              [
+                -71.0520978,
+                42.3657678
+              ],
+              [
+                -71.0520842,
+                42.3659175
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250250305002",
+            "debug_color": "#1abdc8",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Battery Wharf Grille",
+        "Caf\u00e9 Amalfi",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.367409,
+      "centroid_lng": -71.059002,
+      "radius_m": 165.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 3,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Night Shift Brewing",
+        "Row House",
+        "Alcove",
+        "Caff\u00e9 Ducali",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Title Boxing Club (North Station)"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.368565,
+      "centroid_lng": -71.055059,
+      "radius_m": 157.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coast Guard Exchange",
+        "Unknown",
+        "Andrew P. Puopolo Junior Athletic Field",
+        "Langone Park Basketball Court",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.366282,
+      "centroid_lng": -71.056836,
+      "radius_m": 149.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Pizzeria Regina",
+        "Theo's Cozy Corner",
+        "Massimino's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.368387,
+      "centroid_lng": -71.056132,
+      "radius_m": 90.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Langone Little League Baseball Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.363767,
+      "centroid_lng": -71.059291,
+      "radius_m": 61.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Grand Canal",
+        "AlphaGraphics",
+        "The Ski Monster",
+        "City Winery",
+        "Cuppacoffee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.361801,
+      "centroid_lng": -71.050854,
+      "radius_m": 24.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Joe's American Grill",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.360441,
+      "centroid_lng": -71.04914,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 84,
+    "centroid_lat": 42.363799,
+    "centroid_lng": -71.054901,
+    "radius_m": 204.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 52,
+      "retail": 17,
+      "services": 7,
+      "finance": 6,
+      "office": 2
+    },
+    "road_name": "Powers Court",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0520996,
+              42.3657475
+            ],
+            [
+              -71.0520978,
+              42.3657678
+            ],
+            [
+              -71.0520842,
+              42.3659175
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Powers Court",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 84,
+          "geoid": "250250305002",
+          "debug_color": "#1abdc8",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0520842,
+              42.3659175
+            ],
+            [
+              -71.0514638,
+              42.3659505
+            ],
+            [
+              -71.0513862,
+              42.3659546
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Powers Court",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 84,
+          "geoid": "250250305002",
+          "debug_color": "#1abdc8",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Quattro",
+      "Boston Common Coffee Co.",
+      "Terramia Ristorante",
+      "Gennaro's",
+      "Bella Vista",
+      "Bricco",
+      "Caff\u00e9 Pompei",
+      "Caff\u00e9 Vittoria",
+      "Carmelina's",
+      "Modern Pastry"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3657504,
+      "lng": -71.0520993,
+      "heading": 3.7,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3657533,
+      "lng": -71.0520991,
+      "heading": 3.7,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3657562,
+      "lng": -71.0520988,
+      "heading": 3.7,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3657591,
+      "lng": -71.0520986,
+      "heading": 3.7,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.365762,
+      "lng": -71.0520983,
+      "heading": 3.7,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3657649,
+      "lng": -71.0520981,
+      "heading": 3.7,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3657678,
+      "lng": -71.0520978,
+      "heading": 3.8,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3657892,
+      "lng": -71.0520959,
+      "heading": 3.8,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3658106,
+      "lng": -71.0520939,
+      "heading": 3.8,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.365832,
+      "lng": -71.052092,
+      "heading": 3.8,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3658533,
+      "lng": -71.05209,
+      "heading": 3.8,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3658747,
+      "lng": -71.0520881,
+      "heading": 3.8,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3658961,
+      "lng": -71.0520861,
+      "heading": 3.8,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659222,
+      "lng": -71.0519956,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659269,
+      "lng": -71.0519069,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659316,
+      "lng": -71.0518183,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659364,
+      "lng": -71.0517297,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659411,
+      "lng": -71.0516411,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659458,
+      "lng": -71.0515524,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659505,
+      "lng": -71.0514638,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659511,
+      "lng": -71.0514527,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659517,
+      "lng": -71.0514416,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659523,
+      "lng": -71.0514305,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659528,
+      "lng": -71.0514195,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659534,
+      "lng": -71.0514084,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.365954,
+      "lng": -71.0513973,
+      "heading": 85.9,
+      "corridor_idx": 0,
+      "road_name": "Powers Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3659307,
+      "lng": -71.051836,
+      "heading": 85.9,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3659439,
+      "lng": -71.0515879,
+      "heading": 85.9,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3659513,
+      "lng": -71.0514483,
+      "heading": 85.9,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.365953,
+      "lng": -71.0514172,
+      "heading": 85.9,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3657556,
+      "lng": -71.0520989,
+      "heading": 3.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3657637,
+      "lng": -71.0520982,
+      "heading": 3.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3657977,
+      "lng": -71.0520951,
+      "heading": 3.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3658576,
+      "lng": -71.0520896,
+      "heading": 3.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.365761,
+      "lng": -71.0520984,
+      "heading": 3.7,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3658177,
+      "lng": -71.0520933,
+      "heading": 3.8,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3659395,
+      "lng": -71.0516706,
+      "heading": 85.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3659519,
+      "lng": -71.0514379,
+      "heading": 85.9,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3659395,
+      "lng": -71.0516706,
+      "heading": 85.9,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3659519,
+      "lng": -71.0514379,
+      "heading": 85.9,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.365761,
+      "lng": -71.0520984,
+      "heading": 3.7,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3658177,
+      "lng": -71.0520933,
+      "heading": 3.8,
+      "corridor_idx": 9,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Powers Court",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:05Z"
+}

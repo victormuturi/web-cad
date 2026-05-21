@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* DATUM — base stylesheet */
+/* Design tokens and all global styles live in design-system.css */
+@import './styles/design-system.css';
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+@keyframes slideRightFade {
+  0% { opacity: 0; transform: translateX(-10px); }
+  100% { opacity: 1; transform: translateX(0); }
+}

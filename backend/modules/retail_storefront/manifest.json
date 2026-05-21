@@ -1,0 +1,12 @@
+{
+  "id": "retail_storefront",
+  "name": "Retail Storefront Analysis",
+  "version": "0.1.0",
+  "status": "placeholder",
+  "description": "Analyzes retail storefront character, signage, window displays, and ground-floor activation using SAM 3 object detection and Mask2Former segmentation.",
+  "icon": "ShoppingBag",
+  "color": "#F97316",
+  "causal_nodes": ["commercialViability", "entranceFrequency", "groundFloorActivation", "frontageTransparency"],
+  "requires_gsv": true,
+  "requires_sam3": true
+}

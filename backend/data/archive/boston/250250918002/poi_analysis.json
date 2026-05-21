@@ -1,0 +1,262 @@
+{
+  "geoid": "250250918002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.3073725219435,
+    "lng": -71.06990708085813
+  },
+  "income": 0,
+  "total_pois": 52,
+  "commercial_pois": 8,
+  "commercial_ratio": 0.154,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 12,
+    "other": 8,
+    "recreation": 23,
+    "retail": 3,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.310227,
+      "centroid_lng": -71.075717,
+      "radius_m": 82.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303772,
+      "centroid_lng": -71.070792,
+      "radius_m": 37.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.310303,
+      "centroid_lng": -71.073501,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Columbia Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.072638,
+                42.309393
+              ],
+              [
+                -71.072519,
+                42.309344
+              ],
+              [
+                -71.072204,
+                42.309231
+              ],
+              [
+                -71.0720203,
+                42.3091666
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250918002",
+            "debug_color": "#502174",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304696,
+      "centroid_lng": -71.06838,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Food Co-op"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.310227,
+    "centroid_lng": -71.075717,
+    "radius_m": 82.2,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3093817,
+      "lng": -71.0726105,
+      "heading": 119.1,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3093704,
+      "lng": -71.0725831,
+      "heading": 119.1,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3093591,
+      "lng": -71.0725556,
+      "heading": 119.1,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3093478,
+      "lng": -71.0725282,
+      "heading": 119.1,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3093266,
+      "lng": -71.0724705,
+      "heading": 115.9,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3093005,
+      "lng": -71.0723978,
+      "heading": 115.9,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092745,
+      "lng": -71.0723252,
+      "heading": 115.9,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092484,
+      "lng": -71.0722525,
+      "heading": 115.9,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.309226,
+      "lng": -71.0721899,
+      "heading": 115.4,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3092112,
+      "lng": -71.0721475,
+      "heading": 115.4,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091963,
+      "lng": -71.0721051,
+      "heading": 115.4,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3091815,
+      "lng": -71.0720627,
+      "heading": 115.4,
+      "corridor_idx": 3,
+      "road_name": "Columbia Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Columbia Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:09Z"
+}

@@ -1,0 +1,866 @@
+{
+  "geoid": "250250811012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32607393464703,
+    "lng": -71.11248771103652
+  },
+  "income": 0,
+  "total_pois": 216,
+  "commercial_pois": 88,
+  "commercial_ratio": 0.407,
+  "poi_composition": {
+    "recreation": 52,
+    "civic": 17,
+    "services": 9,
+    "food_drink": 20,
+    "other": 58,
+    "retail": 40,
+    "finance": 1,
+    "transit": 1,
+    "office": 18
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.321752,
+      "centroid_lng": -71.110035,
+      "radius_m": 188.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 3,
+        "retail": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Mike and Patty's",
+        "El Esquina Del Sabor",
+        "Jamaica Plain Laundry Centre",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.319891,
+      "centroid_lng": -71.111467,
+      "radius_m": 119.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "food_drink": 3,
+        "retail": 5,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Zesto's Pizza and Grille",
+        "Life Alive",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "7-Eleven",
+        "Tres Gatos"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.331404,
+      "centroid_lng": -71.111797,
+      "radius_m": 212.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "services": 1,
+        "food_drink": 4,
+        "office": 1
+      },
+      "road_name": "South Huntington Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1107313,
+                42.328392
+              ],
+              [
+                -71.1107227,
+                42.3284846
+              ],
+              [
+                -71.1107222,
+                42.3284992
+              ],
+              [
+                -71.1107216,
+                42.3285139
+              ],
+              [
+                -71.1107212,
+                42.328549
+              ],
+              [
+                -71.1107229,
+                42.3286168
+              ],
+              [
+                -71.1107227,
+                42.3286215
+              ],
+              [
+                -71.1107241,
+                42.3286605
+              ],
+              [
+                -71.1107244,
+                42.3286746
+              ]
+            ]
+          },
+          "properties": {
+            "name": "South Huntington Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250811012",
+            "debug_color": "#25b05b",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1107546,
+                42.328252
+              ],
+              [
+                -71.1107453,
+                42.328301
+              ],
+              [
+                -71.110737,
+                42.3283442
+              ],
+              [
+                -71.1107313,
+                42.328392
+              ]
+            ]
+          },
+          "properties": {
+            "name": "South Huntington Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250811012",
+            "debug_color": "#25b05b",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1114018,
+                42.3265372
+              ],
+              [
+                -71.1113227,
+                42.3266918
+              ],
+              [
+                -71.111291,
+                42.3267546
+              ],
+              [
+                -71.1112581,
+                42.3268194
+              ],
+              [
+                -71.1111803,
+                42.3269882
+              ],
+              [
+                -71.1110753,
+                42.3272344
+              ],
+              [
+                -71.1110076,
+                42.3274028
+              ],
+              [
+                -71.1109303,
+                42.3276196
+              ],
+              [
+                -71.1109151,
+                42.3276645
+              ],
+              [
+                -71.1108482,
+                42.327871
+              ],
+              [
+                -71.1108148,
+                42.3279868
+              ],
+              [
+                -71.1107903,
+                42.3280883
+              ],
+              [
+                -71.1107546,
+                42.328252
+              ]
+            ]
+          },
+          "properties": {
+            "name": "South Huntington Avenue",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 10,
+            "geoid": "250250811012",
+            "debug_color": "#25b05b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Citgo",
+        "Dunkin'",
+        "Subway",
+        "Wok n Tak",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Caf\u00e9 La Paz",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.332056,
+      "centroid_lng": -71.113916,
+      "radius_m": 104.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "The Punch Bowl Tavern",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.330132,
+      "centroid_lng": -71.115652,
+      "radius_m": 106.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brookhouse Dental",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.324945,
+      "centroid_lng": -71.120858,
+      "radius_m": 173.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "High Street Veterans"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.32444,
+      "centroid_lng": -71.11811,
+      "radius_m": 105.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.322941,
+      "centroid_lng": -71.104764,
+      "radius_m": 79.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dr. Dental",
+        "Fernandez Barbershop",
+        "Gondres Bakery  & Cafeteria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322549,
+      "centroid_lng": -71.106691,
+      "radius_m": 12.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Old Havanna",
+        "Pimentel Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.320919,
+      "centroid_lng": -71.119108,
+      "radius_m": 57.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.325487,
+      "centroid_lng": -71.113239,
+      "radius_m": 89.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1114979,
+                42.3263675
+              ],
+              [
+                -71.1114526,
+                42.3264424
+              ],
+              [
+                -71.1114018,
+                42.3265372
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250811012",
+            "debug_color": "#25b05b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.326696,
+      "centroid_lng": -71.114436,
+      "radius_m": 20.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Daisy Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.328103,
+      "centroid_lng": -71.111039,
+      "radius_m": 28.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1107546,
+                42.328252
+              ],
+              [
+                -71.1107453,
+                42.328301
+              ],
+              [
+                -71.110737,
+                42.3283442
+              ],
+              [
+                -71.1107313,
+                42.328392
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250811012",
+            "debug_color": "#25b05b",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1107313,
+                42.328392
+              ],
+              [
+                -71.1107227,
+                42.3284846
+              ],
+              [
+                -71.1107222,
+                42.3284992
+              ],
+              [
+                -71.1107216,
+                42.3285139
+              ],
+              [
+                -71.1107212,
+                42.328549
+              ],
+              [
+                -71.1107229,
+                42.3286168
+              ],
+              [
+                -71.1107227,
+                42.3286215
+              ],
+              [
+                -71.1107241,
+                42.3286605
+              ],
+              [
+                -71.1107244,
+                42.3286746
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250811012",
+            "debug_color": "#25b05b",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1114018,
+                42.3265372
+              ],
+              [
+                -71.1113227,
+                42.3266918
+              ],
+              [
+                -71.111291,
+                42.3267546
+              ],
+              [
+                -71.1112581,
+                42.3268194
+              ],
+              [
+                -71.1111803,
+                42.3269882
+              ],
+              [
+                -71.1110753,
+                42.3272344
+              ],
+              [
+                -71.1110076,
+                42.3274028
+              ],
+              [
+                -71.1109303,
+                42.3276196
+              ],
+              [
+                -71.1109151,
+                42.3276645
+              ],
+              [
+                -71.1108482,
+                42.327871
+              ],
+              [
+                -71.1108148,
+                42.3279868
+              ],
+              [
+                -71.1107903,
+                42.3280883
+              ],
+              [
+                -71.1107546,
+                42.328252
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250811012",
+            "debug_color": "#25b05b",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Sherrill House"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325002,
+      "centroid_lng": -71.105017,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.332932,
+      "centroid_lng": -71.110267,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.321204,
+      "centroid_lng": -71.116371,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.328643,
+      "centroid_lng": -71.103429,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.321752,
+    "centroid_lng": -71.110035,
+    "radius_m": 188.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 11,
+      "services": 3,
+      "retail": 11
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Across The Border",
+      "Brendan Behan Pub",
+      "Top Mix Bar & Kitchen JP",
+      "Ethiopian Cafe",
+      "Blue Nilea",
+      "Mike and Patty's",
+      "El Esquina Del Sabor",
+      "Jamaica Plain Laundry Centre",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3284992,
+      "lng": -71.1107222,
+      "heading": 1.7,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.328549,
+      "lng": -71.1107212,
+      "heading": 358.9,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3286215,
+      "lng": -71.1107227,
+      "heading": 358.5,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3282887,
+      "lng": -71.1107476,
+      "heading": 8.0,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3283226,
+      "lng": -71.1107411,
+      "heading": 8.1,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3283561,
+      "lng": -71.1107356,
+      "heading": 5.0,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3268194,
+      "lng": -71.1112581,
+      "heading": 18.8,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3274028,
+      "lng": -71.1110076,
+      "heading": 14.8,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.327871,
+      "lng": -71.1108482,
+      "heading": 12.0,
+      "corridor_idx": 2,
+      "road_name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3264174,
+      "lng": -71.1114677,
+      "heading": 24.1,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.326474,
+      "lng": -71.1114357,
+      "heading": 21.6,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3283226,
+      "lng": -71.1107411,
+      "heading": 8.1,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.328549,
+      "lng": -71.1107212,
+      "heading": 358.9,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "South Huntington Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:12Z"
+}

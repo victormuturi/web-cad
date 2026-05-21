@@ -1,0 +1,417 @@
+{
+  "geoid": "250251401052",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.265845865718454,
+    "lng": -71.12059051908231
+  },
+  "income": 0,
+  "total_pois": 23,
+  "commercial_pois": 7,
+  "commercial_ratio": 0.304,
+  "poi_composition": {
+    "civic": 4,
+    "food_drink": 1,
+    "finance": 1,
+    "retail": 1,
+    "other": 4,
+    "recreation": 8,
+    "office": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.266876,
+      "centroid_lng": -71.12069,
+      "radius_m": 145.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "finance": 1,
+        "retail": 1
+      },
+      "road_name": "Greenwood Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1207696,
+                42.2659537
+              ],
+              [
+                -71.1207932,
+                42.2658729
+              ],
+              [
+                -71.1207941,
+                42.2658606
+              ],
+              [
+                -71.1207985,
+                42.2658037
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Greenwood Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251401052",
+            "debug_color": "#7d7af3",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.121826,
+                42.265981
+              ],
+              [
+                -71.1211911,
+                42.2659044
+              ],
+              [
+                -71.121063,
+                42.265889
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Greenwood Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251401052",
+            "debug_color": "#7d7af3",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.121063,
+                42.265889
+              ],
+              [
+                -71.1208579,
+                42.2658325
+              ],
+              [
+                -71.1207985,
+                42.2658037
+              ],
+              [
+                -71.1207543,
+                42.2657822
+              ],
+              [
+                -71.119909,
+                42.265272
+              ],
+              [
+                -71.119703,
+                42.265145
+              ],
+              [
+                -71.119202,
+                42.264834
+              ],
+              [
+                -71.1186066,
+                42.2644723
+              ],
+              [
+                -71.1184589,
+                42.2643877
+              ],
+              [
+                -71.1182626,
+                42.2642886
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Greenwood Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251401052",
+            "debug_color": "#7d7af3",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Pizza Hut",
+        "Unknown",
+        "Neighborhood Convenience Store"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.263636,
+      "centroid_lng": -71.113788,
+      "radius_m": 25.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271312,
+      "centroid_lng": -71.12409,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.266876,
+    "centroid_lng": -71.12069,
+    "radius_m": 145.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 1,
+      "finance": 1,
+      "retail": 1
+    },
+    "road_name": "Greenwood Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1207696,
+              42.2659537
+            ],
+            [
+              -71.1207932,
+              42.2658729
+            ],
+            [
+              -71.1207941,
+              42.2658606
+            ],
+            [
+              -71.1207985,
+              42.2658037
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Greenwood Avenue",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251401052",
+          "debug_color": "#7d7af3",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.121826,
+              42.265981
+            ],
+            [
+              -71.1211911,
+              42.2659044
+            ],
+            [
+              -71.121063,
+              42.265889
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Greenwood Avenue",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251401052",
+          "debug_color": "#7d7af3",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.121063,
+              42.265889
+            ],
+            [
+              -71.1208579,
+              42.2658325
+            ],
+            [
+              -71.1207985,
+              42.2658037
+            ],
+            [
+              -71.1207543,
+              42.2657822
+            ],
+            [
+              -71.119909,
+              42.265272
+            ],
+            [
+              -71.119703,
+              42.265145
+            ],
+            [
+              -71.119202,
+              42.264834
+            ],
+            [
+              -71.1186066,
+              42.2644723
+            ],
+            [
+              -71.1184589,
+              42.2643877
+            ],
+            [
+              -71.1182626,
+              42.2642886
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Greenwood Avenue",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 3,
+          "geoid": "250251401052",
+          "debug_color": "#7d7af3",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Pizza Hut",
+      "Unknown",
+      "Neighborhood Convenience Store"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2658931,
+      "lng": -71.1207873,
+      "heading": 192.2,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2658668,
+      "lng": -71.1207936,
+      "heading": 183.1,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2658464,
+      "lng": -71.1207952,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2659427,
+      "lng": -71.1215086,
+      "heading": 99.3,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2659044,
+      "lng": -71.1211911,
+      "heading": 99.2,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2658967,
+      "lng": -71.1211271,
+      "heading": 99.2,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2657983,
+      "lng": -71.1207875,
+      "heading": 123.3,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2652085,
+      "lng": -71.119806,
+      "heading": 129.8,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2645627,
+      "lng": -71.1187555,
+      "heading": 129.4,
+      "corridor_idx": 0,
+      "road_name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Greenwood Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:52Z"
+}

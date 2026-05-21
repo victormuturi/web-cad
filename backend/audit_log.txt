@@ -1,0 +1,76 @@
+/Users/omi/Desktop/CAD/venv/lib/python3.13/site-packages/pyogrio/raw.py:200: RuntimeWarning: driver GeoJSON does not support open option DRIVER
+  return ogr_read(
+--- GOVERNANCE & ACCURACY AUDIT (2 TRACTS / 4 IMGS EACH) ---
+Starting job governance_audit with STRICT limits: 2 Tracts Max
+[CityOrchestrator] Starting job governance_audit for Boston, MA
+[CityOrchestrator] Fetching income data for 665 tracts to filter...
+[STARTING] Images: 0 | Buffer: 0
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['95536', '25', '017', '300100'], ['95625', '25', '017', '301101']]
+[CityOrchestrator] Created income map with 352 keys.
+[CityOrchestrator] Sample key: 25017300100 -> 95536
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['94785', '25', '021', '400100'], ['97642', '25', '021', '400201']]
+[CityOrchestrator] Created income map with 153 keys.
+[CityOrchestrator] Sample key: 25021400100 -> 94785
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['123438', '25', '023', '500101'], ['123393', '25', '023', '500103']]
+[CityOrchestrator] Created income map with 110 keys.
+[CityOrchestrator] Sample key: 25023500101 -> 123438
+[CityOrchestrator] Census Response Rows: [['B19013_001E', 'state', 'county', 'tract'], ['123333', '25', '025', '000101'], ['105444', '25', '025', '000102']]
+[CityOrchestrator] Created income map with 216 keys.
+[CityOrchestrator] Sample key: 25025000101 -> 123333
+[CityOrchestrator] Applied strict limit: processing only top 2 tracts.
+[CityOrchestrator] Found 2 tracts with data. Estimated total images: 8
+[CityOrchestrator] Error in tract 250239900030: No data elements in server response. Check query location/filters and log.
+[CityOrchestrator] Skipping existing image: 42.279378_-71.060034_57.webp
+[CityOrchestrator] Skipping existing image: 42.279378_-71.060034_237.webp
+[CityOrchestrator] Skipping existing image: 42.279384_-71.059267_109.webp
+[CityOrchestrator] Skipping existing image: 42.279384_-71.059267_289.webp
+[CityOrchestrator] Job governance_audit completed. Total images archived: 4
+[COMPLETED] Images: 4 | Buffer: 0
+
+--- JOB COMPLETED ---
+Total Tract Folders in archive: 43
+TRACT 250251005004: Income Unknown
+TRACT 250251005003: Income Unknown
+TRACT 250251001002: Income Unknown
+TRACT 250250922004: Income Unknown
+TRACT 250251006014: Income Unknown
+TRACT 250251001003: Income Unknown
+TRACT 250251001004: Income Unknown
+TRACT 250251005002: Income Unknown
+TRACT 250251005005: Income Unknown
+TRACT 250251009001: Income Unknown
+TRACT 250251004002: Income Unknown
+TRACT 250251008001: Income Unknown
+TRACT 250251008006: Income Unknown
+TRACT 250250923002: Income Unknown
+TRACT 250251004004: Income Unknown
+TRACT 250251004003: Income Unknown
+TRACT 250250923003: Income Unknown
+TRACT 250251010021: Income Unknown
+TRACT 250250924001: Income Unknown
+TRACT 250251003001: Income Unknown
+TRACT 250251011021: Income Unknown
+TRACT 250251002001: Income Unknown
+TRACT 250251009003: Income Unknown
+TRACT 250251009004: Income Unknown
+TRACT 250251009002: Income Unknown
+TRACT 250251001007: Income Unknown
+TRACT 250251005001: Income Unknown
+TRACT 250251008005: Income Unknown
+TRACT 250251008002: Income Unknown
+TRACT 250250923001: Income Unknown
+TRACT 250251004001: Income Unknown
+TRACT 250251008003: Income Unknown
+TRACT 250251008004: Income Unknown
+TRACT 250251003003: Income Unknown
+TRACT 250251003004: Income Unknown
+TRACT 250251007005: Income Unknown
+TRACT 250251010023: Income Unknown
+TRACT 250251003002: Income Unknown
+TRACT 250251010022: Income Unknown
+TRACT 250251002002: Income Unknown
+TRACT 250251011022: Income Unknown
+TRACT 250251002003: Income Unknown
+TRACT 250251011023: Income Unknown
+
+--- FINAL AUDIT: PASS ---

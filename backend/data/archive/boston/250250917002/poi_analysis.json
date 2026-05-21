@@ -1,0 +1,284 @@
+{
+  "geoid": "250250917002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30470836248701,
+    "lng": -71.06680634958431
+  },
+  "income": 0,
+  "total_pois": 76,
+  "commercial_pois": 28,
+  "commercial_ratio": 0.368,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 13,
+    "food_drink": 10,
+    "other": 10,
+    "retail": 16,
+    "recreation": 24,
+    "office": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.299828,
+      "centroid_lng": -71.061075,
+      "radius_m": 152.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blarney Stone",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "AKOKO - Coco Leaf Dorchester",
+        "Boston Gun & Rifle",
+        "McDonald's",
+        "Target",
+        "Just Book-ish"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.301794,
+      "centroid_lng": -71.059838,
+      "radius_m": 84.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Homestead bakery & cafe",
+        "Domino's",
+        "D'Bennys Subs & More",
+        "Foodland Supermarket",
+        "Thai Oishi",
+        "7-Eleven"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.305532,
+      "centroid_lng": -71.058833,
+      "radius_m": 126.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blend",
+        "Ph\u1edf L\u00ea Restaurant",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303772,
+      "centroid_lng": -71.070792,
+      "radius_m": 37.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.307916,
+      "centroid_lng": -71.05849,
+      "radius_m": 20.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303936,
+      "centroid_lng": -71.059066,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ph\u1edf H\u00f2a"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304696,
+      "centroid_lng": -71.06838,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Speedwell Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.068415,
+                42.303828
+              ],
+              [
+                -71.067974,
+                42.303966
+              ],
+              [
+                -71.067068,
+                42.304193
+              ],
+              [
+                -71.066754,
+                42.304275
+              ],
+              [
+                -71.066148,
+                42.304441
+              ],
+              [
+                -71.06576,
+                42.304553
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Speedwell Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250917002",
+            "debug_color": "#71b933",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dorchester Food Co-op"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.299828,
+    "centroid_lng": -71.061075,
+    "radius_m": 152.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 5,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Blarney Stone",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "AKOKO - Coco Leaf Dorchester",
+      "Boston Gun & Rifle",
+      "McDonald's",
+      "Target",
+      "Just Book-ish"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.303966,
+      "lng": -71.067974,
+      "heading": 71.3,
+      "corridor_idx": 7,
+      "road_name": "Speedwell Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.304193,
+      "lng": -71.067068,
+      "heading": 70.6,
+      "corridor_idx": 7,
+      "road_name": "Speedwell Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.304275,
+      "lng": -71.066754,
+      "heading": 69.7,
+      "corridor_idx": 7,
+      "road_name": "Speedwell Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.304441,
+      "lng": -71.066148,
+      "heading": 68.7,
+      "corridor_idx": 7,
+      "road_name": "Speedwell Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Speedwell Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:05Z"
+}

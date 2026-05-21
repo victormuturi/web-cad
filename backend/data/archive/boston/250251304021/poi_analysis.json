@@ -1,0 +1,494 @@
+{
+  "geoid": "250251304021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27017360929546,
+    "lng": -71.16864136626047
+  },
+  "income": 0,
+  "total_pois": 56,
+  "commercial_pois": 19,
+  "commercial_ratio": 0.339,
+  "poi_composition": {
+    "civic": 4,
+    "other": 10,
+    "food_drink": 7,
+    "office": 9,
+    "services": 3,
+    "recreation": 23
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.265636,
+      "centroid_lng": -71.168554,
+      "radius_m": 172.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 2,
+        "office": 1
+      },
+      "road_name": "Eastwood Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1697757,
+                42.2675009
+              ],
+              [
+                -71.1697113,
+                42.2675498
+              ],
+              [
+                -71.1696328,
+                42.2676094
+              ],
+              [
+                -71.1694307,
+                42.2677763
+              ],
+              [
+                -71.1693814,
+                42.2678268
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eastwood Place",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 8,
+            "geoid": "250251304021",
+            "debug_color": "#e7b726",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Burger King",
+        "Taco Bell",
+        "Popeyes",
+        "Parkway Toyota of Boston",
+        "Burger King",
+        "McDonald's",
+        "Parkway Honda",
+        "Inclusive Fitness"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.272271,
+      "centroid_lng": -71.174893,
+      "radius_m": 25.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.271094,
+      "centroid_lng": -71.172752,
+      "radius_m": 86.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Spring Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1723504,
+                42.2717743
+              ],
+              [
+                -71.1725041,
+                42.271649
+              ],
+              [
+                -71.1725275,
+                42.2716299
+              ],
+              [
+                -71.1725995,
+                42.2715704
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Spring Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251304021",
+            "debug_color": "#e7b726",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1723504,
+                42.2717743
+              ],
+              [
+                -71.1721406,
+                42.2719487
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Spring Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251304021",
+            "debug_color": "#e7b726",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1721406,
+                42.2719487
+              ],
+              [
+                -71.1719835,
+                42.2720829
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Spring Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251304021",
+            "debug_color": "#e7b726",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Waterford's",
+        "Joe\u2019s 320 Cafe"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.26766,
+      "centroid_lng": -71.167449,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Northdale Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.166994,
+                42.2686505
+              ],
+              [
+                -71.166878,
+                42.269132
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Northdale Terrace",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251304021",
+            "debug_color": "#e7b726",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Habitat for Humanity ReStore"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.263198,
+      "centroid_lng": -71.167898,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Waves Car Wash"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.265651,
+      "centroid_lng": -71.17487,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.265636,
+    "centroid_lng": -71.168554,
+    "radius_m": 172.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 5,
+      "services": 2,
+      "office": 1
+    },
+    "road_name": "Eastwood Place",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1697757,
+              42.2675009
+            ],
+            [
+              -71.1697113,
+              42.2675498
+            ],
+            [
+              -71.1696328,
+              42.2676094
+            ],
+            [
+              -71.1694307,
+              42.2677763
+            ],
+            [
+              -71.1693814,
+              42.2678268
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Eastwood Place",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 8,
+          "geoid": "250251304021",
+          "debug_color": "#e7b726",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Burger King",
+      "Taco Bell",
+      "Popeyes",
+      "Parkway Toyota of Boston",
+      "Burger King",
+      "McDonald's",
+      "Parkway Honda",
+      "Inclusive Fitness"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2675159,
+      "lng": -71.1697559,
+      "heading": 44.3,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.267531,
+      "lng": -71.1697361,
+      "heading": 44.3,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.267546,
+      "lng": -71.1697163,
+      "heading": 44.3,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2675636,
+      "lng": -71.1696932,
+      "heading": 44.3,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2675819,
+      "lng": -71.169669,
+      "heading": 44.3,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2676002,
+      "lng": -71.1696449,
+      "heading": 44.3,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2676351,
+      "lng": -71.1696017,
+      "heading": 41.9,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2676864,
+      "lng": -71.1695395,
+      "heading": 41.9,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2677378,
+      "lng": -71.1694773,
+      "heading": 41.9,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2677802,
+      "lng": -71.1694269,
+      "heading": 35.8,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2677957,
+      "lng": -71.1694117,
+      "heading": 35.8,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2678113,
+      "lng": -71.1693966,
+      "heading": 35.8,
+      "corridor_idx": 0,
+      "road_name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2716394,
+      "lng": -71.1725158,
+      "heading": 222.2,
+      "corridor_idx": 2,
+      "road_name": "Spring Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2718615,
+      "lng": -71.1722455,
+      "heading": 41.7,
+      "corridor_idx": 2,
+      "road_name": "Spring Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2720158,
+      "lng": -71.172062,
+      "heading": 40.9,
+      "corridor_idx": 2,
+      "road_name": "Spring Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.268811,
+      "lng": -71.1669553,
+      "heading": 10.1,
+      "corridor_idx": 3,
+      "road_name": "Northdale Terrace",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2689715,
+      "lng": -71.1669167,
+      "heading": 10.1,
+      "corridor_idx": 3,
+      "road_name": "Northdale Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Eastwood Place",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Spring Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Northdale Terrace",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:43Z"
+}

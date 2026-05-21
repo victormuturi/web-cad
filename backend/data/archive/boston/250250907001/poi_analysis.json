@@ -1,0 +1,1230 @@
+{
+  "geoid": "250250907001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.321822971890036,
+    "lng": -71.05485514022531
+  },
+  "income": 0,
+  "total_pois": 148,
+  "commercial_pois": 69,
+  "commercial_ratio": 0.466,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 10,
+    "food_drink": 20,
+    "other": 30,
+    "retail": 20,
+    "recreation": 37,
+    "services": 3,
+    "finance": 2,
+    "office": 23,
+    "entertainment": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.325427,
+      "centroid_lng": -71.062402,
+      "radius_m": 115.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 9,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "TJ Maxx",
+        "Starbucks",
+        "The Pearl",
+        "Totto Ramen",
+        "Wahlburgers",
+        "110 Grill",
+        "Gyu-Kaku",
+        "Chipotle",
+        "Ulta Beauty",
+        "Carter's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.318991,
+      "centroid_lng": -71.056722,
+      "radius_m": 179.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": "Grafton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0567597,
+                42.3198644
+              ],
+              [
+                -71.0566653,
+                42.3198652
+              ],
+              [
+                -71.055838,
+                42.3198724
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Grafton Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "T&T Hair Salon",
+        "Cappy's Convenience",
+        "Unknown",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "Blue Bikes",
+        "The Banshee"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.32463,
+      "centroid_lng": -71.050825,
+      "radius_m": 168.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 10
+      },
+      "road_name": "Locust Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.054419,
+                42.3234189
+              ],
+              [
+                -71.0537439,
+                42.3234221
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Locust Street",
+            "highway": "unclassified",
+            "dominant_category": "office",
+            "poi_count": 10,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.327721,
+      "centroid_lng": -71.050906,
+      "radius_m": 156.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.328405,
+      "centroid_lng": -71.056499,
+      "radius_m": 65.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Baltic European Delicatessen",
+        "Cafe Polonia",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.321806,
+      "centroid_lng": -71.056727,
+      "radius_m": 164.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Columbia Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0561405,
+                42.3211221
+              ],
+              [
+                -71.0562388,
+                42.3210805
+              ],
+              [
+                -71.0562916,
+                42.321059
+              ],
+              [
+                -71.0563254,
+                42.3210427
+              ],
+              [
+                -71.056401,
+                42.3210079
+              ],
+              [
+                -71.056473,
+                42.3209731
+              ],
+              [
+                -71.0565115,
+                42.3209532
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0558618,
+                42.3212296
+              ],
+              [
+                -71.0559478,
+                42.3211982
+              ],
+              [
+                -71.0560446,
+                42.3211615
+              ],
+              [
+                -71.0561405,
+                42.3211221
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0554261,
+                42.3213614
+              ],
+              [
+                -71.0555937,
+                42.3213173
+              ],
+              [
+                -71.0557226,
+                42.3212764
+              ],
+              [
+                -71.0558618,
+                42.3212296
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0558576,
+                42.3211044
+              ],
+              [
+                -71.055774,
+                42.3211326
+              ],
+              [
+                -71.0556551,
+                42.3211677
+              ],
+              [
+                -71.0555133,
+                42.3212058
+              ],
+              [
+                -71.0553725,
+                42.3212412
+              ],
+              [
+                -71.0552286,
+                42.321275
+              ],
+              [
+                -71.0550852,
+                42.3213039
+              ],
+              [
+                -71.0549365,
+                42.3213291
+              ],
+              [
+                -71.0548285,
+                42.3213443
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0541649,
+                42.3215091
+              ],
+              [
+                -71.0542773,
+                42.3215078
+              ],
+              [
+                -71.0543877,
+                42.3215045
+              ],
+              [
+                -71.0545352,
+                42.3214974
+              ],
+              [
+                -71.0546962,
+                42.3214861
+              ],
+              [
+                -71.0548456,
+                42.3214706
+              ],
+              [
+                -71.0549969,
+                42.3214497
+              ],
+              [
+                -71.0551463,
+                42.3214216
+              ],
+              [
+                -71.0552976,
+                42.3213904
+              ],
+              [
+                -71.0554261,
+                42.3213614
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0548285,
+                42.3213443
+              ],
+              [
+                -71.0547139,
+                42.3213563
+              ],
+              [
+                -71.0546179,
+                42.3213654
+              ],
+              [
+                -71.0545233,
+                42.3213727
+              ],
+              [
+                -71.0544235,
+                42.3213793
+              ],
+              [
+                -71.0543104,
+                42.3213844
+              ],
+              [
+                -71.054271,
+                42.3213857
+              ],
+              [
+                -71.0541278,
+                42.321389
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0534473,
+                42.321509
+              ],
+              [
+                -71.0539401,
+                42.3215094
+              ],
+              [
+                -71.0541649,
+                42.3215091
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0541278,
+                42.321389
+              ],
+              [
+                -71.0531913,
+                42.3213978
+              ],
+              [
+                -71.0531116,
+                42.3213993
+              ],
+              [
+                -71.0530372,
+                42.3214015
+              ],
+              [
+                -71.0529755,
+                42.3214053
+              ],
+              [
+                -71.0529136,
+                42.3214105
+              ],
+              [
+                -71.0528518,
+                42.321419
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Euromart",
+        "Speedway"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31999,
+      "centroid_lng": -71.051346,
+      "radius_m": 162.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": "Moseley Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0541167,
+                42.3208813
+              ],
+              [
+                -71.0539773,
+                42.3209795
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Moseley Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0555577,
+                42.3189127
+              ],
+              [
+                -71.055487,
+                42.3192886
+              ],
+              [
+                -71.0554661,
+                42.3193726
+              ],
+              [
+                -71.0554386,
+                42.3194448
+              ],
+              [
+                -71.0554021,
+                42.3195192
+              ],
+              [
+                -71.0553512,
+                42.3195888
+              ],
+              [
+                -71.0546666,
+                42.3204782
+              ],
+              [
+                -71.0546298,
+                42.320526
+              ],
+              [
+                -71.054583,
+                42.3205739
+              ],
+              [
+                -71.0545233,
+                42.3206178
+              ],
+              [
+                -71.0541167,
+                42.3208813
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Moseley Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - JFK / UMASS Station",
+        "Santander",
+        "Blue Bikes"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.321788,
+      "centroid_lng": -71.061496,
+      "radius_m": 111.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Brewing Company",
+        "Dunkin'",
+        "224 Boston Street Neighborhood"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.318321,
+      "centroid_lng": -71.050797,
+      "radius_m": 12.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market Pharmacy",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318651,
+      "centroid_lng": -71.061098,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coleen's Flower Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324044,
+      "centroid_lng": -71.057023,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Buttonwood Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0559035,
+                42.3236058
+              ],
+              [
+                -71.0559028,
+                42.32339
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Buttonwood Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250907001",
+            "debug_color": "#5100d7",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Triangle Point Market"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.322078,
+      "centroid_lng": -71.047344,
+      "radius_m": 50.0,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tremont Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325812,
+      "centroid_lng": -71.049341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323021,
+      "centroid_lng": -71.050285,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.325427,
+    "centroid_lng": -71.062402,
+    "radius_m": 115.5,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 5,
+      "food_drink": 9,
+      "entertainment": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "TJ Maxx",
+      "Starbucks",
+      "The Pearl",
+      "Totto Ramen",
+      "Wahlburgers",
+      "110 Grill",
+      "Gyu-Kaku",
+      "Chipotle",
+      "Ulta Beauty",
+      "Carter's"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3198645,
+      "lng": -71.0567486,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198646,
+      "lng": -71.0567375,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198647,
+      "lng": -71.0567264,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198648,
+      "lng": -71.0567153,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198649,
+      "lng": -71.0567042,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.319865,
+      "lng": -71.0566931,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198651,
+      "lng": -71.056682,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198652,
+      "lng": -71.0566709,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198656,
+      "lng": -71.0566166,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198665,
+      "lng": -71.0565193,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198673,
+      "lng": -71.056422,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198682,
+      "lng": -71.0563246,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.319869,
+      "lng": -71.0562273,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198699,
+      "lng": -71.05613,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198707,
+      "lng": -71.0560327,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3198716,
+      "lng": -71.0559353,
+      "heading": 89.3,
+      "corridor_idx": 1,
+      "road_name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3234191,
+      "lng": -71.054374,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234193,
+      "lng": -71.054329,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234195,
+      "lng": -71.054284,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234198,
+      "lng": -71.054239,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.32342,
+      "lng": -71.054194,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234202,
+      "lng": -71.054149,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234204,
+      "lng": -71.054104,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234206,
+      "lng": -71.0540589,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234208,
+      "lng": -71.0540139,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.323421,
+      "lng": -71.0539689,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234212,
+      "lng": -71.0539239,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234215,
+      "lng": -71.0538789,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234217,
+      "lng": -71.0538339,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3234219,
+      "lng": -71.0537889,
+      "heading": 89.6,
+      "corridor_idx": 2,
+      "road_name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3210427,
+      "lng": -71.0563254,
+      "heading": 238.1,
+      "corridor_idx": 5,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3211799,
+      "lng": -71.0559962,
+      "heading": 242.9,
+      "corridor_idx": 5,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3212968,
+      "lng": -71.0556581,
+      "heading": 246.8,
+      "corridor_idx": 5,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3212412,
+      "lng": -71.0553725,
+      "heading": 72.4,
+      "corridor_idx": 5,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3214783,
+      "lng": -71.0547709,
+      "heading": 262.0,
+      "corridor_idx": 5,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.321376,
+      "lng": -71.0544734,
+      "heading": 84.9,
+      "corridor_idx": 5,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3215094,
+      "lng": -71.0539401,
+      "heading": 269.9,
+      "corridor_idx": 5,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.320914,
+      "lng": -71.0540702,
+      "heading": 46.4,
+      "corridor_idx": 6,
+      "road_name": "Moseley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3209468,
+      "lng": -71.0540238,
+      "heading": 46.4,
+      "corridor_idx": 6,
+      "road_name": "Moseley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3194696,
+      "lng": -71.0554264,
+      "heading": 19.9,
+      "corridor_idx": 6,
+      "road_name": "Moseley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3205101,
+      "lng": -71.0546421,
+      "heading": 29.7,
+      "corridor_idx": 6,
+      "road_name": "Moseley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3235339,
+      "lng": -71.0559033,
+      "heading": 179.9,
+      "corridor_idx": 11,
+      "road_name": "Buttonwood Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3234619,
+      "lng": -71.055903,
+      "heading": 179.9,
+      "corridor_idx": 11,
+      "road_name": "Buttonwood Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Grafton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Locust Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Moseley Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Buttonwood Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:40Z"
+}

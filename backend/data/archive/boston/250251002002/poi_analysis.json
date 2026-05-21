@@ -1,0 +1,255 @@
+{
+  "geoid": "250251002002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28273392799226,
+    "lng": -71.0866757766474
+  },
+  "income": 0,
+  "total_pois": 40,
+  "commercial_pois": 8,
+  "commercial_ratio": 0.2,
+  "poi_composition": {
+    "other": 6,
+    "civic": 13,
+    "recreation": 13,
+    "retail": 1,
+    "services": 1,
+    "office": 5,
+    "food_drink": 1
+  },
+  "dominant_usage": "civic",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.278118,
+      "centroid_lng": -71.09007,
+      "radius_m": 20.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283324,
+      "centroid_lng": -71.077875,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278637,
+      "centroid_lng": -71.080407,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Norfolk Hardware and Home Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281545,
+      "centroid_lng": -71.08772,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Norfolk Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0869641,
+                42.2816585
+              ],
+              [
+                -71.0870414,
+                42.2815708
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Norfolk Street",
+            "highway": "secondary",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251002002",
+            "debug_color": "#245578",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Walgreens"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280478,
+      "centroid_lng": -71.084132,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.278118,
+    "centroid_lng": -71.09007,
+    "radius_m": 20.6,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2816518,
+      "lng": -71.08697,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.281645,
+      "lng": -71.086976,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2816383,
+      "lng": -71.0869819,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2816315,
+      "lng": -71.0869879,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2816248,
+      "lng": -71.0869938,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.281618,
+      "lng": -71.0869998,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2816113,
+      "lng": -71.0870057,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2816045,
+      "lng": -71.0870117,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2815978,
+      "lng": -71.0870176,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.281591,
+      "lng": -71.0870236,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2815843,
+      "lng": -71.0870295,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2815775,
+      "lng": -71.0870355,
+      "heading": 213.1,
+      "corridor_idx": 3,
+      "road_name": "Norfolk Street",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Norfolk Street",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:32Z"
+}

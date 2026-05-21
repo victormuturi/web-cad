@@ -1,0 +1,872 @@
+{
+  "geoid": "250214001004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35012519685672,
+    "lng": -71.10891370463665
+  },
+  "income": 0,
+  "total_pois": 669,
+  "commercial_pois": 186,
+  "commercial_ratio": 0.278,
+  "poi_composition": {
+    "civic": 20,
+    "recreation": 102,
+    "office": 27,
+    "other": 361,
+    "food_drink": 58,
+    "retail": 89,
+    "services": 7,
+    "entertainment": 4,
+    "finance": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 34,
+      "centroid_lat": 42.349898,
+      "centroid_lng": -71.104692,
+      "radius_m": 149.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 23,
+        "entertainment": 1
+      },
+      "road_name": "Commonwealth Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.10904,
+                42.3502062
+              ],
+              [
+                -71.1088187,
+                42.3501795
+              ],
+              [
+                -71.1087423,
+                42.3501703
+              ],
+              [
+                -71.1067939,
+                42.3499362
+              ],
+              [
+                -71.1067392,
+                42.3499298
+              ],
+              [
+                -71.1065953,
+                42.3499108
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Commonwealth Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 34,
+            "geoid": "250214001004",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Warren Towers Dining Hall",
+        "City Convenience",
+        "Einstein Bros. Bagels",
+        "Bejing Cafe",
+        "Subway",
+        "Insomnia Cookies",
+        "University Grill and Pizza",
+        "Louie's Hair Cuts",
+        "Boston City Florist",
+        "Dugout Cafe"
+      ]
+    },
+    {
+      "poi_count": 29,
+      "centroid_lat": 42.350383,
+      "centroid_lng": -71.107933,
+      "radius_m": 157.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 17,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.10904,
+                42.3502062
+              ],
+              [
+                -71.1088187,
+                42.3501795
+              ],
+              [
+                -71.1087423,
+                42.3501703
+              ],
+              [
+                -71.1067939,
+                42.3499362
+              ],
+              [
+                -71.1067392,
+                42.3499298
+              ],
+              [
+                -71.1065953,
+                42.3499108
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 29,
+            "geoid": "250214001004",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1094485,
+                42.3502567
+              ],
+              [
+                -71.1091807,
+                42.3502235
+              ],
+              [
+                -71.10904,
+                42.3502062
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 29,
+            "geoid": "250214001004",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Nud Pob",
+        "Rhett's",
+        "Pavement Coffee",
+        "Starbucks",
+        "University Barber Shop",
+        "Bluebikes",
+        "BU Center for Antiracist Research",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 28,
+      "centroid_lat": 42.346086,
+      "centroid_lng": -71.107421,
+      "radius_m": 216.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 8,
+        "food_drink": 17,
+        "office": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.10904,
+                42.3502062
+              ],
+              [
+                -71.1088187,
+                42.3501795
+              ],
+              [
+                -71.1087423,
+                42.3501703
+              ],
+              [
+                -71.1067939,
+                42.3499362
+              ],
+              [
+                -71.1067392,
+                42.3499298
+              ],
+              [
+                -71.1065953,
+                42.3499108
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 28,
+            "geoid": "250214001004",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1094485,
+                42.3502567
+              ],
+              [
+                -71.1091807,
+                42.3502235
+              ],
+              [
+                -71.10904,
+                42.3502062
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 28,
+            "geoid": "250214001004",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tatte Bakery",
+        "Japonaise Bakery",
+        "Gyu-Kaku",
+        "Sol Azteca",
+        "Baby Cafe",
+        "Kyo Matcha",
+        "H Mart",
+        "Taberna de Haro",
+        "Sushi Express",
+        "Tbaar"
+      ]
+    },
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.34887,
+      "centroid_lng": -71.100878,
+      "radius_m": 202.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "office": 1,
+        "food_drink": 4,
+        "entertainment": 1,
+        "retail": 19
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Metcalf Center for Science and Engineering",
+        "Starbucks",
+        "Starbucks",
+        "Bread Winners ",
+        "Morse Auditorium",
+        "Bluebikes",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.351346,
+      "centroid_lng": -71.115876,
+      "radius_m": 138.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 8,
+        "retail": 5,
+        "services": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Buick Street Cafe",
+        "Loose Leafs",
+        "Otto's Pizza",
+        "Life Alive",
+        "Buick Street Market ",
+        "Sunset Cantina",
+        "CVS Pharmacy",
+        "Boston University Student Health Services",
+        "Taco Bell Cantina",
+        "Boston University Campus Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.350245,
+      "centroid_lng": -71.113868,
+      "radius_m": 151.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "services": 1,
+        "retail": 2,
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Mobil",
+        "Target",
+        "Boba Tea & Snow Ice House",
+        "Shan Hair",
+        "Ziggy Bombs Specialty Steak & Cheese Subs",
+        "Unknown",
+        "Joan & Edgar Booth Theatre"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.345556,
+      "centroid_lng": -71.112941,
+      "radius_m": 127.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.35124,
+      "centroid_lng": -71.099798,
+      "radius_m": 19.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Esplanade Exercise Course"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.354691,
+      "centroid_lng": -71.112868,
+      "radius_m": 155.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "TrekFit"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.353919,
+      "centroid_lng": -71.107017,
+      "radius_m": 132.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 1,
+        "retail": 4,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "W97 Theatre",
+        "Unknown",
+        "Unknown",
+        "Hyatt's Lending Library",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.355288,
+      "centroid_lng": -71.103895,
+      "radius_m": 105.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.347655,
+      "centroid_lng": -71.105821,
+      "radius_m": 27.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mei Mei",
+        "United States Postal Service",
+        "Domino's",
+        "Futago Udon",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.347277,
+      "centroid_lng": -71.104224,
+      "radius_m": 88.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Audubon",
+        "Blue Bikes - Buswell St. at Park Dr."
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.351154,
+      "centroid_lng": -71.109388,
+      "radius_m": 22.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1094485,
+                42.3502567
+              ],
+              [
+                -71.1091807,
+                42.3502235
+              ],
+              [
+                -71.10904,
+                42.3502062
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250214001004",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Basho"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345188,
+      "centroid_lng": -71.102149,
+      "radius_m": 88.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Atrius Health"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.357151,
+      "centroid_lng": -71.10821,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.348217,
+      "centroid_lng": -71.111226,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.349846,
+      "centroid_lng": -71.117234,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Egmont Street Veterans"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.34769,
+      "centroid_lng": -71.114124,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 34,
+    "centroid_lat": 42.349898,
+    "centroid_lng": -71.104692,
+    "radius_m": 149.1,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 10,
+      "retail": 23,
+      "entertainment": 1
+    },
+    "road_name": "Commonwealth Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.10904,
+              42.3502062
+            ],
+            [
+              -71.1088187,
+              42.3501795
+            ],
+            [
+              -71.1087423,
+              42.3501703
+            ],
+            [
+              -71.1067939,
+              42.3499362
+            ],
+            [
+              -71.1067392,
+              42.3499298
+            ],
+            [
+              -71.1065953,
+              42.3499108
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Commonwealth Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 34,
+          "geoid": "250214001004",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Warren Towers Dining Hall",
+      "City Convenience",
+      "Einstein Bros. Bagels",
+      "Bejing Cafe",
+      "Subway",
+      "Insomnia Cookies",
+      "University Grill and Pizza",
+      "Louie's Hair Cuts",
+      "Boston City Florist",
+      "Dugout Cafe"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3501895,
+      "lng": -71.1089017,
+      "heading": 99.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3501772,
+      "lng": -71.1087996,
+      "heading": 99.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3501715,
+      "lng": -71.1087519,
+      "heading": 99.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3500533,
+      "lng": -71.1077681,
+      "heading": 99.2,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3499354,
+      "lng": -71.1067871,
+      "heading": 99.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3499314,
+      "lng": -71.1067529,
+      "heading": 99.0,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3499227,
+      "lng": -71.1066852,
+      "heading": 100.1,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3501772,
+      "lng": -71.1087996,
+      "heading": 99.3,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3500533,
+      "lng": -71.1077681,
+      "heading": 99.2,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3499314,
+      "lng": -71.1067529,
+      "heading": 99.0,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502401,
+      "lng": -71.1093146,
+      "heading": 99.5,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502235,
+      "lng": -71.1091807,
+      "heading": 99.4,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3502149,
+      "lng": -71.1091103,
+      "heading": 99.4,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3501772,
+      "lng": -71.1087996,
+      "heading": 99.3,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3500533,
+      "lng": -71.1077681,
+      "heading": 99.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3499314,
+      "lng": -71.1067529,
+      "heading": 99.0,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3502401,
+      "lng": -71.1093146,
+      "heading": 99.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3502235,
+      "lng": -71.1091807,
+      "heading": 99.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3502149,
+      "lng": -71.1091103,
+      "heading": 99.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Commonwealth Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:23:53Z"
+}

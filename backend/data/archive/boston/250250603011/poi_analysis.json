@@ -1,0 +1,457 @@
+{
+  "geoid": "250250603011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.333231014140246,
+    "lng": -71.03669100219396
+  },
+  "income": 0,
+  "total_pois": 90,
+  "commercial_pois": 26,
+  "commercial_ratio": 0.289,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 11,
+    "food_drink": 14,
+    "retail": 8,
+    "other": 21,
+    "recreation": 30,
+    "office": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": "Beckler Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0373529,
+                42.3335114
+              ],
+              [
+                -71.0372939,
+                42.3335121
+              ],
+              [
+                -71.0364602,
+                42.3335218
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Beckler Avenue",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250603011",
+            "debug_color": "#be7b43",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.3294,
+      "centroid_lng": -71.035358,
+      "radius_m": 182.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.335671,
+      "centroid_lng": -71.045279,
+      "radius_m": 101.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stats Bar & Grille",
+        "PS Gourmet",
+        "G Town",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337784,
+      "centroid_lng": -71.031708,
+      "radius_m": 94.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333108,
+      "centroid_lng": -71.027318,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Local 149"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.333901,
+      "centroid_lng": -71.031376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Island Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.335326,
+    "centroid_lng": -71.036005,
+    "radius_m": 84.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 1,
+      "food_drink": 4
+    },
+    "road_name": "Beckler Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0373529,
+              42.3335114
+            ],
+            [
+              -71.0372939,
+              42.3335121
+            ],
+            [
+              -71.0364602,
+              42.3335218
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Beckler Avenue",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 5,
+          "geoid": "250250603011",
+          "debug_color": "#be7b43",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Stop & Shop",
+      "Annie's Bakery and Cafe",
+      "Starbucks",
+      "Roza Lyons",
+      "Petula\u2019s"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3335115,
+      "lng": -71.037347,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335115,
+      "lng": -71.0373411,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335116,
+      "lng": -71.0373352,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335117,
+      "lng": -71.0373293,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335117,
+      "lng": -71.0373234,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335118,
+      "lng": -71.0373175,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335119,
+      "lng": -71.0373116,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.333512,
+      "lng": -71.0373057,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.333512,
+      "lng": -71.0372998,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335121,
+      "lng": -71.0372939,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335131,
+      "lng": -71.0372105,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.333514,
+      "lng": -71.0371272,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.333515,
+      "lng": -71.0370438,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.333516,
+      "lng": -71.0369604,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.333517,
+      "lng": -71.036877,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335179,
+      "lng": -71.0367937,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335189,
+      "lng": -71.0367103,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335199,
+      "lng": -71.0366269,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3335208,
+      "lng": -71.0365436,
+      "heading": 89.1,
+      "corridor_idx": 0,
+      "road_name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Beckler Avenue",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:58Z"
+}

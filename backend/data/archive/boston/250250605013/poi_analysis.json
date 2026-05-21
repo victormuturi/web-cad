@@ -1,0 +1,786 @@
+{
+  "geoid": "250250605013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33690237856104,
+    "lng": -71.04170577103076
+  },
+  "income": 0,
+  "total_pois": 127,
+  "commercial_pois": 52,
+  "commercial_ratio": 0.409,
+  "poi_composition": {
+    "transit": 2,
+    "food_drink": 19,
+    "other": 10,
+    "retail": 26,
+    "office": 3,
+    "civic": 9,
+    "finance": 3,
+    "services": 1,
+    "recreation": 54
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": "East Broadway",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.044954,
+                42.3354704
+              ],
+              [
+                -71.0443758,
+                42.3354879
+              ],
+              [
+                -71.0443384,
+                42.3354886
+              ],
+              [
+                -71.044269,
+                42.3354899
+              ],
+              [
+                -71.0441826,
+                42.3354915
+              ],
+              [
+                -71.0441506,
+                42.3354921
+              ],
+              [
+                -71.0433697,
+                42.3355075
+              ],
+              [
+                -71.0425452,
+                42.3355215
+              ],
+              [
+                -71.041634,
+                42.3355381
+              ],
+              [
+                -71.0415568,
+                42.3355395
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Broadway",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250605013",
+            "debug_color": "#ca3d03",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.335326,
+      "centroid_lng": -71.036005,
+      "radius_m": 84.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Annie's Bakery and Cafe",
+        "Starbucks",
+        "Roza Lyons",
+        "Petula\u2019s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.338705,
+      "centroid_lng": -71.050493,
+      "radius_m": 23.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "TD Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337202,
+      "centroid_lng": -71.035481,
+      "radius_m": 92.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Murphy's Law",
+        "Village Pizza & Grill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338229,
+      "centroid_lng": -71.044885,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334921,
+      "centroid_lng": -71.033466,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Sidewalk Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.33766,
+      "centroid_lng": -71.032842,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": "East Broadway",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.044954,
+              42.3354704
+            ],
+            [
+              -71.0443758,
+              42.3354879
+            ],
+            [
+              -71.0443384,
+              42.3354886
+            ],
+            [
+              -71.044269,
+              42.3354899
+            ],
+            [
+              -71.0441826,
+              42.3354915
+            ],
+            [
+              -71.0441506,
+              42.3354921
+            ],
+            [
+              -71.0433697,
+              42.3355075
+            ],
+            [
+              -71.0425452,
+              42.3355215
+            ],
+            [
+              -71.041634,
+              42.3355381
+            ],
+            [
+              -71.0415568,
+              42.3355395
+            ]
+          ]
+        },
+        "properties": {
+          "name": "East Broadway",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 25,
+          "geoid": "250250605013",
+          "debug_color": "#ca3d03",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3354736,
+      "lng": -71.0448478,
+      "heading": 87.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354768,
+      "lng": -71.0447416,
+      "heading": 87.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.33548,
+      "lng": -71.0446354,
+      "heading": 87.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354833,
+      "lng": -71.0445292,
+      "heading": 87.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354865,
+      "lng": -71.044423,
+      "heading": 87.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.335488,
+      "lng": -71.044372,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354881,
+      "lng": -71.0443651,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354882,
+      "lng": -71.0443582,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354884,
+      "lng": -71.0443514,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354885,
+      "lng": -71.0443445,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354886,
+      "lng": -71.044337,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354889,
+      "lng": -71.0443242,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354891,
+      "lng": -71.0443115,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354893,
+      "lng": -71.0442987,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354896,
+      "lng": -71.044286,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354898,
+      "lng": -71.0442732,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354901,
+      "lng": -71.0442584,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354904,
+      "lng": -71.0442426,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354907,
+      "lng": -71.0442267,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.335491,
+      "lng": -71.0442108,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354913,
+      "lng": -71.0441949,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354915,
+      "lng": -71.0441813,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354916,
+      "lng": -71.0441754,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354917,
+      "lng": -71.0441695,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354919,
+      "lng": -71.0441637,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.335492,
+      "lng": -71.0441578,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354921,
+      "lng": -71.0441519,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354943,
+      "lng": -71.044039,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3354971,
+      "lng": -71.0438956,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355,
+      "lng": -71.0437522,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355028,
+      "lng": -71.0436088,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355056,
+      "lng": -71.0434653,
+      "heading": 88.5,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355084,
+      "lng": -71.0433192,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355109,
+      "lng": -71.0431678,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355135,
+      "lng": -71.0430163,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355161,
+      "lng": -71.0428649,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355186,
+      "lng": -71.0427135,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355212,
+      "lng": -71.042562,
+      "heading": 88.7,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355242,
+      "lng": -71.0423964,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355273,
+      "lng": -71.0422291,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355303,
+      "lng": -71.0420617,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355334,
+      "lng": -71.0418943,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355364,
+      "lng": -71.041727,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355382,
+      "lng": -71.0416277,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355385,
+      "lng": -71.0416135,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355387,
+      "lng": -71.0415993,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.335539,
+      "lng": -71.0415852,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3355392,
+      "lng": -71.041571,
+      "heading": 88.6,
+      "corridor_idx": 0,
+      "road_name": "East Broadway",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "East Broadway",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:06Z"
+}

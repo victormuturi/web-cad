@@ -1,0 +1,807 @@
+{
+  "geoid": "250251207002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32223600423009,
+    "lng": -71.11453336204508
+  },
+  "income": 0,
+  "total_pois": 238,
+  "commercial_pois": 78,
+  "commercial_ratio": 0.328,
+  "poi_composition": {
+    "recreation": 52,
+    "civic": 13,
+    "services": 8,
+    "food_drink": 16,
+    "other": 95,
+    "retail": 36,
+    "office": 16,
+    "finance": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.321752,
+      "centroid_lng": -71.110035,
+      "radius_m": 188.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 11,
+        "services": 3,
+        "retail": 11
+      },
+      "road_name": "Zamora Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1137975,
+                42.3225746
+              ],
+              [
+                -71.1131983,
+                42.3226901
+              ],
+              [
+                -71.1131374,
+                42.3226998
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Zamora Court",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250251207002",
+            "debug_color": "#784f41",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Across The Border",
+        "Brendan Behan Pub",
+        "Top Mix Bar & Kitchen JP",
+        "Ethiopian Cafe",
+        "Blue Nilea",
+        "Mike and Patty's",
+        "El Esquina Del Sabor",
+        "Jamaica Plain Laundry Centre",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.319311,
+      "centroid_lng": -71.111805,
+      "radius_m": 189.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "food_drink": 4,
+        "retail": 11,
+        "finance": 1
+      },
+      "road_name": "Parkton Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1138728,
+                42.3213297
+              ],
+              [
+                -71.1138843,
+                42.3213719
+              ],
+              [
+                -71.114001,
+                42.321798
+              ],
+              [
+                -71.114127,
+                42.322207
+              ],
+              [
+                -71.114219,
+                42.322548
+              ],
+              [
+                -71.114235,
+                42.322604
+              ],
+              [
+                -71.114278,
+                42.322668
+              ],
+              [
+                -71.114325,
+                42.3227
+              ],
+              [
+                -71.114389,
+                42.322728
+              ],
+              [
+                -71.114458,
+                42.322748
+              ],
+              [
+                -71.11457,
+                42.322752
+              ],
+              [
+                -71.114661,
+                42.322737
+              ],
+              [
+                -71.114752,
+                42.322705
+              ],
+              [
+                -71.1147792,
+                42.3226935
+              ],
+              [
+                -71.114816,
+                42.322678
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Parkton Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250251207002",
+            "debug_color": "#784f41",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.114816,
+                42.322678
+              ],
+              [
+                -71.1148221,
+                42.32265
+              ],
+              [
+                -71.114845,
+                42.322544
+              ],
+              [
+                -71.114846,
+                42.322472
+              ],
+              [
+                -71.11482,
+                42.322321
+              ],
+              [
+                -71.114621,
+                42.321693
+              ],
+              [
+                -71.1145125,
+                42.3212788
+              ],
+              [
+                -71.1145025,
+                42.3212407
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Parkton Road",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250251207002",
+            "debug_color": "#784f41",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Zesto's Pizza and Grille",
+        "Voices of Liberation",
+        "PS Nails & Spa",
+        "Ideal Cafe & Pizza",
+        "Junior\u2019s iCuts",
+        "Life Alive",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.324945,
+      "centroid_lng": -71.120858,
+      "radius_m": 173.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "High Street Veterans"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.32444,
+      "centroid_lng": -71.11811,
+      "radius_m": 105.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.322685,
+      "centroid_lng": -71.105957,
+      "radius_m": 73.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Fernandez Barbershop",
+        "Old Havanna",
+        "Pimentel Market",
+        "Gondres Bakery  & Cafeteria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.317462,
+      "centroid_lng": -71.113805,
+      "radius_m": 139.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Rockland Trust",
+        "Rogerson House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.320919,
+      "centroid_lng": -71.119108,
+      "radius_m": 57.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.325487,
+      "centroid_lng": -71.113239,
+      "radius_m": 89.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.326696,
+      "centroid_lng": -71.114436,
+      "radius_m": 20.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Daisy Field"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.328103,
+      "centroid_lng": -71.111039,
+      "radius_m": 28.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Sherrill House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315552,
+      "centroid_lng": -71.11431,
+      "radius_m": 32.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Gibbs Gas Station",
+        "JP Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32631,
+      "centroid_lng": -71.108478,
+      "radius_m": 30.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.321838,
+      "centroid_lng": -71.12361,
+      "radius_m": 7.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.319093,
+      "centroid_lng": -71.118674,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315729,
+      "centroid_lng": -71.117398,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.321204,
+      "centroid_lng": -71.116371,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Perkins Square",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1156703,
+                42.3210754
+              ],
+              [
+                -71.1156831,
+                42.3211242
+              ],
+              [
+                -71.1157003,
+                42.3211901
+              ],
+              [
+                -71.1156802,
+                42.3212199
+              ],
+              [
+                -71.1159037,
+                42.3219689
+              ],
+              [
+                -71.1159025,
+                42.3219768
+              ],
+              [
+                -71.1158958,
+                42.3219861
+              ],
+              [
+                -71.115887,
+                42.3219913
+              ],
+              [
+                -71.1158766,
+                42.321994
+              ],
+              [
+                -71.1152714,
+                42.3220967
+              ],
+              [
+                -71.1151964,
+                42.3221094
+              ],
+              [
+                -71.1151839,
+                42.3221107
+              ],
+              [
+                -71.1151717,
+                42.3221083
+              ],
+              [
+                -71.1151624,
+                42.3221031
+              ],
+              [
+                -71.1151571,
+                42.3220975
+              ],
+              [
+                -71.1148632,
+                42.3212314
+              ],
+              [
+                -71.1148497,
+                42.3211916
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Perkins Square",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251207002",
+            "debug_color": "#784f41",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.321752,
+    "centroid_lng": -71.110035,
+    "radius_m": 188.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 11,
+      "services": 3,
+      "retail": 11
+    },
+    "road_name": "Zamora Court",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1137975,
+              42.3225746
+            ],
+            [
+              -71.1131983,
+              42.3226901
+            ],
+            [
+              -71.1131374,
+              42.3226998
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Zamora Court",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250251207002",
+          "debug_color": "#784f41",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Across The Border",
+      "Brendan Behan Pub",
+      "Top Mix Bar & Kitchen JP",
+      "Ethiopian Cafe",
+      "Blue Nilea",
+      "Mike and Patty's",
+      "El Esquina Del Sabor",
+      "Jamaica Plain Laundry Centre",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3225924,
+      "lng": -71.1137053,
+      "heading": 75.4,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226101,
+      "lng": -71.1136131,
+      "heading": 75.4,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226279,
+      "lng": -71.1135209,
+      "heading": 75.4,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226457,
+      "lng": -71.1134288,
+      "heading": 75.4,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226634,
+      "lng": -71.1133366,
+      "heading": 75.4,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226812,
+      "lng": -71.1132444,
+      "heading": 75.4,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226908,
+      "lng": -71.1131936,
+      "heading": 77.8,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226923,
+      "lng": -71.1131842,
+      "heading": 77.8,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226938,
+      "lng": -71.1131749,
+      "heading": 77.8,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226953,
+      "lng": -71.1131655,
+      "heading": 77.8,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226968,
+      "lng": -71.1131561,
+      "heading": 77.8,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3226983,
+      "lng": -71.1131468,
+      "heading": 77.8,
+      "corridor_idx": 0,
+      "road_name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3221252,
+      "lng": -71.1141018,
+      "heading": 347.2,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226424,
+      "lng": -71.1142608,
+      "heading": 333.6,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.322736,
+      "lng": -71.1144166,
+      "heading": 291.4,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3227306,
+      "lng": -71.1146792,
+      "heading": 244.6,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3226076,
+      "lng": -71.1148313,
+      "heading": 189.1,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3224864,
+      "lng": -71.1148458,
+      "heading": 180.6,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3221954,
+      "lng": -71.1147802,
+      "heading": 166.8,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3214445,
+      "lng": -71.1145559,
+      "heading": 169.0,
+      "corridor_idx": 1,
+      "road_name": "Parkton Road",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Zamora Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Parkton Road",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Perkins Square",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:31Z"
+}

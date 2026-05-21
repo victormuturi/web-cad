@@ -1,0 +1,350 @@
+{
+  "geoid": "250250922003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29228146335769,
+    "lng": -71.06857369794538
+  },
+  "income": 0,
+  "total_pois": 84,
+  "commercial_pois": 25,
+  "commercial_ratio": 0.298,
+  "poi_composition": {
+    "civic": 16,
+    "services": 4,
+    "recreation": 32,
+    "other": 10,
+    "food_drink": 3,
+    "retail": 11,
+    "office": 7,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.286161,
+      "centroid_lng": -71.064217,
+      "radius_m": 36.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Grill",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Tedeschi Food Shops"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.291084,
+      "centroid_lng": -71.062821,
+      "radius_m": 160.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Boston Hairnista"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.295591,
+      "centroid_lng": -71.071993,
+      "radius_m": 64.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2,
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Healthworks Community Fitness",
+        "KFC",
+        "Lucy Stone Schoolyard Park",
+        "Daily Table"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.290341,
+      "centroid_lng": -71.066631,
+      "radius_m": 116.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": "Moultrie Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0690049,
+                42.2917166
+              ],
+              [
+                -71.0689369,
+                42.2917382
+              ],
+              [
+                -71.067607,
+                42.292149
+              ],
+              [
+                -71.0669305,
+                42.2923497
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Moultrie Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250922003",
+            "debug_color": "#aa09fc",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dorchester Center Post Office",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.291324,
+      "centroid_lng": -71.071672,
+      "radius_m": 97.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Codman Square Post Office",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.297474,
+      "centroid_lng": -71.062265,
+      "radius_m": 42.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289046,
+      "centroid_lng": -71.063473,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289448,
+      "centroid_lng": -71.072154,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Codman Square Health Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.285717,
+      "centroid_lng": -71.072526,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.286161,
+    "centroid_lng": -71.064217,
+    "radius_m": 36.2,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 1,
+      "retail": 4
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Ashmont Grill",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Tedeschi Food Shops"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2917216,
+      "lng": -71.0689892,
+      "heading": 66.8,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2917266,
+      "lng": -71.0689735,
+      "heading": 66.8,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2917316,
+      "lng": -71.0689578,
+      "heading": 66.8,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2917365,
+      "lng": -71.0689421,
+      "heading": 66.8,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2918014,
+      "lng": -71.0687323,
+      "heading": 67.3,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2918962,
+      "lng": -71.0684254,
+      "heading": 67.3,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.291991,
+      "lng": -71.0681185,
+      "heading": 67.3,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2920858,
+      "lng": -71.0678116,
+      "heading": 67.3,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2921644,
+      "lng": -71.067555,
+      "heading": 68.1,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2922108,
+      "lng": -71.0673988,
+      "heading": 68.1,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2922571,
+      "lng": -71.0672427,
+      "heading": 68.1,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2923034,
+      "lng": -71.0670866,
+      "heading": 68.1,
+      "corridor_idx": 3,
+      "road_name": "Moultrie Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Moultrie Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:20Z"
+}

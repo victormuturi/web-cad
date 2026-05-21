@@ -1,0 +1,399 @@
+{
+  "geoid": "250251102011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.280496091516845,
+    "lng": -71.11705083635854
+  },
+  "income": 0,
+  "total_pois": 36,
+  "commercial_pois": 17,
+  "commercial_ratio": 0.472,
+  "poi_composition": {
+    "transit": 1,
+    "services": 4,
+    "retail": 6,
+    "food_drink": 4,
+    "other": 7,
+    "finance": 2,
+    "office": 1,
+    "recreation": 7,
+    "civic": 4
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.279589,
+      "centroid_lng": -71.118994,
+      "radius_m": 84.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": "Hyde Park Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1189739,
+                42.2799809
+              ],
+              [
+                -71.1189981,
+                42.2798489
+              ],
+              [
+                -71.1190215,
+                42.2797289
+              ],
+              [
+                -71.1190743,
+                42.2794947
+              ],
+              [
+                -71.1191045,
+                42.2793604
+              ],
+              [
+                -71.1192083,
+                42.278791
+              ],
+              [
+                -71.1192145,
+                42.2787569
+              ],
+              [
+                -71.119234,
+                42.2786501
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 5,
+            "geoid": "250251102011",
+            "debug_color": "#90616c",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1188721,
+                42.2799376
+              ],
+              [
+                -71.1188486,
+                42.2800825
+              ],
+              [
+                -71.1188205,
+                42.2802561
+              ],
+              [
+                -71.1188051,
+                42.2804355
+              ],
+              [
+                -71.1188027,
+                42.2805039
+              ],
+              [
+                -71.1188201,
+                42.2813141
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 5,
+            "geoid": "250251102011",
+            "debug_color": "#90616c",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Asia Nails & Spa",
+        "R & S Jamaican Restaurant",
+        "Laundromax",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.276015,
+      "centroid_lng": -71.114544,
+      "radius_m": 84.9,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "services": 1,
+        "finance": 2,
+        "office": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Citizens Bank",
+        "Crunch Fitness",
+        "Stop & Shop",
+        "TD Bank"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.28479,
+      "centroid_lng": -71.110747,
+      "radius_m": 91.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Snipes",
+        "Price Rite",
+        "KFC"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.28324,
+      "centroid_lng": -71.113065,
+      "radius_m": 60.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.285291,
+      "centroid_lng": -71.117451,
+      "radius_m": 1.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 5,
+    "centroid_lat": 42.279589,
+    "centroid_lng": -71.118994,
+    "radius_m": 84.5,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "services": 3,
+      "retail": 1,
+      "food_drink": 1
+    },
+    "road_name": "Hyde Park Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1189739,
+              42.2799809
+            ],
+            [
+              -71.1189981,
+              42.2798489
+            ],
+            [
+              -71.1190215,
+              42.2797289
+            ],
+            [
+              -71.1190743,
+              42.2794947
+            ],
+            [
+              -71.1191045,
+              42.2793604
+            ],
+            [
+              -71.1192083,
+              42.278791
+            ],
+            [
+              -71.1192145,
+              42.2787569
+            ],
+            [
+              -71.119234,
+              42.2786501
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "services",
+          "poi_count": 5,
+          "geoid": "250251102011",
+          "debug_color": "#90616c",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1188721,
+              42.2799376
+            ],
+            [
+              -71.1188486,
+              42.2800825
+            ],
+            [
+              -71.1188205,
+              42.2802561
+            ],
+            [
+              -71.1188051,
+              42.2804355
+            ],
+            [
+              -71.1188027,
+              42.2805039
+            ],
+            [
+              -71.1188201,
+              42.2813141
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "services",
+          "poi_count": 5,
+          "geoid": "250251102011",
+          "debug_color": "#90616c",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Asia Nails & Spa",
+      "R & S Jamaican Restaurant",
+      "Laundromax",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2798009,
+      "lng": -71.1190075,
+      "heading": 188.2,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2795415,
+      "lng": -71.1190637,
+      "heading": 189.5,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2792465,
+      "lng": -71.1191253,
+      "heading": 187.7,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2787705,
+      "lng": -71.119212,
+      "heading": 187.7,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2800825,
+      "lng": -71.1188486,
+      "heading": 6.8,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2802561,
+      "lng": -71.1188205,
+      "heading": 3.6,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2804355,
+      "lng": -71.1188051,
+      "heading": 1.5,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2805039,
+      "lng": -71.1188027,
+      "heading": 359.1,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hyde Park Avenue",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:42Z"
+}

@@ -1,0 +1,1835 @@
+{
+  "geoid": "250250805001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.335220223864354,
+    "lng": -71.08453215673217
+  },
+  "income": 0,
+  "total_pois": 534,
+  "commercial_pois": 234,
+  "commercial_ratio": 0.438,
+  "poi_composition": {
+    "recreation": 133,
+    "civic": 36,
+    "retail": 103,
+    "entertainment": 11,
+    "food_drink": 57,
+    "finance": 10,
+    "other": 129,
+    "services": 10,
+    "office": 43,
+    "transit": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 39,
+      "centroid_lat": 42.338957,
+      "centroid_lng": -71.089837,
+      "radius_m": 235.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 28,
+        "finance": 1,
+        "food_drink": 6,
+        "services": 1,
+        "entertainment": 1,
+        "office": 2
+      },
+      "road_name": "Raynor Circle",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0866932,
+                42.3349986
+              ],
+              [
+                -71.0866826,
+                42.3350328
+              ],
+              [
+                -71.0866988,
+                42.3350665
+              ],
+              [
+                -71.0867463,
+                42.3350945
+              ],
+              [
+                -71.0867973,
+                42.3351044
+              ],
+              [
+                -71.0868436,
+                42.3350982
+              ],
+              [
+                -71.086882,
+                42.3350748
+              ],
+              [
+                -71.0869126,
+                42.3350449
+              ],
+              [
+                -71.0869679,
+                42.3349737
+              ],
+              [
+                -71.0869743,
+                42.3349438
+              ],
+              [
+                -71.0869677,
+                42.3349099
+              ],
+              [
+                -71.0869384,
+                42.3348822
+              ],
+              [
+                -71.0868209,
+                42.3348309
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Raynor Circle",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 39,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bank of America",
+        "Argo Tea",
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Wollaston's Market",
+        "Tatte"
+      ]
+    },
+    {
+      "poi_count": 36,
+      "centroid_lat": 42.341501,
+      "centroid_lng": -71.086091,
+      "radius_m": 230.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "entertainment": 9,
+        "food_drink": 14,
+        "retail": 8,
+        "services": 2,
+        "finance": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Huntington Theatre Company",
+        "Our House East",
+        "Symphony Market",
+        "Pavement Coffeehouse",
+        "Symphony Cleaners",
+        "Boston House of Pizza",
+        "Unknown",
+        "Sal's Barber Shop",
+        "Boston Shawarma",
+        "Ruby Nails"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.339435,
+      "centroid_lng": -71.087408,
+      "radius_m": 176.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 7,
+        "food_drink": 9,
+        "office": 2
+      },
+      "road_name": "Roxse Drive",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0849921,
+                42.3367741
+              ],
+              [
+                -71.0849208,
+                42.3366967
+              ],
+              [
+                -71.0847088,
+                42.3364735
+              ],
+              [
+                -71.084695,
+                42.3364387
+              ],
+              [
+                -71.0846852,
+                42.3364137
+              ],
+              [
+                -71.0846673,
+                42.3363686
+              ],
+              [
+                -71.084733,
+                42.3362791
+              ],
+              [
+                -71.0848808,
+                42.3362026
+              ],
+              [
+                -71.0849716,
+                42.336153
+              ],
+              [
+                -71.0856861,
+                42.3357671
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Roxse Drive",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 20,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Northeastern University Bookstore",
+        "Kigo Kitchen",
+        "Starbucks",
+        "Popeyes",
+        "Sweet Tomatoes Pizza",
+        "Burger 373",
+        "Chaat House",
+        "Mamacitas",
+        "Wings Over Boston"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.336935,
+      "centroid_lng": -71.08565,
+      "radius_m": 187.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 7,
+        "finance": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0849921,
+                42.3367741
+              ],
+              [
+                -71.0849208,
+                42.3366967
+              ],
+              [
+                -71.0847088,
+                42.3364735
+              ],
+              [
+                -71.084695,
+                42.3364387
+              ],
+              [
+                -71.0846852,
+                42.3364137
+              ],
+              [
+                -71.0846673,
+                42.3363686
+              ],
+              [
+                -71.084733,
+                42.3362791
+              ],
+              [
+                -71.0848808,
+                42.3362026
+              ],
+              [
+                -71.0849716,
+                42.336153
+              ],
+              [
+                -71.0856861,
+                42.3357671
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0858619,
+                42.3350677
+              ],
+              [
+                -71.0858134,
+                42.3350562
+              ],
+              [
+                -71.0853601,
+                42.3349701
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0841015,
+                42.3362327
+              ],
+              [
+                -71.084047,
+                42.3362078
+              ],
+              [
+                -71.0836222,
+                42.3359797
+              ],
+              [
+                -71.083557,
+                42.3359453
+              ],
+              [
+                -71.0835096,
+                42.3359103
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 18,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Streets Boutique",
+        "Bangkok Pinto",
+        "Pe\u00f1a's Market",
+        "Ali's Roti",
+        "T&J Nails Design",
+        "Elegance Salon",
+        "Subway",
+        "Papa John's",
+        "Quick Pick",
+        "Sun rise Chinese Food"
+      ]
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.340754,
+      "centroid_lng": -71.08192,
+      "radius_m": 191.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 7,
+        "services": 3,
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Render Coffee",
+        "A-1 Barber Shop",
+        "Bijan Cleaners",
+        "Cut-N-Edge",
+        "Darcy Barber Shop",
+        "New York Pizza",
+        "Make Shift Boston",
+        "Darryl's Corner Bar & Kitchen",
+        "Dunkin'",
+        "The Food Basket"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.335778,
+      "centroid_lng": -71.089227,
+      "radius_m": 213.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 8,
+        "finance": 2,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0866932,
+                42.3349986
+              ],
+              [
+                -71.0866826,
+                42.3350328
+              ],
+              [
+                -71.0866988,
+                42.3350665
+              ],
+              [
+                -71.0867463,
+                42.3350945
+              ],
+              [
+                -71.0867973,
+                42.3351044
+              ],
+              [
+                -71.0868436,
+                42.3350982
+              ],
+              [
+                -71.086882,
+                42.3350748
+              ],
+              [
+                -71.0869126,
+                42.3350449
+              ],
+              [
+                -71.0869679,
+                42.3349737
+              ],
+              [
+                -71.0869743,
+                42.3349438
+              ],
+              [
+                -71.0869677,
+                42.3349099
+              ],
+              [
+                -71.0869384,
+                42.3348822
+              ],
+              [
+                -71.0868209,
+                42.3348309
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 15,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0858619,
+                42.3350677
+              ],
+              [
+                -71.0858134,
+                42.3350562
+              ],
+              [
+                -71.0853601,
+                42.3349701
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 15,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0849921,
+                42.3367741
+              ],
+              [
+                -71.0849208,
+                42.3366967
+              ],
+              [
+                -71.0847088,
+                42.3364735
+              ],
+              [
+                -71.084695,
+                42.3364387
+              ],
+              [
+                -71.0846852,
+                42.3364137
+              ],
+              [
+                -71.0846673,
+                42.3363686
+              ],
+              [
+                -71.084733,
+                42.3362791
+              ],
+              [
+                -71.0848808,
+                42.3362026
+              ],
+              [
+                -71.0849716,
+                42.336153
+              ],
+              [
+                -71.0856861,
+                42.3357671
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 15,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Cafe Crossing",
+        "Ruggles Pizza & Cafe",
+        "Bank of America",
+        "Bank of America",
+        "Blue Bikes - Ruggles Station / Columbus Ave.",
+        "Unknown",
+        "Unknown",
+        "International Village Dining Hall",
+        "Unknown",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.329405,
+      "centroid_lng": -71.084347,
+      "radius_m": 122.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "food_drink": 5,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.337042,
+      "centroid_lng": -71.091366,
+      "radius_m": 114.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 7,
+        "finance": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Subway",
+        "Wollaston's Market",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Santander",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.334722,
+      "centroid_lng": -71.080031,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0808568,
+                42.3331808
+              ],
+              [
+                -71.0807297,
+                42.3333578
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0810083,
+                42.332962
+              ],
+              [
+                -71.0809611,
+                42.3330309
+              ],
+              [
+                -71.0809427,
+                42.3330574
+              ],
+              [
+                -71.0808568,
+                42.3331808
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Washington St. at Lenox St.",
+        "restoration resources",
+        "Jim Rice Field at Ramsey Park",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.338324,
+      "centroid_lng": -71.092886,
+      "radius_m": 104.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "University Pizza",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.33141,
+      "centroid_lng": -71.087072,
+      "radius_m": 240.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0866932,
+                42.3349986
+              ],
+              [
+                -71.0866826,
+                42.3350328
+              ],
+              [
+                -71.0866988,
+                42.3350665
+              ],
+              [
+                -71.0867463,
+                42.3350945
+              ],
+              [
+                -71.0867973,
+                42.3351044
+              ],
+              [
+                -71.0868436,
+                42.3350982
+              ],
+              [
+                -71.086882,
+                42.3350748
+              ],
+              [
+                -71.0869126,
+                42.3350449
+              ],
+              [
+                -71.0869679,
+                42.3349737
+              ],
+              [
+                -71.0869743,
+                42.3349438
+              ],
+              [
+                -71.0869677,
+                42.3349099
+              ],
+              [
+                -71.0869384,
+                42.3348822
+              ],
+              [
+                -71.0868209,
+                42.3348309
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0858619,
+                42.3350677
+              ],
+              [
+                -71.0858134,
+                42.3350562
+              ],
+              [
+                -71.0853601,
+                42.3349701
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0848581,
+                42.3354415
+              ],
+              [
+                -71.0847483,
+                42.3353826
+              ],
+              [
+                -71.0847271,
+                42.3353713
+              ],
+              [
+                -71.0840906,
+                42.33503
+              ],
+              [
+                -71.0837033,
+                42.3348222
+              ],
+              [
+                -71.0833952,
+                42.3346596
+              ],
+              [
+                -71.0828556,
+                42.3343675
+              ],
+              [
+                -71.08236,
+                42.3341017
+              ],
+              [
+                -71.0822839,
+                42.3340609
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 8,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unitarian Universalist Urban Ministry",
+        "Roxbury Post Office",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.339593,
+      "centroid_lng": -71.084353,
+      "radius_m": 68.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.332653,
+      "centroid_lng": -71.086309,
+      "radius_m": 112.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0866932,
+                42.3349986
+              ],
+              [
+                -71.0866826,
+                42.3350328
+              ],
+              [
+                -71.0866988,
+                42.3350665
+              ],
+              [
+                -71.0867463,
+                42.3350945
+              ],
+              [
+                -71.0867973,
+                42.3351044
+              ],
+              [
+                -71.0868436,
+                42.3350982
+              ],
+              [
+                -71.086882,
+                42.3350748
+              ],
+              [
+                -71.0869126,
+                42.3350449
+              ],
+              [
+                -71.0869679,
+                42.3349737
+              ],
+              [
+                -71.0869743,
+                42.3349438
+              ],
+              [
+                -71.0869677,
+                42.3349099
+              ],
+              [
+                -71.0869384,
+                42.3348822
+              ],
+              [
+                -71.0868209,
+                42.3348309
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0858619,
+                42.3350677
+              ],
+              [
+                -71.0858134,
+                42.3350562
+              ],
+              [
+                -71.0853601,
+                42.3349701
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "office",
+            "poi_count": 6,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.338999,
+      "centroid_lng": -71.080482,
+      "radius_m": 179.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "MIDA",
+        "ilona",
+        "Bluebikes",
+        "Gulf",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.336676,
+      "centroid_lng": -71.076581,
+      "radius_m": 115.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Olympia Flower Store",
+        "Yunnan Kitchen",
+        "Unknown",
+        "Dunkin'",
+        "Mike's City Diner"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.340796,
+      "centroid_lng": -71.089712,
+      "radius_m": 31.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Northeastern University Wiffle Ball Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.333637,
+      "centroid_lng": -71.092275,
+      "radius_m": 102.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whittier Street Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.330679,
+      "centroid_lng": -71.083492,
+      "radius_m": 57.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Daily Table",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.330702,
+      "centroid_lng": -71.091942,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.334057,
+      "centroid_lng": -71.082858,
+      "radius_m": 99.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Windsor Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0848581,
+                42.3354415
+              ],
+              [
+                -71.0847483,
+                42.3353826
+              ],
+              [
+                -71.0847271,
+                42.3353713
+              ],
+              [
+                -71.0840906,
+                42.33503
+              ],
+              [
+                -71.0837033,
+                42.3348222
+              ],
+              [
+                -71.0833952,
+                42.3346596
+              ],
+              [
+                -71.0828556,
+                42.3343675
+              ],
+              [
+                -71.08236,
+                42.3341017
+              ],
+              [
+                -71.0822839,
+                42.3340609
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Windsor Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250805001",
+            "debug_color": "#47fb46",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tropical Foods",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331177,
+      "centroid_lng": -71.080126,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Goodwill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.335889,
+      "centroid_lng": -71.094192,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334944,
+      "centroid_lng": -71.075343,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Teriyaki and Sushi Express"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 39,
+    "centroid_lat": 42.338957,
+    "centroid_lng": -71.089837,
+    "radius_m": 235.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 28,
+      "finance": 1,
+      "food_drink": 6,
+      "services": 1,
+      "entertainment": 1,
+      "office": 2
+    },
+    "road_name": "Raynor Circle",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0866932,
+              42.3349986
+            ],
+            [
+              -71.0866826,
+              42.3350328
+            ],
+            [
+              -71.0866988,
+              42.3350665
+            ],
+            [
+              -71.0867463,
+              42.3350945
+            ],
+            [
+              -71.0867973,
+              42.3351044
+            ],
+            [
+              -71.0868436,
+              42.3350982
+            ],
+            [
+              -71.086882,
+              42.3350748
+            ],
+            [
+              -71.0869126,
+              42.3350449
+            ],
+            [
+              -71.0869679,
+              42.3349737
+            ],
+            [
+              -71.0869743,
+              42.3349438
+            ],
+            [
+              -71.0869677,
+              42.3349099
+            ],
+            [
+              -71.0869384,
+              42.3348822
+            ],
+            [
+              -71.0868209,
+              42.3348309
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Raynor Circle",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 39,
+          "geoid": "250250805001",
+          "debug_color": "#47fb46",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Bank of America",
+      "Argo Tea",
+      "Dunkin'",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Wollaston's Market",
+      "Tatte"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3350214,
+      "lng": -71.0866861,
+      "heading": 12.9,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.335044,
+      "lng": -71.086688,
+      "heading": 340.4,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350665,
+      "lng": -71.0866988,
+      "heading": 308.6,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350852,
+      "lng": -71.0867305,
+      "heading": 308.6,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350978,
+      "lng": -71.0867633,
+      "heading": 284.7,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3351044,
+      "lng": -71.0867973,
+      "heading": 259.7,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3351003,
+      "lng": -71.0868282,
+      "heading": 259.7,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350904,
+      "lng": -71.0868564,
+      "heading": 230.5,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350748,
+      "lng": -71.086882,
+      "heading": 217.1,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350549,
+      "lng": -71.0869024,
+      "heading": 217.1,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350212,
+      "lng": -71.086931,
+      "heading": 209.9,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349737,
+      "lng": -71.0869679,
+      "heading": 189.0,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349538,
+      "lng": -71.0869722,
+      "heading": 189.0,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349325,
+      "lng": -71.0869721,
+      "heading": 171.8,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349099,
+      "lng": -71.0869677,
+      "heading": 142.0,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348914,
+      "lng": -71.0869482,
+      "heading": 142.0,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348651,
+      "lng": -71.0868992,
+      "heading": 120.6,
+      "corridor_idx": 0,
+      "road_name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3367044,
+      "lng": -71.0849279,
+      "heading": 145.7,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3365181,
+      "lng": -71.0847512,
+      "heading": 144.9,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3364491,
+      "lng": -71.0846991,
+      "heading": 163.7,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3364237,
+      "lng": -71.0846891,
+      "heading": 163.8,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3363911,
+      "lng": -71.0846763,
+      "heading": 163.6,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3363328,
+      "lng": -71.0846936,
+      "heading": 208.5,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3362561,
+      "lng": -71.0847773,
+      "heading": 235.0,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3361927,
+      "lng": -71.084899,
+      "heading": 233.5,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3361144,
+      "lng": -71.085043,
+      "heading": 233.8,
+      "corridor_idx": 2,
+      "road_name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3364387,
+      "lng": -71.084695,
+      "heading": 163.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3362791,
+      "lng": -71.084733,
+      "heading": 235.0,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.33506,
+      "lng": -71.0858296,
+      "heading": 107.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350275,
+      "lng": -71.0856623,
+      "heading": 104.4,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3361318,
+      "lng": -71.0839054,
+      "heading": 126.0,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3359568,
+      "lng": -71.0835787,
+      "heading": 125.5,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3351044,
+      "lng": -71.0867973,
+      "heading": 259.7,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349737,
+      "lng": -71.0869679,
+      "heading": 189.0,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.33506,
+      "lng": -71.0858296,
+      "heading": 107.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3350275,
+      "lng": -71.0856623,
+      "heading": 104.4,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3364387,
+      "lng": -71.084695,
+      "heading": 163.8,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3362791,
+      "lng": -71.084733,
+      "heading": 235.0,
+      "corridor_idx": 5,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3332398,
+      "lng": -71.0808144,
+      "heading": 28.0,
+      "corridor_idx": 8,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3332988,
+      "lng": -71.0807721,
+      "heading": 28.0,
+      "corridor_idx": 8,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3330309,
+      "lng": -71.0809611,
+      "heading": 27.2,
+      "corridor_idx": 8,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3330574,
+      "lng": -71.0809427,
+      "heading": 27.2,
+      "corridor_idx": 8,
+      "road_name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3350748,
+      "lng": -71.086882,
+      "heading": 217.1,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3350562,
+      "lng": -71.0858134,
+      "heading": 104.4,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3348222,
+      "lng": -71.0837033,
+      "heading": 125.5,
+      "corridor_idx": 10,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3350748,
+      "lng": -71.086882,
+      "heading": 217.1,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3350562,
+      "lng": -71.0858134,
+      "heading": 104.4,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3351438,
+      "lng": -71.0843028,
+      "heading": 126.0,
+      "corridor_idx": 19,
+      "road_name": "Windsor Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345622,
+      "lng": -71.0832153,
+      "heading": 126.2,
+      "corridor_idx": 19,
+      "road_name": "Windsor Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Raynor Circle",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Roxse Drive",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Washington Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Windsor Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:01Z"
+}

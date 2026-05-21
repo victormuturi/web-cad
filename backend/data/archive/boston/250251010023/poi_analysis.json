@@ -1,0 +1,536 @@
+{
+  "geoid": "250251010023",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27337161460549,
+    "lng": -71.08994814289738
+  },
+  "income": 0,
+  "total_pois": 102,
+  "commercial_pois": 34,
+  "commercial_ratio": 0.333,
+  "poi_composition": {
+    "civic": 10,
+    "services": 1,
+    "recreation": 22,
+    "retail": 9,
+    "office": 22,
+    "food_drink": 2,
+    "other": 36
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.270255,
+      "centroid_lng": -71.085579,
+      "radius_m": 34.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.274791,
+      "centroid_lng": -71.097231,
+      "radius_m": 72.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.268992,
+      "centroid_lng": -71.093763,
+      "radius_m": 100.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 5
+      },
+      "road_name": "Fairway Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0938228,
+                42.2686904
+              ],
+              [
+                -71.0937459,
+                42.2686891
+              ],
+              [
+                -71.0936701,
+                42.2686875
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fairway Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 6,
+            "geoid": "250251010023",
+            "debug_color": "#23e7ec",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Mattapan Community Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.273276,
+      "centroid_lng": -71.081764,
+      "radius_m": 37.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Entre Familia",
+        "Foley Senior Residences",
+        "Entre Familia Greater Boston Food Bank Food Pantry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.267668,
+      "centroid_lng": -71.094539,
+      "radius_m": 118.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": "River Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0937453,
+                42.2672502
+              ],
+              [
+                -71.0937047,
+                42.2672958
+              ],
+              [
+                -71.0936829,
+                42.2673482
+              ],
+              [
+                -71.0936541,
+                42.2674005
+              ],
+              [
+                -71.0936178,
+                42.2674588
+              ],
+              [
+                -71.093579,
+                42.267516
+              ],
+              [
+                -71.0935223,
+                42.2675824
+              ]
+            ]
+          },
+          "properties": {
+            "name": "River Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251010023",
+            "debug_color": "#23e7ec",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0931939,
+                42.2679108
+              ],
+              [
+                -71.0932726,
+                42.2678712
+              ],
+              [
+                -71.0933535,
+                42.2678342
+              ],
+              [
+                -71.0935301,
+                42.2677638
+              ],
+              [
+                -71.0935696,
+                42.2677481
+              ],
+              [
+                -71.0937268,
+                42.2676884
+              ]
+            ]
+          },
+          "properties": {
+            "name": "River Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251010023",
+            "debug_color": "#23e7ec",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0935223,
+                42.2675824
+              ],
+              [
+                -71.0934683,
+                42.2676465
+              ],
+              [
+                -71.0933954,
+                42.267728
+              ],
+              [
+                -71.0933308,
+                42.267791
+              ],
+              [
+                -71.0932734,
+                42.2678452
+              ],
+              [
+                -71.0931939,
+                42.2679108
+              ]
+            ]
+          },
+          "properties": {
+            "name": "River Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251010023",
+            "debug_color": "#23e7ec",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0931939,
+                42.2679108
+              ],
+              [
+                -71.0931302,
+                42.2679488
+              ],
+              [
+                -71.0930698,
+                42.2679897
+              ],
+              [
+                -71.0930142,
+                42.2680309
+              ],
+              [
+                -71.0929623,
+                42.2680732
+              ],
+              [
+                -71.0929113,
+                42.2681178
+              ],
+              [
+                -71.0928732,
+                42.268157
+              ]
+            ]
+          },
+          "properties": {
+            "name": "River Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251010023",
+            "debug_color": "#23e7ec",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0928732,
+                42.268157
+              ],
+              [
+                -71.0926053,
+                42.2684193
+              ],
+              [
+                -71.0925531,
+                42.2684704
+              ],
+              [
+                -71.0924833,
+                42.2685327
+              ],
+              [
+                -71.0924214,
+                42.2685846
+              ],
+              [
+                -71.0923565,
+                42.2686334
+              ],
+              [
+                -71.0922928,
+                42.26868
+              ],
+              [
+                -71.0922291,
+                42.2687251
+              ],
+              [
+                -71.0921125,
+                42.2687978
+              ]
+            ]
+          },
+          "properties": {
+            "name": "River Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251010023",
+            "debug_color": "#23e7ec",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Right Taste Jamaican Restaurant",
+        "Unknown",
+        "Burger King"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.278118,
+      "centroid_lng": -71.09007,
+      "radius_m": 20.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.267429,
+      "centroid_lng": -71.087204,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271959,
+      "centroid_lng": -71.083272,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "SPARK Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.275395,
+      "centroid_lng": -71.083307,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mattapan Heights Adult Day Health Program"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.270255,
+    "centroid_lng": -71.085579,
+    "radius_m": 34.3,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 2,
+      "office": 7
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.26869,
+      "lng": -71.0938008,
+      "heading": 91.3,
+      "corridor_idx": 2,
+      "road_name": "Fairway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2686897,
+      "lng": -71.0937789,
+      "heading": 91.3,
+      "corridor_idx": 2,
+      "road_name": "Fairway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2686893,
+      "lng": -71.0937569,
+      "heading": 91.3,
+      "corridor_idx": 2,
+      "road_name": "Fairway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2686889,
+      "lng": -71.0937351,
+      "heading": 91.6,
+      "corridor_idx": 2,
+      "road_name": "Fairway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2686884,
+      "lng": -71.0937134,
+      "heading": 91.6,
+      "corridor_idx": 2,
+      "road_name": "Fairway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.268688,
+      "lng": -71.0936918,
+      "heading": 91.6,
+      "corridor_idx": 2,
+      "road_name": "Fairway Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Fairway Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "River Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:36Z"
+}

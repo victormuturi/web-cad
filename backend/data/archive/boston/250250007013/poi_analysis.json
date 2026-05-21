@@ -1,0 +1,854 @@
+{
+  "geoid": "250250007013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.347279470362466,
+    "lng": -71.13970488343566
+  },
+  "income": 0,
+  "total_pois": 383,
+  "commercial_pois": 121,
+  "commercial_ratio": 0.316,
+  "poi_composition": {
+    "civic": 24,
+    "recreation": 115,
+    "other": 122,
+    "food_drink": 37,
+    "finance": 3,
+    "retail": 41,
+    "office": 18,
+    "services": 22,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 35,
+      "centroid_lat": 42.353565,
+      "centroid_lng": -71.137631,
+      "radius_m": 172.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 15,
+        "retail": 15,
+        "office": 1,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Dunkin'",
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Lone Star Taco Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 22,
+      "centroid_lat": 42.350349,
+      "centroid_lng": -71.13164,
+      "radius_m": 163.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 2,
+        "retail": 9,
+        "food_drink": 8,
+        "services": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "TD Bank",
+        "Blue Bikes - Allston Green District - Commonwealth Ave & Griggs St",
+        "Hopewell Bar + Kitchen",
+        "The Avenue",
+        "Seoul Soulongtang",
+        "Pavement Coffeehouse",
+        "Five Guys",
+        "7-Eleven",
+        "Bank of America",
+        "Allston Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.343636,
+      "centroid_lng": -71.142592,
+      "radius_m": 190.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 6,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1414432,
+                42.3459382
+              ],
+              [
+                -71.1413786,
+                42.345909
+              ],
+              [
+                -71.1413413,
+                42.3458935
+              ],
+              [
+                -71.1412736,
+                42.3458655
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250007013",
+            "debug_color": "#fec95e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1408487,
+                42.3463947
+              ],
+              [
+                -71.1407781,
+                42.3463741
+              ],
+              [
+                -71.140541,
+                42.346305
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250007013",
+            "debug_color": "#fec95e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.140541,
+                42.346305
+              ],
+              [
+                -71.1404817,
+                42.3462859
+              ],
+              [
+                -71.1392951,
+                42.3459028
+              ],
+              [
+                -71.1392333,
+                42.3458835
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250007013",
+            "debug_color": "#fec95e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bamboo",
+        "Tasca",
+        "Arandia & Meola Dental Group",
+        "Babushka Deli",
+        "Brighton Dry Cleaners",
+        "La Fonda St",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348108,
+      "centroid_lng": -71.137732,
+      "radius_m": 161.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 4,
+        "food_drink": 2
+      },
+      "road_name": "Lorraine Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1391696,
+                42.3476729
+              ],
+              [
+                -71.1389622,
+                42.3478971
+              ],
+              [
+                -71.1389185,
+                42.347945
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lorraine Terrace",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 8,
+            "geoid": "250250007013",
+            "debug_color": "#fec95e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lee's 2 Market",
+        "All-Brite Laundromat",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Central Pharmacy",
+        "Charlie's Pizza & Cafe",
+        "NakSan BBQ",
+        "Allston Convenience Store"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.348317,
+      "centroid_lng": -71.140318,
+      "radius_m": 187.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1402425,
+                42.3486264
+              ],
+              [
+                -71.1402309,
+                42.3486205
+              ],
+              [
+                -71.1400821,
+                42.3485452
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250007013",
+            "debug_color": "#fec95e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1400821,
+                42.3485452
+              ],
+              [
+                -71.1399288,
+                42.3484663
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250007013",
+            "debug_color": "#fec95e",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.140405,
+                42.3474607
+              ],
+              [
+                -71.140418,
+                42.3475781
+              ],
+              [
+                -71.1404225,
+                42.3475985
+              ],
+              [
+                -71.1404268,
+                42.3476139
+              ],
+              [
+                -71.1404372,
+                42.3476415
+              ],
+              [
+                -71.1404506,
+                42.3476652
+              ],
+              [
+                -71.1404686,
+                42.347689
+              ],
+              [
+                -71.1404888,
+                42.3477142
+              ],
+              [
+                -71.1405074,
+                42.3477359
+              ],
+              [
+                -71.1405496,
+                42.3477838
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250250007013",
+            "debug_color": "#fec95e",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348671,
+      "centroid_lng": -71.133727,
+      "radius_m": 103.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1,
+        "retail": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Crunch Fitness",
+        "Mafei Hair Salon",
+        "Commonwealth Laundry",
+        "City Title Barber",
+        "Proof Pizzaria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.350981,
+      "centroid_lng": -71.138457,
+      "radius_m": 101.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.352362,
+      "centroid_lng": -71.140815,
+      "radius_m": 104.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown",
+        "Soft Touch Dentistry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.353087,
+      "centroid_lng": -71.134462,
+      "radius_m": 43.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Silhouette Lounge",
+        "Vit\u00f3ria Meat Market",
+        "Chez Bella Salon",
+        "Burger King"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.342369,
+      "centroid_lng": -71.133369,
+      "radius_m": 0.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.354287,
+      "centroid_lng": -71.140937,
+      "radius_m": 8.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Polestar Boston",
+        "Boston Volvo Cars"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.346282,
+      "centroid_lng": -71.131449,
+      "radius_m": 40.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.341022,
+      "centroid_lng": -71.136459,
+      "radius_m": 26.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Driscoll School Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.341572,
+      "centroid_lng": -71.145132,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Health First Pharmacy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342806,
+      "centroid_lng": -71.140376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whole Foods Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.353403,
+      "centroid_lng": -71.143341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 35,
+    "centroid_lat": 42.353565,
+    "centroid_lng": -71.137631,
+    "radius_m": 172.0,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 15,
+      "retail": 15,
+      "office": 1,
+      "finance": 1,
+      "services": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Yoma",
+      "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+      "Taqueria El Carrizal",
+      "La Sirenita",
+      "Exclusive Barber Shop",
+      "Lazuri Chicken 'N' Pizza",
+      "Dunkin'",
+      "La Befana Pizzeria",
+      "Hong Kong Hair Place",
+      "Lone Star Taco Bar"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3459207,
+      "lng": -71.1414044,
+      "heading": 121.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3459059,
+      "lng": -71.1413711,
+      "heading": 119.3,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3458966,
+      "lng": -71.1413488,
+      "heading": 119.3,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3458823,
+      "lng": -71.1413142,
+      "heading": 119.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463865,
+      "lng": -71.1408205,
+      "heading": 111.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463782,
+      "lng": -71.1407922,
+      "heading": 111.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463603,
+      "lng": -71.1407307,
+      "heading": 111.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3463326,
+      "lng": -71.1406358,
+      "heading": 111.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462935,
+      "lng": -71.1405054,
+      "heading": 113.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3462093,
+      "lng": -71.1402444,
+      "heading": 113.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3459794,
+      "lng": -71.1395324,
+      "heading": 113.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3458951,
+      "lng": -71.1392704,
+      "heading": 112.9,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3477289,
+      "lng": -71.1391177,
+      "heading": 34.4,
+      "corridor_idx": 3,
+      "road_name": "Lorraine Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.347785,
+      "lng": -71.1390659,
+      "heading": 34.4,
+      "corridor_idx": 3,
+      "road_name": "Lorraine Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.347841,
+      "lng": -71.1390141,
+      "heading": 34.4,
+      "corridor_idx": 3,
+      "road_name": "Lorraine Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3478971,
+      "lng": -71.1389622,
+      "heading": 34.0,
+      "corridor_idx": 3,
+      "road_name": "Lorraine Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3479091,
+      "lng": -71.1389513,
+      "heading": 34.0,
+      "corridor_idx": 3,
+      "road_name": "Lorraine Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.347921,
+      "lng": -71.1389403,
+      "heading": 34.0,
+      "corridor_idx": 3,
+      "road_name": "Lorraine Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.347933,
+      "lng": -71.1389294,
+      "heading": 34.0,
+      "corridor_idx": 3,
+      "road_name": "Lorraine Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3486225,
+      "lng": -71.1402348,
+      "heading": 124.5,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3485954,
+      "lng": -71.1401813,
+      "heading": 124.4,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3485189,
+      "lng": -71.140031,
+      "heading": 124.9,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3484926,
+      "lng": -71.1399799,
+      "heading": 124.9,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3476139,
+      "lng": -71.1404268,
+      "heading": 344.4,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.347689,
+      "lng": -71.1404686,
+      "heading": 329.4,
+      "corridor_idx": 4,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Lorraine Terrace",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:57Z"
+}

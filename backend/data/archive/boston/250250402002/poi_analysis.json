@@ -1,0 +1,881 @@
+{
+  "geoid": "250250402002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.376282907032454,
+    "lng": -71.05795369512055
+  },
+  "income": 0,
+  "total_pois": 247,
+  "commercial_pois": 65,
+  "commercial_ratio": 0.263,
+  "poi_composition": {
+    "civic": 10,
+    "food_drink": 18,
+    "other": 94,
+    "retail": 20,
+    "recreation": 77,
+    "services": 8,
+    "office": 17,
+    "finance": 2,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.375779,
+      "centroid_lng": -71.06509,
+      "radius_m": 240.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 6,
+        "food_drink": 4,
+        "office": 5,
+        "finance": 2
+      },
+      "road_name": "Monument Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.060469,
+                42.3769313
+              ],
+              [
+                -71.060438,
+                42.3769864
+              ],
+              [
+                -71.060285,
+                42.3772584
+              ],
+              [
+                -71.0599013,
+                42.3779827
+              ],
+              [
+                -71.0598651,
+                42.3780519
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Monument Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250402002",
+            "debug_color": "#5d18ed",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Charlestown - Main St at Austin St",
+        "Whole Foods Market",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Charlestown Ace",
+        "Zume's Coffee House",
+        "Citizens Bank",
+        "Warren Tavern",
+        "Tuttles Dry Cleaners",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.371626,
+      "centroid_lng": -71.061512,
+      "radius_m": 139.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Emmi Bakery and Cafe",
+        "Blackmoor",
+        "Legal Oysteria",
+        "Emack & Bolio's",
+        "Shell",
+        "Bluebikes - Warren St at Chelsea St",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.381289,
+      "centroid_lng": -71.059814,
+      "radius_m": 114.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Medford St at Charlestown BCYF",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.373826,
+      "centroid_lng": -71.062715,
+      "radius_m": 33.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Figs",
+        "Tangierino",
+        "Sullivan's Pub",
+        "element"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.377185,
+      "centroid_lng": -71.056313,
+      "radius_m": 90.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2,
+        "food_drink": 1
+      },
+      "road_name": "Bunker Hill Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0566482,
+                42.3763005
+              ],
+              [
+                -71.0563637,
+                42.3760431
+              ],
+              [
+                -71.056333,
+                42.3760134
+              ],
+              [
+                -71.0563153,
+                42.3759956
+              ],
+              [
+                -71.0562994,
+                42.375978
+              ],
+              [
+                -71.0562903,
+                42.3759643
+              ],
+              [
+                -71.0562807,
+                42.3759482
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Bunker Hill Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250402002",
+            "debug_color": "#5d18ed",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Hayes Square - Vine St at Moulton St",
+        "John F. Kennedy Center",
+        "The Brewer's Fork",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.371522,
+      "centroid_lng": -71.058616,
+      "radius_m": 77.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.373415,
+      "centroid_lng": -71.050887,
+      "radius_m": 86.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Style Caf\u00e9",
+        "Pier 6 Restaurant"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.374159,
+      "centroid_lng": -71.055577,
+      "radius_m": 60.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "Ferrin Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0567996,
+                42.3760201
+              ],
+              [
+                -71.0566072,
+                42.3758683
+              ],
+              [
+                -71.0564585,
+                42.3757436
+              ],
+              [
+                -71.0564099,
+                42.3757045
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ferrin Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250402002",
+            "debug_color": "#5d18ed",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Charlestown Navy Yard",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379205,
+      "centroid_lng": -71.062917,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bunker Hill Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.37573,
+      "centroid_lng": -71.053461,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.376776,
+      "centroid_lng": -71.049737,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374893,
+      "centroid_lng": -71.067061,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ninety Nine Restaurant & Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379581,
+      "centroid_lng": -71.057269,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379292,
+      "centroid_lng": -71.053474,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 24,
+    "centroid_lat": 42.375779,
+    "centroid_lng": -71.06509,
+    "radius_m": 240.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "services": 6,
+      "food_drink": 4,
+      "office": 5,
+      "finance": 2
+    },
+    "road_name": "Monument Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.060469,
+              42.3769313
+            ],
+            [
+              -71.060438,
+              42.3769864
+            ],
+            [
+              -71.060285,
+              42.3772584
+            ],
+            [
+              -71.0599013,
+              42.3779827
+            ],
+            [
+              -71.0598651,
+              42.3780519
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Monument Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 24,
+          "geoid": "250250402002",
+          "debug_color": "#5d18ed",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Charlestown - Main St at Austin St",
+      "Whole Foods Market",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Charlestown Ace",
+      "Zume's Coffee House",
+      "Citizens Bank",
+      "Warren Tavern",
+      "Tuttles Dry Cleaners",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3769371,
+      "lng": -71.0604657,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769429,
+      "lng": -71.0604625,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769487,
+      "lng": -71.0604592,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769545,
+      "lng": -71.0604559,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769603,
+      "lng": -71.0604527,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769661,
+      "lng": -71.0604494,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769719,
+      "lng": -71.0604462,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769777,
+      "lng": -71.0604429,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3769835,
+      "lng": -71.0604396,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3770007,
+      "lng": -71.0604299,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3770293,
+      "lng": -71.0604138,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.377058,
+      "lng": -71.0603977,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3770866,
+      "lng": -71.0603816,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3771152,
+      "lng": -71.0603655,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3771439,
+      "lng": -71.0603494,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3771725,
+      "lng": -71.0603333,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3772011,
+      "lng": -71.0603172,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3772298,
+      "lng": -71.0603011,
+      "heading": 22.6,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3772584,
+      "lng": -71.060285,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3773346,
+      "lng": -71.0602446,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3774109,
+      "lng": -71.0602042,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3774871,
+      "lng": -71.0601638,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3775634,
+      "lng": -71.0601234,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3776396,
+      "lng": -71.0600831,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3777159,
+      "lng": -71.0600427,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3777921,
+      "lng": -71.0600023,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3778683,
+      "lng": -71.0599619,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3779446,
+      "lng": -71.0599215,
+      "heading": 21.4,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3779863,
+      "lng": -71.0598994,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3779936,
+      "lng": -71.0598956,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3780009,
+      "lng": -71.0598918,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3780082,
+      "lng": -71.059888,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3780155,
+      "lng": -71.0598842,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3780228,
+      "lng": -71.0598803,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.37803,
+      "lng": -71.0598765,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3780373,
+      "lng": -71.0598727,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3780446,
+      "lng": -71.0598689,
+      "heading": 21.1,
+      "corridor_idx": 0,
+      "road_name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3760799,
+      "lng": -71.0564043,
+      "heading": 140.8,
+      "corridor_idx": 5,
+      "road_name": "Bunker Hill Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3760219,
+      "lng": -71.0563418,
+      "heading": 142.6,
+      "corridor_idx": 5,
+      "road_name": "Bunker Hill Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3760032,
+      "lng": -71.0563229,
+      "heading": 143.7,
+      "corridor_idx": 5,
+      "road_name": "Bunker Hill Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3759881,
+      "lng": -71.0563085,
+      "heading": 146.3,
+      "corridor_idx": 5,
+      "road_name": "Bunker Hill Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3759741,
+      "lng": -71.0562968,
+      "heading": 153.9,
+      "corridor_idx": 5,
+      "road_name": "Bunker Hill Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.375962,
+      "lng": -71.0562889,
+      "heading": 156.2,
+      "corridor_idx": 5,
+      "road_name": "Bunker Hill Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3759062,
+      "lng": -71.0566553,
+      "heading": 136.9,
+      "corridor_idx": 8,
+      "road_name": "Ferrin Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.375806,
+      "lng": -71.0565328,
+      "heading": 138.6,
+      "corridor_idx": 8,
+      "road_name": "Ferrin Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3757338,
+      "lng": -71.0564464,
+      "heading": 137.4,
+      "corridor_idx": 8,
+      "road_name": "Ferrin Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Monument Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Bunker Hill Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Ferrin Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:09Z"
+}

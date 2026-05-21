@@ -1,0 +1,928 @@
+{
+  "geoid": "250251005001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.289903059803066,
+    "lng": -71.06430725054207
+  },
+  "income": 0,
+  "total_pois": 91,
+  "commercial_pois": 32,
+  "commercial_ratio": 0.352,
+  "poi_composition": {
+    "civic": 16,
+    "services": 3,
+    "other": 13,
+    "food_drink": 6,
+    "retail": 18,
+    "recreation": 29,
+    "office": 5,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.285591,
+      "centroid_lng": -71.064391,
+      "radius_m": 128.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0641652,
+                42.286265
+              ],
+              [
+                -71.0641825,
+                42.2862033
+              ],
+              [
+                -71.0641998,
+                42.2861416
+              ],
+              [
+                -71.0642088,
+                42.2861096
+              ],
+              [
+                -71.0642748,
+                42.2858744
+              ],
+              [
+                -71.064306,
+                42.2857572
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251005001",
+            "debug_color": "#7f6c69",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0641652,
+                42.286265
+              ],
+              [
+                -71.0641388,
+                42.2863608
+              ],
+              [
+                -71.0641297,
+                42.2863925
+              ],
+              [
+                -71.0640775,
+                42.2865798
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251005001",
+            "debug_color": "#7f6c69",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Ashmont Grill",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Flat Black",
+        "Dunkin'",
+        "Unknown",
+        "Tedeschi Food Shops"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.2835,
+      "centroid_lng": -71.064902,
+      "radius_m": 70.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tavolo",
+        "Unknown",
+        "Ashmont Cycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "The Local Hand"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.291084,
+      "centroid_lng": -71.062821,
+      "radius_m": 160.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5
+      },
+      "road_name": "Roseland Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.064708,
+                42.2907565
+              ],
+              [
+                -71.064454,
+                42.290836
+              ],
+              [
+                -71.0639383,
+                42.2910066
+              ],
+              [
+                -71.0636148,
+                42.2911089
+              ],
+              [
+                -71.063396,
+                42.291181
+              ],
+              [
+                -71.063312,
+                42.291189
+              ],
+              [
+                -71.063144,
+                42.291176
+              ],
+              [
+                -71.0629453,
+                42.2911438
+              ],
+              [
+                -71.0628063,
+                42.2911212
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Roseland Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250251005001",
+            "debug_color": "#7f6c69",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Boston Hairnista"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.290341,
+      "centroid_lng": -71.066631,
+      "radius_m": 116.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": "Samoset Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.064481,
+                42.2897537
+              ],
+              [
+                -71.0644965,
+                42.2898222
+              ],
+              [
+                -71.064708,
+                42.2907565
+              ],
+              [
+                -71.0648609,
+                42.2914316
+              ],
+              [
+                -71.065038,
+                42.2922134
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Samoset Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250251005001",
+            "debug_color": "#7f6c69",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dorchester Center Post Office",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.291568,
+      "centroid_lng": -71.056445,
+      "radius_m": 29.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.291324,
+      "centroid_lng": -71.071672,
+      "radius_m": 97.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Codman Square Post Office",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289046,
+      "centroid_lng": -71.063473,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Banton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0647802,
+                42.2887459
+              ],
+              [
+                -71.0639884,
+                42.2886255
+              ],
+              [
+                -71.0636354,
+                42.2885668
+              ],
+              [
+                -71.0635264,
+                42.2885487
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Banton Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251005001",
+            "debug_color": "#7f6c69",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288188,
+      "centroid_lng": -71.05506,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Deli"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.289448,
+      "centroid_lng": -71.072154,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Codman Square Health Center"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.285591,
+    "centroid_lng": -71.064391,
+    "radius_m": 128.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 5
+    },
+    "road_name": "Dorchester Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0641652,
+              42.286265
+            ],
+            [
+              -71.0641825,
+              42.2862033
+            ],
+            [
+              -71.0641998,
+              42.2861416
+            ],
+            [
+              -71.0642088,
+              42.2861096
+            ],
+            [
+              -71.0642748,
+              42.2858744
+            ],
+            [
+              -71.064306,
+              42.2857572
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 8,
+          "geoid": "250251005001",
+          "debug_color": "#7f6c69",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0641652,
+              42.286265
+            ],
+            [
+              -71.0641388,
+              42.2863608
+            ],
+            [
+              -71.0641297,
+              42.2863925
+            ],
+            [
+              -71.0640775,
+              42.2865798
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 8,
+          "geoid": "250251005001",
+          "debug_color": "#7f6c69",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Ashmont Grill",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Flat Black",
+      "Dunkin'",
+      "Unknown",
+      "Tedeschi Food Shops"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2862413,
+      "lng": -71.0641719,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2862175,
+      "lng": -71.0641785,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861938,
+      "lng": -71.0641852,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861701,
+      "lng": -71.0641918,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861463,
+      "lng": -71.0641985,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861318,
+      "lng": -71.0642026,
+      "heading": 191.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2861194,
+      "lng": -71.064206,
+      "heading": 191.8,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2860915,
+      "lng": -71.0642139,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.286001,
+      "lng": -71.0642393,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2859106,
+      "lng": -71.0642646,
+      "heading": 191.7,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2858474,
+      "lng": -71.064282,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2858023,
+      "lng": -71.064294,
+      "heading": 191.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2862871,
+      "lng": -71.0641591,
+      "heading": 11.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863092,
+      "lng": -71.064153,
+      "heading": 11.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863313,
+      "lng": -71.0641469,
+      "heading": 11.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863534,
+      "lng": -71.0641408,
+      "heading": 11.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863657,
+      "lng": -71.0641374,
+      "heading": 12.0,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.286373,
+      "lng": -71.0641353,
+      "heading": 12.0,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863803,
+      "lng": -71.0641332,
+      "heading": 12.0,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2863876,
+      "lng": -71.0641311,
+      "heading": 12.0,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2864069,
+      "lng": -71.0641257,
+      "heading": 11.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2864501,
+      "lng": -71.0641136,
+      "heading": 11.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2864934,
+      "lng": -71.0641016,
+      "heading": 11.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2865366,
+      "lng": -71.0640895,
+      "heading": 11.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2907939,
+      "lng": -71.0645885,
+      "heading": 67.1,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2908313,
+      "lng": -71.0644689,
+      "heading": 67.1,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2909062,
+      "lng": -71.0642417,
+      "heading": 65.9,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2909865,
+      "lng": -71.063999,
+      "heading": 65.9,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2910427,
+      "lng": -71.0638241,
+      "heading": 66.9,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2910908,
+      "lng": -71.0636719,
+      "heading": 66.9,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911301,
+      "lng": -71.0635504,
+      "heading": 66.0,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.291164,
+      "lng": -71.0634475,
+      "heading": 66.0,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911829,
+      "lng": -71.0633762,
+      "heading": 82.7,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911866,
+      "lng": -71.0633367,
+      "heading": 82.7,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911867,
+      "lng": -71.0632824,
+      "heading": 96.0,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911806,
+      "lng": -71.0632033,
+      "heading": 96.0,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911722,
+      "lng": -71.0631206,
+      "heading": 102.4,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911571,
+      "lng": -71.0630271,
+      "heading": 102.4,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911425,
+      "lng": -71.0629371,
+      "heading": 102.4,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2911318,
+      "lng": -71.0628717,
+      "heading": 102.4,
+      "corridor_idx": 2,
+      "road_name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2897811,
+      "lng": -71.0644872,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2898085,
+      "lng": -71.0644934,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2900091,
+      "lng": -71.0645388,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2903828,
+      "lng": -71.0646234,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2907565,
+      "lng": -71.064708,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2910265,
+      "lng": -71.0647692,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2912966,
+      "lng": -71.0648303,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.291588,
+      "lng": -71.0648963,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2919007,
+      "lng": -71.0649672,
+      "heading": 350.5,
+      "corridor_idx": 3,
+      "road_name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2886556,
+      "lng": -71.0641863,
+      "heading": 101.6,
+      "corridor_idx": 6,
+      "road_name": "Banton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2885962,
+      "lng": -71.0638119,
+      "heading": 102.7,
+      "corridor_idx": 6,
+      "road_name": "Banton Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2885623,
+      "lng": -71.0636081,
+      "heading": 102.7,
+      "corridor_idx": 6,
+      "road_name": "Banton Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Roseland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Samoset Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Banton Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:40Z"
+}

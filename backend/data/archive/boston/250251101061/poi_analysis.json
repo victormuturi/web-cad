@@ -1,0 +1,840 @@
+{
+  "geoid": "250251101061",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.29284668933998,
+    "lng": -71.11751417729278
+  },
+  "income": 0,
+  "total_pois": 111,
+  "commercial_pois": 27,
+  "commercial_ratio": 0.243,
+  "poi_composition": {
+    "civic": 5,
+    "recreation": 40,
+    "other": 39,
+    "services": 3,
+    "finance": 1,
+    "retail": 7,
+    "food_drink": 8,
+    "office": 8
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.296163,
+      "centroid_lng": -71.117202,
+      "radius_m": 115.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": "Hyde Park Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1162309,
+                42.2960418
+              ],
+              [
+                -71.1163771,
+                42.2959208
+              ],
+              [
+                -71.1166308,
+                42.2954554
+              ],
+              [
+                -71.1168993,
+                42.2950268
+              ],
+              [
+                -71.1169423,
+                42.2949535
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1168521,
+                42.2949144
+              ],
+              [
+                -71.1168185,
+                42.2949705
+              ],
+              [
+                -71.1165514,
+                42.2954102
+              ],
+              [
+                -71.1163824,
+                42.2956798
+              ],
+              [
+                -71.1162534,
+                42.2958727
+              ],
+              [
+                -71.1162309,
+                42.2960418
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": true
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1177167,
+                42.2924231
+              ],
+              [
+                -71.1176415,
+                42.292909
+              ],
+              [
+                -71.1175681,
+                42.2932981
+              ],
+              [
+                -71.1174312,
+                42.2937842
+              ],
+              [
+                -71.1173499,
+                42.2939791
+              ],
+              [
+                -71.1172772,
+                42.2941535
+              ],
+              [
+                -71.1171202,
+                42.2944731
+              ],
+              [
+                -71.1168521,
+                42.2949144
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hyde Park Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Emporium Gas",
+        "DB&S Lumber",
+        "Dunkin'",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.297792,
+      "centroid_lng": -71.116142,
+      "radius_m": 77.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "finance": 1,
+        "services": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Commonwealth Bank",
+        "METROVET Veterinary Clinic",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.298818,
+      "centroid_lng": -71.113825,
+      "radius_m": 105.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Achilito's Taqueria",
+        "J.J. Foley's Fireside Tavern",
+        "We Are Hair",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.292385,
+      "centroid_lng": -71.117549,
+      "radius_m": 25.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1178186,
+                42.2924273
+              ],
+              [
+                -71.1177167,
+                42.2924231
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1169423,
+                42.2949535
+              ],
+              [
+                -71.1172072,
+                42.2944773
+              ],
+              [
+                -71.1173643,
+                42.2941577
+              ],
+              [
+                -71.1174364,
+                42.2939951
+              ],
+              [
+                -71.117533,
+                42.2937775
+              ],
+              [
+                -71.1176673,
+                42.2933013
+              ],
+              [
+                -71.1177144,
+                42.293046
+              ],
+              [
+                -71.1177393,
+                42.2929113
+              ],
+              [
+                -71.1177879,
+                42.2926149
+              ],
+              [
+                -71.1178186,
+                42.2924273
+              ],
+              [
+                -71.1178312,
+                42.2923587
+              ],
+              [
+                -71.1178368,
+                42.2923283
+              ],
+              [
+                -71.1178563,
+                42.2922125
+              ],
+              [
+                -71.1179555,
+                42.2916543
+              ],
+              [
+                -71.118006,
+                42.2912977
+              ],
+              [
+                -71.1180317,
+                42.291167
+              ],
+              [
+                -71.1181153,
+                42.2906594
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1180167,
+                42.290652
+              ],
+              [
+                -71.1179167,
+                42.2912045
+              ],
+              [
+                -71.1179055,
+                42.2912954
+              ],
+              [
+                -71.117858,
+                42.2915701
+              ],
+              [
+                -71.1177544,
+                42.2922045
+              ],
+              [
+                -71.1177376,
+                42.2923144
+              ],
+              [
+                -71.1177305,
+                42.2923514
+              ],
+              [
+                -71.1177167,
+                42.2924231
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary_link",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "262 Barbershop",
+        "J & G Market",
+        "Mang\u00fa Dominican Bistro",
+        "Green Laundromat"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.288307,
+      "centroid_lng": -71.123684,
+      "radius_m": 92.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.295715,
+      "centroid_lng": -71.113187,
+      "radius_m": 45.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.295185,
+      "centroid_lng": -71.115739,
+      "radius_m": 74.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Patten Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1168521,
+                42.2949144
+              ],
+              [
+                -71.1167562,
+                42.2948828
+              ],
+              [
+                -71.1166122,
+                42.2948049
+              ],
+              [
+                -71.11652,
+                42.2947428
+              ],
+              [
+                -71.1164665,
+                42.294691
+              ],
+              [
+                -71.1164259,
+                42.2946412
+              ],
+              [
+                -71.116268,
+                42.29441
+              ],
+              [
+                -71.1161733,
+                42.2942693
+              ],
+              [
+                -71.1161518,
+                42.2942374
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Patten Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1161518,
+                42.2942374
+              ],
+              [
+                -71.116118,
+                42.2941934
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Patten Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1169423,
+                42.2949535
+              ],
+              [
+                -71.1168521,
+                42.2949144
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Patten Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251101061",
+            "debug_color": "#38ed1f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Round Two Pizza and Subs"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.291565,
+      "centroid_lng": -71.112959,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Little Free Library"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288637,
+      "centroid_lng": -71.118878,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.296163,
+    "centroid_lng": -71.117202,
+    "radius_m": 115.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "services": 1,
+      "retail": 2,
+      "food_drink": 1
+    },
+    "road_name": "Hyde Park Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1162309,
+              42.2960418
+            ],
+            [
+              -71.1163771,
+              42.2959208
+            ],
+            [
+              -71.1166308,
+              42.2954554
+            ],
+            [
+              -71.1168993,
+              42.2950268
+            ],
+            [
+              -71.1169423,
+              42.2949535
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 4,
+          "geoid": "250251101061",
+          "debug_color": "#38ed1f",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1168521,
+              42.2949144
+            ],
+            [
+              -71.1168185,
+              42.2949705
+            ],
+            [
+              -71.1165514,
+              42.2954102
+            ],
+            [
+              -71.1163824,
+              42.2956798
+            ],
+            [
+              -71.1162534,
+              42.2958727
+            ],
+            [
+              -71.1162309,
+              42.2960418
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 4,
+          "geoid": "250251101061",
+          "debug_color": "#38ed1f",
+          "is_dominant": true
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1177167,
+              42.2924231
+            ],
+            [
+              -71.1176415,
+              42.292909
+            ],
+            [
+              -71.1175681,
+              42.2932981
+            ],
+            [
+              -71.1174312,
+              42.2937842
+            ],
+            [
+              -71.1173499,
+              42.2939791
+            ],
+            [
+              -71.1172772,
+              42.2941535
+            ],
+            [
+              -71.1171202,
+              42.2944731
+            ],
+            [
+              -71.1168521,
+              42.2949144
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Hyde Park Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 4,
+          "geoid": "250251101061",
+          "debug_color": "#38ed1f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Emporium Gas",
+      "DB&S Lumber",
+      "Dunkin'",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2957657,
+      "lng": -71.1164617,
+      "heading": 202.0,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2951697,
+      "lng": -71.1168098,
+      "heading": 204.9,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2952636,
+      "lng": -71.1166404,
+      "heading": 24.2,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2957441,
+      "lng": -71.1163394,
+      "heading": 26.3,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2934601,
+      "lng": -71.1175225,
+      "heading": 11.8,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2940954,
+      "lng": -71.1173014,
+      "heading": 17.1,
+      "corridor_idx": 0,
+      "road_name": "Hyde Park Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2924259,
+      "lng": -71.1177846,
+      "heading": 93.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2924245,
+      "lng": -71.1177507,
+      "heading": 93.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2932162,
+      "lng": -71.117683,
+      "heading": 187.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2923384,
+      "lng": -71.1178349,
+      "heading": 187.8,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.291387,
+      "lng": -71.1178897,
+      "heading": 7.3,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2922778,
+      "lng": -71.1177432,
+      "heading": 6.5,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hyde Park Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Patten Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:43Z"
+}

@@ -1,0 +1,313 @@
+{
+  "geoid": "250251105023",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28202935750055,
+    "lng": -71.1359268565761
+  },
+  "income": 0,
+  "total_pois": 228,
+  "commercial_pois": 49,
+  "commercial_ratio": 0.215,
+  "poi_composition": {
+    "civic": 9,
+    "other": 10,
+    "retail": 29,
+    "services": 2,
+    "finance": 3,
+    "food_drink": 9,
+    "recreation": 160,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 34,
+      "centroid_lat": 42.286309,
+      "centroid_lng": -71.129696,
+      "radius_m": 127.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 24,
+        "food_drink": 7,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Fornax",
+        "Unknown",
+        "Unknown",
+        "Blue Star",
+        "Chilacates",
+        "Sophia\u2019s Grotto",
+        "Midnight Morning",
+        "Tremont Credit Union",
+        "Mi Finca Mexican Food & Pizzeria",
+        "Sullivan\u2019s Pharmacy & Medical Supply"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.286876,
+      "centroid_lng": -71.136731,
+      "radius_m": 71.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Busted Knuckle Bicycle Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277945,
+      "centroid_lng": -71.137023,
+      "radius_m": 129.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1
+      },
+      "road_name": "Cornell Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.135535,
+                42.279549
+              ],
+              [
+                -71.1356081,
+                42.2795966
+              ],
+              [
+                -71.136146,
+                42.279947
+              ],
+              [
+                -71.136747,
+                42.280356
+              ],
+              [
+                -71.1370925,
+                42.2806007
+              ],
+              [
+                -71.137227,
+                42.280696
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cornell Street",
+            "highway": "tertiary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251105023",
+            "debug_color": "#02c7ae",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bani",
+        "Pleasant Cafe",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283466,
+      "centroid_lng": -71.131076,
+      "radius_m": 4.3,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281524,
+      "centroid_lng": -71.133356,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.133539,
+                42.2814145
+              ],
+              [
+                -71.1335805,
+                42.2813757
+              ],
+              [
+                -71.134135,
+                42.280857
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251105023",
+            "debug_color": "#02c7ae",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.134135,
+                42.280857
+              ],
+              [
+                -71.134326,
+                42.280686
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251105023",
+            "debug_color": "#02c7ae",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.283859,
+      "centroid_lng": -71.128576,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Same Day Flower Delivery Boston MA"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.287565,
+      "centroid_lng": -71.134782,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 34,
+    "centroid_lat": 42.286309,
+    "centroid_lng": -71.129696,
+    "radius_m": 127.7,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 24,
+      "food_drink": 7,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Fornax",
+      "Unknown",
+      "Unknown",
+      "Blue Star",
+      "Chilacates",
+      "Sophia\u2019s Grotto",
+      "Midnight Morning",
+      "Tremont Credit Union",
+      "Mi Finca Mexican Food & Pizzeria",
+      "Sullivan\u2019s Pharmacy & Medical Supply"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2798302,
+      "lng": -71.1359667,
+      "heading": 311.4,
+      "corridor_idx": 2,
+      "road_name": "Cornell Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2804376,
+      "lng": -71.1368622,
+      "heading": 313.7,
+      "corridor_idx": 2,
+      "road_name": "Cornell Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Cornell Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Washington Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:56Z"
+}

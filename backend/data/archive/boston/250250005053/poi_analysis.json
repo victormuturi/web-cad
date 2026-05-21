@@ -1,0 +1,596 @@
+{
+  "geoid": "250250005053",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.343586638458795,
+    "lng": -71.13988441570652
+  },
+  "income": 0,
+  "total_pois": 351,
+  "commercial_pois": 76,
+  "commercial_ratio": 0.217,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 14,
+    "recreation": 191,
+    "other": 69,
+    "food_drink": 27,
+    "retail": 20,
+    "finance": 2,
+    "services": 17,
+    "office": 10
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.338983,
+      "centroid_lng": -71.136003,
+      "radius_m": 127.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 10,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Athan's Bakery",
+        "Bartaco",
+        "The Publick House",
+        "The Washington Square Tavern",
+        "Super Fusion",
+        "7-Eleven",
+        "TD Bank",
+        "Golden Temple",
+        "Starbucks",
+        "The Abbey"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.343636,
+      "centroid_lng": -71.142592,
+      "radius_m": 190.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 6,
+        "retail": 4
+      },
+      "road_name": "Westbourne Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1392458,
+                42.343341
+              ],
+              [
+                -71.1391873,
+                42.3433059
+              ],
+              [
+                -71.1391721,
+                42.3432972
+              ],
+              [
+                -71.139108,
+                42.3432591
+              ],
+              [
+                -71.1390264,
+                42.343211
+              ],
+              [
+                -71.1388923,
+                42.3431365
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Westbourne Terrace",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250005053",
+            "debug_color": "#38e704",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bamboo",
+        "Tasca",
+        "Arandia & Meola Dental Group",
+        "Babushka Deli",
+        "Brighton Dry Cleaners",
+        "La Fonda St",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341222,
+      "centroid_lng": -71.146431,
+      "radius_m": 113.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "office": 1,
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Health First Pharmacy",
+        "Beacon Hill Athletic Club",
+        "Divers Laundry",
+        "Andalus Cafe and Pizza",
+        "Vaisakhi Indian Kitchen",
+        "Chansky's Super Market",
+        "Dolce Vita Caf\u00e8",
+        "Primos Barber Shop",
+        "Brighton Pharmacy"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348108,
+      "centroid_lng": -71.137732,
+      "radius_m": 161.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Lee's 2 Market",
+        "All-Brite Laundromat",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Central Pharmacy",
+        "Charlie's Pizza & Cafe",
+        "NakSan BBQ",
+        "Allston Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.348317,
+      "centroid_lng": -71.140318,
+      "radius_m": 187.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.338499,
+      "centroid_lng": -71.138415,
+      "radius_m": 109.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Rod Dee",
+        "Barcelona Wine Bar",
+        "The Painted Burro",
+        "Sanela Salon",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348495,
+      "centroid_lng": -71.134075,
+      "radius_m": 30.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Mafei Hair Salon",
+        "City Title Barber",
+        "Proof Pizzaria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.342369,
+      "centroid_lng": -71.133369,
+      "radius_m": 0.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.346282,
+      "centroid_lng": -71.131449,
+      "radius_m": 40.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.341022,
+      "centroid_lng": -71.136459,
+      "radius_m": 26.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Driscoll School Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.340014,
+      "centroid_lng": -71.131591,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dental Partners of Brookline"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342806,
+      "centroid_lng": -71.140376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1392458,
+                42.343341
+              ],
+              [
+                -71.1391873,
+                42.3433059
+              ],
+              [
+                -71.1391721,
+                42.3432972
+              ],
+              [
+                -71.139108,
+                42.3432591
+              ],
+              [
+                -71.1390264,
+                42.343211
+              ],
+              [
+                -71.1388923,
+                42.3431365
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250005053",
+            "debug_color": "#38e704",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Whole Foods Market"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 16,
+    "centroid_lat": 42.338983,
+    "centroid_lng": -71.136003,
+    "radius_m": 127.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "retail": 3,
+      "food_drink": 10,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Athan's Bakery",
+      "Bartaco",
+      "The Publick House",
+      "The Washington Square Tavern",
+      "Super Fusion",
+      "7-Eleven",
+      "TD Bank",
+      "Golden Temple",
+      "Starbucks",
+      "The Abbey"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3433326,
+      "lng": -71.1392319,
+      "heading": 129.1,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433243,
+      "lng": -71.1392179,
+      "heading": 129.1,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433159,
+      "lng": -71.139204,
+      "heading": 129.1,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433076,
+      "lng": -71.1391901,
+      "heading": 129.1,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433042,
+      "lng": -71.1391844,
+      "heading": 127.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433022,
+      "lng": -71.1391808,
+      "heading": 127.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433001,
+      "lng": -71.1391772,
+      "heading": 127.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.343298,
+      "lng": -71.1391735,
+      "heading": 127.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432918,
+      "lng": -71.1391629,
+      "heading": 128.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432827,
+      "lng": -71.1391477,
+      "heading": 128.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432736,
+      "lng": -71.1391324,
+      "heading": 128.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432645,
+      "lng": -71.1391172,
+      "heading": 128.8,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432545,
+      "lng": -71.1391002,
+      "heading": 128.6,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432431,
+      "lng": -71.1390808,
+      "heading": 128.6,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432316,
+      "lng": -71.1390614,
+      "heading": 128.6,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432202,
+      "lng": -71.1390419,
+      "heading": 128.6,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432075,
+      "lng": -71.13902,
+      "heading": 126.9,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3431897,
+      "lng": -71.1389881,
+      "heading": 126.9,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.343172,
+      "lng": -71.1389562,
+      "heading": 126.9,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3431542,
+      "lng": -71.1389242,
+      "heading": 126.9,
+      "corridor_idx": 1,
+      "road_name": "Westbourne Terrace",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433001,
+      "lng": -71.1391772,
+      "heading": 127.8,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3432431,
+      "lng": -71.1390808,
+      "heading": 128.6,
+      "corridor_idx": 12,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Westbourne Terrace",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:46Z"
+}

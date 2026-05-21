@@ -1,0 +1,414 @@
+{
+  "geoid": "250250819004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31236744741265,
+    "lng": -71.09247023249925
+  },
+  "income": 0,
+  "total_pois": 135,
+  "commercial_pois": 33,
+  "commercial_ratio": 0.244,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 19,
+    "retail": 21,
+    "food_drink": 4,
+    "recreation": 68,
+    "other": 13,
+    "office": 8
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.315709,
+      "centroid_lng": -71.098228,
+      "radius_m": 157.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Egleston Square at Columbus Ave",
+        "Star Fish",
+        "McDonald's",
+        "Joseph's Style Barbershop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.315672,
+      "centroid_lng": -71.0926,
+      "radius_m": 71.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.312884,
+      "centroid_lng": -71.101148,
+      "radius_m": 109.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Happy Lemon",
+        "Drawdown Brewing",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.308897,
+      "centroid_lng": -71.094805,
+      "radius_m": 46.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.307972,
+      "centroid_lng": -71.091572,
+      "radius_m": 118.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": "Humboldt Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0921955,
+                42.3099113
+              ],
+              [
+                -71.0921248,
+                42.309957
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Humboldt Avenue",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250819004",
+            "debug_color": "#953269",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.307377,
+      "centroid_lng": -71.094181,
+      "radius_m": 77.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.312764,
+      "centroid_lng": -71.089999,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Ruthven Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.091795,
+                42.3131236
+              ],
+              [
+                -71.0915834,
+                42.3133945
+              ],
+              [
+                -71.091562,
+                42.313422
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ruthven Park",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250819004",
+            "debug_color": "#953269",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Prieto Empanadas"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314088,
+      "centroid_lng": -71.095923,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31405,
+      "centroid_lng": -71.09991,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.316396,
+      "centroid_lng": -71.086054,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315169,
+      "centroid_lng": -71.089015,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 9,
+    "centroid_lat": 42.315709,
+    "centroid_lng": -71.098228,
+    "radius_m": 157.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "food_drink": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Blue Bikes - Egleston Square at Columbus Ave",
+      "Star Fish",
+      "McDonald's",
+      "Joseph's Style Barbershop",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3099159,
+      "lng": -71.0921884,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099204,
+      "lng": -71.0921814,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.309925,
+      "lng": -71.0921743,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099296,
+      "lng": -71.0921672,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099342,
+      "lng": -71.0921601,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099387,
+      "lng": -71.0921531,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099433,
+      "lng": -71.092146,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099479,
+      "lng": -71.0921389,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3099524,
+      "lng": -71.0921319,
+      "heading": 48.8,
+      "corridor_idx": 4,
+      "road_name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.313259,
+      "lng": -71.0916892,
+      "heading": 30.0,
+      "corridor_idx": 6,
+      "road_name": "Ruthven Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3133945,
+      "lng": -71.0915834,
+      "heading": 29.9,
+      "corridor_idx": 6,
+      "road_name": "Ruthven Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3134083,
+      "lng": -71.0915727,
+      "heading": 29.9,
+      "corridor_idx": 6,
+      "road_name": "Ruthven Park",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Humboldt Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Ruthven Park",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:30Z"
+}

@@ -1,0 +1,898 @@
+{
+  "geoid": "250250817001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32333362585058,
+    "lng": -71.08338267905985
+  },
+  "income": 0,
+  "total_pois": 171,
+  "commercial_pois": 42,
+  "commercial_ratio": 0.246,
+  "poi_composition": {
+    "other": 15,
+    "civic": 25,
+    "retail": 19,
+    "food_drink": 7,
+    "recreation": 87,
+    "office": 15,
+    "finance": 1,
+    "transit": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.328787,
+      "centroid_lng": -71.084226,
+      "radius_m": 217.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": "Warren Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0834668,
+                42.3259296
+              ],
+              [
+                -71.0834711,
+                42.3258823
+              ],
+              [
+                -71.0834621,
+                42.3257471
+              ],
+              [
+                -71.0834245,
+                42.3256133
+              ],
+              [
+                -71.083327,
+                42.3253175
+              ],
+              [
+                -71.083308,
+                42.325269
+              ],
+              [
+                -71.0833049,
+                42.3252607
+              ],
+              [
+                -71.083085,
+                42.32467
+              ],
+              [
+                -71.083064,
+                42.324614
+              ],
+              [
+                -71.082954,
+                42.324319
+              ],
+              [
+                -71.0829165,
+                42.3242175
+              ],
+              [
+                -71.0828494,
+                42.3240305
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Warren Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250817001",
+            "debug_color": "#98a970",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes",
+        "Dudley Cafe",
+        "Dunkin'",
+        "Yummy Yummy Chinese Food",
+        "Arizona BBQ House of Pizza",
+        "Regal Fried Chicken",
+        "Pedal and Park",
+        "Ethiopian Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.320888,
+      "centroid_lng": -71.089434,
+      "radius_m": 92.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.324936,
+      "centroid_lng": -71.07621,
+      "radius_m": 92.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "WAITT House",
+        "Madhouse Cafe",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.327817,
+      "centroid_lng": -71.08751,
+      "radius_m": 22.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322242,
+      "centroid_lng": -71.081995,
+      "radius_m": 2.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": "Kensington Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.082521,
+                42.321491
+              ],
+              [
+                -71.0826846,
+                42.3219517
+              ],
+              [
+                -71.0829109,
+                42.3225249
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kensington Park",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250817001",
+            "debug_color": "#98a970",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.32206,
+      "centroid_lng": -71.090081,
+      "radius_m": 96.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317552,
+      "centroid_lng": -71.082525,
+      "radius_m": 38.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food Mart",
+        "Roxbury YMCA"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324063,
+      "centroid_lng": -71.08298,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Walnut Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0835615,
+                42.323935
+              ],
+              [
+                -71.0834127,
+                42.3239774
+              ],
+              [
+                -71.0830288,
+                42.3240454
+              ],
+              [
+                -71.0829908,
+                42.3240448
+              ],
+              [
+                -71.082927,
+                42.3240437
+              ],
+              [
+                -71.0828494,
+                42.3240305
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Walnut Avenue",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250817001",
+            "debug_color": "#98a970",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330358,
+      "centroid_lng": -71.08386,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Rockland Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0826846,
+                42.3219517
+              ],
+              [
+                -71.0828796,
+                42.3219214
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Rockland Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250817001",
+            "debug_color": "#98a970",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "McDonald's"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.327008,
+      "centroid_lng": -71.079086,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 17,
+    "centroid_lat": 42.328787,
+    "centroid_lng": -71.084226,
+    "radius_m": 217.0,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 9,
+      "food_drink": 5,
+      "finance": 1,
+      "office": 2
+    },
+    "road_name": "Warren Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0834668,
+              42.3259296
+            ],
+            [
+              -71.0834711,
+              42.3258823
+            ],
+            [
+              -71.0834621,
+              42.3257471
+            ],
+            [
+              -71.0834245,
+              42.3256133
+            ],
+            [
+              -71.083327,
+              42.3253175
+            ],
+            [
+              -71.083308,
+              42.325269
+            ],
+            [
+              -71.0833049,
+              42.3252607
+            ],
+            [
+              -71.083085,
+              42.32467
+            ],
+            [
+              -71.083064,
+              42.324614
+            ],
+            [
+              -71.082954,
+              42.324319
+            ],
+            [
+              -71.0829165,
+              42.3242175
+            ],
+            [
+              -71.0828494,
+              42.3240305
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Warren Street",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 17,
+          "geoid": "250250817001",
+          "debug_color": "#98a970",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes",
+      "Dudley Cafe",
+      "Dunkin'",
+      "Yummy Yummy Chinese Food",
+      "Arizona BBQ House of Pizza",
+      "Regal Fried Chicken",
+      "Pedal and Park",
+      "Ethiopian Market",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3259169,
+      "lng": -71.083468,
+      "heading": 183.8,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3259042,
+      "lng": -71.0834691,
+      "heading": 183.8,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3258915,
+      "lng": -71.0834703,
+      "heading": 183.8,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3258724,
+      "lng": -71.0834704,
+      "heading": 177.2,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3258361,
+      "lng": -71.083468,
+      "heading": 177.2,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3257999,
+      "lng": -71.0834656,
+      "heading": 177.2,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3257636,
+      "lng": -71.0834632,
+      "heading": 177.2,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3257275,
+      "lng": -71.0834566,
+      "heading": 168.3,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256916,
+      "lng": -71.0834465,
+      "heading": 168.3,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256557,
+      "lng": -71.0834364,
+      "heading": 168.3,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3256198,
+      "lng": -71.0834263,
+      "heading": 168.3,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3255484,
+      "lng": -71.0834031,
+      "heading": 166.3,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.325469,
+      "lng": -71.0833769,
+      "heading": 166.3,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3253896,
+      "lng": -71.0833508,
+      "heading": 166.3,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3253163,
+      "lng": -71.0833265,
+      "heading": 163.8,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3253033,
+      "lng": -71.0833214,
+      "heading": 163.8,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3252903,
+      "lng": -71.0833163,
+      "heading": 163.8,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3252773,
+      "lng": -71.0833112,
+      "heading": 163.8,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3252682,
+      "lng": -71.0833077,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.325266,
+      "lng": -71.0833069,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3252637,
+      "lng": -71.083306,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3252615,
+      "lng": -71.0833052,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3251598,
+      "lng": -71.0832674,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3250014,
+      "lng": -71.0832084,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3248429,
+      "lng": -71.0831494,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3246844,
+      "lng": -71.0830904,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3246563,
+      "lng": -71.0830799,
+      "heading": 164.5,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3246413,
+      "lng": -71.0830742,
+      "heading": 164.5,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3246263,
+      "lng": -71.0830686,
+      "heading": 164.5,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3245996,
+      "lng": -71.0830586,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3245205,
+      "lng": -71.0830291,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3244413,
+      "lng": -71.0829996,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243622,
+      "lng": -71.0829701,
+      "heading": 164.6,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3243066,
+      "lng": -71.0829494,
+      "heading": 164.7,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242794,
+      "lng": -71.0829394,
+      "heading": 164.7,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242522,
+      "lng": -71.0829293,
+      "heading": 164.7,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3242249,
+      "lng": -71.0829192,
+      "heading": 164.7,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.324181,
+      "lng": -71.0829034,
+      "heading": 165.1,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3241308,
+      "lng": -71.0828854,
+      "heading": 165.1,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3240807,
+      "lng": -71.0828674,
+      "heading": 165.1,
+      "corridor_idx": 0,
+      "road_name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3216446,
+      "lng": -71.0825755,
+      "heading": 345.3,
+      "corridor_idx": 4,
+      "road_name": "Kensington Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3217981,
+      "lng": -71.0826301,
+      "heading": 345.3,
+      "corridor_idx": 4,
+      "road_name": "Kensington Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3219517,
+      "lng": -71.0826846,
+      "heading": 343.7,
+      "corridor_idx": 4,
+      "road_name": "Kensington Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3221428,
+      "lng": -71.08276,
+      "heading": 343.7,
+      "corridor_idx": 4,
+      "road_name": "Kensington Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3223338,
+      "lng": -71.0828355,
+      "heading": 343.7,
+      "corridor_idx": 4,
+      "road_name": "Kensington Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3240227,
+      "lng": -71.0831568,
+      "heading": 76.5,
+      "corridor_idx": 7,
+      "road_name": "Walnut Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3240444,
+      "lng": -71.0829695,
+      "heading": 91.3,
+      "corridor_idx": 7,
+      "road_name": "Walnut Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3219416,
+      "lng": -71.0827496,
+      "heading": 258.1,
+      "corridor_idx": 9,
+      "road_name": "Rockland Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3219315,
+      "lng": -71.0828146,
+      "heading": 258.1,
+      "corridor_idx": 9,
+      "road_name": "Rockland Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Warren Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Kensington Park",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Walnut Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Rockland Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:21Z"
+}

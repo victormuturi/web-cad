@@ -1,0 +1,916 @@
+{
+  "geoid": "250250002022",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.35309673870645,
+    "lng": -71.1569039890013
+  },
+  "income": 0,
+  "total_pois": 157,
+  "commercial_pois": 78,
+  "commercial_ratio": 0.497,
+  "poi_composition": {
+    "services": 7,
+    "other": 21,
+    "civic": 15,
+    "finance": 7,
+    "retail": 17,
+    "food_drink": 33,
+    "recreation": 43,
+    "office": 14
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.349051,
+      "centroid_lng": -71.153593,
+      "radius_m": 206.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 14,
+        "retail": 6,
+        "services": 1
+      },
+      "road_name": "Arlington Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1553921,
+                42.3523302
+              ],
+              [
+                -71.1553377,
+                42.3524947
+              ],
+              [
+                -71.155318,
+                42.352543
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Arlington Court",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250002022",
+            "debug_color": "#f7ee62",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Daniel's Bakery",
+        "Little Pizza King",
+        "Dunkin'",
+        "Jim's Deli & Restaurant",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Europe Today Furniture",
+        "Gentle Dental",
+        "Tina's Hair Salon"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.348563,
+      "centroid_lng": -71.157492,
+      "radius_m": 198.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 3,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1553921,
+                42.3523302
+              ],
+              [
+                -71.1553377,
+                42.3524947
+              ],
+              [
+                -71.155318,
+                42.352543
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 14,
+            "geoid": "250250002022",
+            "debug_color": "#f7ee62",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Domino's",
+        "Chase",
+        "Subway",
+        "Chipotle",
+        "Allston-Brighton Food Pantry",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348923,
+      "centroid_lng": -71.150556,
+      "radius_m": 89.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.356196,
+      "centroid_lng": -71.148849,
+      "radius_m": 89.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1,
+        "finance": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brato Brewhouse Kitchen",
+        "Sets & Reps Fitness Training",
+        "Bank of America",
+        "New Balance Factory Store",
+        "Tin Tin Buffet"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.355586,
+      "centroid_lng": -71.149805,
+      "radius_m": 107.4,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "7-Eleven",
+        "CVS Pharmacy",
+        "Gulf",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.350534,
+      "centroid_lng": -71.165654,
+      "radius_m": 90.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Glasser Coffee Co",
+        "Ziggy's",
+        "7-Eleven",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": "Faneuil Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1599676,
+                42.3527803
+              ],
+              [
+                -71.1598569,
+                42.3528648
+              ],
+              [
+                -71.15973,
+                42.352973
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Faneuil Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250002022",
+            "debug_color": "#f7ee62",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.358739,
+      "centroid_lng": -71.154137,
+      "radius_m": 72.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Staples",
+        "California Closets",
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.349743,
+      "centroid_lng": -71.164028,
+      "radius_m": 105.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Papa John's",
+        "Teresa Market",
+        "Thonglor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355924,
+      "centroid_lng": -71.161765,
+      "radius_m": 45.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Solodko Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.353041,
+      "centroid_lng": -71.152715,
+      "radius_m": 15.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.358631,
+      "centroid_lng": -71.157303,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "IHOP"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.355328,
+      "centroid_lng": -71.152709,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352779,
+      "centroid_lng": -71.165749,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Crittenton Hastings House"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.349051,
+    "centroid_lng": -71.153593,
+    "radius_m": 206.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "finance": 4,
+      "food_drink": 14,
+      "retail": 6,
+      "services": 1
+    },
+    "road_name": "Arlington Court",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1553921,
+              42.3523302
+            ],
+            [
+              -71.1553377,
+              42.3524947
+            ],
+            [
+              -71.155318,
+              42.352543
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Arlington Court",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250002022",
+          "debug_color": "#f7ee62",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bank of America",
+      "Daniel's Bakery",
+      "Little Pizza King",
+      "Dunkin'",
+      "Jim's Deli & Restaurant",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Europe Today Furniture",
+      "Gentle Dental",
+      "Tina's Hair Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3523402,
+      "lng": -71.1553888,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523501,
+      "lng": -71.1553855,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523601,
+      "lng": -71.1553822,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523701,
+      "lng": -71.1553789,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35238,
+      "lng": -71.1553756,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35239,
+      "lng": -71.1553723,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524,
+      "lng": -71.155369,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.35241,
+      "lng": -71.1553657,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524199,
+      "lng": -71.1553624,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524299,
+      "lng": -71.1553591,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524399,
+      "lng": -71.1553558,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524498,
+      "lng": -71.1553525,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524598,
+      "lng": -71.1553492,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524698,
+      "lng": -71.1553459,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524797,
+      "lng": -71.1553426,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524897,
+      "lng": -71.1553393,
+      "heading": 13.7,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524962,
+      "lng": -71.1553371,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3524991,
+      "lng": -71.1553359,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.352502,
+      "lng": -71.1553347,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525049,
+      "lng": -71.1553335,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525079,
+      "lng": -71.1553323,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525108,
+      "lng": -71.1553311,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525137,
+      "lng": -71.1553299,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525167,
+      "lng": -71.1553287,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525196,
+      "lng": -71.1553276,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525225,
+      "lng": -71.1553264,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525254,
+      "lng": -71.1553252,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525284,
+      "lng": -71.155324,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525313,
+      "lng": -71.1553228,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525342,
+      "lng": -71.1553216,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525371,
+      "lng": -71.1553204,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3525401,
+      "lng": -71.1553192,
+      "heading": 16.8,
+      "corridor_idx": 0,
+      "road_name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3523475,
+      "lng": -71.1553864,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3523648,
+      "lng": -71.1553806,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3523821,
+      "lng": -71.1553749,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3523995,
+      "lng": -71.1553692,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3524168,
+      "lng": -71.1553635,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3524341,
+      "lng": -71.1553577,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3524514,
+      "lng": -71.155352,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3524687,
+      "lng": -71.1553463,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.352486,
+      "lng": -71.1553406,
+      "heading": 13.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3524972,
+      "lng": -71.1553367,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525023,
+      "lng": -71.1553346,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525074,
+      "lng": -71.1553325,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525125,
+      "lng": -71.1553304,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525176,
+      "lng": -71.1553284,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525227,
+      "lng": -71.1553263,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525277,
+      "lng": -71.1553242,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525328,
+      "lng": -71.1553221,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3525379,
+      "lng": -71.1553201,
+      "heading": 16.8,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3528141,
+      "lng": -71.1599233,
+      "heading": 44.1,
+      "corridor_idx": 7,
+      "road_name": "Faneuil Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528479,
+      "lng": -71.159879,
+      "heading": 44.1,
+      "corridor_idx": 7,
+      "road_name": "Faneuil Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3528864,
+      "lng": -71.1598315,
+      "heading": 40.9,
+      "corridor_idx": 7,
+      "road_name": "Faneuil Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3529297,
+      "lng": -71.1597808,
+      "heading": 40.9,
+      "corridor_idx": 7,
+      "road_name": "Faneuil Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Arlington Court",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Faneuil Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:26Z"
+}

@@ -1,0 +1,225 @@
+{
+  "geoid": "250251105012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28015404369939,
+    "lng": -71.14078785477287
+  },
+  "income": 0,
+  "total_pois": 21,
+  "commercial_pois": 10,
+  "commercial_ratio": 0.476,
+  "poi_composition": {
+    "recreation": 4,
+    "other": 5,
+    "food_drink": 4,
+    "retail": 4,
+    "office": 2,
+    "civic": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.28636,
+      "centroid_lng": -71.137158,
+      "radius_m": 4.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Busted Knuckle Bicycle Shop",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277945,
+      "centroid_lng": -71.137023,
+      "radius_m": 129.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "office": 1
+      },
+      "road_name": "Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.138649,
+                42.276901
+              ],
+              [
+                -71.1387662,
+                42.2767998
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Washington Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250251105012",
+            "debug_color": "#4b5c23",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bani",
+        "Pleasant Cafe",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.286417,
+      "centroid_lng": -71.144929,
+      "radius_m": 12.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Exodus Bagels",
+        "Exodus Bagels"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281524,
+      "centroid_lng": -71.133356,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.274769,
+      "centroid_lng": -71.134714,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.28636,
+    "centroid_lng": -71.137158,
+    "radius_m": 4.1,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Busted Knuckle Bicycle Shop",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2768898,
+      "lng": -71.138662,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2768785,
+      "lng": -71.138675,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2768673,
+      "lng": -71.1386881,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.276856,
+      "lng": -71.1387011,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2768448,
+      "lng": -71.1387141,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2768335,
+      "lng": -71.1387271,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2768223,
+      "lng": -71.1387402,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.276811,
+      "lng": -71.1387532,
+      "heading": 220.6,
+      "corridor_idx": 1,
+      "road_name": "Washington Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Washington Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:55Z"
+}

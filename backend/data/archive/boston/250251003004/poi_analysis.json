@@ -1,0 +1,298 @@
+{
+  "geoid": "250251003004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28272823010811,
+    "lng": -71.08272792261532
+  },
+  "income": 0,
+  "total_pois": 36,
+  "commercial_pois": 8,
+  "commercial_ratio": 0.222,
+  "poi_composition": {
+    "other": 6,
+    "transit": 1,
+    "civic": 10,
+    "recreation": 11,
+    "retail": 1,
+    "services": 1,
+    "office": 5,
+    "food_drink": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.278183,
+      "centroid_lng": -71.08998,
+      "radius_m": 9.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283324,
+      "centroid_lng": -71.077875,
+      "radius_m": 9.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278637,
+      "centroid_lng": -71.080407,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Norfolk Hardware and Home Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.281545,
+      "centroid_lng": -71.08772,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Walgreens"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280478,
+      "centroid_lng": -71.084132,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Hopkins Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.083822,
+                42.281291
+              ],
+              [
+                -71.0838687,
+                42.281325
+              ],
+              [
+                -71.0841893,
+                42.281572
+              ],
+              [
+                -71.0842755,
+                42.2816452
+              ],
+              [
+                -71.084232,
+                42.281718
+              ],
+              [
+                -71.0840623,
+                42.281956
+              ],
+              [
+                -71.083794,
+                42.282298
+              ],
+              [
+                -71.0837134,
+                42.2823774
+              ],
+              [
+                -71.083654,
+                42.282436
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hopkins Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250251003004",
+            "debug_color": "#86216c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.28559,
+      "centroid_lng": -71.073888,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 2,
+    "centroid_lat": 42.278183,
+    "centroid_lng": -71.08998,
+    "radius_m": 9.0,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2813119,
+      "lng": -71.0838507,
+      "heading": 314.5,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.281382,
+      "lng": -71.0839427,
+      "heading": 316.2,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.281534,
+      "lng": -71.08414,
+      "heading": 316.2,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2816058,
+      "lng": -71.0842291,
+      "heading": 318.9,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2816508,
+      "lng": -71.0842722,
+      "heading": 23.8,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2816956,
+      "lng": -71.0842454,
+      "heading": 23.8,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2817912,
+      "lng": -71.0841798,
+      "heading": 27.8,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2819377,
+      "lng": -71.0840754,
+      "heading": 27.8,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2821402,
+      "lng": -71.0839178,
+      "heading": 30.1,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2823102,
+      "lng": -71.0837816,
+      "heading": 36.9,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2823591,
+      "lng": -71.083732,
+      "heading": 36.9,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2823999,
+      "lng": -71.0836906,
+      "heading": 36.9,
+      "corridor_idx": 4,
+      "road_name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hopkins Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:36Z"
+}

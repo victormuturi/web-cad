@@ -1,0 +1,928 @@
+{
+  "geoid": "250251004002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28137672305523,
+    "lng": -71.06791314520237
+  },
+  "income": 0,
+  "total_pois": 85,
+  "commercial_pois": 26,
+  "commercial_ratio": 0.306,
+  "poi_composition": {
+    "civic": 9,
+    "food_drink": 4,
+    "retail": 12,
+    "office": 9,
+    "other": 25,
+    "recreation": 24,
+    "services": 1,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.285591,
+      "centroid_lng": -71.064391,
+      "radius_m": 128.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 5
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0648626,
+                42.2837345
+              ],
+              [
+                -71.0648811,
+                42.2836732
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251004002",
+            "debug_color": "#8c2c08",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Ashmont Grill",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Flat Black",
+        "Dunkin'",
+        "Unknown",
+        "Tedeschi Food Shops"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.2835,
+      "centroid_lng": -71.064902,
+      "radius_m": 70.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 7
+      },
+      "road_name": "Hurlcroft Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0663117,
+                42.2819508
+              ],
+              [
+                -71.0654741,
+                42.2822052
+              ],
+              [
+                -71.0654325,
+                42.2822139
+              ],
+              [
+                -71.0654139,
+                42.2822162
+              ],
+              [
+                -71.0653908,
+                42.282219
+              ],
+              [
+                -71.065346,
+                42.2822181
+              ],
+              [
+                -71.0652951,
+                42.2822104
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hurlcroft Avenue",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251004002",
+            "debug_color": "#8c2c08",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Tavolo",
+        "Unknown",
+        "Ashmont Cycles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "The Local Hand"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.276954,
+      "centroid_lng": -71.062853,
+      "radius_m": 145.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Peter Greene Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.285291,
+      "centroid_lng": -71.071998,
+      "radius_m": 103.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester YMCA",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.278726,
+      "centroid_lng": -71.069119,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Owencroft Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0687068,
+                42.2790909
+              ],
+              [
+                -71.0687329,
+                42.2791389
+              ],
+              [
+                -71.0687607,
+                42.2791865
+              ],
+              [
+                -71.068939,
+                42.279536
+              ],
+              [
+                -71.069363,
+                42.280358
+              ],
+              [
+                -71.069695,
+                42.280938
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Owencroft Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250251004002",
+            "debug_color": "#8c2c08",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Sunoco"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280594,
+      "centroid_lng": -71.066836,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Barna Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.067958,
+                42.281146
+              ],
+              [
+                -71.0672077,
+                42.2813794
+              ],
+              [
+                -71.0664973,
+                42.2816024
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Barna Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251004002",
+            "debug_color": "#8c2c08",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Boston Home"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.28559,
+      "centroid_lng": -71.073888,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.285591,
+    "centroid_lng": -71.064391,
+    "radius_m": 128.3,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 5
+    },
+    "road_name": "Dorchester Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0648626,
+              42.2837345
+            ],
+            [
+              -71.0648811,
+              42.2836732
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Avenue",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 8,
+          "geoid": "250251004002",
+          "debug_color": "#8c2c08",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Ashmont Grill",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Flat Black",
+      "Dunkin'",
+      "Unknown",
+      "Tedeschi Food Shops"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2837326,
+      "lng": -71.0648632,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837307,
+      "lng": -71.0648638,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837288,
+      "lng": -71.0648643,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837268,
+      "lng": -71.0648649,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837249,
+      "lng": -71.0648655,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.283723,
+      "lng": -71.0648661,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837211,
+      "lng": -71.0648666,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837192,
+      "lng": -71.0648672,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837173,
+      "lng": -71.0648678,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837153,
+      "lng": -71.0648684,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837134,
+      "lng": -71.064869,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837115,
+      "lng": -71.0648695,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837096,
+      "lng": -71.0648701,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837077,
+      "lng": -71.0648707,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837058,
+      "lng": -71.0648713,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837039,
+      "lng": -71.0648719,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837019,
+      "lng": -71.0648724,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2837,
+      "lng": -71.064873,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836981,
+      "lng": -71.0648736,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836962,
+      "lng": -71.0648742,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836943,
+      "lng": -71.0648747,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836924,
+      "lng": -71.0648753,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836904,
+      "lng": -71.0648759,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836885,
+      "lng": -71.0648765,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836866,
+      "lng": -71.0648771,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836847,
+      "lng": -71.0648776,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836828,
+      "lng": -71.0648782,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836809,
+      "lng": -71.0648788,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836789,
+      "lng": -71.0648794,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.283677,
+      "lng": -71.0648799,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2836751,
+      "lng": -71.0648805,
+      "heading": 192.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2819985,
+      "lng": -71.0661547,
+      "heading": 67.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2820462,
+      "lng": -71.0659976,
+      "heading": 67.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2820939,
+      "lng": -71.0658406,
+      "heading": 67.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2821416,
+      "lng": -71.0656835,
+      "heading": 67.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2821893,
+      "lng": -71.0655265,
+      "heading": 67.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822063,
+      "lng": -71.0654689,
+      "heading": 74.2,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822079,
+      "lng": -71.0654611,
+      "heading": 74.2,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822096,
+      "lng": -71.0654533,
+      "heading": 74.2,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822112,
+      "lng": -71.0654455,
+      "heading": 74.2,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822128,
+      "lng": -71.0654377,
+      "heading": 74.2,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.282214,
+      "lng": -71.0654313,
+      "heading": 80.5,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822145,
+      "lng": -71.0654278,
+      "heading": 80.5,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822149,
+      "lng": -71.0654244,
+      "heading": 80.5,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822153,
+      "lng": -71.0654209,
+      "heading": 80.5,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822158,
+      "lng": -71.0654174,
+      "heading": 80.5,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822162,
+      "lng": -71.0654139,
+      "heading": 80.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822167,
+      "lng": -71.0654096,
+      "heading": 80.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822173,
+      "lng": -71.0654052,
+      "heading": 80.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822178,
+      "lng": -71.0654009,
+      "heading": 80.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822183,
+      "lng": -71.0653966,
+      "heading": 80.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822188,
+      "lng": -71.0653922,
+      "heading": 80.7,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822189,
+      "lng": -71.0653852,
+      "heading": 91.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822187,
+      "lng": -71.0653768,
+      "heading": 91.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822185,
+      "lng": -71.0653684,
+      "heading": 91.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822184,
+      "lng": -71.06536,
+      "heading": 91.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822182,
+      "lng": -71.0653516,
+      "heading": 91.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822176,
+      "lng": -71.0653428,
+      "heading": 101.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822162,
+      "lng": -71.0653333,
+      "heading": 101.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822147,
+      "lng": -71.0653237,
+      "heading": 101.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822133,
+      "lng": -71.0653142,
+      "heading": 101.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2822118,
+      "lng": -71.0653046,
+      "heading": 101.6,
+      "corridor_idx": 1,
+      "road_name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.2791389,
+      "lng": -71.0687329,
+      "heading": 336.6,
+      "corridor_idx": 4,
+      "road_name": "Owencroft Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2791865,
+      "lng": -71.0687607,
+      "heading": 339.3,
+      "corridor_idx": 4,
+      "road_name": "Owencroft Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.279536,
+      "lng": -71.068939,
+      "heading": 339.1,
+      "corridor_idx": 4,
+      "road_name": "Owencroft Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.280358,
+      "lng": -71.069363,
+      "heading": 337.0,
+      "corridor_idx": 4,
+      "road_name": "Owencroft Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2812394,
+      "lng": -71.0676579,
+      "heading": 67.2,
+      "corridor_idx": 5,
+      "road_name": "Barna Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2813327,
+      "lng": -71.0673578,
+      "heading": 67.2,
+      "corridor_idx": 5,
+      "road_name": "Barna Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.281424,
+      "lng": -71.0670656,
+      "heading": 67.0,
+      "corridor_idx": 5,
+      "road_name": "Barna Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2815132,
+      "lng": -71.0667815,
+      "heading": 67.0,
+      "corridor_idx": 5,
+      "road_name": "Barna Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Hurlcroft Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Owencroft Road",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Barna Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:36Z"
+}

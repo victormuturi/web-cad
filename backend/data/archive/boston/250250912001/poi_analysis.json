@@ -1,0 +1,732 @@
+{
+  "geoid": "250250912001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31836799398742,
+    "lng": -71.06097301199486
+  },
+  "income": 0,
+  "total_pois": 136,
+  "commercial_pois": 53,
+  "commercial_ratio": 0.39,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 15,
+    "retail": 24,
+    "recreation": 42,
+    "other": 25,
+    "food_drink": 21,
+    "services": 3,
+    "office": 5
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.312372,
+      "centroid_lng": -71.057643,
+      "radius_m": 127.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 4,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "JJ's Irish Pub & Grill",
+        "Shanti",
+        "Blue Bikes",
+        "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+        "Yeanie's Burgers and Social",
+        "Harp + Bard Restaurant & Bar",
+        "Boys and Girls Clubs of Dorchester Paul R. McLaughlin Youth Center"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.318991,
+      "centroid_lng": -71.056722,
+      "radius_m": 179.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": "East Cottage Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0592855,
+                42.318701
+              ],
+              [
+                -71.0590059,
+                42.3185791
+              ],
+              [
+                -71.0589772,
+                42.3185733
+              ],
+              [
+                -71.0588763,
+                42.3185656
+              ]
+            ]
+          },
+          "properties": {
+            "name": "East Cottage Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250912001",
+            "debug_color": "#052f41",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "T&T Hair Salon",
+        "Cappy's Convenience",
+        "Unknown",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "Blue Bikes",
+        "The Banshee"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.325184,
+      "centroid_lng": -71.062314,
+      "radius_m": 81.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Pearl",
+        "Totto Ramen",
+        "Wahlburgers",
+        "110 Grill",
+        "Gyu-Kaku",
+        "Carter's",
+        "J.P. Licks",
+        "Converse",
+        "Express"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.321806,
+      "centroid_lng": -71.056727,
+      "radius_m": 164.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Euromart",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.321788,
+      "centroid_lng": -71.061496,
+      "radius_m": 111.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3
+      },
+      "road_name": "Columbia Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0621116,
+                42.3200335
+              ],
+              [
+                -71.062,
+                42.3201075
+              ],
+              [
+                -71.0616469,
+                42.3203291
+              ],
+              [
+                -71.0616182,
+                42.3203446
+              ],
+              [
+                -71.0615176,
+                42.3204824
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250912001",
+            "debug_color": "#052f41",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0624135,
+                42.3198125
+              ],
+              [
+                -71.0622653,
+                42.3199239
+              ],
+              [
+                -71.0621875,
+                42.3199806
+              ],
+              [
+                -71.0621572,
+                42.3200017
+              ],
+              [
+                -71.0621116,
+                42.3200335
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 3,
+            "geoid": "250250912001",
+            "debug_color": "#052f41",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dorchester Brewing Company",
+        "Dunkin'",
+        "224 Boston Street Neighborhood"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.31735,
+      "centroid_lng": -71.064737,
+      "radius_m": 58.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Uphams Corner - Ramsey St at Dudley St",
+        "Comfort Kitchen"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.315021,
+      "centroid_lng": -71.063124,
+      "radius_m": 96.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alves Market",
+        "St. Mary's Center for Women and Children"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.314436,
+      "centroid_lng": -71.059966,
+      "radius_m": 41.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Delicias Del Caribe",
+        "US Gas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316674,
+      "centroid_lng": -71.056575,
+      "radius_m": 3.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Healing Thai Spa",
+        "The Munchie Station"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318651,
+      "centroid_lng": -71.061098,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Dawes Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0607287,
+                42.319032
+              ],
+              [
+                -71.0604418,
+                42.3189246
+              ],
+              [
+                -71.0604094,
+                42.318915
+              ],
+              [
+                -71.0603791,
+                42.3189068
+              ],
+              [
+                -71.0603487,
+                42.3188984
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dawes Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250912001",
+            "debug_color": "#052f41",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Coleen's Flower Shop"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320939,
+      "centroid_lng": -71.06516,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hastone"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324044,
+      "centroid_lng": -71.057023,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Triangle Point Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320121,
+      "centroid_lng": -71.053318,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314737,
+      "centroid_lng": -71.056609,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ba Le"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.318821,
+      "centroid_lng": -71.070373,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Salvation Army Field"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.312372,
+    "centroid_lng": -71.057643,
+    "radius_m": 127.2,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 4,
+      "food_drink": 4,
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "JJ's Irish Pub & Grill",
+      "Shanti",
+      "Blue Bikes",
+      "Boys and Girls Club of Dorchester Colonel Daniel Marr Clubhouse",
+      "Yeanie's Burgers and Social",
+      "Harp + Bard Restaurant & Bar",
+      "Boys and Girls Clubs of Dorchester Paul R. McLaughlin Youth Center"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3186844,
+      "lng": -71.0592474,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3186678,
+      "lng": -71.0592092,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3186511,
+      "lng": -71.0591711,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3186345,
+      "lng": -71.059133,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3186179,
+      "lng": -71.0590949,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3186013,
+      "lng": -71.0590567,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185846,
+      "lng": -71.0590186,
+      "heading": 120.5,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185786,
+      "lng": -71.0590033,
+      "heading": 105.3,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185778,
+      "lng": -71.0589994,
+      "heading": 105.3,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.318577,
+      "lng": -71.0589955,
+      "heading": 105.3,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185762,
+      "lng": -71.0589916,
+      "heading": 105.3,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185754,
+      "lng": -71.0589876,
+      "heading": 105.3,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185746,
+      "lng": -71.0589837,
+      "heading": 105.3,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185738,
+      "lng": -71.0589798,
+      "heading": 105.3,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185729,
+      "lng": -71.0589726,
+      "heading": 95.9,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185719,
+      "lng": -71.0589589,
+      "heading": 95.9,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185709,
+      "lng": -71.0589451,
+      "heading": 95.9,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185698,
+      "lng": -71.0589313,
+      "heading": 95.9,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185687,
+      "lng": -71.0589176,
+      "heading": 95.9,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185677,
+      "lng": -71.0589038,
+      "heading": 95.9,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3185667,
+      "lng": -71.0588901,
+      "heading": 95.9,
+      "corridor_idx": 1,
+      "road_name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3201075,
+      "lng": -71.062,
+      "heading": 49.7,
+      "corridor_idx": 4,
+      "road_name": "Columbia Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3203291,
+      "lng": -71.0616469,
+      "heading": 53.9,
+      "corridor_idx": 4,
+      "road_name": "Columbia Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3203446,
+      "lng": -71.0616182,
+      "heading": 28.4,
+      "corridor_idx": 4,
+      "road_name": "Columbia Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3199239,
+      "lng": -71.0622653,
+      "heading": 45.4,
+      "corridor_idx": 4,
+      "road_name": "Columbia Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3199806,
+      "lng": -71.0621875,
+      "heading": 46.7,
+      "corridor_idx": 4,
+      "road_name": "Columbia Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3200017,
+      "lng": -71.0621572,
+      "heading": 46.7,
+      "corridor_idx": 4,
+      "road_name": "Columbia Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3189214,
+      "lng": -71.060431,
+      "heading": 111.8,
+      "corridor_idx": 9,
+      "road_name": "Dawes Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3189095,
+      "lng": -71.0603892,
+      "heading": 110.1,
+      "corridor_idx": 9,
+      "road_name": "Dawes Terrace",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "East Cottage Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Columbia Road",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Dawes Terrace",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:51Z"
+}

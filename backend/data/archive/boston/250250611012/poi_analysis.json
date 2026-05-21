@@ -1,0 +1,759 @@
+{
+  "geoid": "250250611012",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.325596737270054,
+    "lng": -71.05404462111572
+  },
+  "income": 0,
+  "total_pois": 167,
+  "commercial_pois": 86,
+  "commercial_ratio": 0.515,
+  "poi_composition": {
+    "civic": 10,
+    "food_drink": 25,
+    "other": 34,
+    "retail": 26,
+    "services": 2,
+    "finance": 3,
+    "recreation": 36,
+    "transit": 1,
+    "office": 29,
+    "entertainment": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.329279,
+      "centroid_lng": -71.05672,
+      "radius_m": 120.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Baltic European Delicatessen",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe Polonia",
+        "Small Victories",
+        "Andrew Square House Of Pizza",
+        "Unknown",
+        "Unknown",
+        "Armani Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.325481,
+      "centroid_lng": -71.062617,
+      "radius_m": 104.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 4,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Applebee's",
+        "Starbucks",
+        "The Pearl",
+        "Totto Ramen",
+        "Wahlburgers",
+        "Gyu-Kaku",
+        "Chipotle",
+        "Ulta Beauty",
+        "Carter's",
+        "J.P. Licks"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.328061,
+      "centroid_lng": -71.050681,
+      "radius_m": 197.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 11
+      },
+      "road_name": "Dr. Michael Gavin Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0528225,
+                42.3270194
+              ],
+              [
+                -71.0528318,
+                42.3269844
+              ],
+              [
+                -71.0528333,
+                42.326953
+              ],
+              [
+                -71.05283,
+                42.3269169
+              ],
+              [
+                -71.0528147,
+                42.3268849
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dr. Michael Gavin Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250611012",
+            "debug_color": "#b1e142",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0528147,
+                42.3268849
+              ],
+              [
+                -71.0529639,
+                42.3267226
+              ],
+              [
+                -71.0535321,
+                42.3261047
+              ],
+              [
+                -71.0537605,
+                42.3258639
+              ],
+              [
+                -71.0540047,
+                42.3256083
+              ],
+              [
+                -71.0541194,
+                42.3255131
+              ],
+              [
+                -71.0542085,
+                42.3254586
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dr. Michael Gavin Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 11,
+            "geoid": "250250611012",
+            "debug_color": "#b1e142",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.32463,
+      "centroid_lng": -71.050825,
+      "radius_m": 168.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 10
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0528225,
+                42.3270194
+              ],
+              [
+                -71.0528318,
+                42.3269844
+              ],
+              [
+                -71.0528333,
+                42.326953
+              ],
+              [
+                -71.05283,
+                42.3269169
+              ],
+              [
+                -71.0528147,
+                42.3268849
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 10,
+            "geoid": "250250611012",
+            "debug_color": "#b1e142",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0528147,
+                42.3268849
+              ],
+              [
+                -71.0529639,
+                42.3267226
+              ],
+              [
+                -71.0535321,
+                42.3261047
+              ],
+              [
+                -71.0537605,
+                42.3258639
+              ],
+              [
+                -71.0540047,
+                42.3256083
+              ],
+              [
+                -71.0541194,
+                42.3255131
+              ],
+              [
+                -71.0542085,
+                42.3254586
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 10,
+            "geoid": "250250611012",
+            "debug_color": "#b1e142",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.319417,
+      "centroid_lng": -71.056639,
+      "radius_m": 131.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "T&T Hair Salon",
+        "The Banshee",
+        "Pantry Pizza",
+        "Columbia Road Gulf",
+        "Unknown",
+        "Coleen's Flower Shop",
+        "The Banshee"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.321806,
+      "centroid_lng": -71.056727,
+      "radius_m": 164.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "New Store On The Block",
+        "The Sugar Bowl",
+        "Speedway",
+        "Euromart",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.327743,
+      "centroid_lng": -71.060928,
+      "radius_m": 172.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Best Buy",
+        "T-Mobile",
+        "Santander",
+        "Marshalls",
+        "TJ Maxx"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.330399,
+      "centroid_lng": -71.056961,
+      "radius_m": 35.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tedeschi food shops",
+        "Bluebikes",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.31999,
+      "centroid_lng": -71.051346,
+      "radius_m": 162.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - JFK / UMASS Station",
+        "Santander",
+        "Blue Bikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.321788,
+      "centroid_lng": -71.061496,
+      "radius_m": 111.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Brewing Company",
+        "Dunkin'",
+        "224 Boston Street Neighborhood"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.329504,
+      "centroid_lng": -71.049076,
+      "radius_m": 57.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324044,
+      "centroid_lng": -71.057023,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Triangle Point Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.324939,
+      "centroid_lng": -71.061381,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "110 Grill"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.322078,
+      "centroid_lng": -71.047344,
+      "radius_m": 50.0,
+      "dominant_category": "finance",
+      "category_breakdown": {
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tremont Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331522,
+      "centroid_lng": -71.050621,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.325812,
+      "centroid_lng": -71.049341,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323021,
+      "centroid_lng": -71.050285,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.329279,
+    "centroid_lng": -71.05672,
+    "radius_m": 120.5,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 6,
+      "retail": 6,
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Baltic European Delicatessen",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Cafe Polonia",
+      "Small Victories",
+      "Andrew Square House Of Pizza",
+      "Unknown",
+      "Unknown",
+      "Armani Barber Shop"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3269994,
+      "lng": -71.0528278,
+      "heading": 191.1,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269799,
+      "lng": -71.052832,
+      "heading": 182.0,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.326962,
+      "lng": -71.0528329,
+      "heading": 182.0,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269427,
+      "lng": -71.0528324,
+      "heading": 176.1,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269221,
+      "lng": -71.0528305,
+      "heading": 176.1,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269032,
+      "lng": -71.0528234,
+      "heading": 160.5,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3267458,
+      "lng": -71.0529426,
+      "heading": 214.2,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3262812,
+      "lng": -71.0533698,
+      "heading": 214.2,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3259671,
+      "lng": -71.0536626,
+      "heading": 215.0,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3257544,
+      "lng": -71.0538652,
+      "heading": 215.2,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3255811,
+      "lng": -71.0540375,
+      "heading": 221.7,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3255053,
+      "lng": -71.0541321,
+      "heading": 230.4,
+      "corridor_idx": 2,
+      "road_name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269994,
+      "lng": -71.0528278,
+      "heading": 191.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269799,
+      "lng": -71.052832,
+      "heading": 182.0,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.326962,
+      "lng": -71.0528329,
+      "heading": 182.0,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269427,
+      "lng": -71.0528324,
+      "heading": 176.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269221,
+      "lng": -71.0528305,
+      "heading": 176.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3269032,
+      "lng": -71.0528234,
+      "heading": 160.5,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3267458,
+      "lng": -71.0529426,
+      "heading": 214.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3262812,
+      "lng": -71.0533698,
+      "heading": 214.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3259671,
+      "lng": -71.0536626,
+      "heading": 215.0,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3257544,
+      "lng": -71.0538652,
+      "heading": 215.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3255811,
+      "lng": -71.0540375,
+      "heading": 221.7,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3255053,
+      "lng": -71.0541321,
+      "heading": 230.4,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dr. Michael Gavin Way",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:22Z"
+}

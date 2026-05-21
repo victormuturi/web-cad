@@ -1,0 +1,380 @@
+{
+  "geoid": "250250904004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.32008383164049,
+    "lng": -71.07444427092618
+  },
+  "income": 0,
+  "total_pois": 105,
+  "commercial_pois": 19,
+  "commercial_ratio": 0.181,
+  "poi_composition": {
+    "other": 28,
+    "civic": 15,
+    "recreation": 43,
+    "retail": 4,
+    "office": 13,
+    "food_drink": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.324936,
+      "centroid_lng": -71.07621,
+      "radius_m": 92.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "WAITT House",
+        "Madhouse Cafe",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.319412,
+      "centroid_lng": -71.071084,
+      "radius_m": 88.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": "Howard Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0719158,
+                42.3197776
+              ],
+              [
+                -71.072084,
+                42.319928
+              ],
+              [
+                -71.072403,
+                42.320203
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Howard Place",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250904004",
+            "debug_color": "#d9ef6c",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Salvation Army Field",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.322242,
+      "centroid_lng": -71.081995,
+      "radius_m": 2.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317552,
+      "centroid_lng": -71.082525,
+      "radius_m": 38.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food Mart",
+        "Roxbury YMCA"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.325924,
+      "centroid_lng": -71.069653,
+      "radius_m": 31.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317502,
+      "centroid_lng": -71.075828,
+      "radius_m": 9.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320939,
+      "centroid_lng": -71.06516,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hastone"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31464,
+      "centroid_lng": -71.079822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.323712,
+      "centroid_lng": -71.073344,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 4,
+    "centroid_lat": 42.324936,
+    "centroid_lng": -71.07621,
+    "radius_m": 92.6,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3,
+      "food_drink": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "WAITT House",
+      "Madhouse Cafe",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3197953,
+      "lng": -71.0719356,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.319813,
+      "lng": -71.0719554,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3198307,
+      "lng": -71.0719752,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3198484,
+      "lng": -71.071995,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3198661,
+      "lng": -71.0720147,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3198838,
+      "lng": -71.0720345,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3199015,
+      "lng": -71.0720543,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3199192,
+      "lng": -71.0720741,
+      "heading": 320.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3199442,
+      "lng": -71.0721028,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3199765,
+      "lng": -71.0721403,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3200089,
+      "lng": -71.0721778,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3200412,
+      "lng": -71.0722154,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3200736,
+      "lng": -71.0722529,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3201059,
+      "lng": -71.0722904,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3201383,
+      "lng": -71.0723279,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3201706,
+      "lng": -71.0723655,
+      "heading": 319.4,
+      "corridor_idx": 1,
+      "road_name": "Howard Place",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Howard Place",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:40Z"
+}

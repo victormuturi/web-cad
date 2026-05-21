@@ -1,0 +1,756 @@
+{
+  "geoid": "250250501013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.37982013264876,
+    "lng": -71.0362390211148
+  },
+  "income": 0,
+  "total_pois": 463,
+  "commercial_pois": 212,
+  "commercial_ratio": 0.458,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 19,
+    "food_drink": 62,
+    "retail": 114,
+    "services": 13,
+    "other": 159,
+    "finance": 9,
+    "recreation": 72,
+    "entertainment": 2,
+    "office": 12
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 74,
+      "centroid_lat": 42.374625,
+      "centroid_lng": -71.038871,
+      "radius_m": 175.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 21,
+        "retail": 41,
+        "services": 5,
+        "finance": 6,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "La Hacienda Restaurant and Bar",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Marshalls",
+        "CVS Pharmacy",
+        "Pollo Campero",
+        "Los Primos Barber Shop Unisex",
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 37,
+      "centroid_lat": 42.378763,
+      "centroid_lng": -71.028545,
+      "radius_m": 241.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 18,
+        "services": 2,
+        "food_drink": 15,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Mobil",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Tutti Frutti",
+        "Pikalo East Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.376014,
+      "centroid_lng": -71.035812,
+      "radius_m": 185.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 12,
+        "finance": 1,
+        "services": 2
+      },
+      "road_name": "Marion Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0386989,
+                42.3791454
+              ],
+              [
+                -71.0384023,
+                42.3792612
+              ],
+              [
+                -71.038185,
+                42.3793458
+              ],
+              [
+                -71.0381118,
+                42.3793743
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Marion Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 21,
+            "geoid": "250250501013",
+            "debug_color": "#c445f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Los Pinos",
+        "East Boston Corner Market",
+        "La Reina",
+        "Unknown",
+        "Blanquita's Market",
+        "Unknown",
+        "Gaby Teran Beauty Salon",
+        "CopaCabana Beauty Salon",
+        "East Barbershop",
+        "laundry club"
+      ]
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.376417,
+      "centroid_lng": -71.039497,
+      "radius_m": 151.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0386989,
+                42.3791454
+              ],
+              [
+                -71.0384023,
+                42.3792612
+              ],
+              [
+                -71.038185,
+                42.3793458
+              ],
+              [
+                -71.0381118,
+                42.3793743
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 17,
+            "geoid": "250250501013",
+            "debug_color": "#c445f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Hornitos Panaderia y Cafeteria",
+        "Chapin Cuscatleco",
+        "Ria",
+        "La Esperanza Market",
+        "Saigon Hut",
+        "Madrag",
+        "Beacon Hill Athletic Clubs",
+        "The Threading Place"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.379936,
+      "centroid_lng": -71.027072,
+      "radius_m": 80.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 8,
+        "finance": 1,
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Melo's Cafe",
+        "Rincon Lime\u00f1o",
+        "Pollos a la Brasa el \"Chalan\"",
+        "Global Multiservices",
+        "Frio Rico",
+        "DaCoopas",
+        "Afroditi's Laundromat",
+        "Eben Ezer Market",
+        "Dunkin'",
+        "Medallo Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.374529,
+      "centroid_lng": -71.032638,
+      "radius_m": 187.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8,
+        "entertainment": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Airport Station",
+        "Bluebikes",
+        "Unknown",
+        "Delicious Market",
+        "The Hobby Shoppe",
+        "Eddy's Barber Shop",
+        "Lucy's Beauty Salon",
+        "Corner Laundry",
+        "Tesoro Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.382137,
+      "centroid_lng": -71.02982,
+      "radius_m": 186.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 6,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Eagle Hill Convenience",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.377411,
+      "centroid_lng": -71.032916,
+      "radius_m": 153.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ana's Beauty Salon",
+        "El Coro Barbershop",
+        "Sava's Market",
+        "Lolly's Bakery",
+        "emmanuel convenience market",
+        "Tiny Bubbles Laundromat",
+        "El Condor Market",
+        "Rino's Place",
+        "JK Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.373102,
+      "centroid_lng": -71.034824,
+      "radius_m": 116.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Santarpio's Pizza",
+        "Unknown",
+        "Unknown",
+        "Los Menores",
+        "Pazza on Porter",
+        "Inner Harbor Jewelers",
+        "Danii's Barbershop",
+        "Luzes's Beauty Salon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.382749,
+      "centroid_lng": -71.039556,
+      "radius_m": 40.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tesorito Market",
+        "Mobil Mart",
+        "Mobil"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.375664,
+      "centroid_lng": -71.031885,
+      "radius_m": 77.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Helados Juli's",
+        "Portillo Food Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.37806,
+      "centroid_lng": -71.037691,
+      "radius_m": 35.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0386989,
+                42.3791454
+              ],
+              [
+                -71.0384023,
+                42.3792612
+              ],
+              [
+                -71.038185,
+                42.3793458
+              ],
+              [
+                -71.0381118,
+                42.3793743
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 3,
+            "geoid": "250250501013",
+            "debug_color": "#c445f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Two Brother's Market",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.378009,
+      "centroid_lng": -71.031572,
+      "radius_m": 49.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Slush King",
+        "Pueblo Viejo Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.386081,
+      "centroid_lng": -71.032871,
+      "radius_m": 30.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "PORT Park Ampitheatre"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.380603,
+      "centroid_lng": -71.03911,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0386989,
+                42.3791454
+              ],
+              [
+                -71.0384023,
+                42.3792612
+              ],
+              [
+                -71.038185,
+                42.3793458
+              ],
+              [
+                -71.0381118,
+                42.3793743
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250501013",
+            "debug_color": "#c445f6",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.378521,
+      "centroid_lng": -71.034992,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Angela's Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.381454,
+      "centroid_lng": -71.041638,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 74,
+    "centroid_lat": 42.374625,
+    "centroid_lng": -71.038871,
+    "radius_m": 175.5,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 21,
+      "retail": 41,
+      "services": 5,
+      "finance": 6,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "La Hacienda Restaurant and Bar",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Marshalls",
+      "CVS Pharmacy",
+      "Pollo Campero",
+      "Los Primos Barber Shop Unisex",
+      "Bluebikes"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.379177,
+      "lng": -71.038618,
+      "heading": 62.1,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792086,
+      "lng": -71.0385371,
+      "heading": 62.1,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792401,
+      "lng": -71.0384562,
+      "heading": 62.1,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792689,
+      "lng": -71.0383825,
+      "heading": 62.2,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379292,
+      "lng": -71.0383233,
+      "heading": 62.2,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379315,
+      "lng": -71.038264,
+      "heading": 62.2,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793381,
+      "lng": -71.0382048,
+      "heading": 62.2,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379351,
+      "lng": -71.0381717,
+      "heading": 62.2,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793588,
+      "lng": -71.0381517,
+      "heading": 62.2,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793665,
+      "lng": -71.0381318,
+      "heading": 62.2,
+      "corridor_idx": 2,
+      "road_name": "Marion Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.379184,
+      "lng": -71.0386,
+      "heading": 62.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792226,
+      "lng": -71.0385012,
+      "heading": 62.1,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792612,
+      "lng": -71.0384023,
+      "heading": 62.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792894,
+      "lng": -71.0383299,
+      "heading": 62.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793176,
+      "lng": -71.0382574,
+      "heading": 62.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793458,
+      "lng": -71.038185,
+      "heading": 62.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793553,
+      "lng": -71.0381606,
+      "heading": 62.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793648,
+      "lng": -71.0381362,
+      "heading": 62.2,
+      "corridor_idx": 3,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3792612,
+      "lng": -71.0384023,
+      "heading": 62.2,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3793458,
+      "lng": -71.038185,
+      "heading": 62.2,
+      "corridor_idx": 11,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3792612,
+      "lng": -71.0384023,
+      "heading": 62.2,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793458,
+      "lng": -71.038185,
+      "heading": 62.2,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Marion Place",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:24Z"
+}

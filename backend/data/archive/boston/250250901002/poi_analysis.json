@@ -1,0 +1,823 @@
+{
+  "geoid": "250250901002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30379303497129,
+    "lng": -71.08066311701226
+  },
+  "income": 0,
+  "total_pois": 92,
+  "commercial_pois": 23,
+  "commercial_ratio": 0.25,
+  "poi_composition": {
+    "transit": 3,
+    "civic": 15,
+    "other": 18,
+    "retail": 8,
+    "food_drink": 8,
+    "recreation": 33,
+    "services": 2,
+    "entertainment": 1,
+    "office": 4
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.308554,
+      "centroid_lng": -71.08168,
+      "radius_m": 156.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 3,
+        "services": 1,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": "Columbia Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0808359,
+                42.3051143
+              ],
+              [
+                -71.080665,
+                42.305222
+              ],
+              [
+                -71.0805712,
+                42.3052807
+              ],
+              [
+                -71.0805383,
+                42.3053014
+              ],
+              [
+                -71.080454,
+                42.305354
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Columbia Road",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250901002",
+            "debug_color": "#05217d",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "New York Fried Chicken",
+        "Don Teque\u00f1o y Do\u00f1a Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Stop & Shop",
+        "William E. Reed Auditorium"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.309923,
+      "centroid_lng": -71.082793,
+      "radius_m": 24.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food For The Soul",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303327,
+      "centroid_lng": -71.085209,
+      "radius_m": 25.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Stash's Pizza"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.304421,
+      "centroid_lng": -71.089399,
+      "radius_m": 83.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Things Wild",
+        "Farmhouse Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.29935,
+      "centroid_lng": -71.076069,
+      "radius_m": 39.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303725,
+      "centroid_lng": -71.071238,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.305263,
+      "centroid_lng": -71.080062,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": "Powellton Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.080297,
+                42.304156
+              ],
+              [
+                -71.080491,
+                42.304308
+              ],
+              [
+                -71.0811565,
+                42.3048344
+              ],
+              [
+                -71.081211,
+                42.304878
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Powellton Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 1,
+            "geoid": "250250901002",
+            "debug_color": "#05217d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Sage Family Dental"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.30521,
+      "centroid_lng": -71.087484,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303177,
+      "centroid_lng": -71.079615,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Fenelon Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.078806,
+                42.303742
+              ],
+              [
+                -71.0788926,
+                42.3037054
+              ],
+              [
+                -71.079562,
+                42.303422
+              ],
+              [
+                -71.079907,
+                42.303253
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fenelon Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250901002",
+            "debug_color": "#05217d",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.308554,
+    "centroid_lng": -71.08168,
+    "radius_m": 156.4,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5,
+      "food_drink": 3,
+      "services": 1,
+      "entertainment": 1,
+      "office": 1
+    },
+    "road_name": "Columbia Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0808359,
+              42.3051143
+            ],
+            [
+              -71.080665,
+              42.305222
+            ],
+            [
+              -71.0805712,
+              42.3052807
+            ],
+            [
+              -71.0805383,
+              42.3053014
+            ],
+            [
+              -71.080454,
+              42.305354
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Columbia Road",
+          "highway": "primary",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250901002",
+          "debug_color": "#05217d",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "New York Fried Chicken",
+      "Don Teque\u00f1o y Do\u00f1a Arepa",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Stop & Shop",
+      "William E. Reed Auditorium"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3051231,
+      "lng": -71.0808219,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051319,
+      "lng": -71.080808,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051407,
+      "lng": -71.080794,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051495,
+      "lng": -71.0807801,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051583,
+      "lng": -71.0807661,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051671,
+      "lng": -71.0807522,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051758,
+      "lng": -71.0807382,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051846,
+      "lng": -71.0807243,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3051934,
+      "lng": -71.0807103,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052022,
+      "lng": -71.0806964,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.305211,
+      "lng": -71.0806824,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052198,
+      "lng": -71.0806685,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052256,
+      "lng": -71.0806593,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052304,
+      "lng": -71.0806516,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052352,
+      "lng": -71.0806439,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.30524,
+      "lng": -71.0806363,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052448,
+      "lng": -71.0806286,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052496,
+      "lng": -71.080621,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052543,
+      "lng": -71.0806133,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052591,
+      "lng": -71.0806057,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052639,
+      "lng": -71.080598,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052687,
+      "lng": -71.0805903,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052735,
+      "lng": -71.0805827,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052783,
+      "lng": -71.080575,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052815,
+      "lng": -71.0805699,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052832,
+      "lng": -71.0805672,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052849,
+      "lng": -71.0805645,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052866,
+      "lng": -71.0805618,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052883,
+      "lng": -71.0805591,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.30529,
+      "lng": -71.0805564,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052917,
+      "lng": -71.0805537,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052934,
+      "lng": -71.0805511,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052951,
+      "lng": -71.0805484,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052968,
+      "lng": -71.0805457,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3052984,
+      "lng": -71.080543,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053001,
+      "lng": -71.0805403,
+      "heading": 49.6,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053025,
+      "lng": -71.0805366,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053068,
+      "lng": -71.0805297,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053111,
+      "lng": -71.0805228,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053154,
+      "lng": -71.0805159,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053196,
+      "lng": -71.0805091,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053239,
+      "lng": -71.0805022,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053282,
+      "lng": -71.0804953,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053325,
+      "lng": -71.0804884,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053368,
+      "lng": -71.0804815,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053411,
+      "lng": -71.0804746,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053454,
+      "lng": -71.0804678,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3053497,
+      "lng": -71.0804609,
+      "heading": 49.8,
+      "corridor_idx": 0,
+      "road_name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3042472,
+      "lng": -71.0804134,
+      "heading": 316.7,
+      "corridor_idx": 6,
+      "road_name": "Powellton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3044133,
+      "lng": -71.0806241,
+      "heading": 316.9,
+      "corridor_idx": 6,
+      "road_name": "Powellton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3047291,
+      "lng": -71.0810234,
+      "heading": 316.9,
+      "corridor_idx": 6,
+      "road_name": "Powellton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3048518,
+      "lng": -71.0811783,
+      "heading": 317.2,
+      "corridor_idx": 6,
+      "road_name": "Powellton Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.30372,
+      "lng": -71.078858,
+      "heading": 240.3,
+      "corridor_idx": 8,
+      "road_name": "Fenelon Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3036487,
+      "lng": -71.0790265,
+      "heading": 240.2,
+      "corridor_idx": 8,
+      "road_name": "Fenelon Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3034787,
+      "lng": -71.0794281,
+      "heading": 240.2,
+      "corridor_idx": 8,
+      "road_name": "Fenelon Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3033544,
+      "lng": -71.0797,
+      "heading": 236.5,
+      "corridor_idx": 8,
+      "road_name": "Fenelon Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Columbia Road",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Powellton Road",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Fenelon Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:32Z"
+}

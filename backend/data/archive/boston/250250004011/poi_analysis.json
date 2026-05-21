@@ -1,0 +1,771 @@
+{
+  "geoid": "250250004011",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.343075365363866,
+    "lng": -71.145201372095
+  },
+  "income": 0,
+  "total_pois": 418,
+  "commercial_pois": 70,
+  "commercial_ratio": 0.167,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 16,
+    "recreation": 263,
+    "other": 68,
+    "food_drink": 24,
+    "services": 16,
+    "office": 10,
+    "retail": 20
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.343636,
+      "centroid_lng": -71.142592,
+      "radius_m": 190.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 5,
+        "services": 6,
+        "retail": 4
+      },
+      "road_name": "Ransom Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.144425,
+                42.343681
+              ],
+              [
+                -71.14447,
+                42.3436414
+              ],
+              [
+                -71.14478,
+                42.343368
+              ],
+              [
+                -71.145109,
+                42.343113
+              ],
+              [
+                -71.145439,
+                42.342894
+              ],
+              [
+                -71.1456847,
+                42.3427658
+              ],
+              [
+                -71.145813,
+                42.3426901
+              ],
+              [
+                -71.145961,
+                42.34262
+              ],
+              [
+                -71.1460711,
+                42.3425835
+              ],
+              [
+                -71.146157,
+                42.342555
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Ransom Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 15,
+            "geoid": "250250004011",
+            "debug_color": "#e2cbef",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bamboo",
+        "Tasca",
+        "Arandia & Meola Dental Group",
+        "Babushka Deli",
+        "Brighton Dry Cleaners",
+        "La Fonda St",
+        "The Found Sock",
+        "Brighton Cafe",
+        "Brighton Sushi and Fry",
+        "Column Health"
+      ]
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.341536,
+      "centroid_lng": -71.153147,
+      "radius_m": 186.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "office": 2,
+        "retail": 3,
+        "food_drink": 7,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "2 Life Communities",
+        "Cumberland Farms",
+        "Fuel America",
+        "Huntington Market",
+        "Blue Bikes",
+        "Cumberland Farms",
+        "In House Cafe",
+        "Moogys",
+        "Gyro City",
+        "Achilito's Taqueria"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.348181,
+      "centroid_lng": -71.139518,
+      "radius_m": 216.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "services": 3,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes",
+        "Charlie's Pizza & Cafe"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.341222,
+      "centroid_lng": -71.146431,
+      "radius_m": 113.6,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "office": 1,
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": "Colborne Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1459322,
+                42.341921
+              ],
+              [
+                -71.1459767,
+                42.3420427
+              ],
+              [
+                -71.145996,
+                42.342097
+              ],
+              [
+                -71.146157,
+                42.342555
+              ],
+              [
+                -71.146229,
+                42.342732
+              ],
+              [
+                -71.1463574,
+                42.3430207
+              ],
+              [
+                -71.1463726,
+                42.3430531
+              ],
+              [
+                -71.1463863,
+                42.3430822
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Colborne Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 9,
+            "geoid": "250250004011",
+            "debug_color": "#e2cbef",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Health First Pharmacy",
+        "Beacon Hill Athletic Club",
+        "Divers Laundry",
+        "Andalus Cafe and Pizza",
+        "Vaisakhi Indian Kitchen",
+        "Chansky's Super Market",
+        "Dolce Vita Caf\u00e8",
+        "Primos Barber Shop",
+        "Brighton Pharmacy"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.336543,
+      "centroid_lng": -71.148977,
+      "radius_m": 14.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eagle's Deli & Restaurant",
+        "Kung Fu Tea",
+        "Sunshine Center Cleaners",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.338461,
+      "centroid_lng": -71.139066,
+      "radius_m": 76.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Barcelona Wine Bar",
+        "Sanela Salon",
+        "Star Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348786,
+      "centroid_lng": -71.150512,
+      "radius_m": 32.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Beef and Turkey",
+        "Taco Bell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.348281,
+      "centroid_lng": -71.143476,
+      "radius_m": 91.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.345198,
+      "centroid_lng": -71.151406,
+      "radius_m": 23.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.33698,
+      "centroid_lng": -71.144897,
+      "radius_m": 65.2,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Smile Institute",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.341022,
+      "centroid_lng": -71.136459,
+      "radius_m": 26.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Driscoll School Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.342806,
+      "centroid_lng": -71.140376,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Whole Foods Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.336488,
+      "centroid_lng": -71.142719,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.343636,
+    "centroid_lng": -71.142592,
+    "radius_m": 190.2,
+    "dominant_category": "services",
+    "category_breakdown": {
+      "food_drink": 5,
+      "services": 6,
+      "retail": 4
+    },
+    "road_name": "Ransom Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.144425,
+              42.343681
+            ],
+            [
+              -71.14447,
+              42.3436414
+            ],
+            [
+              -71.14478,
+              42.343368
+            ],
+            [
+              -71.145109,
+              42.343113
+            ],
+            [
+              -71.145439,
+              42.342894
+            ],
+            [
+              -71.1456847,
+              42.3427658
+            ],
+            [
+              -71.145813,
+              42.3426901
+            ],
+            [
+              -71.145961,
+              42.34262
+            ],
+            [
+              -71.1460711,
+              42.3425835
+            ],
+            [
+              -71.146157,
+              42.342555
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Ransom Road",
+          "highway": "residential",
+          "dominant_category": "services",
+          "poi_count": 15,
+          "geoid": "250250004011",
+          "debug_color": "#e2cbef",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bamboo",
+      "Tasca",
+      "Arandia & Meola Dental Group",
+      "Babushka Deli",
+      "Brighton Dry Cleaners",
+      "La Fonda St",
+      "The Found Sock",
+      "Brighton Cafe",
+      "Brighton Sushi and Fry",
+      "Column Health"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3436648,
+      "lng": -71.1444434,
+      "heading": 220.0,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3436486,
+      "lng": -71.1444618,
+      "heading": 220.0,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3435793,
+      "lng": -71.1445405,
+      "heading": 220.0,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3434674,
+      "lng": -71.1446673,
+      "heading": 220.0,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3433564,
+      "lng": -71.144795,
+      "heading": 223.6,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3432521,
+      "lng": -71.1449295,
+      "heading": 223.6,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3431478,
+      "lng": -71.1450641,
+      "heading": 223.6,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3430533,
+      "lng": -71.145199,
+      "heading": 228.1,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3429637,
+      "lng": -71.145334,
+      "heading": 228.1,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3428823,
+      "lng": -71.1454613,
+      "heading": 234.8,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3428299,
+      "lng": -71.1455619,
+      "heading": 234.8,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3427775,
+      "lng": -71.1456624,
+      "heading": 234.8,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3427417,
+      "lng": -71.1457255,
+      "heading": 231.4,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3427107,
+      "lng": -71.145778,
+      "heading": 231.4,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426805,
+      "lng": -71.1458332,
+      "heading": 237.3,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426519,
+      "lng": -71.1458937,
+      "heading": 237.3,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426232,
+      "lng": -71.1459543,
+      "heading": 237.3,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426067,
+      "lng": -71.146001,
+      "heading": 245.8,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3425918,
+      "lng": -71.1460461,
+      "heading": 245.8,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3425783,
+      "lng": -71.1460867,
+      "heading": 245.8,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3425667,
+      "lng": -71.1461219,
+      "heading": 245.8,
+      "corridor_idx": 0,
+      "road_name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3419818,
+      "lng": -71.1459545,
+      "heading": 344.9,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3420427,
+      "lng": -71.1459767,
+      "heading": 345.3,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3420699,
+      "lng": -71.1459864,
+      "heading": 345.3,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.342097,
+      "lng": -71.145996,
+      "heading": 345.4,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.342326,
+      "lng": -71.1460765,
+      "heading": 345.4,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.342555,
+      "lng": -71.146157,
+      "heading": 343.3,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3426435,
+      "lng": -71.146193,
+      "heading": 343.3,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.342732,
+      "lng": -71.146229,
+      "heading": 341.8,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3428763,
+      "lng": -71.1462932,
+      "heading": 341.8,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3430207,
+      "lng": -71.1463574,
+      "heading": 340.9,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3430369,
+      "lng": -71.146365,
+      "heading": 340.9,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3430531,
+      "lng": -71.1463726,
+      "heading": 340.8,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3430676,
+      "lng": -71.1463795,
+      "heading": 340.8,
+      "corridor_idx": 3,
+      "road_name": "Colborne Road",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Ransom Road",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Colborne Road",
+      "dominant_category": "services"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:33Z"
+}

@@ -1,0 +1,1075 @@
+{
+  "geoid": "250250608004",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33504381499555,
+    "lng": -71.05363942902902
+  },
+  "income": 0,
+  "total_pois": 203,
+  "commercial_pois": 112,
+  "commercial_ratio": 0.552,
+  "poi_composition": {
+    "other": 20,
+    "transit": 1,
+    "food_drink": 33,
+    "retail": 42,
+    "office": 20,
+    "civic": 9,
+    "recreation": 61,
+    "finance": 5,
+    "services": 12
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.329279,
+      "centroid_lng": -71.05672,
+      "radius_m": 120.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 6,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Baltic European Delicatessen",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Cafe Polonia",
+        "Small Victories",
+        "Andrew Square House Of Pizza",
+        "Unknown",
+        "Unknown",
+        "Armani Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.340664,
+      "centroid_lng": -71.057603,
+      "radius_m": 200.9,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "food_drink": 2,
+        "finance": 1,
+        "services": 10,
+        "retail": 1
+      },
+      "road_name": "Dorchester Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0569487,
+                42.337969
+              ],
+              [
+                -71.057039,
+                42.338205
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Avenue",
+            "highway": "primary",
+            "dominant_category": "services",
+            "poi_count": 14,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Doughboy Donuts & Deli",
+        "Mass Bay Credit Union",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.338773,
+      "centroid_lng": -71.051874,
+      "radius_m": 150.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 2,
+        "finance": 1,
+        "office": 4
+      },
+      "road_name": "West Seventh Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0538704,
+                42.3362486
+              ],
+              [
+                -71.0538107,
+                42.3362097
+              ],
+              [
+                -71.0523648,
+                42.3352842
+              ],
+              [
+                -71.0523049,
+                42.3352457
+              ]
+            ]
+          },
+          "properties": {
+            "name": "West Seventh Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 10,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "W Broadway at D St",
+        "Unknown",
+        "Unknown",
+        "Croke",
+        "TD Bank",
+        "Burger King",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.339863,
+      "centroid_lng": -71.052185,
+      "radius_m": 108.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Broadway's Pastry & Coffee Shop",
+        "Bar Volpe",
+        "Olga's Kafe",
+        "Lulu Green",
+        "Pizzeria 260",
+        "Foodie's Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.341424,
+      "centroid_lng": -71.054677,
+      "radius_m": 95.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Reunion Cafe",
+        "Rondo's Submarine Sandwiches",
+        "City of Boston Credit Union",
+        "J&J Mini-Mart",
+        "True Fitness",
+        "Amrheins"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334957,
+      "centroid_lng": -71.056207,
+      "radius_m": 94.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": "Old Colony Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0543586,
+                42.3337109
+              ],
+              [
+                -71.0545527,
+                42.3340315
+              ],
+              [
+                -71.0547325,
+                42.3343225
+              ],
+              [
+                -71.0551567,
+                42.3350211
+              ],
+              [
+                -71.0551743,
+                42.3350506
+              ],
+              [
+                -71.0552188,
+                42.3351226
+              ],
+              [
+                -71.0552804,
+                42.3352209
+              ],
+              [
+                -71.0561501,
+                42.3366145
+              ],
+              [
+                -71.0568324,
+                42.33775
+              ],
+              [
+                -71.0568531,
+                42.3377845
+              ],
+              [
+                -71.056895,
+                42.3378543
+              ],
+              [
+                -71.056912,
+                42.3378865
+              ],
+              [
+                -71.0569267,
+                42.3379185
+              ],
+              [
+                -71.0569487,
+                42.337969
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Old Colony Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0562383,
+                42.3365829
+              ],
+              [
+                -71.0558262,
+                42.3359074
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Old Colony Avenue",
+            "highway": "primary",
+            "dominant_category": "retail",
+            "poi_count": 5,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Speedway",
+        "Cannonball Cafe",
+        "Unknown",
+        "Speedway",
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.328903,
+      "centroid_lng": -71.050569,
+      "radius_m": 123.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.330399,
+      "centroid_lng": -71.056961,
+      "radius_m": 35.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tedeschi food shops",
+        "Bluebikes",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337285,
+      "centroid_lng": -71.056233,
+      "radius_m": 81.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": "C Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0562383,
+                42.3365829
+              ],
+              [
+                -71.0561501,
+                42.3366145
+              ],
+              [
+                -71.0561229,
+                42.3366258
+              ],
+              [
+                -71.0561038,
+                42.3366352
+              ],
+              [
+                -71.0560852,
+                42.3366465
+              ],
+              [
+                -71.0560683,
+                42.3366587
+              ],
+              [
+                -71.055854,
+                42.3368429
+              ],
+              [
+                -71.0558349,
+                42.3368593
+              ],
+              [
+                -71.055793,
+                42.3368954
+              ],
+              [
+                -71.0557222,
+                42.3369562
+              ],
+              [
+                -71.055442,
+                42.3371971
+              ],
+              [
+                -71.0553959,
+                42.3372367
+              ]
+            ]
+          },
+          "properties": {
+            "name": "C Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "PKL Boston",
+        "Shy Bird",
+        "Castle Island",
+        "B/SPOKE"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": "Dorchester Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0516551,
+                42.3324353
+              ],
+              [
+                -71.0516058,
+                42.3324678
+              ],
+              [
+                -71.0513552,
+                42.332621
+              ],
+              [
+                -71.051142,
+                42.3327492
+              ],
+              [
+                -71.051113,
+                42.3327675
+              ],
+              [
+                -71.0510654,
+                42.3327978
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0511345,
+                42.3328531
+              ],
+              [
+                -71.0511801,
+                42.3328246
+              ],
+              [
+                -71.0515946,
+                42.3325654
+              ],
+              [
+                -71.0516469,
+                42.3325359
+              ],
+              [
+                -71.0516993,
+                42.3325036
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.052332,
+                42.3320403
+              ],
+              [
+                -71.051759,
+                42.332376
+              ],
+              [
+                -71.0517029,
+                42.3324098
+              ],
+              [
+                -71.0516551,
+                42.3324353
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0516993,
+                42.3325036
+              ],
+              [
+                -71.0517371,
+                42.3324806
+              ],
+              [
+                -71.0518188,
+                42.3324315
+              ],
+              [
+                -71.0523966,
+                42.3320949
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0529933,
+                42.3316432
+              ],
+              [
+                -71.052923,
+                42.3316872
+              ],
+              [
+                -71.0528485,
+                42.3317337
+              ],
+              [
+                -71.052332,
+                42.3320403
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250608004",
+            "debug_color": "#97ae74",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Boys & Girls Club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.329341,
+      "centroid_lng": -71.048419,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337095,
+      "centroid_lng": -71.051444,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338583,
+      "centroid_lng": -71.053811,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3379872,
+      "lng": -71.0569556,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3380053,
+      "lng": -71.0569626,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3380235,
+      "lng": -71.0569695,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3380416,
+      "lng": -71.0569765,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3380598,
+      "lng": -71.0569834,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3380779,
+      "lng": -71.0569904,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3380961,
+      "lng": -71.0569973,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3381142,
+      "lng": -71.0570043,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3381324,
+      "lng": -71.0570112,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3381505,
+      "lng": -71.0570182,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3381687,
+      "lng": -71.0570251,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3381868,
+      "lng": -71.0570321,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3362369,
+      "lng": -71.0538525,
+      "heading": 131.4,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3362253,
+      "lng": -71.0538346,
+      "heading": 131.4,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3362136,
+      "lng": -71.0538167,
+      "heading": 131.4,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3360246,
+      "lng": -71.0535215,
+      "heading": 130.9,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.335747,
+      "lng": -71.0530878,
+      "heading": 130.9,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3354693,
+      "lng": -71.052654,
+      "heading": 130.9,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3352803,
+      "lng": -71.0523588,
+      "heading": 131.0,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3352688,
+      "lng": -71.0523408,
+      "heading": 131.0,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3352572,
+      "lng": -71.0523229,
+      "heading": 131.0,
+      "corridor_idx": 3,
+      "road_name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3350746,
+      "lng": -71.0551891,
+      "heading": 335.4,
+      "corridor_idx": 7,
+      "road_name": "Old Colony Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.337773,
+      "lng": -71.0568462,
+      "heading": 336.1,
+      "corridor_idx": 7,
+      "road_name": "Old Colony Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3363577,
+      "lng": -71.0561009,
+      "heading": 155.7,
+      "corridor_idx": 7,
+      "road_name": "Old Colony Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3361326,
+      "lng": -71.0559636,
+      "heading": 155.7,
+      "corridor_idx": 7,
+      "road_name": "Old Colony Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3366277,
+      "lng": -71.0561191,
+      "heading": 56.3,
+      "corridor_idx": 10,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3366514,
+      "lng": -71.0560784,
+      "heading": 45.7,
+      "corridor_idx": 10,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3368527,
+      "lng": -71.0558425,
+      "heading": 40.7,
+      "corridor_idx": 10,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.336944,
+      "lng": -71.0557364,
+      "heading": 40.7,
+      "corridor_idx": 10,
+      "road_name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3326851,
+      "lng": -71.0512486,
+      "heading": 50.9,
+      "corridor_idx": 11,
+      "road_name": "Dorchester Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3325654,
+      "lng": -71.0515946,
+      "heading": 232.7,
+      "corridor_idx": 11,
+      "road_name": "Dorchester Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dorchester Avenue",
+      "dominant_category": "services"
+    },
+    {
+      "name": "West Seventh Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Old Colony Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "C Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Dorchester Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:19Z"
+}

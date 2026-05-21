@@ -1,0 +1,807 @@
+{
+  "geoid": "250251203014",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.313039731910976,
+    "lng": -71.1040194600745
+  },
+  "income": 0,
+  "total_pois": 285,
+  "commercial_pois": 68,
+  "commercial_ratio": 0.239,
+  "poi_composition": {
+    "other": 86,
+    "transit": 2,
+    "civic": 25,
+    "food_drink": 10,
+    "retail": 39,
+    "office": 17,
+    "recreation": 104,
+    "services": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.310959,
+      "centroid_lng": -71.107617,
+      "radius_m": 162.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 1,
+        "office": 4
+      },
+      "road_name": "Greenley Place",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1054024,
+                42.3097943
+              ],
+              [
+                -71.105379,
+                42.30983
+              ],
+              [
+                -71.105356,
+                42.309864
+              ],
+              [
+                -71.105146,
+                42.310149
+              ],
+              [
+                -71.104953,
+                42.31037
+              ],
+              [
+                -71.104807,
+                42.310572
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Greenley Place",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 14,
+            "geoid": "250251203014",
+            "debug_color": "#f70ead",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Green Street T Stop",
+        "Evergreen Eatery",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bottom Line",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.3145,
+      "centroid_lng": -71.104163,
+      "radius_m": 147.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4,
+        "office": 2
+      },
+      "road_name": "Merriam Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1042043,
+                42.313321
+              ],
+              [
+                -71.1041756,
+                42.3133639
+              ],
+              [
+                -71.104018,
+                42.3136
+              ],
+              [
+                -71.103781,
+                42.313925
+              ],
+              [
+                -71.1035132,
+                42.3138322
+              ],
+              [
+                -71.103328,
+                42.313768
+              ],
+              [
+                -71.1030923,
+                42.3136979
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Merriam Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250251203014",
+            "debug_color": "#f70ead",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Haven",
+        "Ula Cafe",
+        "Sam Adams Boston Brewery",
+        "Bikes Not Bombs - Hub and Bike Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Jamaica Plain Skatepark"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.315709,
+      "centroid_lng": -71.098228,
+      "radius_m": 157.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Egleston Square at Columbus Ave",
+        "Star Fish",
+        "McDonald's",
+        "Joseph's Style Barbershop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.308093,
+      "centroid_lng": -71.108095,
+      "radius_m": 116.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Ethos",
+        "Justice Resource Institute",
+        "Putnam Investments Community Children's Center",
+        "Thom Boston Metro Early Intervention",
+        "English High Basketball Courts",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.30909,
+      "centroid_lng": -71.104894,
+      "radius_m": 123.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8
+      },
+      "road_name": "Cornwall Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1056307,
+                42.3126416
+              ],
+              [
+                -71.1055465,
+                42.3126062
+              ],
+              [
+                -71.105187,
+                42.3124552
+              ],
+              [
+                -71.1049069,
+                42.3123375
+              ],
+              [
+                -71.1045427,
+                42.3121845
+              ],
+              [
+                -71.1045145,
+                42.3121731
+              ],
+              [
+                -71.1044973,
+                42.3121661
+              ],
+              [
+                -71.1044532,
+                42.3121497
+              ],
+              [
+                -71.1043985,
+                42.3121317
+              ],
+              [
+                -71.1038488,
+                42.3119508
+              ],
+              [
+                -71.1038192,
+                42.311941
+              ],
+              [
+                -71.1032028,
+                42.311736
+              ],
+              [
+                -71.1026194,
+                42.3115421
+              ],
+              [
+                -71.1025215,
+                42.3115095
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Cornwall Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251203014",
+            "debug_color": "#f70ead",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ruggiero's Market",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.316894,
+      "centroid_lng": -71.104923,
+      "radius_m": 117.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": "Jess Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.103769,
+                42.315079
+              ],
+              [
+                -71.1032797,
+                42.315592
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Jess Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 4,
+            "geoid": "250251203014",
+            "debug_color": "#f70ead",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "City Feed and Supply",
+        "Unknown",
+        "Bluebikes - Stony Brook T Stop",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.312884,
+      "centroid_lng": -71.101148,
+      "radius_m": 109.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": "Haverford Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1032028,
+                42.311736
+              ],
+              [
+                -71.102569,
+                42.3124602
+              ],
+              [
+                -71.1025137,
+                42.312519
+              ],
+              [
+                -71.1024586,
+                42.3125736
+              ],
+              [
+                -71.1023233,
+                42.3127021
+              ],
+              [
+                -71.1022657,
+                42.3127568
+              ],
+              [
+                -71.1020601,
+                42.3129642
+              ],
+              [
+                -71.1019921,
+                42.3130363
+              ],
+              [
+                -71.101926,
+                42.313115
+              ],
+              [
+                -71.101875,
+                42.3131795
+              ],
+              [
+                -71.1016505,
+                42.3134836
+              ],
+              [
+                -71.1016008,
+                42.3135463
+              ],
+              [
+                -71.1015475,
+                42.3136057
+              ],
+              [
+                -71.1014271,
+                42.3137317
+              ],
+              [
+                -71.1014008,
+                42.3137592
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Haverford Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251203014",
+            "debug_color": "#f70ead",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Happy Lemon",
+        "Drawdown Brewing",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.313098,
+      "centroid_lng": -71.113617,
+      "radius_m": 16.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Blue Frog Bakery",
+        "Jamaica Plain Animal Clinic",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.306757,
+      "centroid_lng": -71.107094,
+      "radius_m": 105.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Burritos Pizzeria",
+        "Bluebikes",
+        "Stan Hatoff's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317085,
+      "centroid_lng": -71.102951,
+      "radius_m": 77.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": "Porter Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1036029,
+                42.3161045
+              ],
+              [
+                -71.1035617,
+                42.3160391
+              ],
+              [
+                -71.1032797,
+                42.315592
+              ],
+              [
+                -71.1032291,
+                42.3155118
+              ],
+              [
+                -71.1029029,
+                42.3149945
+              ],
+              [
+                -71.1028863,
+                42.3149681
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Porter Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250251203014",
+            "debug_color": "#f70ead",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Chilacates",
+        "Community Servings"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314088,
+      "centroid_lng": -71.095923,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31405,
+      "centroid_lng": -71.09991,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.308154,
+      "centroid_lng": -71.101808,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Casa Nueva Vida"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 14,
+    "centroid_lat": 42.310959,
+    "centroid_lng": -71.107617,
+    "radius_m": 162.5,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 9,
+      "food_drink": 1,
+      "office": 4
+    },
+    "road_name": "Greenley Place",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1054024,
+              42.3097943
+            ],
+            [
+              -71.105379,
+              42.30983
+            ],
+            [
+              -71.105356,
+              42.309864
+            ],
+            [
+              -71.105146,
+              42.310149
+            ],
+            [
+              -71.104953,
+              42.31037
+            ],
+            [
+              -71.104807,
+              42.310572
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Greenley Place",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 14,
+          "geoid": "250251203014",
+          "debug_color": "#f70ead",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes - Green Street T Stop",
+      "Evergreen Eatery",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Bottom Line",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3098121,
+      "lng": -71.1053907,
+      "heading": 25.9,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.30983,
+      "lng": -71.105379,
+      "heading": 26.6,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.309847,
+      "lng": -71.1053675,
+      "heading": 26.6,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.309864,
+      "lng": -71.105356,
+      "heading": 28.6,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3100065,
+      "lng": -71.105251,
+      "heading": 28.6,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310149,
+      "lng": -71.105146,
+      "heading": 32.9,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3102595,
+      "lng": -71.1050495,
+      "heading": 32.9,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.31037,
+      "lng": -71.104953,
+      "heading": 28.1,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310471,
+      "lng": -71.10488,
+      "heading": 28.1,
+      "corridor_idx": 0,
+      "road_name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3133639,
+      "lng": -71.1041756,
+      "heading": 26.3,
+      "corridor_idx": 1,
+      "road_name": "Merriam Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3136,
+      "lng": -71.104018,
+      "heading": 28.3,
+      "corridor_idx": 1,
+      "road_name": "Merriam Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.313925,
+      "lng": -71.103781,
+      "heading": 115.1,
+      "corridor_idx": 1,
+      "road_name": "Merriam Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3138322,
+      "lng": -71.1035132,
+      "heading": 115.1,
+      "corridor_idx": 1,
+      "road_name": "Merriam Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.313768,
+      "lng": -71.103328,
+      "heading": 111.9,
+      "corridor_idx": 1,
+      "road_name": "Merriam Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Greenley Place",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Merriam Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Cornwall Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Jess Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Haverford Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Porter Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:15Z"
+}

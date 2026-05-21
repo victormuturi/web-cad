@@ -1,0 +1,1024 @@
+{
+  "geoid": "250250002021",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.350474497653934,
+    "lng": -71.15792053783841
+  },
+  "income": 0,
+  "total_pois": 187,
+  "commercial_pois": 78,
+  "commercial_ratio": 0.417,
+  "poi_composition": {
+    "services": 6,
+    "other": 27,
+    "civic": 17,
+    "finance": 6,
+    "retail": 16,
+    "recreation": 65,
+    "food_drink": 30,
+    "office": 20
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.349051,
+      "centroid_lng": -71.153593,
+      "radius_m": 206.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 14,
+        "retail": 6,
+        "services": 1
+      },
+      "road_name": "Foster Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.156919,
+                42.350896
+              ],
+              [
+                -71.1569277,
+                42.3508458
+              ],
+              [
+                -71.156974,
+                42.350416
+              ],
+              [
+                -71.1570313,
+                42.3496878
+              ],
+              [
+                -71.1570434,
+                42.3495335
+              ],
+              [
+                -71.157047,
+                42.349488
+              ],
+              [
+                -71.1570735,
+                42.349258
+              ],
+              [
+                -71.1570699,
+                42.3492196
+              ],
+              [
+                -71.1570687,
+                42.349179
+              ],
+              [
+                -71.157079,
+                42.34909
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Foster Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 25,
+            "geoid": "250250002021",
+            "debug_color": "#c731c4",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bank of America",
+        "Daniel's Bakery",
+        "Little Pizza King",
+        "Dunkin'",
+        "Jim's Deli & Restaurant",
+        "MDM Noodles\u200b",
+        "Brighton Bodega",
+        "Europe Today Furniture",
+        "Gentle Dental",
+        "Tina's Hair Salon"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.348563,
+      "centroid_lng": -71.157492,
+      "radius_m": 198.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 4,
+        "finance": 2,
+        "food_drink": 3,
+        "office": 5
+      },
+      "road_name": "Egan Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1586531,
+                42.3502473
+              ],
+              [
+                -71.1579857,
+                42.350308
+              ],
+              [
+                -71.1579352,
+                42.3503134
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Egan Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 14,
+            "geoid": "250250002021",
+            "debug_color": "#c731c4",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dr. Maria Vasilakis, DMD",
+        "Unknown",
+        "CVS Pharmacy",
+        "Unknown",
+        "Domino's",
+        "Chase",
+        "Subway",
+        "Chipotle",
+        "Allston-Brighton Food Pantry",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.350472,
+      "centroid_lng": -71.166145,
+      "radius_m": 113.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 3,
+        "services": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "Bluebikes - Oak Square - 615 Washington St",
+        "Glasser Coffee Co",
+        "Ziggy's",
+        "Teresa Market",
+        "7-Eleven",
+        "Oak Square Sunoco",
+        "Paris Nails and Spa",
+        "The Last Drop",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.348923,
+      "centroid_lng": -71.150556,
+      "radius_m": 89.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Brighton Center - Washington St at Cambridge St",
+        "Dash Cafe",
+        "Cafe Lava and Bento",
+        "Nakhon",
+        "Beef and Turkey",
+        "Taco Bell"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.348375,
+      "centroid_lng": -71.16008,
+      "radius_m": 90.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": "Allen Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.159156,
+                42.348915
+              ],
+              [
+                -71.1591646,
+                42.3490041
+              ],
+              [
+                -71.159186,
+                42.349225
+              ],
+              [
+                -71.15922,
+                42.349531
+              ],
+              [
+                -71.159254,
+                42.349853
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Allen Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250002021",
+            "debug_color": "#c731c4",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1592632,
+                42.3499159
+              ],
+              [
+                -71.1594204,
+                42.3499228
+              ],
+              [
+                -71.1595327,
+                42.3499253
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Allen Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250002021",
+            "debug_color": "#c731c4",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.159254,
+                42.349853
+              ],
+              [
+                -71.1592632,
+                42.3499159
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Allen Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250002021",
+            "debug_color": "#c731c4",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Starbucks",
+        "Bluebikes - Washington St at Brock St",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.344739,
+      "centroid_lng": -71.160161,
+      "radius_m": 92.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Eddie Pellagrini Diamond",
+        "Boston College Softball Field",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.35289,
+      "centroid_lng": -71.159883,
+      "radius_m": 31.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Kiki's Kwik Mart",
+        "Faneuil Street Market",
+        "Bluebikes - Faneuil St at Arlington St"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.34952,
+      "centroid_lng": -71.163635,
+      "radius_m": 65.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Papa John's",
+        "Thonglor"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355924,
+      "centroid_lng": -71.161765,
+      "radius_m": 45.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Solodko Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.353041,
+      "centroid_lng": -71.152715,
+      "radius_m": 15.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.354724,
+      "centroid_lng": -71.150395,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "7-Eleven"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3455,
+      "centroid_lng": -71.161968,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.345307,
+      "centroid_lng": -71.151655,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.355328,
+      "centroid_lng": -71.152709,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352779,
+      "centroid_lng": -71.165749,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Crittenton Hastings House"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.349051,
+    "centroid_lng": -71.153593,
+    "radius_m": 206.8,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "finance": 4,
+      "food_drink": 14,
+      "retail": 6,
+      "services": 1
+    },
+    "road_name": "Foster Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.156919,
+              42.350896
+            ],
+            [
+              -71.1569277,
+              42.3508458
+            ],
+            [
+              -71.156974,
+              42.350416
+            ],
+            [
+              -71.1570313,
+              42.3496878
+            ],
+            [
+              -71.1570434,
+              42.3495335
+            ],
+            [
+              -71.157047,
+              42.349488
+            ],
+            [
+              -71.1570735,
+              42.349258
+            ],
+            [
+              -71.1570699,
+              42.3492196
+            ],
+            [
+              -71.1570687,
+              42.349179
+            ],
+            [
+              -71.157079,
+              42.34909
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Foster Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 25,
+          "geoid": "250250002021",
+          "debug_color": "#c731c4",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bank of America",
+      "Daniel's Bakery",
+      "Little Pizza King",
+      "Dunkin'",
+      "Jim's Deli & Restaurant",
+      "MDM Noodles\u200b",
+      "Brighton Bodega",
+      "Europe Today Furniture",
+      "Gentle Dental",
+      "Tina's Hair Salon"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3508823,
+      "lng": -71.1569214,
+      "heading": 187.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3508686,
+      "lng": -71.1569237,
+      "heading": 187.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3508549,
+      "lng": -71.1569261,
+      "heading": 187.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3508067,
+      "lng": -71.1569319,
+      "heading": 184.6,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3506895,
+      "lng": -71.1569445,
+      "heading": 184.6,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3505723,
+      "lng": -71.1569572,
+      "heading": 184.6,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3504551,
+      "lng": -71.1569698,
+      "heading": 184.6,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3502836,
+      "lng": -71.1569844,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.350085,
+      "lng": -71.157,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3498864,
+      "lng": -71.1570157,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3496878,
+      "lng": -71.1570313,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3496457,
+      "lng": -71.1570346,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3496036,
+      "lng": -71.1570379,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3495616,
+      "lng": -71.1570412,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3495294,
+      "lng": -71.1570437,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349517,
+      "lng": -71.1570447,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3495045,
+      "lng": -71.1570457,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3494921,
+      "lng": -71.1570467,
+      "heading": 183.3,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3494462,
+      "lng": -71.1570518,
+      "heading": 184.9,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3493835,
+      "lng": -71.157059,
+      "heading": 184.9,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3493207,
+      "lng": -71.1570663,
+      "heading": 184.9,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349258,
+      "lng": -71.1570735,
+      "heading": 176.0,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492475,
+      "lng": -71.1570725,
+      "heading": 176.0,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492371,
+      "lng": -71.1570715,
+      "heading": 176.0,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492266,
+      "lng": -71.1570706,
+      "heading": 176.0,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492159,
+      "lng": -71.1570698,
+      "heading": 178.7,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492048,
+      "lng": -71.1570695,
+      "heading": 178.7,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491938,
+      "lng": -71.1570691,
+      "heading": 178.7,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491827,
+      "lng": -71.1570688,
+      "heading": 178.7,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491628,
+      "lng": -71.1570706,
+      "heading": 184.9,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491385,
+      "lng": -71.1570734,
+      "heading": 184.9,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491143,
+      "lng": -71.1570762,
+      "heading": 184.9,
+      "corridor_idx": 0,
+      "road_name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3502537,
+      "lng": -71.1585828,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3502601,
+      "lng": -71.1585126,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3502665,
+      "lng": -71.1584423,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3502729,
+      "lng": -71.1583721,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3502792,
+      "lng": -71.1583018,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3502856,
+      "lng": -71.1582316,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.350292,
+      "lng": -71.1581613,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3502984,
+      "lng": -71.1580911,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503048,
+      "lng": -71.1580208,
+      "heading": 83.0,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503083,
+      "lng": -71.157983,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503089,
+      "lng": -71.1579777,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503094,
+      "lng": -71.1579724,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.35031,
+      "lng": -71.1579671,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503106,
+      "lng": -71.1579618,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503111,
+      "lng": -71.1579565,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503117,
+      "lng": -71.1579511,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503123,
+      "lng": -71.1579458,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3503128,
+      "lng": -71.1579405,
+      "heading": 81.8,
+      "corridor_idx": 1,
+      "road_name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.349225,
+      "lng": -71.159186,
+      "heading": 355.3,
+      "corridor_idx": 4,
+      "road_name": "Allen Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3499228,
+      "lng": -71.1594204,
+      "heading": 271.7,
+      "corridor_idx": 4,
+      "road_name": "Allen Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3498845,
+      "lng": -71.1592586,
+      "heading": 353.8,
+      "corridor_idx": 4,
+      "road_name": "Allen Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Foster Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Egan Way",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Allen Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:17:26Z"
+}

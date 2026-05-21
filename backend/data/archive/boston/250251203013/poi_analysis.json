@@ -1,0 +1,545 @@
+{
+  "geoid": "250251203013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30958723276563,
+    "lng": -71.10106491023653
+  },
+  "income": 0,
+  "total_pois": 298,
+  "commercial_pois": 80,
+  "commercial_ratio": 0.268,
+  "poi_composition": {
+    "other": 99,
+    "civic": 19,
+    "food_drink": 12,
+    "retail": 37,
+    "office": 26,
+    "recreation": 100,
+    "services": 4,
+    "finance": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.305933,
+      "centroid_lng": -71.108306,
+      "radius_m": 146.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "services": 3,
+        "retail": 3,
+        "finance": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Kitchen",
+        "Pure Dental",
+        "Third Cliff Bakery",
+        "The Cooperative Bank",
+        "Burritos Pizzeria",
+        "Unknown",
+        "Bluebikes",
+        "Midway Cafe",
+        "JP Car Wash",
+        "Rossmore Laundry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.310959,
+      "centroid_lng": -71.107617,
+      "radius_m": 162.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Green Street T Stop",
+        "Evergreen Eatery",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bottom Line",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.3145,
+      "centroid_lng": -71.104163,
+      "radius_m": 147.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 4,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Haven",
+        "Ula Cafe",
+        "Sam Adams Boston Brewery",
+        "Bikes Not Bombs - Hub and Bike Shop",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Jamaica Plain Skatepark"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.308207,
+      "centroid_lng": -71.108139,
+      "radius_m": 114.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Ethos",
+        "Justice Resource Institute",
+        "Putnam Investments Community Children's Center",
+        "Thom Boston Metro Early Intervention",
+        "English High Basketball Courts",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.30909,
+      "centroid_lng": -71.104894,
+      "radius_m": 123.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 8
+      },
+      "road_name": "Woodside Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.103995,
+                42.31
+              ],
+              [
+                -71.1039181,
+                42.3099816
+              ],
+              [
+                -71.1037174,
+                42.3099334
+              ],
+              [
+                -71.10352,
+                42.309886
+              ],
+              [
+                -71.102839,
+                42.309733
+              ],
+              [
+                -71.1024598,
+                42.3096556
+              ],
+              [
+                -71.102403,
+                42.309644
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Woodside Avenue",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250251203013",
+            "debug_color": "#ce6960",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Ruggiero's Market",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.315388,
+      "centroid_lng": -71.098506,
+      "radius_m": 104.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Egleston Square at Columbus Ave",
+        "Star Fish",
+        "McDonald's",
+        "Joseph's Style Barbershop",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.312884,
+      "centroid_lng": -71.101148,
+      "radius_m": 109.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": "Olmstead Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.100206,
+                42.310627
+              ],
+              [
+                -71.100242,
+                42.31085
+              ],
+              [
+                -71.1003041,
+                42.3110968
+              ],
+              [
+                -71.100326,
+                42.311184
+              ],
+              [
+                -71.100357,
+                42.311271
+              ],
+              [
+                -71.100416,
+                42.311311
+              ],
+              [
+                -71.100517,
+                42.311347
+              ],
+              [
+                -71.10115,
+                42.311579
+              ],
+              [
+                -71.101491,
+                42.311692
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Olmstead Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251203013",
+            "debug_color": "#ce6960",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Happy Lemon",
+        "Drawdown Brewing",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.308897,
+      "centroid_lng": -71.094805,
+      "radius_m": 46.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.307377,
+      "centroid_lng": -71.094181,
+      "radius_m": 77.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.316284,
+      "centroid_lng": -71.103939,
+      "radius_m": 64.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Chilacates",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.309039,
+      "centroid_lng": -71.091533,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314088,
+      "centroid_lng": -71.095923,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304803,
+      "centroid_lng": -71.095594,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31405,
+      "centroid_lng": -71.09991,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.308154,
+      "centroid_lng": -71.101808,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Glenside Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1013906,
+                42.3075704
+              ],
+              [
+                -71.1013327,
+                42.3077664
+              ],
+              [
+                -71.10123,
+                42.308022
+              ],
+              [
+                -71.101055,
+                42.3084476
+              ],
+              [
+                -71.101037,
+                42.3084815
+              ],
+              [
+                -71.1010325,
+                42.3084865
+              ],
+              [
+                -71.1010293,
+                42.3084894
+              ],
+              [
+                -71.1010269,
+                42.3084917
+              ],
+              [
+                -71.101025,
+                42.308494
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Glenside Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251203013",
+            "debug_color": "#ce6960",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Casa Nueva Vida"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3074,
+      "centroid_lng": -71.106148,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stan Hatoff's"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.305933,
+    "centroid_lng": -71.108306,
+    "radius_m": 146.5,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "food_drink": 3,
+      "services": 3,
+      "retail": 3,
+      "finance": 1,
+      "office": 5
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "JP Kitchen",
+      "Pure Dental",
+      "Third Cliff Bakery",
+      "The Cooperative Bank",
+      "Burritos Pizzeria",
+      "Unknown",
+      "Bluebikes",
+      "Midway Cafe",
+      "JP Car Wash",
+      "Rossmore Laundry"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "Woodside Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Olmstead Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Glenside Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:15Z"
+}

@@ -1,0 +1,527 @@
+{
+  "geoid": "250173501061",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.388513247815254,
+    "lng": -71.07573344684434
+  },
+  "income": 0,
+  "total_pois": 256,
+  "commercial_pois": 121,
+  "commercial_ratio": 0.473,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 6,
+    "other": 61,
+    "food_drink": 23,
+    "retail": 65,
+    "entertainment": 2,
+    "recreation": 66,
+    "services": 5,
+    "office": 24,
+    "finance": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 37,
+      "centroid_lat": 42.394354,
+      "centroid_lng": -71.079295,
+      "radius_m": 162.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 1,
+        "retail": 26,
+        "food_drink": 7,
+        "services": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "AMC Assembly Row 12",
+        "Banana Republic",
+        "Unknown",
+        "All She Wrote",
+        "Carter's",
+        "OshKosh B'gosh",
+        "Unknown",
+        "Hair Cuttery",
+        "Totto Ramen",
+        "Muse Paintbar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 26,
+      "centroid_lat": 42.392551,
+      "centroid_lng": -71.078884,
+      "radius_m": 143.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 7,
+        "finance": 2,
+        "office": 11
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Civility Social House",
+        "Caff\u00e8 Nero",
+        "Bluebikes",
+        "Unknown",
+        "Shake Shack",
+        "Warby Parker",
+        "Paper Source",
+        "Tatte Bakery & Cafe",
+        "Unknown",
+        "Capital One"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.387959,
+      "centroid_lng": -71.084201,
+      "radius_m": 181.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 11,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Wally's",
+        "Blue Bikes - East Somerville Library (Broadway and Illinois)",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.386648,
+      "centroid_lng": -71.0807,
+      "radius_m": 195.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Los Paisanos",
+        "Beto's Unisex Hair Salon",
+        "Taco Loco",
+        "Vinny's Ristorante",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.391859,
+      "centroid_lng": -71.079492,
+      "radius_m": 195.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "food_drink": 2,
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mario Hearing and Tinnitus Clinics",
+        "Ruth's Chris Steak House",
+        "Zo Greek",
+        "Unknown",
+        "The Home Depot",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.384975,
+      "centroid_lng": -71.07673,
+      "radius_m": 160.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 2
+      },
+      "road_name": "Arlington Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.076147,
+                42.3879559
+              ],
+              [
+                -71.076015,
+                42.3878865
+              ],
+              [
+                -71.0753618,
+                42.3875352
+              ],
+              [
+                -71.0753398,
+                42.3875212
+              ],
+              [
+                -71.07488,
+                42.3872608
+              ],
+              [
+                -71.0748538,
+                42.3872222
+              ],
+              [
+                -71.0745548,
+                42.3870639
+              ],
+              [
+                -71.0743758,
+                42.3869692
+              ],
+              [
+                -71.0739569,
+                42.3867431
+              ],
+              [
+                -71.0738619,
+                42.38669
+              ],
+              [
+                -71.0737476,
+                42.3866223
+              ],
+              [
+                -71.0731981,
+                42.3862995
+              ],
+              [
+                -71.073151,
+                42.3862741
+              ],
+              [
+                -71.0731139,
+                42.3862557
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Arlington Avenue",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 7,
+            "geoid": "250173501061",
+            "debug_color": "#662dee",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Mount Vernon Restaurant & Pub",
+        "Doughnut & Doughnuts",
+        "Bluebikes - Sullivan Square",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.386209,
+      "centroid_lng": -71.071518,
+      "radius_m": 92.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.382406,
+      "centroid_lng": -71.079793,
+      "radius_m": 43.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Tavern At the End of the World",
+        "Speedway",
+        "Speedway"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.381836,
+      "centroid_lng": -71.073741,
+      "radius_m": 4.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.383671,
+      "centroid_lng": -71.074175,
+      "radius_m": 23.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Pixlcat Coffee & Butter Mochi"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.386134,
+      "centroid_lng": -71.078365,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Broadway St at Mt Pleasant St - Somerville"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.387211,
+      "centroid_lng": -71.074963,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.076147,
+                42.3879559
+              ],
+              [
+                -71.076015,
+                42.3878865
+              ],
+              [
+                -71.0753618,
+                42.3875352
+              ],
+              [
+                -71.0753398,
+                42.3875212
+              ],
+              [
+                -71.07488,
+                42.3872608
+              ],
+              [
+                -71.0748538,
+                42.3872222
+              ],
+              [
+                -71.0745548,
+                42.3870639
+              ],
+              [
+                -71.0743758,
+                42.3869692
+              ],
+              [
+                -71.0739569,
+                42.3867431
+              ],
+              [
+                -71.0738619,
+                42.38669
+              ],
+              [
+                -71.0737476,
+                42.3866223
+              ],
+              [
+                -71.0731981,
+                42.3862995
+              ],
+              [
+                -71.073151,
+                42.3862741
+              ],
+              [
+                -71.0731139,
+                42.3862557
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250173501061",
+            "debug_color": "#662dee",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Peruvian Taste"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.390509,
+      "centroid_lng": -71.074129,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.393281,
+      "centroid_lng": -71.080637,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382925,
+      "centroid_lng": -71.07118,
+      "radius_m": 50.0,
+      "dominant_category": "entertainment",
+      "category_breakdown": {
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Charlestown Working Theater"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 37,
+    "centroid_lat": 42.394354,
+    "centroid_lng": -71.079295,
+    "radius_m": 162.1,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "entertainment": 1,
+      "retail": 26,
+      "food_drink": 7,
+      "services": 2,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "AMC Assembly Row 12",
+      "Banana Republic",
+      "Unknown",
+      "All She Wrote",
+      "Carter's",
+      "OshKosh B'gosh",
+      "Unknown",
+      "Hair Cuttery",
+      "Totto Ramen",
+      "Muse Paintbar"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [],
+  "road_segment_targets": [
+    {
+      "name": "Arlington Avenue",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:35:25Z"
+}

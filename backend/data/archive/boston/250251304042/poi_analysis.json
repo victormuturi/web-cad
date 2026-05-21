@@ -1,0 +1,602 @@
+{
+  "geoid": "250251304042",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.262758306591806,
+    "lng": -71.16074609115944
+  },
+  "income": 0,
+  "total_pois": 48,
+  "commercial_pois": 20,
+  "commercial_ratio": 0.417,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 3,
+    "retail": 3,
+    "services": 3,
+    "other": 9,
+    "food_drink": 8,
+    "recreation": 14,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.265413,
+      "centroid_lng": -71.168144,
+      "radius_m": 160.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 5,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Burger King",
+        "Taco Bell",
+        "Popeyes",
+        "Burger King",
+        "McDonald's",
+        "Inclusive Fitness"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.258678,
+      "centroid_lng": -71.168028,
+      "radius_m": 147.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Stop & Shop",
+        "Panda Express",
+        "Chipotle",
+        "Chick-fil-A"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.259013,
+      "centroid_lng": -71.160927,
+      "radius_m": 102.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": "Tobin Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1602668,
+                42.2587329
+              ],
+              [
+                -71.1603401,
+                42.2587843
+              ],
+              [
+                -71.1611306,
+                42.2593386
+              ],
+              [
+                -71.1622144,
+                42.2601101
+              ],
+              [
+                -71.1622826,
+                42.260162
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Tobin Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251304042",
+            "debug_color": "#9f4597",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Speedway",
+        "Speedway",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.261339,
+      "centroid_lng": -71.156868,
+      "radius_m": 67.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1
+      },
+      "road_name": "Overlook Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1579455,
+                42.2616202
+              ],
+              [
+                -71.157912,
+                42.2614704
+              ],
+              [
+                -71.1579024,
+                42.2614127
+              ],
+              [
+                -71.157898,
+                42.261362
+              ],
+              [
+                -71.1578921,
+                42.26123
+              ],
+              [
+                -71.1578944,
+                42.2611973
+              ],
+              [
+                -71.1579036,
+                42.2611662
+              ],
+              [
+                -71.157924,
+                42.2611363
+              ],
+              [
+                -71.1579804,
+                42.2610807
+              ],
+              [
+                -71.1580116,
+                42.2610569
+              ],
+              [
+                -71.1580451,
+                42.2610352
+              ],
+              [
+                -71.1581343,
+                42.2609759
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Overlook Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251304042",
+            "debug_color": "#9f4597",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1581343,
+                42.2609759
+              ],
+              [
+                -71.1581713,
+                42.2609461
+              ],
+              [
+                -71.1583599,
+                42.260777
+              ],
+              [
+                -71.1583868,
+                42.2607579
+              ],
+              [
+                -71.1584152,
+                42.2607462
+              ],
+              [
+                -71.1584396,
+                42.2607288
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Overlook Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251304042",
+            "debug_color": "#9f4597",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1582309,
+                42.2633477
+              ],
+              [
+                -71.1582183,
+                42.2633406
+              ],
+              [
+                -71.1582092,
+                42.2633332
+              ],
+              [
+                -71.1582022,
+                42.2633216
+              ],
+              [
+                -71.158132,
+                42.2631497
+              ],
+              [
+                -71.1581155,
+                42.2631107
+              ],
+              [
+                -71.1580922,
+                42.2630694
+              ],
+              [
+                -71.1580667,
+                42.2630244
+              ],
+              [
+                -71.1580251,
+                42.2629584
+              ],
+              [
+                -71.1580062,
+                42.2629219
+              ],
+              [
+                -71.1579862,
+                42.2628785
+              ],
+              [
+                -71.1578603,
+                42.2624856
+              ],
+              [
+                -71.1578507,
+                42.2624383
+              ],
+              [
+                -71.1578452,
+                42.2623959
+              ],
+              [
+                -71.1578458,
+                42.2623554
+              ],
+              [
+                -71.1578529,
+                42.2623154
+              ],
+              [
+                -71.1578796,
+                42.262196
+              ],
+              [
+                -71.1578907,
+                42.2621329
+              ],
+              [
+                -71.1579567,
+                42.261809
+              ],
+              [
+                -71.1579623,
+                42.2617644
+              ],
+              [
+                -71.1579622,
+                42.2617228
+              ],
+              [
+                -71.1579574,
+                42.2616859
+              ],
+              [
+                -71.1579455,
+                42.2616202
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Overlook Road",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 2,
+            "geoid": "250251304042",
+            "debug_color": "#9f4597",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Greek International Food Market"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.26766,
+      "centroid_lng": -71.167449,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Habitat for Humanity ReStore"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.263198,
+      "centroid_lng": -71.167898,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Waves Car Wash"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.260835,
+      "centroid_lng": -71.160946,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Stimson Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1584367,
+                42.2601704
+              ],
+              [
+                -71.1585099,
+                42.2602207
+              ],
+              [
+                -71.1585484,
+                42.2602445
+              ],
+              [
+                -71.1598531,
+                42.2609766
+              ],
+              [
+                -71.1603252,
+                42.2612383
+              ],
+              [
+                -71.1624546,
+                42.2624201
+              ],
+              [
+                -71.1625755,
+                42.2624859
+              ],
+              [
+                -71.1631853,
+                42.2628323
+              ],
+              [
+                -71.1632466,
+                42.2628624
+              ],
+              [
+                -71.1632913,
+                42.2628797
+              ],
+              [
+                -71.1633038,
+                42.2628845
+              ],
+              [
+                -71.1633551,
+                42.2628994
+              ],
+              [
+                -71.163406,
+                42.2629097
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Stimson Street",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251304042",
+            "debug_color": "#9f4597",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.257845,
+      "centroid_lng": -71.164628,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 6,
+    "centroid_lat": 42.265413,
+    "centroid_lng": -71.168144,
+    "radius_m": 160.7,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 5,
+      "office": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Burger King",
+      "Taco Bell",
+      "Popeyes",
+      "Burger King",
+      "McDonald's",
+      "Inclusive Fitness"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2587623,
+      "lng": -71.1603087,
+      "heading": 313.5,
+      "corridor_idx": 2,
+      "road_name": "Tobin Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2588635,
+      "lng": -71.160453,
+      "heading": 313.5,
+      "corridor_idx": 2,
+      "road_name": "Tobin Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2591802,
+      "lng": -71.1609047,
+      "heading": 313.5,
+      "corridor_idx": 2,
+      "road_name": "Tobin Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.259559,
+      "lng": -71.1614403,
+      "heading": 313.9,
+      "corridor_idx": 2,
+      "road_name": "Tobin Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2599999,
+      "lng": -71.1620596,
+      "heading": 313.9,
+      "corridor_idx": 2,
+      "road_name": "Tobin Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2601323,
+      "lng": -71.1622436,
+      "heading": 315.8,
+      "corridor_idx": 2,
+      "road_name": "Tobin Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2611817,
+      "lng": -71.157899,
+      "heading": 192.3,
+      "corridor_idx": 3,
+      "road_name": "Overlook Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2607675,
+      "lng": -71.1583734,
+      "heading": 226.2,
+      "corridor_idx": 3,
+      "road_name": "Overlook Road",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2624856,
+      "lng": -71.1578603,
+      "heading": 171.5,
+      "corridor_idx": 3,
+      "road_name": "Overlook Road",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Tobin Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Overlook Road",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Stimson Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:46Z"
+}

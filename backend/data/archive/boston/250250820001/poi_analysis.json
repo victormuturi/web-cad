@@ -1,0 +1,1022 @@
+{
+  "geoid": "250250820001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.31345599671619,
+    "lng": -71.081714404748
+  },
+  "income": 0,
+  "total_pois": 83,
+  "commercial_pois": 27,
+  "commercial_ratio": 0.325,
+  "poi_composition": {
+    "other": 3,
+    "transit": 1,
+    "civic": 28,
+    "retail": 10,
+    "food_drink": 5,
+    "recreation": 24,
+    "office": 10,
+    "services": 1,
+    "entertainment": 1
+  },
+  "dominant_usage": "civic",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.308554,
+      "centroid_lng": -71.08168,
+      "radius_m": 156.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 3,
+        "services": 1,
+        "entertainment": 1,
+        "office": 1
+      },
+      "road_name": "Sunderland Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.082012,
+                42.310256
+              ],
+              [
+                -71.0821059,
+                42.3103021
+              ],
+              [
+                -71.0822197,
+                42.310358
+              ],
+              [
+                -71.082287,
+                42.310391
+              ],
+              [
+                -71.082638,
+                42.310533
+              ],
+              [
+                -71.0828027,
+                42.3106002
+              ],
+              [
+                -71.0830117,
+                42.310647
+              ],
+              [
+                -71.0831627,
+                42.3106665
+              ],
+              [
+                -71.0832552,
+                42.3106733
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sunderland Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250820001",
+            "debug_color": "#a03aee",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "New York Fried Chicken",
+        "Don Teque\u00f1o y Do\u00f1a Arepa",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Stop & Shop",
+        "William E. Reed Auditorium"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.310227,
+      "centroid_lng": -71.075717,
+      "radius_m": 82.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.309923,
+      "centroid_lng": -71.082793,
+      "radius_m": 24.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.082012,
+                42.310256
+              ],
+              [
+                -71.0821059,
+                42.3103021
+              ],
+              [
+                -71.0822197,
+                42.310358
+              ],
+              [
+                -71.082287,
+                42.310391
+              ],
+              [
+                -71.082638,
+                42.310533
+              ],
+              [
+                -71.0828027,
+                42.3106002
+              ],
+              [
+                -71.0830117,
+                42.310647
+              ],
+              [
+                -71.0831627,
+                42.3106665
+              ],
+              [
+                -71.0832552,
+                42.3106733
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250820001",
+            "debug_color": "#a03aee",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Food For The Soul",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317552,
+      "centroid_lng": -71.082525,
+      "radius_m": 38.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Food Mart",
+        "Roxbury YMCA"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.317502,
+      "centroid_lng": -71.075828,
+      "radius_m": 9.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.311769,
+      "centroid_lng": -71.080989,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": "Elm Hill Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.082805,
+                42.312858
+              ],
+              [
+                -71.082704,
+                42.312847
+              ],
+              [
+                -71.082561,
+                42.312834
+              ],
+              [
+                -71.082306,
+                42.312845
+              ],
+              [
+                -71.081683,
+                42.312889
+              ],
+              [
+                -71.081627,
+                42.3129
+              ],
+              [
+                -71.081591,
+                42.31293
+              ],
+              [
+                -71.081591,
+                42.312964
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Elm Hill Park",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250820001",
+            "debug_color": "#a03aee",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.082805,
+                42.312858
+              ],
+              [
+                -71.08277,
+                42.312893
+              ],
+              [
+                -71.082718,
+                42.312919
+              ],
+              [
+                -71.082632,
+                42.312941
+              ],
+              [
+                -71.082555,
+                42.312949
+              ],
+              [
+                -71.081953,
+                42.312992
+              ],
+              [
+                -71.081703,
+                42.31301
+              ],
+              [
+                -71.081645,
+                42.313006
+              ],
+              [
+                -71.081596,
+                42.312991
+              ],
+              [
+                -71.081591,
+                42.312964
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Elm Hill Park",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250250820001",
+            "debug_color": "#a03aee",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Carmelo Bakery & Cafe"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.312764,
+      "centroid_lng": -71.089999,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Prieto Empanadas"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.316396,
+      "centroid_lng": -71.086054,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.320354,
+      "centroid_lng": -71.08227,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McDonald's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.315169,
+      "centroid_lng": -71.089015,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.310303,
+      "centroid_lng": -71.073501,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.31464,
+      "centroid_lng": -71.079822,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Kalada Park",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.080802,
+                42.3144859
+              ],
+              [
+                -71.0805872,
+                42.3147157
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Kalada Park",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250820001",
+            "debug_color": "#a03aee",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.308554,
+    "centroid_lng": -71.08168,
+    "radius_m": 156.4,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5,
+      "food_drink": 3,
+      "services": 1,
+      "entertainment": 1,
+      "office": 1
+    },
+    "road_name": "Sunderland Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.082012,
+              42.310256
+            ],
+            [
+              -71.0821059,
+              42.3103021
+            ],
+            [
+              -71.0822197,
+              42.310358
+            ],
+            [
+              -71.082287,
+              42.310391
+            ],
+            [
+              -71.082638,
+              42.310533
+            ],
+            [
+              -71.0828027,
+              42.3106002
+            ],
+            [
+              -71.0830117,
+              42.310647
+            ],
+            [
+              -71.0831627,
+              42.3106665
+            ],
+            [
+              -71.0832552,
+              42.3106733
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Sunderland Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250820001",
+          "debug_color": "#a03aee",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "New York Fried Chicken",
+      "Don Teque\u00f1o y Do\u00f1a Arepa",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Stop & Shop",
+      "William E. Reed Auditorium"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3102648,
+      "lng": -71.0820299,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3102736,
+      "lng": -71.0820478,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3102823,
+      "lng": -71.0820657,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3102911,
+      "lng": -71.0820835,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3102999,
+      "lng": -71.0821014,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103101,
+      "lng": -71.0821222,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103207,
+      "lng": -71.0821438,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103314,
+      "lng": -71.0821655,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310342,
+      "lng": -71.0821872,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103527,
+      "lng": -71.0822089,
+      "heading": 303.6,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103611,
+      "lng": -71.0822261,
+      "heading": 303.5,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103674,
+      "lng": -71.0822389,
+      "heading": 303.5,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103737,
+      "lng": -71.0822517,
+      "heading": 303.5,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.31038,
+      "lng": -71.0822646,
+      "heading": 303.5,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103863,
+      "lng": -71.0822774,
+      "heading": 303.5,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103978,
+      "lng": -71.0823037,
+      "heading": 298.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3104248,
+      "lng": -71.0823706,
+      "heading": 298.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3104519,
+      "lng": -71.0824374,
+      "heading": 298.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3104789,
+      "lng": -71.0825043,
+      "heading": 298.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310506,
+      "lng": -71.0825711,
+      "heading": 298.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310533,
+      "lng": -71.082638,
+      "heading": 298.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3105458,
+      "lng": -71.0826694,
+      "heading": 298.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3105586,
+      "lng": -71.0827007,
+      "heading": 298.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3105714,
+      "lng": -71.0827321,
+      "heading": 298.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3105842,
+      "lng": -71.0827635,
+      "heading": 298.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310597,
+      "lng": -71.0827949,
+      "heading": 298.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106069,
+      "lng": -71.0828326,
+      "heading": 286.8,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106158,
+      "lng": -71.0828724,
+      "heading": 286.8,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106247,
+      "lng": -71.0829122,
+      "heading": 286.8,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106336,
+      "lng": -71.082952,
+      "heading": 286.8,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106425,
+      "lng": -71.0829918,
+      "heading": 286.8,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106489,
+      "lng": -71.0830261,
+      "heading": 279.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106526,
+      "lng": -71.0830548,
+      "heading": 279.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106563,
+      "lng": -71.0830836,
+      "heading": 279.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.31066,
+      "lng": -71.0831124,
+      "heading": 279.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106637,
+      "lng": -71.0831411,
+      "heading": 279.9,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106668,
+      "lng": -71.0831671,
+      "heading": 275.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106681,
+      "lng": -71.0831847,
+      "heading": 275.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106694,
+      "lng": -71.0832023,
+      "heading": 275.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3106707,
+      "lng": -71.08322,
+      "heading": 275.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.310672,
+      "lng": -71.0832376,
+      "heading": 275.7,
+      "corridor_idx": 0,
+      "road_name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3103021,
+      "lng": -71.0821059,
+      "heading": 303.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.310358,
+      "lng": -71.0822197,
+      "heading": 303.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.310391,
+      "lng": -71.082287,
+      "heading": 298.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.310533,
+      "lng": -71.082638,
+      "heading": 298.9,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3106002,
+      "lng": -71.0828027,
+      "heading": 286.8,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.310647,
+      "lng": -71.0830117,
+      "heading": 279.9,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3106665,
+      "lng": -71.0831627,
+      "heading": 275.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3128377,
+      "lng": -71.082476,
+      "heading": 86.7,
+      "corridor_idx": 5,
+      "road_name": "Elm Hill Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3128963,
+      "lng": -71.0816457,
+      "heading": 75.1,
+      "corridor_idx": 5,
+      "road_name": "Elm Hill Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.312941,
+      "lng": -71.082632,
+      "heading": 82.0,
+      "corridor_idx": 5,
+      "road_name": "Elm Hill Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.31301,
+      "lng": -71.081703,
+      "heading": 95.3,
+      "corridor_idx": 5,
+      "road_name": "Elm Hill Park",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3145319,
+      "lng": -71.080759,
+      "heading": 34.7,
+      "corridor_idx": 11,
+      "road_name": "Kalada Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3145778,
+      "lng": -71.0807161,
+      "heading": 34.7,
+      "corridor_idx": 11,
+      "road_name": "Kalada Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3146238,
+      "lng": -71.0806731,
+      "heading": 34.7,
+      "corridor_idx": 11,
+      "road_name": "Kalada Park",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3146697,
+      "lng": -71.0806302,
+      "heading": 34.7,
+      "corridor_idx": 11,
+      "road_name": "Kalada Park",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Sunderland Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Elm Hill Park",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Kalada Park",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:22:30Z"
+}

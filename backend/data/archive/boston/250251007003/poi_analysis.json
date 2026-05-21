@@ -1,0 +1,668 @@
+{
+  "geoid": "250251007003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.28320669179354,
+    "lng": -71.04969461515284
+  },
+  "income": 0,
+  "total_pois": 148,
+  "commercial_pois": 42,
+  "commercial_ratio": 0.284,
+  "poi_composition": {
+    "transit": 2,
+    "civic": 5,
+    "retail": 13,
+    "other": 74,
+    "services": 4,
+    "food_drink": 7,
+    "recreation": 25,
+    "office": 15,
+    "finance": 3
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.282606,
+      "centroid_lng": -71.055714,
+      "radius_m": 92.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 4,
+        "finance": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Landmark Public House",
+        "Greenhills Irish Bakery",
+        "Bluebikes",
+        "Eire Pub",
+        "Unknown",
+        "Unknown",
+        "Diamond Nails Spa",
+        "Lucy's American Tavern",
+        "McDonald's",
+        "Rockland Trust"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.287753,
+      "centroid_lng": -71.045468,
+      "radius_m": 118.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "McGonagles",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.282552,
+      "centroid_lng": -71.043111,
+      "radius_m": 106.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.283911,
+      "centroid_lng": -71.046712,
+      "radius_m": 155.7,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 3,
+        "retail": 2,
+        "food_drink": 1
+      },
+      "road_name": "Hallet Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0467668,
+                42.2838777
+              ],
+              [
+                -71.0467302,
+                42.2839897
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hallet Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250251007003",
+            "debug_color": "#11d457",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0467986,
+                42.2837808
+              ],
+              [
+                -71.0467892,
+                42.2838093
+              ],
+              [
+                -71.0467668,
+                42.2838777
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hallet Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250251007003",
+            "debug_color": "#11d457",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0466382,
+                42.2843157
+              ],
+              [
+                -71.0466963,
+                42.284105
+              ],
+              [
+                -71.0467088,
+                42.2840623
+              ],
+              [
+                -71.0467302,
+                42.2839897
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hallet Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250251007003",
+            "debug_color": "#11d457",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0479039,
+                42.2811484
+              ],
+              [
+                -71.0478528,
+                42.281179
+              ],
+              [
+                -71.0478028,
+                42.2812102
+              ],
+              [
+                -71.047739,
+                42.2812522
+              ],
+              [
+                -71.0477011,
+                42.2812798
+              ],
+              [
+                -71.0476672,
+                42.2813085
+              ],
+              [
+                -71.047637,
+                42.2813394
+              ],
+              [
+                -71.0476112,
+                42.2813714
+              ],
+              [
+                -71.0475878,
+                42.2814058
+              ],
+              [
+                -71.0475665,
+                42.2814498
+              ],
+              [
+                -71.0475493,
+                42.2814941
+              ],
+              [
+                -71.0475388,
+                42.281526
+              ],
+              [
+                -71.0473913,
+                42.2819753
+              ],
+              [
+                -71.0473447,
+                42.2821172
+              ],
+              [
+                -71.0473229,
+                42.2821838
+              ],
+              [
+                -71.0472217,
+                42.2824864
+              ],
+              [
+                -71.0472093,
+                42.2825297
+              ],
+              [
+                -71.0471029,
+                42.2828539
+              ],
+              [
+                -71.0470662,
+                42.2829658
+              ],
+              [
+                -71.0470183,
+                42.2831115
+              ],
+              [
+                -71.0469202,
+                42.2834105
+              ],
+              [
+                -71.0468028,
+                42.283768
+              ],
+              [
+                -71.0467986,
+                42.2837808
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hallet Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 6,
+            "geoid": "250251007003",
+            "debug_color": "#11d457",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Gulf",
+        "CVS Pharmacy",
+        "Speedway",
+        "Staples",
+        "Papa Gino's",
+        "Speedway"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.277874,
+      "centroid_lng": -71.052436,
+      "radius_m": 119.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Tremont Credit Union"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.288331,
+      "centroid_lng": -71.046745,
+      "radius_m": 19.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Tedeschi Food Shops"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.283888,
+      "centroid_lng": -71.049972,
+      "radius_m": 17.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Marsh Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.050229,
+                42.2832912
+              ],
+              [
+                -71.0496877,
+                42.2832477
+              ],
+              [
+                -71.0495095,
+                42.2832308
+              ],
+              [
+                -71.0494342,
+                42.2832185
+              ],
+              [
+                -71.0493126,
+                42.2831903
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Marsh Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251007003",
+            "debug_color": "#11d457",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.279989,
+      "centroid_lng": -71.045421,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286014,
+      "centroid_lng": -71.054527,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.280806,
+      "centroid_lng": -71.047635,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0479039,
+                42.2811484
+              ],
+              [
+                -71.0478528,
+                42.281179
+              ],
+              [
+                -71.0478028,
+                42.2812102
+              ],
+              [
+                -71.047739,
+                42.2812522
+              ],
+              [
+                -71.0477011,
+                42.2812798
+              ],
+              [
+                -71.0476672,
+                42.2813085
+              ],
+              [
+                -71.047637,
+                42.2813394
+              ],
+              [
+                -71.0476112,
+                42.2813714
+              ],
+              [
+                -71.0475878,
+                42.2814058
+              ],
+              [
+                -71.0475665,
+                42.2814498
+              ],
+              [
+                -71.0475493,
+                42.2814941
+              ],
+              [
+                -71.0475388,
+                42.281526
+              ],
+              [
+                -71.0473913,
+                42.2819753
+              ],
+              [
+                -71.0473447,
+                42.2821172
+              ],
+              [
+                -71.0473229,
+                42.2821838
+              ],
+              [
+                -71.0472217,
+                42.2824864
+              ],
+              [
+                -71.0472093,
+                42.2825297
+              ],
+              [
+                -71.0471029,
+                42.2828539
+              ],
+              [
+                -71.0470662,
+                42.2829658
+              ],
+              [
+                -71.0470183,
+                42.2831115
+              ],
+              [
+                -71.0469202,
+                42.2834105
+              ],
+              [
+                -71.0468028,
+                42.283768
+              ],
+              [
+                -71.0467986,
+                42.2837808
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 1,
+            "geoid": "250251007003",
+            "debug_color": "#11d457",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.288188,
+      "centroid_lng": -71.05506,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ashmont Deli"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.286138,
+      "centroid_lng": -71.041994,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 10,
+    "centroid_lat": 42.282606,
+    "centroid_lng": -71.055714,
+    "radius_m": 92.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 4,
+      "retail": 4,
+      "finance": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Landmark Public House",
+      "Greenhills Irish Bakery",
+      "Bluebikes",
+      "Eire Pub",
+      "Unknown",
+      "Unknown",
+      "Diamond Nails Spa",
+      "Lucy's American Tavern",
+      "McDonald's",
+      "Rockland Trust"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2839337,
+      "lng": -71.0467485,
+      "heading": 13.6,
+      "corridor_idx": 3,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2838093,
+      "lng": -71.0467892,
+      "heading": 13.6,
+      "corridor_idx": 3,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2840836,
+      "lng": -71.0467025,
+      "heading": 192.2,
+      "corridor_idx": 3,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.281526,
+      "lng": -71.0475388,
+      "heading": 13.7,
+      "corridor_idx": 3,
+      "road_name": "Hallet Street",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hallet Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Marsh Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:52:22Z"
+}

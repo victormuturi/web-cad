@@ -1,0 +1,1493 @@
+{
+  "geoid": "250250302002",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.364696780218814,
+    "lng": -71.05743613960338
+  },
+  "income": 0,
+  "total_pois": 1203,
+  "commercial_pois": 454,
+  "commercial_ratio": 0.377,
+  "poi_composition": {
+    "other": 502,
+    "civic": 29,
+    "recreation": 212,
+    "food_drink": 188,
+    "retail": 192,
+    "transit": 6,
+    "finance": 22,
+    "services": 16,
+    "office": 31,
+    "entertainment": 5
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 84,
+      "centroid_lat": 42.363799,
+      "centroid_lng": -71.054901,
+      "radius_m": 204.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 52,
+        "retail": 17,
+        "services": 7,
+        "finance": 6,
+        "office": 2
+      },
+      "road_name": "Endicott Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0572629,
+                42.3638364
+              ],
+              [
+                -71.0572668,
+                42.3638783
+              ],
+              [
+                -71.0573148,
+                42.3643929
+              ],
+              [
+                -71.0573186,
+                42.3644336
+              ],
+              [
+                -71.0573246,
+                42.3644779
+              ],
+              [
+                -71.0573477,
+                42.364649
+              ],
+              [
+                -71.057397,
+                42.365068
+              ],
+              [
+                -71.0574118,
+                42.3652643
+              ],
+              [
+                -71.057415,
+                42.365307
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Endicott Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 84,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Quattro",
+        "Boston Common Coffee Co.",
+        "Terramia Ristorante",
+        "Gennaro's",
+        "Bella Vista",
+        "Bricco",
+        "Caff\u00e9 Pompei",
+        "Caff\u00e9 Vittoria",
+        "Carmelina's",
+        "Modern Pastry"
+      ]
+    },
+    {
+      "poi_count": 66,
+      "centroid_lat": 42.359203,
+      "centroid_lng": -71.057863,
+      "radius_m": 220.4,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 24,
+        "food_drink": 29,
+        "office": 3,
+        "finance": 9,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "The Oceanaire Seafood Room",
+        "Bluebikes",
+        "Zo Greek",
+        "White Bull Tavern",
+        "Clarke's",
+        "Abercrombie & Fitch",
+        "Anthem",
+        "Cheers Faneuil Hall",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 54,
+      "centroid_lat": 42.36524,
+      "centroid_lng": -71.061438,
+      "radius_m": 207.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "finance": 4,
+        "food_drink": 30,
+        "services": 2,
+        "retail": 13,
+        "entertainment": 2,
+        "office": 3
+      },
+      "road_name": "North Washington Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0582865,
+                42.364526
+              ],
+              [
+                -71.0582969,
+                42.3645729
+              ],
+              [
+                -71.0583102,
+                42.3646178
+              ],
+              [
+                -71.0583299,
+                42.3646589
+              ],
+              [
+                -71.0583493,
+                42.3647003
+              ],
+              [
+                -71.0583794,
+                42.3647542
+              ]
+            ]
+          },
+          "properties": {
+            "name": "North Washington Street",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 54,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Santander",
+        "The Fours",
+        "Sullivan's Tap",
+        "Hurricane's at the Garden",
+        "Boston Sports Grille",
+        "CVS Pharmacy",
+        "Halftime Pizza",
+        "Qdoba",
+        "7-Eleven",
+        "The Harp"
+      ]
+    },
+    {
+      "poi_count": 36,
+      "centroid_lat": 42.360121,
+      "centroid_lng": -71.054317,
+      "radius_m": 224.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 12,
+        "retail": 22,
+        "entertainment": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ned Devines",
+        "The Ginger Man",
+        "Urban AdvenTours",
+        "Urban Cycles",
+        "Pepper Palace",
+        "Best of Boston",
+        "Wagamama",
+        "Dick\u2019s last resort",
+        "Boston Chowda",
+        "Sunglass Hut"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 34,
+      "centroid_lat": 42.36118,
+      "centroid_lng": -71.063893,
+      "radius_m": 196.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 8,
+        "retail": 21,
+        "services": 4,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Subway",
+        "Unknown",
+        "Unknown",
+        "Whole Foods Market",
+        "Tip Tap Room",
+        "7-Eleven",
+        "Dunkin'",
+        "Shah's",
+        "Rite Aid",
+        "American Dry Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 27,
+      "centroid_lat": 42.364272,
+      "centroid_lng": -71.051114,
+      "radius_m": 208.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 20,
+        "food_drink": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes",
+        "Boston Sail Loft",
+        "Starbucks",
+        "The Daily Catch",
+        "Sunny Girl",
+        "The Red Fox",
+        "Salon Mirabella",
+        "Golden Goose Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.359539,
+      "centroid_lng": -71.051873,
+      "radius_m": 180.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 11,
+        "retail": 12,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Koko Coffee",
+        "Legal Sea Foods",
+        "Bluebikes",
+        "Bluebikes",
+        "The Black Rose",
+        "Bier Bar",
+        "Tia's",
+        "Unknown",
+        "Unknown",
+        "Coogan\u2018s"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 16,
+      "centroid_lat": 42.367288,
+      "centroid_lng": -71.05372,
+      "radius_m": 201.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "finance": 1,
+        "retail": 12
+      },
+      "road_name": "Thacher Court",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0578497,
+                42.365284
+              ],
+              [
+                -71.0578558,
+                42.3653249
+              ],
+              [
+                -71.0578858,
+                42.3656398
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Thacher Court",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 16,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lil Italy",
+        "Unknown",
+        "Lucia Ristorante",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.361417,
+      "centroid_lng": -71.056405,
+      "radius_m": 150.1,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 9,
+        "retail": 6
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0572629,
+                42.3638364
+              ],
+              [
+                -71.0572668,
+                42.3638783
+              ],
+              [
+                -71.0573148,
+                42.3643929
+              ],
+              [
+                -71.0573186,
+                42.3644336
+              ],
+              [
+                -71.0573246,
+                42.3644779
+              ],
+              [
+                -71.0573477,
+                42.364649
+              ],
+              [
+                -71.057397,
+                42.365068
+              ],
+              [
+                -71.0574118,
+                42.3652643
+              ],
+              [
+                -71.057415,
+                42.365307
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 15,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "The Bell in Hand",
+        "Union Oyster House",
+        "Durty Nelly's",
+        "The Green Dragon Tavern",
+        "Michal Negrin",
+        "Boston Pewter Company",
+        "MIJA Cantina",
+        "The Point",
+        "Bluebikes",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.366663,
+      "centroid_lng": -71.051484,
+      "radius_m": 112.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 12
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Battery Wharf Grille",
+        "Caf\u00e9 Amalfi",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.367409,
+      "centroid_lng": -71.059002,
+      "radius_m": 165.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 3,
+        "retail": 7
+      },
+      "road_name": "Lynn Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0578497,
+                42.365284
+              ],
+              [
+                -71.057848,
+                42.3652417
+              ],
+              [
+                -71.0578373,
+                42.3651352
+              ],
+              [
+                -71.0578016,
+                42.3647781
+              ],
+              [
+                -71.0577689,
+                42.364451
+              ],
+              [
+                -71.057764,
+                42.364402
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Lynn Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 13,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Night Shift Brewing",
+        "Row House",
+        "Alcove",
+        "Caff\u00e9 Ducali",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Title Boxing Club (North Station)"
+      ]
+    },
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.363489,
+      "centroid_lng": -71.064507,
+      "radius_m": 123.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "services": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "Chilacates",
+        "West End Salon & Spa",
+        "Erich Lindemann Mental Health Center",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.357753,
+      "centroid_lng": -71.059007,
+      "radius_m": 59.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 6,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Clover Food Lab",
+        "Scholar's Bistro",
+        "Women's Fitness of Boston",
+        "Boston Jewels",
+        "Sweetgreen",
+        "Dig",
+        "Ruth's Chris Steak House",
+        "Scholars American Bistro and Cocktail Lounge"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.368565,
+      "centroid_lng": -71.055059,
+      "radius_m": 157.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 2,
+        "office": 7
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coast Guard Exchange",
+        "Unknown",
+        "Andrew P. Puopolo Junior Athletic Field",
+        "Langone Park Basketball Court",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.366282,
+      "centroid_lng": -71.056836,
+      "radius_m": 149.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0578497,
+                42.365284
+              ],
+              [
+                -71.0578558,
+                42.3653249
+              ],
+              [
+                -71.0578858,
+                42.3656398
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0578497,
+                42.365284
+              ],
+              [
+                -71.057848,
+                42.3652417
+              ],
+              [
+                -71.0578373,
+                42.3651352
+              ],
+              [
+                -71.0578016,
+                42.3647781
+              ],
+              [
+                -71.0577689,
+                42.364451
+              ],
+              [
+                -71.057764,
+                42.364402
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0572629,
+                42.3638364
+              ],
+              [
+                -71.0572668,
+                42.3638783
+              ],
+              [
+                -71.0573148,
+                42.3643929
+              ],
+              [
+                -71.0573186,
+                42.3644336
+              ],
+              [
+                -71.0573246,
+                42.3644779
+              ],
+              [
+                -71.0573477,
+                42.364649
+              ],
+              [
+                -71.057397,
+                42.365068
+              ],
+              [
+                -71.0574118,
+                42.3652643
+              ],
+              [
+                -71.057415,
+                42.365307
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Pizzeria Regina",
+        "Theo's Cozy Corner",
+        "Massimino's",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.368387,
+      "centroid_lng": -71.056132,
+      "radius_m": 90.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Langone Little League Baseball Field",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.363767,
+      "centroid_lng": -71.059291,
+      "radius_m": 61.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0582865,
+                42.364526
+              ],
+              [
+                -71.0582969,
+                42.3645729
+              ],
+              [
+                -71.0583102,
+                42.3646178
+              ],
+              [
+                -71.0583299,
+                42.3646589
+              ],
+              [
+                -71.0583493,
+                42.3647003
+              ],
+              [
+                -71.0583794,
+                42.3647542
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0578497,
+                42.365284
+              ],
+              [
+                -71.057848,
+                42.3652417
+              ],
+              [
+                -71.0578373,
+                42.3651352
+              ],
+              [
+                -71.0578016,
+                42.3647781
+              ],
+              [
+                -71.0577689,
+                42.364451
+              ],
+              [
+                -71.057764,
+                42.364402
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 5,
+            "geoid": "250250302002",
+            "debug_color": "#94de79",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Grand Canal",
+        "AlphaGraphics",
+        "The Ski Monster",
+        "City Winery",
+        "Cuppacoffee"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.360599,
+      "centroid_lng": -71.060625,
+      "radius_m": 110.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 1,
+        "office": 1,
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Boston Sports Club",
+        "FedEx Office",
+        "Unknown",
+        "Agostino Salon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.358579,
+      "centroid_lng": -71.062202,
+      "radius_m": 70.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Capitol Coffee House",
+        "Roxanne's",
+        "Boston Barber Co. Beacon Hill",
+        "Carrie Nation"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.358059,
+      "centroid_lng": -71.054857,
+      "radius_m": 125.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Casa Razdora",
+        "Boloco",
+        "Villa Mexico Cafe",
+        "Warehouse Kitchen and Sports Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.365944,
+      "centroid_lng": -71.063996,
+      "radius_m": 44.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Bluebikes",
+        "Bluebikes",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.364934,
+      "centroid_lng": -71.066618,
+      "radius_m": 4.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bea's Nails",
+        "Charles River Park Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.361801,
+      "centroid_lng": -71.050854,
+      "radius_m": 24.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Joe's American Grill",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.371174,
+      "centroid_lng": -71.058615,
+      "radius_m": 4.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 84,
+    "centroid_lat": 42.363799,
+    "centroid_lng": -71.054901,
+    "radius_m": 204.4,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 52,
+      "retail": 17,
+      "services": 7,
+      "finance": 6,
+      "office": 2
+    },
+    "road_name": "Endicott Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0572629,
+              42.3638364
+            ],
+            [
+              -71.0572668,
+              42.3638783
+            ],
+            [
+              -71.0573148,
+              42.3643929
+            ],
+            [
+              -71.0573186,
+              42.3644336
+            ],
+            [
+              -71.0573246,
+              42.3644779
+            ],
+            [
+              -71.0573477,
+              42.364649
+            ],
+            [
+              -71.057397,
+              42.365068
+            ],
+            [
+              -71.0574118,
+              42.3652643
+            ],
+            [
+              -71.057415,
+              42.365307
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Endicott Street",
+          "highway": "residential",
+          "dominant_category": "food_drink",
+          "poi_count": 84,
+          "geoid": "250250302002",
+          "debug_color": "#94de79",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Quattro",
+      "Boston Common Coffee Co.",
+      "Terramia Ristorante",
+      "Gennaro's",
+      "Bella Vista",
+      "Bricco",
+      "Caff\u00e9 Pompei",
+      "Caff\u00e9 Vittoria",
+      "Carmelina's",
+      "Modern Pastry"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3638532,
+      "lng": -71.0572645,
+      "heading": 356.1,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3638699,
+      "lng": -71.057266,
+      "heading": 356.1,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3639812,
+      "lng": -71.0572764,
+      "heading": 356.1,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3641871,
+      "lng": -71.0572956,
+      "heading": 356.1,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3643929,
+      "lng": -71.0573148,
+      "heading": 356.1,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3644092,
+      "lng": -71.0573163,
+      "heading": 356.1,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3644255,
+      "lng": -71.0573178,
+      "heading": 356.1,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3644425,
+      "lng": -71.0573198,
+      "heading": 354.3,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3644602,
+      "lng": -71.0573222,
+      "heading": 354.3,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3644779,
+      "lng": -71.0573246,
+      "heading": 354.3,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3645463,
+      "lng": -71.0573338,
+      "heading": 354.3,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3646148,
+      "lng": -71.0573431,
+      "heading": 354.3,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3647328,
+      "lng": -71.0573576,
+      "heading": 355.0,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649004,
+      "lng": -71.0573773,
+      "heading": 355.0,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.365068,
+      "lng": -71.057397,
+      "heading": 356.8,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3651465,
+      "lng": -71.0574029,
+      "heading": 356.8,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.365225,
+      "lng": -71.0574088,
+      "heading": 356.8,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3652728,
+      "lng": -71.0574124,
+      "heading": 356.8,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3652899,
+      "lng": -71.0574137,
+      "heading": 356.8,
+      "corridor_idx": 0,
+      "road_name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.364544,
+      "lng": -71.0582905,
+      "heading": 350.7,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3645621,
+      "lng": -71.0582945,
+      "heading": 350.7,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3645798,
+      "lng": -71.0582989,
+      "heading": 347.7,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3645971,
+      "lng": -71.0583041,
+      "heading": 347.7,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3646143,
+      "lng": -71.0583092,
+      "heading": 347.7,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3646304,
+      "lng": -71.0583163,
+      "heading": 340.5,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3646463,
+      "lng": -71.0583238,
+      "heading": 340.5,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3646621,
+      "lng": -71.0583314,
+      "heading": 340.9,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.364678,
+      "lng": -71.0583389,
+      "heading": 340.9,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3646939,
+      "lng": -71.0583463,
+      "heading": 340.9,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3647127,
+      "lng": -71.0583562,
+      "heading": 337.6,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3647335,
+      "lng": -71.0583678,
+      "heading": 337.6,
+      "corridor_idx": 2,
+      "road_name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3653004,
+      "lng": -71.0578521,
+      "heading": 353.7,
+      "corridor_idx": 7,
+      "road_name": "Thacher Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3653167,
+      "lng": -71.0578546,
+      "heading": 353.7,
+      "corridor_idx": 7,
+      "road_name": "Thacher Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3653879,
+      "lng": -71.0578618,
+      "heading": 356.0,
+      "corridor_idx": 7,
+      "road_name": "Thacher Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3655138,
+      "lng": -71.0578738,
+      "heading": 356.0,
+      "corridor_idx": 7,
+      "road_name": "Thacher Court",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3643929,
+      "lng": -71.0573148,
+      "heading": 356.1,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3644779,
+      "lng": -71.0573246,
+      "heading": 354.3,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.365068,
+      "lng": -71.057397,
+      "heading": 356.8,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3652151,
+      "lng": -71.0578453,
+      "heading": 175.8,
+      "corridor_idx": 10,
+      "road_name": "Lynn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3649566,
+      "lng": -71.0578195,
+      "heading": 175.8,
+      "corridor_idx": 10,
+      "road_name": "Lynn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3645328,
+      "lng": -71.0577771,
+      "heading": 175.8,
+      "corridor_idx": 10,
+      "road_name": "Lynn Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3653249,
+      "lng": -71.0578558,
+      "heading": 356.0,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3649566,
+      "lng": -71.0578195,
+      "heading": 175.8,
+      "corridor_idx": 14,
+      "road_name": null,
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3646383,
+      "lng": -71.05832,
+      "heading": 340.5,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3649566,
+      "lng": -71.0578195,
+      "heading": 175.8,
+      "corridor_idx": 16,
+      "road_name": null,
+      "dominant_category": "food_drink"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Endicott Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "North Washington Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Thacher Court",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Lynn Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:19:54Z"
+}

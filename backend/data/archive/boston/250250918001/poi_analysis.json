@@ -1,0 +1,262 @@
+{
+  "geoid": "250250918001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30898449129481,
+    "lng": -71.06852746250394
+  },
+  "income": 0,
+  "total_pois": 52,
+  "commercial_pois": 9,
+  "commercial_ratio": 0.173,
+  "poi_composition": {
+    "transit": 1,
+    "civic": 15,
+    "other": 6,
+    "recreation": 21,
+    "retail": 3,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.310227,
+      "centroid_lng": -71.075717,
+      "radius_m": 82.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303772,
+      "centroid_lng": -71.070792,
+      "radius_m": 37.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.310303,
+      "centroid_lng": -71.073501,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Hamilton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.072334,
+                42.310213
+              ],
+              [
+                -71.072292,
+                42.3100698
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Hamilton Street",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250918001",
+            "debug_color": "#a0bd99",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.314236,
+      "centroid_lng": -71.063619,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "St. Mary's Center for Women and Children"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304696,
+      "centroid_lng": -71.06838,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Food Co-op"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.310227,
+    "centroid_lng": -71.075717,
+    "radius_m": 82.2,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 3
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3102011,
+      "lng": -71.0723305,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101891,
+      "lng": -71.072327,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101772,
+      "lng": -71.0723235,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101653,
+      "lng": -71.07232,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101533,
+      "lng": -71.0723165,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101414,
+      "lng": -71.072313,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101295,
+      "lng": -71.0723095,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101175,
+      "lng": -71.072306,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3101056,
+      "lng": -71.0723025,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3100937,
+      "lng": -71.072299,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3100817,
+      "lng": -71.0722955,
+      "heading": 167.8,
+      "corridor_idx": 3,
+      "road_name": "Hamilton Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Hamilton Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:09Z"
+}

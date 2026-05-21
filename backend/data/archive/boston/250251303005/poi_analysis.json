@@ -1,0 +1,847 @@
+{
+  "geoid": "250251303005",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27799309530649,
+    "lng": -71.15599279317276
+  },
+  "income": 0,
+  "total_pois": 146,
+  "commercial_pois": 39,
+  "commercial_ratio": 0.267,
+  "poi_composition": {
+    "civic": 10,
+    "other": 11,
+    "retail": 4,
+    "recreation": 85,
+    "services": 3,
+    "food_drink": 2,
+    "transit": 1,
+    "office": 30
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.274866,
+      "centroid_lng": -71.153919,
+      "radius_m": 138.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 13
+      },
+      "road_name": "Howitt Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.154057,
+                42.276196
+              ],
+              [
+                -71.1540164,
+                42.2762304
+              ],
+              [
+                -71.153973,
+                42.276267
+              ],
+              [
+                -71.1530801,
+                42.2769811
+              ],
+              [
+                -71.1530552,
+                42.277001
+              ],
+              [
+                -71.1529932,
+                42.2770448
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Howitt Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 13,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.283645,
+      "centroid_lng": -71.156924,
+      "radius_m": 55.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Kids R Kids",
+        "Delini Gelato",
+        "West Napoli Pizza"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.281391,
+      "centroid_lng": -71.15702,
+      "radius_m": 130.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": "Centre Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1582482,
+                42.2803519
+              ],
+              [
+                -71.1582192,
+                42.2804371
+              ],
+              [
+                -71.1581965,
+                42.2805164
+              ],
+              [
+                -71.1581892,
+                42.2805607
+              ],
+              [
+                -71.1581847,
+                42.2805876
+              ],
+              [
+                -71.1581821,
+                42.2806751
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.158473,
+                42.2799961
+              ],
+              [
+                -71.1583762,
+                42.2801159
+              ],
+              [
+                -71.1583188,
+                42.2802019
+              ],
+              [
+                -71.1582798,
+                42.2802764
+              ],
+              [
+                -71.1582482,
+                42.2803519
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1588802,
+                42.2795327
+              ],
+              [
+                -71.1587228,
+                42.2797098
+              ],
+              [
+                -71.1586915,
+                42.2797451
+              ],
+              [
+                -71.158558,
+                42.279896
+              ],
+              [
+                -71.1585084,
+                42.2799544
+              ],
+              [
+                -71.158473,
+                42.2799961
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1594331,
+                42.2788674
+              ],
+              [
+                -71.1593562,
+                42.2789612
+              ],
+              [
+                -71.1592497,
+                42.2791026
+              ],
+              [
+                -71.1591825,
+                42.279185
+              ],
+              [
+                -71.159109,
+                42.2792719
+              ],
+              [
+                -71.1590068,
+                42.2793862
+              ],
+              [
+                -71.1589039,
+                42.2795052
+              ],
+              [
+                -71.1588802,
+                42.2795327
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Trader Joe's",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.277808,
+      "centroid_lng": -71.160053,
+      "radius_m": 101.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "office": 2
+      },
+      "road_name": "Elgin Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1588802,
+                42.2795327
+              ],
+              [
+                -71.1589784,
+                42.2796082
+              ],
+              [
+                -71.1590002,
+                42.2796249
+              ],
+              [
+                -71.1593217,
+                42.2798717
+              ],
+              [
+                -71.1593308,
+                42.2798789
+              ],
+              [
+                -71.1596846,
+                42.2801573
+              ],
+              [
+                -71.1599028,
+                42.2803289
+              ],
+              [
+                -71.1600743,
+                42.2804708
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Elgin Street",
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 4,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.278673,
+      "centroid_lng": -71.164891,
+      "radius_m": 134.4,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.281392,
+      "centroid_lng": -71.155626,
+      "radius_m": 120.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": "Landseer Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.155283,
+                42.278824
+              ],
+              [
+                -71.1553397,
+                42.2787742
+              ],
+              [
+                -71.155569,
+                42.278573
+              ],
+              [
+                -71.155804,
+                42.278409
+              ],
+              [
+                -71.155879,
+                42.278369
+              ],
+              [
+                -71.155948,
+                42.278364
+              ],
+              [
+                -71.156058,
+                42.278385
+              ],
+              [
+                -71.156214,
+                42.278513
+              ],
+              [
+                -71.156488,
+                42.278749
+              ],
+              [
+                -71.156713,
+                42.278898
+              ],
+              [
+                -71.157342,
+                42.279319
+              ],
+              [
+                -71.157679,
+                42.279566
+              ],
+              [
+                -71.158102,
+                42.279837
+              ],
+              [
+                -71.1582867,
+                42.2799583
+              ],
+              [
+                -71.1583259,
+                42.2799663
+              ],
+              [
+                -71.158473,
+                42.2799961
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Landseer Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.282314,
+      "centroid_lng": -71.155804,
+      "radius_m": 8.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.273292,
+      "centroid_lng": -71.156034,
+      "radius_m": 35.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.284956,
+      "centroid_lng": -71.154076,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.276708,
+      "centroid_lng": -71.157943,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Homewood Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.157123,
+                42.277245
+              ],
+              [
+                -71.1570664,
+                42.2772904
+              ],
+              [
+                -71.156744,
+                42.277549
+              ],
+              [
+                -71.1562454,
+                42.2779627
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Homewood Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251303005",
+            "debug_color": "#ab7bfd",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 13,
+    "centroid_lat": 42.274866,
+    "centroid_lng": -71.153919,
+    "radius_m": 138.2,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 13
+    },
+    "road_name": "Howitt Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.154057,
+              42.276196
+            ],
+            [
+              -71.1540164,
+              42.2762304
+            ],
+            [
+              -71.153973,
+              42.276267
+            ],
+            [
+              -71.1530801,
+              42.2769811
+            ],
+            [
+              -71.1530552,
+              42.277001
+            ],
+            [
+              -71.1529932,
+              42.2770448
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Howitt Road",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 13,
+          "geoid": "250251303005",
+          "debug_color": "#ab7bfd",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2762083,
+      "lng": -71.1540425,
+      "heading": 41.1,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2762206,
+      "lng": -71.154028,
+      "heading": 41.1,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.276233,
+      "lng": -71.1540133,
+      "heading": 41.3,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2762461,
+      "lng": -71.1539978,
+      "heading": 41.3,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2762592,
+      "lng": -71.1539823,
+      "heading": 41.3,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.276369,
+      "lng": -71.1538454,
+      "heading": 42.8,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.276624,
+      "lng": -71.1535265,
+      "heading": 42.8,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2768791,
+      "lng": -71.1532077,
+      "heading": 42.8,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2769854,
+      "lng": -71.1530748,
+      "heading": 42.8,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2769925,
+      "lng": -71.1530659,
+      "heading": 42.8,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2769996,
+      "lng": -71.153057,
+      "heading": 42.8,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2770135,
+      "lng": -71.1530375,
+      "heading": 46.3,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2770292,
+      "lng": -71.1530153,
+      "heading": 46.3,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2805386,
+      "lng": -71.1581929,
+      "heading": 7.0,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2802019,
+      "lng": -71.1583188,
+      "heading": 21.2,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2798205,
+      "lng": -71.1586248,
+      "heading": 33.2,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2792284,
+      "lng": -71.1591457,
+      "heading": 32.0,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2796149,
+      "lng": -71.1589871,
+      "heading": 316.0,
+      "corridor_idx": 3,
+      "road_name": "Elgin Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2798223,
+      "lng": -71.1592574,
+      "heading": 316.1,
+      "corridor_idx": 3,
+      "road_name": "Elgin Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2799346,
+      "lng": -71.1594016,
+      "heading": 316.8,
+      "corridor_idx": 3,
+      "road_name": "Elgin Street",
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.2802603,
+      "lng": -71.1598155,
+      "heading": 316.7,
+      "corridor_idx": 3,
+      "road_name": "Elgin Street",
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Centre Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Elgin Street",
+      "dominant_category": "services"
+    },
+    {
+      "name": "Landseer Street",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Homewood Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:43Z"
+}

@@ -1,0 +1,1086 @@
+{
+  "geoid": "250250108023",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.352682108965745,
+    "lng": -71.0825202317805
+  },
+  "income": 0,
+  "total_pois": 1337,
+  "commercial_pois": 530,
+  "commercial_ratio": 0.396,
+  "poi_composition": {
+    "transit": 5,
+    "civic": 21,
+    "recreation": 117,
+    "other": 664,
+    "services": 31,
+    "food_drink": 150,
+    "entertainment": 7,
+    "retail": 300,
+    "office": 20,
+    "finance": 22
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 112,
+      "centroid_lat": 42.35017,
+      "centroid_lng": -71.07978,
+      "radius_m": 229.4,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "entertainment": 1,
+        "food_drink": 36,
+        "retail": 68,
+        "finance": 2,
+        "office": 1,
+        "services": 4
+      },
+      "road_name": "Fairfield Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0831529,
+                42.351664
+              ],
+              [
+                -71.083186,
+                42.3517282
+              ],
+              [
+                -71.0833472,
+                42.3520548
+              ],
+              [
+                -71.0834929,
+                42.3523555
+              ],
+              [
+                -71.0835083,
+                42.3523862
+              ],
+              [
+                -71.0835361,
+                42.3524479
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Fairfield Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 112,
+            "geoid": "250250108023",
+            "debug_color": "#a86c85",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Exeter Street Theatre",
+        "Stephany's on Newbury",
+        "Atlantic Fish",
+        "Newsfeed Cafe",
+        "Marathon Sports",
+        "Nike",
+        "GRECO",
+        "Joe\u2019s American Bar & Grill",
+        "7-Eleven",
+        "Bank of America"
+      ]
+    },
+    {
+      "poi_count": 103,
+      "centroid_lat": 42.349074,
+      "centroid_lng": -71.083606,
+      "radius_m": 196.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 39,
+        "retail": 51,
+        "services": 6,
+        "finance": 4,
+        "entertainment": 2,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0831529,
+                42.351664
+              ],
+              [
+                -71.083186,
+                42.3517282
+              ],
+              [
+                -71.0833472,
+                42.3520548
+              ],
+              [
+                -71.0834929,
+                42.3523555
+              ],
+              [
+                -71.0835083,
+                42.3523862
+              ],
+              [
+                -71.0835361,
+                42.3524479
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 103,
+            "geoid": "250250108023",
+            "debug_color": "#a86c85",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Back Bay Social",
+        "Trader Joe's",
+        "Eva",
+        "Johnny Cupcakes",
+        "Apple Store",
+        "Select Oyster Bar",
+        "Deluca's Market",
+        "Phoreal",
+        "The Capital Grille",
+        "Abe & Louie's"
+      ]
+    },
+    {
+      "poi_count": 74,
+      "centroid_lat": 42.347076,
+      "centroid_lng": -71.082214,
+      "radius_m": 245.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 2,
+        "entertainment": 1,
+        "retail": 41,
+        "food_drink": 23,
+        "finance": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0831529,
+                42.351664
+              ],
+              [
+                -71.083186,
+                42.3517282
+              ],
+              [
+                -71.0833472,
+                42.3520548
+              ],
+              [
+                -71.0834929,
+                42.3523555
+              ],
+              [
+                -71.0835083,
+                42.3523862
+              ],
+              [
+                -71.0835361,
+                42.3524479
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 74,
+            "geoid": "250250108023",
+            "debug_color": "#a86c85",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "United States Post Office",
+        "John B Hayes Auditorium",
+        "Blue Bikes - Prudential Center / Belvidere",
+        "Barnes & Noble",
+        "Starbucks",
+        "The Cheesecake Factory",
+        "Cold Stone Creamery",
+        "Earls",
+        "Tesla",
+        "Del Frisco's Double Eagle Steakhouse"
+      ]
+    },
+    {
+      "poi_count": 62,
+      "centroid_lat": 42.351092,
+      "centroid_lng": -71.076299,
+      "radius_m": 119.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 38,
+        "finance": 4,
+        "services": 6,
+        "food_drink": 11,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bromer Booksellers",
+        "ETHIC Wealth Bank",
+        "Citizens Bank",
+        "H&M",
+        "CVS Pharmacy",
+        "Santander",
+        "Wendy's",
+        "Chipotle",
+        "Finagle A Bagel",
+        "Kiehl's"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 52,
+      "centroid_lat": 42.351622,
+      "centroid_lng": -71.074211,
+      "radius_m": 172.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 39,
+        "finance": 3,
+        "office": 2,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Thinking Cup",
+        "Modell's Sporting Goods",
+        "Georgetown Cupcake",
+        "Nero Express",
+        "Bank of America",
+        "Boston Sports Club",
+        "Nordstrom Rack",
+        "WebsterBank",
+        "Sephora",
+        "Victoria's Secret"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 34,
+      "centroid_lat": 42.348592,
+      "centroid_lng": -71.088051,
+      "radius_m": 203.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 7,
+        "retail": 19,
+        "office": 4,
+        "services": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Harvard Club of Boston",
+        "Deuxave",
+        "Marlboro Market",
+        "The Corner Tavern",
+        "TJ Maxx",
+        "Uniqlo",
+        "Urban Outfitters",
+        "Muji",
+        "Planet Fitness",
+        "GNC"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 29,
+      "centroid_lat": 42.348097,
+      "centroid_lng": -71.086532,
+      "radius_m": 218.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 9,
+        "retail": 14,
+        "office": 2,
+        "services": 2,
+        "entertainment": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Trident Booksellers & Cafe",
+        "Bukowski Tavern",
+        "Dillon's",
+        "Madewell",
+        "Sonsie",
+        "Summer Shack",
+        "Forme Barre Fitness",
+        "Back Bay Oral & Maxillofacial Surgery",
+        "Which Wich?",
+        "reiwatakiya"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.348643,
+      "centroid_lng": -71.076402,
+      "radius_m": 188.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 8,
+        "office": 3,
+        "retail": 10,
+        "entertainment": 1,
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Starbucks",
+        "Healthworks",
+        "Fogo de Ch\u00e3o",
+        "Sorellina",
+        "Neiman Marcus",
+        "Lyric Stage",
+        "Harvard Vanguard Medical Associates",
+        "Barry's",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 21,
+      "centroid_lat": 42.347728,
+      "centroid_lng": -71.079639,
+      "radius_m": 172.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 10,
+        "food_drink": 7,
+        "finance": 2,
+        "entertainment": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Star Market",
+        "SOL Mexican Cocina",
+        "Champions",
+        "Starbucks",
+        "California Pizza Kitchen",
+        "Luke's Lobster Back Bay",
+        "Jaho Coffee Roaster & Wine Bar",
+        "Citizens Bank",
+        "Storyville",
+        "Porto"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.350589,
+      "centroid_lng": -71.089515,
+      "radius_m": 42.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Caf\u00e9 Sauvage",
+        "Chef Chang's",
+        "Bluebikes",
+        "Quality Mart"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.353949,
+      "centroid_lng": -71.080122,
+      "radius_m": 72.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Passport Health Boston - Back Bay Travel Clinic",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.351819,
+      "centroid_lng": -71.086651,
+      "radius_m": 101.2,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Rittners School of Floral Design"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.356023,
+      "centroid_lng": -71.074746,
+      "radius_m": 7.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Little Free Library"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.346774,
+      "centroid_lng": -71.08791,
+      "radius_m": 24.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Manhattan Bagel and Coffee",
+        "T-Mobile"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.354056,
+      "centroid_lng": -71.073526,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dental Arts of Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.3537,
+      "centroid_lng": -71.076437,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Hale House"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.35864,
+      "centroid_lng": -71.087866,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.352685,
+      "centroid_lng": -71.080817,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 112,
+    "centroid_lat": 42.35017,
+    "centroid_lng": -71.07978,
+    "radius_m": 229.4,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "entertainment": 1,
+      "food_drink": 36,
+      "retail": 68,
+      "finance": 2,
+      "office": 1,
+      "services": 4
+    },
+    "road_name": "Fairfield Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0831529,
+              42.351664
+            ],
+            [
+              -71.083186,
+              42.3517282
+            ],
+            [
+              -71.0833472,
+              42.3520548
+            ],
+            [
+              -71.0834929,
+              42.3523555
+            ],
+            [
+              -71.0835083,
+              42.3523862
+            ],
+            [
+              -71.0835361,
+              42.3524479
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Fairfield Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 112,
+          "geoid": "250250108023",
+          "debug_color": "#a86c85",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Exeter Street Theatre",
+      "Stephany's on Newbury",
+      "Atlantic Fish",
+      "Newsfeed Cafe",
+      "Marathon Sports",
+      "Nike",
+      "GRECO",
+      "Joe\u2019s American Bar & Grill",
+      "7-Eleven",
+      "Bank of America"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3516786,
+      "lng": -71.0831604,
+      "heading": 339.1,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3516932,
+      "lng": -71.0831679,
+      "heading": 339.1,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3517078,
+      "lng": -71.0831755,
+      "heading": 339.1,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3517224,
+      "lng": -71.083183,
+      "heading": 339.1,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3517727,
+      "lng": -71.083208,
+      "heading": 340.0,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.351847,
+      "lng": -71.0832446,
+      "heading": 340.0,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3519212,
+      "lng": -71.0832813,
+      "heading": 340.0,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3519954,
+      "lng": -71.0833179,
+      "heading": 340.0,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3520685,
+      "lng": -71.0833538,
+      "heading": 340.3,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3521368,
+      "lng": -71.0833869,
+      "heading": 340.3,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522052,
+      "lng": -71.0834201,
+      "heading": 340.3,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522735,
+      "lng": -71.0834532,
+      "heading": 340.3,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523418,
+      "lng": -71.0834863,
+      "heading": 340.3,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523611,
+      "lng": -71.0834957,
+      "heading": 339.7,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523681,
+      "lng": -71.0834992,
+      "heading": 339.7,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352375,
+      "lng": -71.0835027,
+      "heading": 339.7,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352382,
+      "lng": -71.0835062,
+      "heading": 339.7,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523918,
+      "lng": -71.0835108,
+      "heading": 341.6,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524058,
+      "lng": -71.0835171,
+      "heading": 341.6,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524199,
+      "lng": -71.0835235,
+      "heading": 341.6,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524339,
+      "lng": -71.0835298,
+      "heading": 341.6,
+      "corridor_idx": 0,
+      "road_name": "Fairfield Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.35168,
+      "lng": -71.0831612,
+      "heading": 339.1,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3516961,
+      "lng": -71.0831694,
+      "heading": 339.1,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3517121,
+      "lng": -71.0831777,
+      "heading": 339.1,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3517282,
+      "lng": -71.083186,
+      "heading": 340.0,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3518098,
+      "lng": -71.0832263,
+      "heading": 340.0,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3518915,
+      "lng": -71.0832666,
+      "heading": 340.0,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3519731,
+      "lng": -71.0833069,
+      "heading": 340.0,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3520548,
+      "lng": -71.0833472,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.35213,
+      "lng": -71.0833836,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522052,
+      "lng": -71.0834201,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522803,
+      "lng": -71.0834565,
+      "heading": 340.3,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523555,
+      "lng": -71.0834929,
+      "heading": 339.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523632,
+      "lng": -71.0834967,
+      "heading": 339.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523708,
+      "lng": -71.0835006,
+      "heading": 339.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523785,
+      "lng": -71.0835045,
+      "heading": 339.7,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523862,
+      "lng": -71.0835083,
+      "heading": 341.6,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524016,
+      "lng": -71.0835153,
+      "heading": 341.6,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352417,
+      "lng": -71.0835222,
+      "heading": 341.6,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524325,
+      "lng": -71.0835292,
+      "heading": 341.6,
+      "corridor_idx": 1,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3516854,
+      "lng": -71.0831639,
+      "heading": 339.1,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3517068,
+      "lng": -71.083175,
+      "heading": 339.1,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3517282,
+      "lng": -71.083186,
+      "heading": 340.0,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3518371,
+      "lng": -71.0832397,
+      "heading": 340.0,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3519459,
+      "lng": -71.0832935,
+      "heading": 340.0,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3520548,
+      "lng": -71.0833472,
+      "heading": 340.3,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352155,
+      "lng": -71.0833958,
+      "heading": 340.3,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3522553,
+      "lng": -71.0834443,
+      "heading": 340.3,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523555,
+      "lng": -71.0834929,
+      "heading": 339.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523657,
+      "lng": -71.083498,
+      "heading": 339.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.352376,
+      "lng": -71.0835032,
+      "heading": 339.7,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3523862,
+      "lng": -71.0835083,
+      "heading": 341.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524068,
+      "lng": -71.0835176,
+      "heading": 341.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3524273,
+      "lng": -71.0835268,
+      "heading": 341.6,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Fairfield Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:19:32Z"
+}

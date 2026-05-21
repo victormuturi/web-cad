@@ -1,0 +1,984 @@
+{
+  "geoid": "250250007044",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.34965882205517,
+    "lng": -71.1332242441166
+  },
+  "income": 0,
+  "total_pois": 658,
+  "commercial_pois": 284,
+  "commercial_ratio": 0.432,
+  "poi_composition": {
+    "civic": 29,
+    "recreation": 126,
+    "food_drink": 137,
+    "other": 218,
+    "finance": 7,
+    "retail": 95,
+    "office": 20,
+    "services": 24,
+    "entertainment": 1,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 60,
+      "centroid_lat": 42.353197,
+      "centroid_lng": -71.1327,
+      "radius_m": 214.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 36,
+        "retail": 19,
+        "finance": 1,
+        "services": 4
+      },
+      "road_name": "Commonwealth Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1341716,
+                42.3487507
+              ],
+              [
+                -71.133533,
+                42.349042
+              ],
+              [
+                -71.1330007,
+                42.3492945
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Commonwealth Avenue",
+            "highway": "primary",
+            "dominant_category": "food_drink",
+            "poi_count": 60,
+            "geoid": "250250007044",
+            "debug_color": "#f0d350",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Thai Place",
+        "The Silhouette Lounge",
+        "Fish Market",
+        "Dunkin'",
+        "Mala Kung Fu",
+        "Da Long Yi Hot Pot",
+        "OneZo Tapioca",
+        "Myung Dong 1st Ave",
+        "Kaju Tofu House",
+        "kimchipapi kitchen"
+      ]
+    },
+    {
+      "poi_count": 49,
+      "centroid_lat": 42.350553,
+      "centroid_lng": -71.13108,
+      "radius_m": 257.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 24,
+        "finance": 2,
+        "retail": 17,
+        "office": 2,
+        "services": 4
+      },
+      "road_name": "Griggs Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1342252,
+                42.3488155
+              ],
+              [
+                -71.1341716,
+                42.3487507
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Griggs Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 49,
+            "geoid": "250250007044",
+            "debug_color": "#f0d350",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Taco Bell",
+        "TD Bank",
+        "TJ Maxx",
+        "McDonald's",
+        "The Avenue",
+        "Seoul Soulongtang",
+        "Pavement Coffeehouse",
+        "Five Guys",
+        "7-Eleven",
+        "Hanmaru"
+      ]
+    },
+    {
+      "poi_count": 37,
+      "centroid_lat": 42.353615,
+      "centroid_lng": -71.137563,
+      "radius_m": 179.8,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 16,
+        "retail": 15,
+        "office": 2,
+        "finance": 1,
+        "services": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Yoma",
+        "Blue Bikes - Union Square - Brighton Ave. at Cambridge St.",
+        "Taqueria El Carrizal",
+        "La Sirenita",
+        "Exclusive Barber Shop",
+        "Lazuri Chicken 'N' Pizza",
+        "Dunkin'",
+        "La Befana Pizzeria",
+        "Hong Kong Hair Place",
+        "Lone Star Taco Bar"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 31,
+      "centroid_lat": 42.352644,
+      "centroid_lng": -71.130278,
+      "radius_m": 166.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 19,
+        "retail": 9,
+        "services": 1,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Punjab Palace",
+        "Bonchon Chicken",
+        "Carlo's Cucina Italiana",
+        "Banh Mi K",
+        "Yi Soon Bakery",
+        "Olitoki",
+        "Blue Asia Cafe",
+        "Speedway",
+        "Mala Restaurant",
+        "Pizza Days"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.352245,
+      "centroid_lng": -71.125114,
+      "radius_m": 112.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 3,
+        "food_drink": 10,
+        "retail": 10,
+        "office": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The UPS Store",
+        "Holly Crab",
+        "Rhythm 'N Wraps",
+        "LimeRed Teahouse",
+        "Pure Pilates",
+        "U-Mart",
+        "Isshindo Ramen",
+        "Starzzone Communication",
+        "Ali's Uyghur Kitchen",
+        "Poke Boys"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 20,
+      "centroid_lat": 42.355378,
+      "centroid_lng": -71.133417,
+      "radius_m": 151.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 8,
+        "retail": 8,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "LuLu's Allston",
+        "Buried Treasures",
+        "Ten Seconds Yunnan Rice Noodle",
+        "Asia Wok",
+        "O'Brien's Pub",
+        "MG Hair Artistic",
+        "Nelum Beauty Salon",
+        "Sunday Market",
+        "9 Thai Express",
+        "MABWorks"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 14,
+      "centroid_lat": 42.345629,
+      "centroid_lng": -71.127328,
+      "radius_m": 121.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 10,
+        "retail": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Soup Shack",
+        "The Butcherie",
+        "Israel Book Shop",
+        "Kao Jiu Restaurant",
+        "Kupel's Bakery",
+        "The Kosher Wok",
+        "Anna's Taqueria",
+        "The Daily Catch",
+        "True Value",
+        "Smashed Up"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348859,
+      "centroid_lng": -71.13356,
+      "radius_m": 92.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 3,
+        "office": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1341716,
+                42.3487507
+              ],
+              [
+                -71.133533,
+                42.349042
+              ],
+              [
+                -71.1330007,
+                42.3492945
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250007044",
+            "debug_color": "#f0d350",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1342252,
+                42.3488155
+              ],
+              [
+                -71.1341716,
+                42.3487507
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250007044",
+            "debug_color": "#f0d350",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Allston Green District - Commonwealth Ave & Griggs St",
+        "Starbucks",
+        "Hopewell Bar + Kitchen",
+        "Crunch Fitness",
+        "Mafei Hair Salon",
+        "Commonwealth Laundry",
+        "City Title Barber",
+        "Proof Pizzaria"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.348108,
+      "centroid_lng": -71.137732,
+      "radius_m": 161.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "retail": 2,
+        "services": 4,
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1342252,
+                42.3488155
+              ],
+              [
+                -71.1341716,
+                42.3487507
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "services",
+            "poi_count": 8,
+            "geoid": "250250007044",
+            "debug_color": "#f0d350",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Lee's 2 Market",
+        "All-Brite Laundromat",
+        "Linh Dry Cleaners & Tailoring",
+        "Allston St. Laundromat",
+        "Central Pharmacy",
+        "Charlie's Pizza & Cafe",
+        "NakSan BBQ",
+        "Allston Convenience Store"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.348317,
+      "centroid_lng": -71.140318,
+      "radius_m": 187.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Commonwealth Ave at Kelton St",
+        "Sammy's Pizza & Fried Chicken",
+        "Star Cleaners & Tailoring",
+        "Father & Son Market",
+        "Geneva Nails & SPA",
+        "Harry's bar & grill",
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.350203,
+      "centroid_lng": -71.127107,
+      "radius_m": 107.7,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3,
+        "services": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Clear Flour Bakery",
+        "Little Tao",
+        "Zaaki",
+        "Clear Flour Coffee Bar",
+        "Herb Chambers Mini of Boston",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.347138,
+      "centroid_lng": -71.12851,
+      "radius_m": 64.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 1,
+        "food_drink": 3,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - JFK Crossing at Harvard St. / Thorndike St.",
+        "Starbucks",
+        "Santander",
+        "Mirchi Nation-Indian Kitchen",
+        "Basil Rice"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.350981,
+      "centroid_lng": -71.138457,
+      "radius_m": 101.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.352362,
+      "centroid_lng": -71.140815,
+      "radius_m": 104.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Cheema's Super Market",
+        "Rock City Pizza",
+        "Unknown",
+        "Soft Touch Dentistry"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.355603,
+      "centroid_lng": -71.130534,
+      "radius_m": 19.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1,
+        "entertainment": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Mentor Adult Day Health Joyful Living Center",
+        "Garage Boston"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.346282,
+      "centroid_lng": -71.131449,
+      "radius_m": 40.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.34866,
+      "centroid_lng": -71.142486,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Brighton Marine Health Center"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 60,
+    "centroid_lat": 42.353197,
+    "centroid_lng": -71.1327,
+    "radius_m": 214.3,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 36,
+      "retail": 19,
+      "finance": 1,
+      "services": 4
+    },
+    "road_name": "Commonwealth Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1341716,
+              42.3487507
+            ],
+            [
+              -71.133533,
+              42.349042
+            ],
+            [
+              -71.1330007,
+              42.3492945
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Commonwealth Avenue",
+          "highway": "primary",
+          "dominant_category": "food_drink",
+          "poi_count": 60,
+          "geoid": "250250007044",
+          "debug_color": "#f0d350",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Thai Place",
+      "The Silhouette Lounge",
+      "Fish Market",
+      "Dunkin'",
+      "Mala Kung Fu",
+      "Da Long Yi Hot Pot",
+      "OneZo Tapioca",
+      "Myung Dong 1st Ave",
+      "Kaju Tofu House",
+      "kimchipapi kitchen"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3487772,
+      "lng": -71.1341135,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488037,
+      "lng": -71.1340555,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488301,
+      "lng": -71.1339974,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488566,
+      "lng": -71.1339394,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488831,
+      "lng": -71.1338813,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489096,
+      "lng": -71.1338233,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489361,
+      "lng": -71.1337652,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3489626,
+      "lng": -71.1337072,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.348989,
+      "lng": -71.1336491,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490155,
+      "lng": -71.1335911,
+      "heading": 58.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349042,
+      "lng": -71.133533,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349065,
+      "lng": -71.1334846,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3490879,
+      "lng": -71.1334362,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491109,
+      "lng": -71.1333878,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491338,
+      "lng": -71.1333394,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491568,
+      "lng": -71.133291,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3491797,
+      "lng": -71.1332427,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492027,
+      "lng": -71.1331943,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492256,
+      "lng": -71.1331459,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492486,
+      "lng": -71.1330975,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3492715,
+      "lng": -71.1330491,
+      "heading": 57.3,
+      "corridor_idx": 0,
+      "road_name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488119,
+      "lng": -71.1342222,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488083,
+      "lng": -71.1342192,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488047,
+      "lng": -71.1342163,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3488011,
+      "lng": -71.1342133,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487975,
+      "lng": -71.1342103,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487939,
+      "lng": -71.1342073,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487903,
+      "lng": -71.1342044,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487867,
+      "lng": -71.1342014,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487831,
+      "lng": -71.1341984,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487795,
+      "lng": -71.1341954,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487759,
+      "lng": -71.1341924,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487723,
+      "lng": -71.1341895,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487687,
+      "lng": -71.1341865,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487651,
+      "lng": -71.1341835,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487615,
+      "lng": -71.1341805,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487579,
+      "lng": -71.1341776,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3487543,
+      "lng": -71.1341746,
+      "heading": 148.6,
+      "corridor_idx": 1,
+      "road_name": "Griggs Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.349042,
+      "lng": -71.133533,
+      "heading": 57.3,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3487831,
+      "lng": -71.1341984,
+      "heading": 148.6,
+      "corridor_idx": 7,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3487993,
+      "lng": -71.1342118,
+      "heading": 148.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3487831,
+      "lng": -71.1341984,
+      "heading": 148.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "services"
+    },
+    {
+      "lat": 42.3487669,
+      "lng": -71.134185,
+      "heading": 148.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "services"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Commonwealth Avenue",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Griggs Street",
+      "dominant_category": "food_drink"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:18:09Z"
+}

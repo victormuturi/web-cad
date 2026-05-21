@@ -1,0 +1,849 @@
+{
+  "geoid": "250250403001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.37935083564141,
+    "lng": -71.0607434898485
+  },
+  "income": 0,
+  "total_pois": 188,
+  "commercial_pois": 57,
+  "commercial_ratio": 0.303,
+  "poi_composition": {
+    "civic": 11,
+    "other": 52,
+    "retail": 15,
+    "recreation": 67,
+    "food_drink": 13,
+    "services": 7,
+    "office": 20,
+    "finance": 2,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 24,
+      "centroid_lat": 42.375779,
+      "centroid_lng": -71.06509,
+      "radius_m": 240.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 7,
+        "services": 6,
+        "food_drink": 4,
+        "office": 5,
+        "finance": 2
+      },
+      "road_name": "O'Reilly Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0613376,
+                42.3789705
+              ],
+              [
+                -71.0612906,
+                42.3789528
+              ],
+              [
+                -71.0609788,
+                42.3788375
+              ],
+              [
+                -71.0609022,
+                42.3788091
+              ]
+            ]
+          },
+          "properties": {
+            "name": "O'Reilly Way",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 24,
+            "geoid": "250250403001",
+            "debug_color": "#05a580",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Charlestown - Main St at Austin St",
+        "Whole Foods Market",
+        "CVS Pharmacy",
+        "Dunkin'",
+        "Charlestown Ace",
+        "Zume's Coffee House",
+        "Citizens Bank",
+        "Warren Tavern",
+        "Tuttles Dry Cleaners",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 7,
+      "centroid_lat": 42.381289,
+      "centroid_lng": -71.059814,
+      "radius_m": 114.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 6
+      },
+      "road_name": "Walford Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0601044,
+                42.3793086
+              ],
+              [
+                -71.060505,
+                42.3794727
+              ],
+              [
+                -71.0608021,
+                42.3795944
+              ],
+              [
+                -71.0608523,
+                42.3796149
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Walford Way",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 7,
+            "geoid": "250250403001",
+            "debug_color": "#05a580",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Medford St at Charlestown BCYF",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.377383,
+      "centroid_lng": -71.066614,
+      "radius_m": 38.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Domino's",
+        "mister Q. Cafe",
+        "Unknown",
+        "Fitness Together",
+        "Triple Seven Convenience Store",
+        "Glitters"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.373505,
+      "centroid_lng": -71.062509,
+      "radius_m": 157.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 4,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Figs",
+        "Legal Oysteria",
+        "Tangierino",
+        "Sullivan's Pub",
+        "element"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.377185,
+      "centroid_lng": -71.056313,
+      "radius_m": 90.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2,
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Hayes Square - Vine St at Moulton St",
+        "John F. Kennedy Center",
+        "The Brewer's Fork",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.379398,
+      "centroid_lng": -71.068404,
+      "radius_m": 48.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Edwards Playground - Main St at Eden St",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.374159,
+      "centroid_lng": -71.055577,
+      "radius_m": 60.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes - Charlestown Navy Yard",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379205,
+      "centroid_lng": -71.062917,
+      "radius_m": 50.0,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bunker Hill Cleaners"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.37573,
+      "centroid_lng": -71.053461,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.374893,
+      "centroid_lng": -71.067061,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ninety Nine Restaurant & Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.382058,
+      "centroid_lng": -71.067884,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379581,
+      "centroid_lng": -71.057269,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379292,
+      "centroid_lng": -71.053474,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 24,
+    "centroid_lat": 42.375779,
+    "centroid_lng": -71.06509,
+    "radius_m": 240.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 7,
+      "services": 6,
+      "food_drink": 4,
+      "office": 5,
+      "finance": 2
+    },
+    "road_name": "O'Reilly Way",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0613376,
+              42.3789705
+            ],
+            [
+              -71.0612906,
+              42.3789528
+            ],
+            [
+              -71.0609788,
+              42.3788375
+            ],
+            [
+              -71.0609022,
+              42.3788091
+            ]
+          ]
+        },
+        "properties": {
+          "name": "O'Reilly Way",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 24,
+          "geoid": "250250403001",
+          "debug_color": "#05a580",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blue Bikes - Charlestown - Main St at Austin St",
+      "Whole Foods Market",
+      "CVS Pharmacy",
+      "Dunkin'",
+      "Charlestown Ace",
+      "Zume's Coffee House",
+      "Citizens Bank",
+      "Warren Tavern",
+      "Tuttles Dry Cleaners",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3789693,
+      "lng": -71.0613343,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378968,
+      "lng": -71.061331,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789668,
+      "lng": -71.0613278,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789656,
+      "lng": -71.0613245,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789643,
+      "lng": -71.0613212,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789631,
+      "lng": -71.0613179,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789619,
+      "lng": -71.0613146,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789606,
+      "lng": -71.0613114,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789594,
+      "lng": -71.0613081,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789582,
+      "lng": -71.0613048,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789569,
+      "lng": -71.0613015,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789557,
+      "lng": -71.0612983,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789544,
+      "lng": -71.061295,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789532,
+      "lng": -71.0612917,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789474,
+      "lng": -71.0612761,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789394,
+      "lng": -71.0612543,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789313,
+      "lng": -71.0612326,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789233,
+      "lng": -71.0612108,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789153,
+      "lng": -71.0611891,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789072,
+      "lng": -71.0611673,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788992,
+      "lng": -71.0611456,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788911,
+      "lng": -71.0611238,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788831,
+      "lng": -71.0611021,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378875,
+      "lng": -71.0610803,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378867,
+      "lng": -71.0610586,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378859,
+      "lng": -71.0610368,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788509,
+      "lng": -71.0610151,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788429,
+      "lng": -71.0609933,
+      "heading": 116.6,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788368,
+      "lng": -71.060977,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788349,
+      "lng": -71.0609717,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788329,
+      "lng": -71.0609663,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788309,
+      "lng": -71.060961,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788289,
+      "lng": -71.0609556,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788269,
+      "lng": -71.0609503,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378825,
+      "lng": -71.060945,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378823,
+      "lng": -71.0609396,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378821,
+      "lng": -71.0609343,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378819,
+      "lng": -71.0609289,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378817,
+      "lng": -71.0609236,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.378815,
+      "lng": -71.0609182,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788131,
+      "lng": -71.0609129,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3788111,
+      "lng": -71.0609075,
+      "heading": 116.7,
+      "corridor_idx": 0,
+      "road_name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3793465,
+      "lng": -71.0601968,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3793843,
+      "lng": -71.0602893,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3794222,
+      "lng": -71.0603817,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3794601,
+      "lng": -71.0604742,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3794914,
+      "lng": -71.0605507,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3795195,
+      "lng": -71.0606193,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3795476,
+      "lng": -71.0606878,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3795757,
+      "lng": -71.0607564,
+      "heading": 299.0,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.379596,
+      "lng": -71.060806,
+      "heading": 298.9,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3796007,
+      "lng": -71.0608175,
+      "heading": 298.9,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3796054,
+      "lng": -71.0608291,
+      "heading": 298.9,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3796102,
+      "lng": -71.0608407,
+      "heading": 298.9,
+      "corridor_idx": 1,
+      "road_name": "Walford Way",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "O'Reilly Way",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Walford Way",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:09Z"
+}

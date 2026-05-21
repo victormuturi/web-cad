@@ -1,0 +1,1438 @@
+{
+  "geoid": "250250503001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.374103982581126,
+    "lng": -71.04314384773154
+  },
+  "income": 0,
+  "total_pois": 633,
+  "commercial_pois": 243,
+  "commercial_ratio": 0.384,
+  "poi_composition": {
+    "civic": 20,
+    "other": 265,
+    "food_drink": 62,
+    "retail": 136,
+    "services": 16,
+    "recreation": 104,
+    "finance": 14,
+    "office": 15,
+    "transit": 1
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 80,
+      "centroid_lat": 42.374486,
+      "centroid_lng": -71.038912,
+      "radius_m": 255.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 22,
+        "retail": 45,
+        "services": 6,
+        "finance": 6,
+        "office": 1
+      },
+      "road_name": "London Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0398378,
+                42.3724291
+              ],
+              [
+                -71.0398753,
+                42.3723818
+              ],
+              [
+                -71.0400564,
+                42.3721548
+              ],
+              [
+                -71.0404186,
+                42.3717008
+              ],
+              [
+                -71.0409096,
+                42.3710858
+              ],
+              [
+                -71.0409525,
+                42.3710321
+              ]
+            ]
+          },
+          "properties": {
+            "name": "London Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 80,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "La Hacienda Restaurant and Bar",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Marshalls",
+        "CVS Pharmacy",
+        "Pollo Campero",
+        "Los Primos Barber Shop Unisex",
+        "Bluebikes"
+      ]
+    },
+    {
+      "poi_count": 38,
+      "centroid_lat": 42.37098,
+      "centroid_lng": -71.038811,
+      "radius_m": 136.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "services": 5,
+        "food_drink": 9,
+        "retail": 19,
+        "office": 1,
+        "finance": 4
+      },
+      "road_name": "Liverpool Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0416248,
+                42.3713258
+              ],
+              [
+                -71.0415782,
+                42.3713846
+              ],
+              [
+                -71.0413126,
+                42.3717192
+              ],
+              [
+                -71.0411268,
+                42.3719531
+              ],
+              [
+                -71.0407595,
+                42.3724154
+              ],
+              [
+                -71.0405477,
+                42.3726737
+              ],
+              [
+                -71.0405072,
+                42.3727232
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Liverpool Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 38,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Shell",
+        "Toasted Flats",
+        "Marlen Salon",
+        "East Boston Postal Station",
+        "Cactus Grill",
+        "La Sultana Bakery",
+        "Eagle Hill Cafe",
+        "East Boston Farmstand",
+        "Mi Rancho",
+        "La Abundancia"
+      ]
+    },
+    {
+      "poi_count": 26,
+      "centroid_lat": 42.369369,
+      "centroid_lng": -71.039099,
+      "radius_m": 169.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 6,
+        "retail": 16,
+        "finance": 2,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0398378,
+                42.3724291
+              ],
+              [
+                -71.0398753,
+                42.3723818
+              ],
+              [
+                -71.0400564,
+                42.3721548
+              ],
+              [
+                -71.0404186,
+                42.3717008
+              ],
+              [
+                -71.0409096,
+                42.3710858
+              ],
+              [
+                -71.0409525,
+                42.3710321
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 26,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0416248,
+                42.3713258
+              ],
+              [
+                -71.0415782,
+                42.3713846
+              ],
+              [
+                -71.0413126,
+                42.3717192
+              ],
+              [
+                -71.0411268,
+                42.3719531
+              ],
+              [
+                -71.0407595,
+                42.3724154
+              ],
+              [
+                -71.0405477,
+                42.3726737
+              ],
+              [
+                -71.0405072,
+                42.3727232
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 26,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Burger King",
+        "Hong Kong Harbor",
+        "The T Station Grocery",
+        "Dunkin'",
+        "Western Union",
+        "Brasil Brazil",
+        "Rossy Jewelry",
+        "809 Barbershop",
+        "Dr. Dental",
+        "Bank of America"
+      ]
+    },
+    {
+      "poi_count": 19,
+      "centroid_lat": 42.368757,
+      "centroid_lng": -71.041202,
+      "radius_m": 183.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 11,
+        "food_drink": 7,
+        "office": 1
+      },
+      "road_name": "Maverick Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.042293,
+                42.3716177
+              ],
+              [
+                -71.0423595,
+                42.3716467
+              ],
+              [
+                -71.0429459,
+                42.3719029
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Maverick Street",
+            "highway": "tertiary",
+            "dominant_category": "retail",
+            "poi_count": 19,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Los Alebrijes",
+        "La Pi\u00f1ata",
+        "D'Parma",
+        "Robert's Barbershop",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 18,
+      "centroid_lat": 42.375894,
+      "centroid_lng": -71.036131,
+      "radius_m": 193.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 5,
+        "retail": 10,
+        "finance": 1,
+        "services": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Los Pinos",
+        "East Boston Corner Market",
+        "La Reina",
+        "Unknown",
+        "Blanquita's Market",
+        "Unknown",
+        "Gaby Teran Beauty Salon",
+        "CopaCabana Beauty Salon",
+        "East Barbershop",
+        "laundry club"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 17,
+      "centroid_lat": 42.376417,
+      "centroid_lng": -71.039497,
+      "radius_m": 151.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 9,
+        "food_drink": 5,
+        "finance": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Hornitos Panaderia y Cafeteria",
+        "Chapin Cuscatleco",
+        "Ria",
+        "La Esperanza Market",
+        "Saigon Hut",
+        "Madrag",
+        "Beacon Hill Athletic Clubs",
+        "The Threading Place"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 12,
+      "centroid_lat": 42.372765,
+      "centroid_lng": -71.035597,
+      "radius_m": 144.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 8,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Santarpio's Pizza",
+        "Unknown",
+        "Los Menores",
+        "Pazza on Porter",
+        "Topacio",
+        "Inner Harbor Jewelers",
+        "La Union",
+        "Million Market",
+        "Danii's Barbershop",
+        "Luzes's Beauty Salon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.370434,
+      "centroid_lng": -71.043935,
+      "radius_m": 113.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1,
+        "office": 5
+      },
+      "road_name": "New Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0439241,
+                42.3707039
+              ],
+              [
+                -71.0438618,
+                42.3707821
+              ],
+              [
+                -71.0436873,
+                42.371001
+              ],
+              [
+                -71.043631,
+                42.3710716
+              ],
+              [
+                -71.0435133,
+                42.3712018
+              ],
+              [
+                -71.0434589,
+                42.3712619
+              ],
+              [
+                -71.0431852,
+                42.3716038
+              ],
+              [
+                -71.0429459,
+                42.3719029
+              ]
+            ]
+          },
+          "properties": {
+            "name": "New Street",
+            "highway": "tertiary",
+            "dominant_category": "office",
+            "poi_count": 9,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Reel House",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.37081,
+      "centroid_lng": -71.043071,
+      "radius_m": 173.7,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 5,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0439241,
+                42.3707039
+              ],
+              [
+                -71.0438618,
+                42.3707821
+              ],
+              [
+                -71.0436873,
+                42.371001
+              ],
+              [
+                -71.043631,
+                42.3710716
+              ],
+              [
+                -71.0435133,
+                42.3712018
+              ],
+              [
+                -71.0434589,
+                42.3712619
+              ],
+              [
+                -71.0431852,
+                42.3716038
+              ],
+              [
+                -71.0429459,
+                42.3719029
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.042293,
+                42.3716177
+              ],
+              [
+                -71.0423595,
+                42.3716467
+              ],
+              [
+                -71.0429459,
+                42.3719029
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0416248,
+                42.3713258
+              ],
+              [
+                -71.0415782,
+                42.3713846
+              ],
+              [
+                -71.0413126,
+                42.3717192
+              ],
+              [
+                -71.0411268,
+                42.3719531
+              ],
+              [
+                -71.0407595,
+                42.3724154
+              ],
+              [
+                -71.0405477,
+                42.3726737
+              ],
+              [
+                -71.0405072,
+                42.3727232
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 8,
+            "geoid": "250250503001",
+            "debug_color": "#624bce",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dough East Boston",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.370227,
+      "centroid_lng": -71.036812,
+      "radius_m": 104.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 1,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Maverick Marketplace Cafe",
+        "Frankie's Cleaners",
+        "Bluebikes",
+        "Estefany Unisex Beauty Salon"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.374646,
+      "centroid_lng": -71.033607,
+      "radius_m": 20.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "The Hobby Shoppe",
+        "Eddy's Barber Shop",
+        "Tesoro Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.37806,
+      "centroid_lng": -71.037691,
+      "radius_m": 35.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Two Brother's Market",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.377544,
+      "centroid_lng": -71.049108,
+      "radius_m": 99.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blue Bikes - Spaulding Rehabilitation Hospital - Charlestown Navy Yard",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.373415,
+      "centroid_lng": -71.050887,
+      "radius_m": 86.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Style Caf\u00e9",
+        "Pier 6 Restaurant"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.380603,
+      "centroid_lng": -71.03911,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Bluebikes"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 80,
+    "centroid_lat": 42.374486,
+    "centroid_lng": -71.038912,
+    "radius_m": 255.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 22,
+      "retail": 45,
+      "services": 6,
+      "finance": 6,
+      "office": 1
+    },
+    "road_name": "London Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0398378,
+              42.3724291
+            ],
+            [
+              -71.0398753,
+              42.3723818
+            ],
+            [
+              -71.0400564,
+              42.3721548
+            ],
+            [
+              -71.0404186,
+              42.3717008
+            ],
+            [
+              -71.0409096,
+              42.3710858
+            ],
+            [
+              -71.0409525,
+              42.3710321
+            ]
+          ]
+        },
+        "properties": {
+          "name": "London Street",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 80,
+          "geoid": "250250503001",
+          "debug_color": "#624bce",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "La Hacienda Restaurant and Bar",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Marshalls",
+      "CVS Pharmacy",
+      "Pollo Campero",
+      "Los Primos Barber Shop Unisex",
+      "Bluebikes"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3724221,
+      "lng": -71.0398433,
+      "heading": 210.4,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3724152,
+      "lng": -71.0398488,
+      "heading": 210.4,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3724082,
+      "lng": -71.0398543,
+      "heading": 210.4,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3724013,
+      "lng": -71.0398599,
+      "heading": 210.4,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3723943,
+      "lng": -71.0398654,
+      "heading": 210.4,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3723874,
+      "lng": -71.0398709,
+      "heading": 210.4,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3723751,
+      "lng": -71.0398806,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3723417,
+      "lng": -71.0399073,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3723084,
+      "lng": -71.0399339,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.372275,
+      "lng": -71.0399605,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3722416,
+      "lng": -71.0399872,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3722082,
+      "lng": -71.0400138,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3721748,
+      "lng": -71.0400404,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3721281,
+      "lng": -71.0400777,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3720613,
+      "lng": -71.040131,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3719946,
+      "lng": -71.0401842,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3719278,
+      "lng": -71.0402375,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.371861,
+      "lng": -71.0402908,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3717943,
+      "lng": -71.040344,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3717275,
+      "lng": -71.0403973,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3716465,
+      "lng": -71.0404619,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3715561,
+      "lng": -71.0405341,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3714657,
+      "lng": -71.0406063,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3713752,
+      "lng": -71.0406785,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3712848,
+      "lng": -71.0407507,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3711943,
+      "lng": -71.040823,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3711039,
+      "lng": -71.0408952,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3710795,
+      "lng": -71.0409146,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3710716,
+      "lng": -71.040921,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3710637,
+      "lng": -71.0409273,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3710558,
+      "lng": -71.0409336,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3710479,
+      "lng": -71.0409399,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.37104,
+      "lng": -71.0409462,
+      "heading": 210.5,
+      "corridor_idx": 0,
+      "road_name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3713466,
+      "lng": -71.0416084,
+      "heading": 30.3,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3713673,
+      "lng": -71.0415919,
+      "heading": 30.3,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3714043,
+      "lng": -71.0415626,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3715224,
+      "lng": -71.0414688,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3716405,
+      "lng": -71.0413751,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3717467,
+      "lng": -71.0412907,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3718293,
+      "lng": -71.0412252,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3719118,
+      "lng": -71.0411596,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3720347,
+      "lng": -71.041062,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3721978,
+      "lng": -71.0409323,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.372361,
+      "lng": -71.0408027,
+      "heading": 30.4,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3724762,
+      "lng": -71.0407097,
+      "heading": 31.2,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3725673,
+      "lng": -71.0406349,
+      "heading": 31.2,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3726585,
+      "lng": -71.0405602,
+      "heading": 31.2,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3726883,
+      "lng": -71.0405358,
+      "heading": 31.2,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3727057,
+      "lng": -71.0405215,
+      "heading": 31.2,
+      "corridor_idx": 1,
+      "road_name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3723897,
+      "lng": -71.0398691,
+      "heading": 210.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3722305,
+      "lng": -71.039996,
+      "heading": 210.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3719278,
+      "lng": -71.0402375,
+      "heading": 210.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3714958,
+      "lng": -71.0405823,
+      "heading": 210.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3710769,
+      "lng": -71.0409168,
+      "heading": 210.5,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3713846,
+      "lng": -71.0415782,
+      "heading": 30.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3717192,
+      "lng": -71.0413126,
+      "heading": 30.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3719531,
+      "lng": -71.0411268,
+      "heading": 30.4,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3724154,
+      "lng": -71.0407595,
+      "heading": 31.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3726737,
+      "lng": -71.0405477,
+      "heading": 31.2,
+      "corridor_idx": 2,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3716241,
+      "lng": -71.0423078,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3716306,
+      "lng": -71.0423226,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.371637,
+      "lng": -71.0423373,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3716435,
+      "lng": -71.0423521,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3716752,
+      "lng": -71.0424247,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3717321,
+      "lng": -71.042555,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.371789,
+      "lng": -71.0426853,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.371846,
+      "lng": -71.0428156,
+      "heading": 300.6,
+      "corridor_idx": 3,
+      "road_name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3708697,
+      "lng": -71.043792,
+      "heading": 30.5,
+      "corridor_idx": 7,
+      "road_name": "New Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3710575,
+      "lng": -71.0436423,
+      "heading": 30.5,
+      "corridor_idx": 7,
+      "road_name": "New Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3712138,
+      "lng": -71.0435024,
+      "heading": 33.8,
+      "corridor_idx": 7,
+      "road_name": "New Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.371467,
+      "lng": -71.0432947,
+      "heading": 30.6,
+      "corridor_idx": 7,
+      "road_name": "New Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3711367,
+      "lng": -71.0435722,
+      "heading": 33.7,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3716467,
+      "lng": -71.0423595,
+      "heading": 300.6,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3719531,
+      "lng": -71.0411268,
+      "heading": 30.4,
+      "corridor_idx": 8,
+      "road_name": null,
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "London Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Liverpool Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Maverick Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "New Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:29Z"
+}

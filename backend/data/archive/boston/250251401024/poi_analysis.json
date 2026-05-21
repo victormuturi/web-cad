@@ -1,0 +1,267 @@
+{
+  "geoid": "250251401024",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.249771386561676,
+    "lng": -71.14148864340262
+  },
+  "income": 0,
+  "total_pois": 24,
+  "commercial_pois": 4,
+  "commercial_ratio": 0.167,
+  "poi_composition": {
+    "civic": 3,
+    "other": 10,
+    "recreation": 7,
+    "office": 4
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.248421,
+      "centroid_lng": -71.136716,
+      "radius_m": 79.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": "Alvarado Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1380648,
+                42.2470682
+              ],
+              [
+                -71.1370517,
+                42.2466157
+              ],
+              [
+                -71.1369567,
+                42.2465769
+              ],
+              [
+                -71.1368422,
+                42.2465372
+              ],
+              [
+                -71.1367435,
+                42.2465072
+              ],
+              [
+                -71.1366578,
+                42.2464749
+              ],
+              [
+                -71.136285,
+                42.246316
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Alvarado Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251401024",
+            "debug_color": "#c2db8c",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.248523,
+      "centroid_lng": -71.134577,
+      "radius_m": 67.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 2,
+    "centroid_lat": 42.248421,
+    "centroid_lng": -71.136716,
+    "radius_m": 79.1,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 2
+    },
+    "road_name": "Alvarado Avenue",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1380648,
+              42.2470682
+            ],
+            [
+              -71.1370517,
+              42.2466157
+            ],
+            [
+              -71.1369567,
+              42.2465769
+            ],
+            [
+              -71.1368422,
+              42.2465372
+            ],
+            [
+              -71.1367435,
+              42.2465072
+            ],
+            [
+              -71.1366578,
+              42.2464749
+            ],
+            [
+              -71.136285,
+              42.246316
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Alvarado Avenue",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 2,
+          "geoid": "250251401024",
+          "debug_color": "#c2db8c",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2468594,
+      "lng": -71.1375972,
+      "heading": 121.1,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2466505,
+      "lng": -71.1371296,
+      "heading": 121.1,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2466008,
+      "lng": -71.1370152,
+      "heading": 118.9,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2465829,
+      "lng": -71.1369713,
+      "heading": 118.9,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2465647,
+      "lng": -71.1369215,
+      "heading": 115.1,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2465464,
+      "lng": -71.1368686,
+      "heading": 115.1,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2465303,
+      "lng": -71.1368194,
+      "heading": 112.3,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2465164,
+      "lng": -71.1367739,
+      "heading": 112.3,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2465022,
+      "lng": -71.1367303,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2464873,
+      "lng": -71.1366908,
+      "heading": 117.0,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2464627,
+      "lng": -71.1366291,
+      "heading": 119.9,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2463893,
+      "lng": -71.1364571,
+      "heading": 119.9,
+      "corridor_idx": 0,
+      "road_name": "Alvarado Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Alvarado Avenue",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:52Z"
+}

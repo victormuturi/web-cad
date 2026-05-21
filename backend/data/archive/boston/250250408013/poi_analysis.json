@@ -1,0 +1,1203 @@
+{
+  "geoid": "250250408013",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.37502134245989,
+    "lng": -71.05121645912062
+  },
+  "income": 0,
+  "total_pois": 198,
+  "commercial_pois": 30,
+  "commercial_ratio": 0.152,
+  "poi_composition": {
+    "other": 102,
+    "retail": 13,
+    "recreation": 64,
+    "food_drink": 5,
+    "office": 12,
+    "civic": 2
+  },
+  "dominant_usage": "other",
+  "commercial_corridors": [
+    {
+      "poi_count": 8,
+      "centroid_lat": 42.370883,
+      "centroid_lng": -71.044313,
+      "radius_m": 58.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 1,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Bluebikes",
+        "Unknown",
+        "Reel House",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.368644,
+      "centroid_lng": -71.054816,
+      "radius_m": 139.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Coast Guard Exchange",
+        "Andrew P. Puopolo Junior Athletic Field",
+        "Langone Park Basketball Court",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.377185,
+      "centroid_lng": -71.056313,
+      "radius_m": 90.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 2,
+        "food_drink": 1
+      },
+      "road_name": "Third Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0552341,
+                42.3754044
+              ],
+              [
+                -71.0552291,
+                42.3754182
+              ],
+              [
+                -71.0552193,
+                42.3754327
+              ],
+              [
+                -71.0552064,
+                42.3754438
+              ],
+              [
+                -71.0545601,
+                42.3758465
+              ],
+              [
+                -71.0531924,
+                42.3766988
+              ],
+              [
+                -71.053128,
+                42.3767389
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Third Avenue",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Hayes Square - Vine St at Moulton St",
+        "John F. Kennedy Center",
+        "The Brewer's Fork",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.371522,
+      "centroid_lng": -71.058616,
+      "radius_m": 77.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 3
+      },
+      "road_name": "Second Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0577756,
+                42.3733734
+              ],
+              [
+                -71.0577103,
+                42.3734161
+              ],
+              [
+                -71.0576761,
+                42.373437
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Second Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 3,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.377544,
+      "centroid_lng": -71.049108,
+      "radius_m": 99.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": "Sixteenth Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0495932,
+                42.3779329
+              ],
+              [
+                -71.049662,
+                42.3779912
+              ],
+              [
+                -71.0496825,
+                42.3780085
+              ],
+              [
+                -71.0500429,
+                42.3783241
+              ],
+              [
+                -71.0500819,
+                42.3783583
+              ],
+              [
+                -71.0501508,
+                42.3784186
+              ],
+              [
+                -71.0503519,
+                42.3785948
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sixteenth Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0514161,
+                42.3792029
+              ],
+              [
+                -71.0512289,
+                42.3791343
+              ],
+              [
+                -71.0510758,
+                42.3790821
+              ],
+              [
+                -71.0509879,
+                42.3790568
+              ],
+              [
+                -71.0508969,
+                42.3790265
+              ],
+              [
+                -71.0508814,
+                42.3790206
+              ],
+              [
+                -71.0508524,
+                42.3790084
+              ],
+              [
+                -71.0508228,
+                42.3789945
+              ],
+              [
+                -71.0507908,
+                42.3789715
+              ],
+              [
+                -71.0507274,
+                42.3789212
+              ],
+              [
+                -71.0506783,
+                42.3788792
+              ],
+              [
+                -71.0503519,
+                42.3785948
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sixteenth Street",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Blue Bikes - Spaulding Rehabilitation Hospital - Charlestown Navy Yard",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.373415,
+      "centroid_lng": -71.050887,
+      "radius_m": 86.2,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": "Eighth Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0514141,
+                42.373665
+              ],
+              [
+                -71.0514336,
+                42.3736206
+              ],
+              [
+                -71.0514251,
+                42.3735743
+              ],
+              [
+                -71.0513902,
+                42.3735354
+              ],
+              [
+                -71.0513359,
+                42.3735114
+              ],
+              [
+                -71.051273,
+                42.3735073
+              ],
+              [
+                -71.0512138,
+                42.3735237
+              ],
+              [
+                -71.0511702,
+                42.3735575
+              ],
+              [
+                -71.0511507,
+                42.3736019
+              ],
+              [
+                -71.0511592,
+                42.3736482
+              ],
+              [
+                -71.0511941,
+                42.3736871
+              ],
+              [
+                -71.0512484,
+                42.3737111
+              ],
+              [
+                -71.0513113,
+                42.3737152
+              ],
+              [
+                -71.0513705,
+                42.3736988
+              ],
+              [
+                -71.0514141,
+                42.373665
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eighth Street",
+            "highway": "unclassified",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0514141,
+                42.373665
+              ],
+              [
+                -71.051574,
+                42.373742
+              ],
+              [
+                -71.051656,
+                42.373818
+              ],
+              [
+                -71.0516697,
+                42.3738306
+              ],
+              [
+                -71.0517198,
+                42.3738766
+              ],
+              [
+                -71.051866,
+                42.374011
+              ],
+              [
+                -71.052018,
+                42.374152
+              ],
+              [
+                -71.0523187,
+                42.3744129
+              ],
+              [
+                -71.052501,
+                42.374571
+              ],
+              [
+                -71.0529286,
+                42.3749349
+              ],
+              [
+                -71.053065,
+                42.375051
+              ],
+              [
+                -71.0531381,
+                42.375116
+              ],
+              [
+                -71.0534754,
+                42.3754159
+              ],
+              [
+                -71.0535415,
+                42.3754737
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Eighth Street",
+            "highway": "unclassified",
+            "dominant_category": "food_drink",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Style Caf\u00e9",
+        "Pier 6 Restaurant"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.374159,
+      "centroid_lng": -71.055577,
+      "radius_m": 60.5,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 1
+      },
+      "road_name": "First Avenue",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0559998,
+                42.374002
+              ],
+              [
+                -71.0559353,
+                42.3740454
+              ],
+              [
+                -71.055741,
+                42.3741691
+              ],
+              [
+                -71.0553241,
+                42.3744366
+              ],
+              [
+                -71.0552335,
+                42.3744947
+              ]
+            ]
+          },
+          "properties": {
+            "name": "First Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0565522,
+                42.3734534
+              ],
+              [
+                -71.0565319,
+                42.3734684
+              ],
+              [
+                -71.0565155,
+                42.373484
+              ],
+              [
+                -71.0565038,
+                42.3735015
+              ],
+              [
+                -71.0564933,
+                42.3735207
+              ],
+              [
+                -71.056485,
+                42.3735429
+              ],
+              [
+                -71.0564795,
+                42.3735613
+              ],
+              [
+                -71.0564669,
+                42.3736281
+              ],
+              [
+                -71.0564616,
+                42.373648
+              ],
+              [
+                -71.0564538,
+                42.3736675
+              ],
+              [
+                -71.0564462,
+                42.3736806
+              ],
+              [
+                -71.0564351,
+                42.3736964
+              ],
+              [
+                -71.0564218,
+                42.3737117
+              ],
+              [
+                -71.0564079,
+                42.373725
+              ],
+              [
+                -71.0563732,
+                42.3737562
+              ],
+              [
+                -71.0563344,
+                42.3737859
+              ],
+              [
+                -71.0562873,
+                42.3738199
+              ],
+              [
+                -71.0559998,
+                42.374002
+              ]
+            ]
+          },
+          "properties": {
+            "name": "First Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0566481,
+                42.3733998
+              ],
+              [
+                -71.0565522,
+                42.3734534
+              ]
+            ]
+          },
+          "properties": {
+            "name": "First Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0574649,
+                42.3729541
+              ],
+              [
+                -71.0566988,
+                42.3733721
+              ],
+              [
+                -71.0566481,
+                42.3733998
+              ]
+            ]
+          },
+          "properties": {
+            "name": "First Avenue",
+            "highway": "unclassified",
+            "dominant_category": "retail",
+            "poi_count": 2,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes - Charlestown Navy Yard",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.37573,
+      "centroid_lng": -71.053461,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": "Seventh Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0538688,
+                42.3752583
+              ],
+              [
+                -71.0539629,
+                42.3753386
+              ],
+              [
+                -71.054273,
+                42.375602
+              ],
+              [
+                -71.0545157,
+                42.3758082
+              ],
+              [
+                -71.0545601,
+                42.3758465
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Seventh Street",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 1,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Dunkin'"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379581,
+      "centroid_lng": -71.057269,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.379292,
+      "centroid_lng": -71.053474,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Chelsea Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0520588,
+                42.3794555
+              ],
+              [
+                -71.0520175,
+                42.3795559
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Chelsea Street",
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250408013",
+            "debug_color": "#aa0bf1",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 8,
+    "centroid_lat": 42.370883,
+    "centroid_lng": -71.044313,
+    "radius_m": 58.8,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 5,
+      "food_drink": 1,
+      "office": 2
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Bluebikes",
+      "Unknown",
+      "Reel House",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.3754103,
+      "lng": -71.055232,
+      "heading": 15.0,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3754162,
+      "lng": -71.0552298,
+      "heading": 15.0,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3754223,
+      "lng": -71.0552263,
+      "heading": 26.5,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3754286,
+      "lng": -71.0552221,
+      "heading": 26.5,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3754343,
+      "lng": -71.0552175,
+      "heading": 40.6,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.375439,
+      "lng": -71.0552119,
+      "heading": 40.6,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3754438,
+      "lng": -71.0552064,
+      "heading": 49.9,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3756164,
+      "lng": -71.0549294,
+      "heading": 49.9,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.375789,
+      "lng": -71.0546524,
+      "heading": 49.9,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.37609,
+      "lng": -71.0541693,
+      "heading": 49.9,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3764553,
+      "lng": -71.0535832,
+      "heading": 49.9,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3767045,
+      "lng": -71.0531832,
+      "heading": 49.9,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3767217,
+      "lng": -71.0531556,
+      "heading": 49.9,
+      "corridor_idx": 2,
+      "road_name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3733812,
+      "lng": -71.0577637,
+      "heading": 48.5,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3733889,
+      "lng": -71.0577519,
+      "heading": 48.5,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3733967,
+      "lng": -71.05774,
+      "heading": 48.5,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734045,
+      "lng": -71.0577281,
+      "heading": 48.5,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734122,
+      "lng": -71.0577162,
+      "heading": 48.5,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.373418,
+      "lng": -71.0577072,
+      "heading": 50.4,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734218,
+      "lng": -71.057701,
+      "heading": 50.4,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734256,
+      "lng": -71.0576948,
+      "heading": 50.4,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734294,
+      "lng": -71.0576885,
+      "heading": 50.4,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734332,
+      "lng": -71.0576823,
+      "heading": 50.4,
+      "corridor_idx": 3,
+      "road_name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3779998,
+      "lng": -71.0496723,
+      "heading": 318.8,
+      "corridor_idx": 4,
+      "road_name": "Sixteenth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3783241,
+      "lng": -71.0500429,
+      "heading": 319.9,
+      "corridor_idx": 4,
+      "road_name": "Sixteenth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3783885,
+      "lng": -71.0501163,
+      "heading": 319.8,
+      "corridor_idx": 4,
+      "road_name": "Sixteenth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3790631,
+      "lng": -71.0510099,
+      "heading": 111.3,
+      "corridor_idx": 4,
+      "road_name": "Sixteenth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3790145,
+      "lng": -71.0508669,
+      "heading": 119.7,
+      "corridor_idx": 4,
+      "road_name": "Sixteenth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3789589,
+      "lng": -71.050775,
+      "heading": 137.0,
+      "corridor_idx": 4,
+      "road_name": "Sixteenth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3735234,
+      "lng": -71.051363,
+      "heading": 120.9,
+      "corridor_idx": 5,
+      "road_name": "Eighth Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3735575,
+      "lng": -71.0511702,
+      "heading": 18.0,
+      "corridor_idx": 5,
+      "road_name": "Eighth Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3736991,
+      "lng": -71.0512212,
+      "heading": 300.9,
+      "corridor_idx": 5,
+      "road_name": "Eighth Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3738421,
+      "lng": -71.0516822,
+      "heading": 321.2,
+      "corridor_idx": 5,
+      "road_name": "Eighth Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3742825,
+      "lng": -71.0521684,
+      "heading": 319.6,
+      "corridor_idx": 5,
+      "road_name": "Eighth Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.375022,
+      "lng": -71.0530309,
+      "heading": 319.0,
+      "corridor_idx": 5,
+      "road_name": "Eighth Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3741691,
+      "lng": -71.055741,
+      "heading": 49.0,
+      "corridor_idx": 6,
+      "road_name": "First Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3736578,
+      "lng": -71.0564577,
+      "heading": 16.5,
+      "corridor_idx": 6,
+      "road_name": "First Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3734266,
+      "lng": -71.0566002,
+      "heading": 52.9,
+      "corridor_idx": 6,
+      "road_name": "First Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3733721,
+      "lng": -71.0566988,
+      "heading": 53.5,
+      "corridor_idx": 6,
+      "road_name": "First Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3753386,
+      "lng": -71.0539629,
+      "heading": 319.0,
+      "corridor_idx": 7,
+      "road_name": "Seventh Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.375602,
+      "lng": -71.054273,
+      "heading": 319.0,
+      "corridor_idx": 7,
+      "road_name": "Seventh Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3758082,
+      "lng": -71.0545157,
+      "heading": 319.4,
+      "corridor_idx": 7,
+      "road_name": "Seventh Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.3794806,
+      "lng": -71.0520485,
+      "heading": 16.9,
+      "corridor_idx": 9,
+      "road_name": "Chelsea Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3795057,
+      "lng": -71.0520382,
+      "heading": 16.9,
+      "corridor_idx": 9,
+      "road_name": "Chelsea Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3795308,
+      "lng": -71.0520278,
+      "heading": 16.9,
+      "corridor_idx": 9,
+      "road_name": "Chelsea Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Third Avenue",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Second Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Sixteenth Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Eighth Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "First Avenue",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Seventh Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Chelsea Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:20:18Z"
+}

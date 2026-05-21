@@ -1,0 +1,267 @@
+{
+  "geoid": "250251401051",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.26883180509421,
+    "lng": -71.12693861658794
+  },
+  "income": 0,
+  "total_pois": 20,
+  "commercial_pois": 6,
+  "commercial_ratio": 0.3,
+  "poi_composition": {
+    "food_drink": 1,
+    "finance": 1,
+    "retail": 1,
+    "recreation": 8,
+    "other": 5,
+    "civic": 1,
+    "office": 3
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.266876,
+      "centroid_lng": -71.12069,
+      "radius_m": 145.6,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "finance": 1,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Pizza Hut",
+        "Unknown",
+        "Neighborhood Convenience Store"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.269309,
+      "centroid_lng": -71.132587,
+      "radius_m": 18.8,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.271312,
+      "centroid_lng": -71.12409,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Windham Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1241438,
+                42.2677207
+              ],
+              [
+                -71.124238,
+                42.2677694
+              ],
+              [
+                -71.1243798,
+                42.2678627
+              ],
+              [
+                -71.1244978,
+                42.2679493
+              ],
+              [
+                -71.1245809,
+                42.2680171
+              ],
+              [
+                -71.1246311,
+                42.2680686
+              ],
+              [
+                -71.1246759,
+                42.268125
+              ],
+              [
+                -71.1247085,
+                42.268185
+              ],
+              [
+                -71.1247333,
+                42.2682533
+              ],
+              [
+                -71.1247637,
+                42.2683563
+              ],
+              [
+                -71.1247947,
+                42.2684655
+              ],
+              [
+                -71.124827,
+                42.2685499
+              ],
+              [
+                -71.124871,
+                42.2686338
+              ],
+              [
+                -71.1249124,
+                42.2687029
+              ],
+              [
+                -71.125314,
+                42.269273
+              ],
+              [
+                -71.125509,
+                42.269541
+              ],
+              [
+                -71.125557,
+                42.269645
+              ],
+              [
+                -71.125644,
+                42.270467
+              ],
+              [
+                -71.125717,
+                42.271158
+              ],
+              [
+                -71.125702,
+                42.271351
+              ],
+              [
+                -71.125652,
+                42.271493
+              ],
+              [
+                -71.125595,
+                42.271603
+              ],
+              [
+                -71.125489,
+                42.271738
+              ],
+              [
+                -71.125241,
+                42.271994
+              ],
+              [
+                -71.124903,
+                42.272301
+              ],
+              [
+                -71.1247768,
+                42.2724022
+              ],
+              [
+                -71.1247472,
+                42.2724197
+              ],
+              [
+                -71.1246737,
+                42.272463
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Windham Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250251401051",
+            "debug_color": "#774c09",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown"
+      ]
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 3,
+    "centroid_lat": 42.266876,
+    "centroid_lng": -71.12069,
+    "radius_m": 145.6,
+    "dominant_category": "food_drink",
+    "category_breakdown": {
+      "food_drink": 1,
+      "finance": 1,
+      "retail": 1
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Pizza Hut",
+      "Unknown",
+      "Neighborhood Convenience Store"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2680912,
+      "lng": -71.124649,
+      "heading": 329.6,
+      "corridor_idx": 2,
+      "road_name": "Windham Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.268533,
+      "lng": -71.1248205,
+      "heading": 344.2,
+      "corridor_idx": 2,
+      "road_name": "Windham Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2698094,
+      "lng": -71.1255744,
+      "heading": 355.5,
+      "corridor_idx": 2,
+      "road_name": "Windham Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.271684,
+      "lng": -71.1255314,
+      "heading": 30.2,
+      "corridor_idx": 2,
+      "road_name": "Windham Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Windham Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:52Z"
+}

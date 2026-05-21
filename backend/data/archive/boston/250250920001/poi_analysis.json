@@ -1,0 +1,803 @@
+{
+  "geoid": "250250920001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.30130305587121,
+    "lng": -71.06303230565487
+  },
+  "income": 0,
+  "total_pois": 73,
+  "commercial_pois": 32,
+  "commercial_ratio": 0.438,
+  "poi_composition": {
+    "other": 5,
+    "transit": 1,
+    "civic": 16,
+    "recreation": 19,
+    "food_drink": 11,
+    "retail": 15,
+    "office": 6
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 11,
+      "centroid_lat": 42.299587,
+      "centroid_lng": -71.061084,
+      "radius_m": 186.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 3,
+        "retail": 6,
+        "office": 2
+      },
+      "road_name": "Toledo Terrace",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0620869,
+                42.3010088
+              ],
+              [
+                -71.0621637,
+                42.3011659
+              ],
+              [
+                -71.0623557,
+                42.3015587
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Toledo Terrace",
+            "highway": "residential",
+            "dominant_category": "retail",
+            "poi_count": 11,
+            "geoid": "250250920001",
+            "debug_color": "#c785c4",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Blarney Stone",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "AKOKO - Coco Leaf Dorchester",
+        "Boston Gun & Rifle",
+        "McDonald's",
+        "Target",
+        "Just Book-ish",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.301794,
+      "centroid_lng": -71.059838,
+      "radius_m": 84.8,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 5,
+        "food_drink": 4
+      },
+      "road_name": "Adams Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0598019,
+                42.3015249
+              ],
+              [
+                -71.0599212,
+                42.3017301
+              ],
+              [
+                -71.0599345,
+                42.3017529
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Adams Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 9,
+            "geoid": "250250920001",
+            "debug_color": "#c785c4",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Homestead bakery & cafe",
+        "Domino's",
+        "D'Bennys Subs & More",
+        "Foodland Supermarket",
+        "Thai Oishi",
+        "7-Eleven"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.297386,
+      "centroid_lng": -71.061787,
+      "radius_m": 119.6,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 3
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 3,
+      "centroid_lat": 42.305532,
+      "centroid_lng": -71.058833,
+      "radius_m": 126.5,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2,
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Blend",
+        "Ph\u1edf L\u00ea Restaurant",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.303772,
+      "centroid_lng": -71.070792,
+      "radius_m": 37.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303936,
+      "centroid_lng": -71.059066,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ph\u1edf H\u00f2a"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.303942,
+      "centroid_lng": -71.062262,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.304696,
+      "centroid_lng": -71.06838,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dorchester Food Co-op"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 11,
+    "centroid_lat": 42.299587,
+    "centroid_lng": -71.061084,
+    "radius_m": 186.9,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "food_drink": 3,
+      "retail": 6,
+      "office": 2
+    },
+    "road_name": "Toledo Terrace",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0620869,
+              42.3010088
+            ],
+            [
+              -71.0621637,
+              42.3011659
+            ],
+            [
+              -71.0623557,
+              42.3015587
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Toledo Terrace",
+          "highway": "residential",
+          "dominant_category": "retail",
+          "poi_count": 11,
+          "geoid": "250250920001",
+          "debug_color": "#c785c4",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Blarney Stone",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "AKOKO - Coco Leaf Dorchester",
+      "Boston Gun & Rifle",
+      "McDonald's",
+      "Target",
+      "Just Book-ish",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3010178,
+      "lng": -71.0620913,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010268,
+      "lng": -71.0620957,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010357,
+      "lng": -71.0621001,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010447,
+      "lng": -71.0621045,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010537,
+      "lng": -71.0621088,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010627,
+      "lng": -71.0621132,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010716,
+      "lng": -71.0621176,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010806,
+      "lng": -71.062122,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010896,
+      "lng": -71.0621264,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3010986,
+      "lng": -71.0621308,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011075,
+      "lng": -71.0621352,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011165,
+      "lng": -71.0621396,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011255,
+      "lng": -71.062144,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011345,
+      "lng": -71.0621483,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011435,
+      "lng": -71.0621527,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011524,
+      "lng": -71.0621571,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011614,
+      "lng": -71.0621615,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011771,
+      "lng": -71.0621692,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3011996,
+      "lng": -71.0621802,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.301222,
+      "lng": -71.0621911,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3012445,
+      "lng": -71.0622021,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3012669,
+      "lng": -71.0622131,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3012894,
+      "lng": -71.062224,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3013118,
+      "lng": -71.062235,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3013342,
+      "lng": -71.062246,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3013567,
+      "lng": -71.062257,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3013791,
+      "lng": -71.0622679,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3014016,
+      "lng": -71.0622789,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.301424,
+      "lng": -71.0622899,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3014465,
+      "lng": -71.0623008,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3014689,
+      "lng": -71.0623118,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3014914,
+      "lng": -71.0623228,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3015138,
+      "lng": -71.0623338,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3015363,
+      "lng": -71.0623447,
+      "heading": 340.1,
+      "corridor_idx": 0,
+      "road_name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3015391,
+      "lng": -71.0598101,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3015532,
+      "lng": -71.0598184,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3015674,
+      "lng": -71.0598266,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3015815,
+      "lng": -71.0598348,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3015957,
+      "lng": -71.059843,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3016098,
+      "lng": -71.0598513,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.301624,
+      "lng": -71.0598595,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3016381,
+      "lng": -71.0598677,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3016523,
+      "lng": -71.0598759,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3016664,
+      "lng": -71.0598842,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3016806,
+      "lng": -71.0598924,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3016947,
+      "lng": -71.0599006,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017089,
+      "lng": -71.0599089,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.301723,
+      "lng": -71.0599171,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017309,
+      "lng": -71.0599217,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017325,
+      "lng": -71.0599226,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.301734,
+      "lng": -71.0599235,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017356,
+      "lng": -71.0599244,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017372,
+      "lng": -71.0599253,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017387,
+      "lng": -71.0599262,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017403,
+      "lng": -71.0599272,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017419,
+      "lng": -71.0599281,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017435,
+      "lng": -71.059929,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.301745,
+      "lng": -71.0599299,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017466,
+      "lng": -71.0599308,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017482,
+      "lng": -71.0599317,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017498,
+      "lng": -71.0599327,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3017513,
+      "lng": -71.0599336,
+      "heading": 336.7,
+      "corridor_idx": 1,
+      "road_name": "Adams Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Toledo Terrace",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Adams Street",
+      "dominant_category": "retail"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:23:12Z"
+}

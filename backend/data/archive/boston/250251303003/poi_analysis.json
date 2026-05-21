@@ -1,0 +1,918 @@
+{
+  "geoid": "250251303003",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.27907880456838,
+    "lng": -71.15302598238853
+  },
+  "income": 0,
+  "total_pois": 350,
+  "commercial_pois": 43,
+  "commercial_ratio": 0.123,
+  "poi_composition": {
+    "civic": 10,
+    "other": 15,
+    "retail": 5,
+    "recreation": 281,
+    "food_drink": 7,
+    "office": 28,
+    "services": 3,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 13,
+      "centroid_lat": 42.274866,
+      "centroid_lng": -71.153919,
+      "radius_m": 138.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 13
+      },
+      "road_name": "Howitt Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1529246,
+                42.2769991
+              ],
+              [
+                -71.1528653,
+                42.2770505
+              ],
+              [
+                -71.1522621,
+                42.2775734
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Howitt Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 13,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.285676,
+      "centroid_lng": -71.154973,
+      "radius_m": 138.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 5,
+        "office": 1
+      },
+      "road_name": "Quinn Way",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1560713,
+                42.2826548
+              ],
+              [
+                -71.1559968,
+                42.2827289
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Quinn Way",
+            "highway": "residential",
+            "dominant_category": "food_drink",
+            "poi_count": 9,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "The Real Deal",
+        "Sugar Baking Co.",
+        "Recreo Coffee & Roasterie",
+        "Planet Fitness",
+        "Phu-Ket Thai Restaurant",
+        "Bread Thyme",
+        "Boston Ale House"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.283645,
+      "centroid_lng": -71.156924,
+      "radius_m": 55.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "services": 1,
+        "retail": 1,
+        "food_drink": 2
+      },
+      "road_name": "Centre Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1575352,
+                42.2824336
+              ],
+              [
+                -71.1573859,
+                42.2827064
+              ],
+              [
+                -71.1573565,
+                42.2827682
+              ],
+              [
+                -71.1573459,
+                42.2827931
+              ],
+              [
+                -71.1573105,
+                42.2828764
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1576515,
+                42.2822325
+              ],
+              [
+                -71.1575352,
+                42.2824336
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1577178,
+                42.2821162
+              ],
+              [
+                -71.1576921,
+                42.2821607
+              ],
+              [
+                -71.1576626,
+                42.2822128
+              ],
+              [
+                -71.1576515,
+                42.2822325
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1577476,
+                42.2820648
+              ],
+              [
+                -71.1577178,
+                42.2821162
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1578299,
+                42.2819195
+              ],
+              [
+                -71.1577896,
+                42.2819907
+              ],
+              [
+                -71.1577575,
+                42.2820474
+              ],
+              [
+                -71.1577476,
+                42.2820648
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Centre Street",
+            "highway": "secondary",
+            "dominant_category": "food_drink",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "CVS Pharmacy",
+        "Kids R Kids",
+        "Delini Gelato",
+        "West Napoli Pizza"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.281391,
+      "centroid_lng": -71.15702,
+      "radius_m": 130.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 3
+      },
+      "road_name": "Sturges Road",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1565069,
+                42.2797671
+              ],
+              [
+                -71.1564428,
+                42.2798205
+              ],
+              [
+                -71.1550329,
+                42.2809951
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Sturges Road",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Trader Joe's",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.277808,
+      "centroid_lng": -71.160053,
+      "radius_m": 101.5,
+      "dominant_category": "services",
+      "category_breakdown": {
+        "services": 2,
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.281392,
+      "centroid_lng": -71.155626,
+      "radius_m": 120.3,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1565069,
+                42.2797671
+              ],
+              [
+                -71.1564428,
+                42.2798205
+              ],
+              [
+                -71.1550329,
+                42.2809951
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1560713,
+                42.2826548
+              ],
+              [
+                -71.1559968,
+                42.2827289
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1576921,
+                42.2821607
+              ],
+              [
+                -71.15757,
+                42.2821174
+              ],
+              [
+                -71.1575317,
+                42.2821038
+              ],
+              [
+                -71.1573118,
+                42.2820252
+              ],
+              [
+                -71.1572073,
+                42.281993
+              ],
+              [
+                -71.1571145,
+                42.2819694
+              ],
+              [
+                -71.1570587,
+                42.2819663
+              ],
+              [
+                -71.1570052,
+                42.2819736
+              ],
+              [
+                -71.1569646,
+                42.2819885
+              ],
+              [
+                -71.156895,
+                42.2820323
+              ],
+              [
+                -71.1560713,
+                42.2826548
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "secondary",
+            "dominant_category": "office",
+            "poi_count": 4,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.282314,
+      "centroid_lng": -71.155804,
+      "radius_m": 8.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1560713,
+                42.2826548
+              ],
+              [
+                -71.1559968,
+                42.2827289
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1576921,
+                42.2821607
+              ],
+              [
+                -71.15757,
+                42.2821174
+              ],
+              [
+                -71.1575317,
+                42.2821038
+              ],
+              [
+                -71.1573118,
+                42.2820252
+              ],
+              [
+                -71.1572073,
+                42.281993
+              ],
+              [
+                -71.1571145,
+                42.2819694
+              ],
+              [
+                -71.1570587,
+                42.2819663
+              ],
+              [
+                -71.1570052,
+                42.2819736
+              ],
+              [
+                -71.1569646,
+                42.2819885
+              ],
+              [
+                -71.156895,
+                42.2820323
+              ],
+              [
+                -71.1560713,
+                42.2826548
+              ]
+            ]
+          },
+          "properties": {
+            "name": null,
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 2,
+            "geoid": "250251303003",
+            "debug_color": "#28f72f",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.273292,
+      "centroid_lng": -71.156034,
+      "radius_m": 35.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.276708,
+      "centroid_lng": -71.157943,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 13,
+    "centroid_lat": 42.274866,
+    "centroid_lng": -71.153919,
+    "radius_m": 138.2,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "office": 13
+    },
+    "road_name": "Howitt Road",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.1529246,
+              42.2769991
+            ],
+            [
+              -71.1528653,
+              42.2770505
+            ],
+            [
+              -71.1522621,
+              42.2775734
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Howitt Road",
+          "highway": "residential",
+          "dominant_category": "office",
+          "poi_count": 13,
+          "geoid": "250251303003",
+          "debug_color": "#28f72f",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.2770077,
+      "lng": -71.1529147,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2770162,
+      "lng": -71.1529048,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2770248,
+      "lng": -71.152895,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2770334,
+      "lng": -71.1528851,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2770419,
+      "lng": -71.1528752,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2770505,
+      "lng": -71.1528653,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2771377,
+      "lng": -71.1527648,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2772248,
+      "lng": -71.1526642,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2773119,
+      "lng": -71.1525637,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2773991,
+      "lng": -71.1524632,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2774863,
+      "lng": -71.1523626,
+      "heading": 40.5,
+      "corridor_idx": 0,
+      "road_name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.282663,
+      "lng": -71.156063,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2826713,
+      "lng": -71.1560547,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2826795,
+      "lng": -71.1560465,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2826877,
+      "lng": -71.1560382,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.282696,
+      "lng": -71.1560299,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2827042,
+      "lng": -71.1560216,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2827124,
+      "lng": -71.1560134,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2827207,
+      "lng": -71.1560051,
+      "heading": 36.6,
+      "corridor_idx": 1,
+      "road_name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2827682,
+      "lng": -71.1573565,
+      "heading": 17.5,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.282333,
+      "lng": -71.1575933,
+      "heading": 23.2,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2821868,
+      "lng": -71.1576774,
+      "heading": 22.7,
+      "corridor_idx": 2,
+      "road_name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "lat": 42.2797938,
+      "lng": -71.1564748,
+      "heading": 41.6,
+      "corridor_idx": 3,
+      "road_name": "Sturges Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2798205,
+      "lng": -71.1564428,
+      "heading": 41.6,
+      "corridor_idx": 3,
+      "road_name": "Sturges Road",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2804078,
+      "lng": -71.1557378,
+      "heading": 41.6,
+      "corridor_idx": 3,
+      "road_name": "Sturges Road",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Howitt Road",
+      "dominant_category": "office"
+    },
+    {
+      "name": "Quinn Way",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Centre Street",
+      "dominant_category": "food_drink"
+    },
+    {
+      "name": "Sturges Road",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:43Z"
+}

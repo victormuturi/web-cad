@@ -1,0 +1,768 @@
+{
+  "geoid": "250250608001",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.33513479291283,
+    "lng": -71.0483041022414
+  },
+  "income": 0,
+  "total_pois": 171,
+  "commercial_pois": 79,
+  "commercial_ratio": 0.462,
+  "poi_composition": {
+    "transit": 1,
+    "food_drink": 25,
+    "retail": 32,
+    "office": 17,
+    "civic": 14,
+    "recreation": 71,
+    "other": 6,
+    "finance": 3,
+    "services": 2
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 25,
+      "centroid_lat": 42.336113,
+      "centroid_lng": -71.046529,
+      "radius_m": 197.6,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 13,
+        "office": 1,
+        "food_drink": 8,
+        "finance": 2,
+        "services": 1
+      },
+      "road_name": "Dorchester Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0477808,
+                42.3345025
+              ],
+              [
+                -71.0476866,
+                42.3345363
+              ],
+              [
+                -71.0475423,
+                42.3346042
+              ],
+              [
+                -71.0472999,
+                42.3347224
+              ],
+              [
+                -71.0468585,
+                42.3349249
+              ],
+              [
+                -71.0467887,
+                42.3349578
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Dorchester Street",
+            "highway": "secondary",
+            "dominant_category": "retail",
+            "poi_count": 25,
+            "geoid": "250250608001",
+            "debug_color": "#106eb0",
+            "is_dominant": true
+          }
+        }
+      ],
+      "poi_names": [
+        "Bluebikes",
+        "Goodwill",
+        "Lincoln Tavern & Restaurant",
+        "Loco Taqueria & Oyster Bar",
+        "Capo",
+        "Fat Baby",
+        "Caff\u00e8 Nero",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 10,
+      "centroid_lat": 42.338773,
+      "centroid_lng": -71.051874,
+      "radius_m": 150.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 3,
+        "food_drink": 2,
+        "finance": 1,
+        "office": 4
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "W Broadway at D St",
+        "Unknown",
+        "Unknown",
+        "Croke",
+        "TD Bank",
+        "Burger King",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.337549,
+      "centroid_lng": -71.048964,
+      "radius_m": 89.3,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "food_drink": 1,
+        "retail": 8
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "JP Licks",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 9,
+      "centroid_lat": 42.339863,
+      "centroid_lng": -71.052185,
+      "radius_m": 108.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "retail": 4,
+        "food_drink": 5
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Broadway's Pastry & Coffee Shop",
+        "Bar Volpe",
+        "Olga's Kafe",
+        "Lulu Green",
+        "Pizzeria 260",
+        "Foodie's Market"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 6,
+      "centroid_lat": 42.328838,
+      "centroid_lng": -71.050197,
+      "radius_m": 99.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 6
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.334957,
+      "centroid_lng": -71.056207,
+      "radius_m": 94.9,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "food_drink": 2,
+        "services": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Speedway",
+        "Cannonball Cafe",
+        "Unknown",
+        "Speedway",
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 4,
+      "centroid_lat": 42.337285,
+      "centroid_lng": -71.056233,
+      "radius_m": 81.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 3,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "PKL Boston",
+        "Shy Bird",
+        "Castle Island",
+        "B/SPOKE"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.337632,
+      "centroid_lng": -71.042903,
+      "radius_m": 60.3,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "My Diner",
+        "Publico"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.332198,
+      "centroid_lng": -71.050949,
+      "radius_m": 79.9,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1,
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Alfredo's Italian Kitchen",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.331253,
+      "centroid_lng": -71.041271,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Shamrock Pub"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.330093,
+      "centroid_lng": -71.043921,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338229,
+      "centroid_lng": -71.044885,
+      "radius_m": 50.0,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Ottavio's Barber Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.334835,
+      "centroid_lng": -71.049463,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": "Gates Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.0482972,
+                42.3342076
+              ],
+              [
+                -71.0483116,
+                42.3342461
+              ],
+              [
+                -71.0483295,
+                42.3342769
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Gates Street",
+            "highway": "residential",
+            "dominant_category": "office",
+            "poi_count": 1,
+            "geoid": "250250608001",
+            "debug_color": "#106eb0",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Boys & Girls Club"
+      ]
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.329341,
+      "centroid_lng": -71.048419,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.337095,
+      "centroid_lng": -71.051444,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.338583,
+      "centroid_lng": -71.053811,
+      "radius_m": 50.0,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 25,
+    "centroid_lat": 42.336113,
+    "centroid_lng": -71.046529,
+    "radius_m": 197.6,
+    "dominant_category": "retail",
+    "category_breakdown": {
+      "retail": 13,
+      "office": 1,
+      "food_drink": 8,
+      "finance": 2,
+      "services": 1
+    },
+    "road_name": "Dorchester Street",
+    "road_geometries": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -71.0477808,
+              42.3345025
+            ],
+            [
+              -71.0476866,
+              42.3345363
+            ],
+            [
+              -71.0475423,
+              42.3346042
+            ],
+            [
+              -71.0472999,
+              42.3347224
+            ],
+            [
+              -71.0468585,
+              42.3349249
+            ],
+            [
+              -71.0467887,
+              42.3349578
+            ]
+          ]
+        },
+        "properties": {
+          "name": "Dorchester Street",
+          "highway": "secondary",
+          "dominant_category": "retail",
+          "poi_count": 25,
+          "geoid": "250250608001",
+          "debug_color": "#106eb0",
+          "is_dominant": true
+        }
+      }
+    ],
+    "poi_names": [
+      "Bluebikes",
+      "Goodwill",
+      "Lincoln Tavern & Restaurant",
+      "Loco Taqueria & Oyster Bar",
+      "Capo",
+      "Fat Baby",
+      "Caff\u00e8 Nero",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ]
+  },
+  "sample_points": [
+    {
+      "lat": 42.3345076,
+      "lng": -71.0477665,
+      "heading": 64.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345127,
+      "lng": -71.0477523,
+      "heading": 64.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345179,
+      "lng": -71.047738,
+      "heading": 64.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.334523,
+      "lng": -71.0477237,
+      "heading": 64.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345281,
+      "lng": -71.0477094,
+      "heading": 64.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345332,
+      "lng": -71.0476952,
+      "heading": 64.1,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345404,
+      "lng": -71.0476779,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345507,
+      "lng": -71.047656,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.334561,
+      "lng": -71.0476341,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345713,
+      "lng": -71.0476123,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345816,
+      "lng": -71.0475904,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3345919,
+      "lng": -71.0475685,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346021,
+      "lng": -71.0475467,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346185,
+      "lng": -71.0475129,
+      "heading": 56.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346364,
+      "lng": -71.0474762,
+      "heading": 56.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346543,
+      "lng": -71.0474395,
+      "heading": 56.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346723,
+      "lng": -71.0474027,
+      "heading": 56.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3346902,
+      "lng": -71.047366,
+      "heading": 56.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347081,
+      "lng": -71.0473293,
+      "heading": 56.6,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347285,
+      "lng": -71.0472865,
+      "heading": 58.2,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347592,
+      "lng": -71.0472196,
+      "heading": 58.2,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3347899,
+      "lng": -71.0471528,
+      "heading": 58.2,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348206,
+      "lng": -71.0470859,
+      "heading": 58.2,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348513,
+      "lng": -71.047019,
+      "heading": 58.2,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3348819,
+      "lng": -71.0469521,
+      "heading": 58.2,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349126,
+      "lng": -71.0468853,
+      "heading": 58.2,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349279,
+      "lng": -71.0468522,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349329,
+      "lng": -71.0468416,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349379,
+      "lng": -71.046831,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349428,
+      "lng": -71.0468204,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349478,
+      "lng": -71.0468099,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3349528,
+      "lng": -71.0467993,
+      "heading": 57.5,
+      "corridor_idx": 0,
+      "road_name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "lat": 42.3342333,
+      "lng": -71.0483068,
+      "heading": 344.5,
+      "corridor_idx": 12,
+      "road_name": "Gates Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.3342564,
+      "lng": -71.0483176,
+      "heading": 336.8,
+      "corridor_idx": 12,
+      "road_name": "Gates Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Dorchester Street",
+      "dominant_category": "retail"
+    },
+    {
+      "name": "Gates Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T04:21:15Z"
+}

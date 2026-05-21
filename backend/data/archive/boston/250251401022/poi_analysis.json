@@ -1,0 +1,304 @@
+{
+  "geoid": "250251401022",
+  "city": "boston",
+  "centroid": {
+    "lat": 42.24431120622051,
+    "lng": -71.13329419534483
+  },
+  "income": 0,
+  "total_pois": 84,
+  "commercial_pois": 33,
+  "commercial_ratio": 0.393,
+  "poi_composition": {
+    "civic": 5,
+    "retail": 3,
+    "other": 17,
+    "food_drink": 2,
+    "recreation": 28,
+    "entertainment": 1,
+    "office": 25,
+    "services": 1,
+    "finance": 1,
+    "transit": 1
+  },
+  "dominant_usage": "recreation",
+  "commercial_corridors": [
+    {
+      "poi_count": 15,
+      "centroid_lat": 42.244531,
+      "centroid_lng": -71.126343,
+      "radius_m": 84.9,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "retail": 1,
+        "office": 14
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.24209,
+      "centroid_lng": -71.12715,
+      "radius_m": 115.1,
+      "dominant_category": "retail",
+      "category_breakdown": {
+        "retail": 2,
+        "entertainment": 1,
+        "services": 1,
+        "finance": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Francis D. Martini Memorial Shell",
+        "Walgreens",
+        "Rockland Trust",
+        "Stop & Shop"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 5,
+      "centroid_lat": 42.239261,
+      "centroid_lng": -71.134936,
+      "radius_m": 62.7,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 5
+      },
+      "road_name": "Milton Street",
+      "road_geometries": [
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1338253,
+                42.2396769
+              ],
+              [
+                -71.1336739,
+                42.2396482
+              ],
+              [
+                -71.1336024,
+                42.2396377
+              ],
+              [
+                -71.1335373,
+                42.2396245
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Milton Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250251401022",
+            "debug_color": "#c3f671",
+            "is_dominant": false
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -71.1335373,
+                42.2396245
+              ],
+              [
+                -71.1328215,
+                42.2394253
+              ]
+            ]
+          },
+          "properties": {
+            "name": "Milton Street",
+            "highway": "primary",
+            "dominant_category": "office",
+            "poi_count": 5,
+            "geoid": "250251401022",
+            "debug_color": "#c3f671",
+            "is_dominant": false
+          }
+        }
+      ],
+      "poi_names": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ]
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.249676,
+      "centroid_lng": -71.128757,
+      "radius_m": 92.2,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.248421,
+      "centroid_lng": -71.136716,
+      "radius_m": 79.1,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 2,
+      "centroid_lat": 42.248523,
+      "centroid_lng": -71.134577,
+      "radius_m": 67.5,
+      "dominant_category": "office",
+      "category_breakdown": {
+        "office": 2
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Unknown",
+        "Unknown"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.246797,
+      "centroid_lng": -71.131012,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Roundhead Brewing Company"
+      ],
+      "nearest_road": null
+    },
+    {
+      "poi_count": 1,
+      "centroid_lat": 42.237894,
+      "centroid_lng": -71.132123,
+      "radius_m": 50.0,
+      "dominant_category": "food_drink",
+      "category_breakdown": {
+        "food_drink": 1
+      },
+      "road_name": null,
+      "road_geometries": [],
+      "poi_names": [
+        "Dunkin'"
+      ],
+      "nearest_road": null
+    }
+  ],
+  "dominant_corridor": {
+    "poi_count": 15,
+    "centroid_lat": 42.244531,
+    "centroid_lng": -71.126343,
+    "radius_m": 84.9,
+    "dominant_category": "office",
+    "category_breakdown": {
+      "retail": 1,
+      "office": 14
+    },
+    "road_name": null,
+    "road_geometries": [],
+    "poi_names": [
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "Unknown"
+    ],
+    "nearest_road": null
+  },
+  "sample_points": [
+    {
+      "lat": 42.2396482,
+      "lng": -71.1336739,
+      "heading": 101.2,
+      "corridor_idx": 2,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2396377,
+      "lng": -71.1336024,
+      "heading": 105.3,
+      "corridor_idx": 2,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2395581,
+      "lng": -71.1332987,
+      "heading": 110.6,
+      "corridor_idx": 2,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    },
+    {
+      "lat": 42.2394917,
+      "lng": -71.1330601,
+      "heading": 110.6,
+      "corridor_idx": 2,
+      "road_name": "Milton Street",
+      "dominant_category": "office"
+    }
+  ],
+  "road_segment_targets": [
+    {
+      "name": "Milton Street",
+      "dominant_category": "office"
+    }
+  ],
+  "analysed_at": "2026-05-08T03:53:50Z"
+}
